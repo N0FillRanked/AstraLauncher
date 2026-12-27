@@ -34,12 +34,8 @@ public partial class MainViewModel
     [ObservableProperty] private string _customBackgroundPath;
     [ObservableProperty] private bool _hasCustomBackground;
 
-    [ObservableProperty] private ObservableCollection<BackgroundUrlInfo> _availableBackgrounds = new();
 
-    public IAsyncRelayCommand<BackgroundUrlInfo> SelectSpecificBackgroundCommand
-    {
-        get;
-    }
+
 
     [ObservableProperty] private bool _preferVideoBackground = true;
 
@@ -70,62 +66,9 @@ public partial class MainViewModel
         IsBackgroundToggleEnabled = !value;
     }
 
-    private async Task LoadAvailableBackgroundsAsync()
-    {
-        try
-        {
-            var serverJson = await _localSettingsService.ReadSettingAsync(LocalSettingsService.BackgroundServerKey);
-            int serverValue = serverJson != null ? Convert.ToInt32(serverJson) : 0;
-            var server = (Models.ServerType)serverValue;
 
-            var backgroundService = App.GetService<IHoyoverseBackgroundService>();
-            var backgrounds = await backgroundService.GetAvailableBackgroundsAsync(server);
 
-            var visibleBackgrounds = backgrounds
-                .Where(b => _devBuildDetectionService.IsDevBuild || !b.IsVideo)
-                .ToList();
 
-            await UpdateUI(() =>
-            {
-                AvailableBackgrounds.Clear();
-                foreach (var bg in visibleBackgrounds)
-                {
-                    AvailableBackgrounds.Add(bg);
-                }
-            });
-
-            var imageUrls = backgrounds
-                .Where(b => !b.IsVideo && !string.IsNullOrEmpty(b.Url))
-                .Select(b => b.Url);
-            _ = _backgroundRenderer.PreloadImageBackgroundsAsync(imageUrls);
-        }
-        catch (Exception ex)
-        {
-            DebugLog.Info("MainViewModel.Background", $"Failed to load selectable backgrounds: {ex.Message}");
-        }
-    }
-
-    private async Task SelectSpecificBackgroundAsync(BackgroundUrlInfo info)
-    {
-        if (info == null) return;
-
-        if (info.IsVideo && !_devBuildDetectionService.IsDevBuild)
-        {
-            _notificationService.Show("Main_LiveWallpaper".GetLocalized(),
-                "Main_LiveWallpaperNotSupported".GetLocalized(), NotificationType.Warning, 5000);
-            return;
-        }
-
-        await _localSettingsService.SaveSettingAsync("IsRandomBackgroundEnabled", false);
-        await _localSettingsService.SaveSettingAsync("IsBingBackgroundEnabled", false);
-        await _localSettingsService.SaveSettingAsync("IsBackgroundSlideshowEnabled", false);
-        await _localSettingsService.SaveSettingAsync(LocalSettingsService.IsBackgroundEnabledKey, false);
-        RandomBackgroundService.ClearCache();
-        await _localSettingsService.SaveSettingAsync("SelectedOnlineBackgroundUrl", info.Url);
-        await _localSettingsService.SaveSettingAsync("SelectedOnlineBackgroundIsVideo", info.IsVideo);
-
-        WeakReferenceMessenger.Default.Send(new BackgroundRefreshMessage());
-    }
 
     public async Task LoadCustomBackgroundPathAsync()
     {

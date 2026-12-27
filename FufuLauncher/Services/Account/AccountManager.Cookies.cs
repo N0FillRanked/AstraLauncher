@@ -322,24 +322,7 @@ public partial class AccountManager
         }
     }
 
-    public async Task<string> RefreshActiveCookiesAsync()
-    {
-        var account = GetActiveAccountEntry();
-        if (account == null)
-        {
-            WeakReferenceMessenger.Default.Send(new NotificationMessage("Home_RefreshFailed".GetLocalized(),
-                "Home_NoActiveAccount".GetLocalized(), NotificationType.Error));
-            return "Account_NoLoginInfo".GetLocalized();
-        }
 
-        var id = account.Id;
-        using var service = new TokenRefreshService();
-        var result = await service.RefreshAccountCookiesWithStatusAsync(
-            id, () => LoadCookiesAsync(id),
-            (expected, updated) => UpdateCookiesAsync(id, expected, updated),
-            ServerTypeExtensions.ParseServerType(account.ServerType), isManual: true);
-        return (result.Saved ? "Account_CookieRefreshSuccess" : "Account_CookieRefreshFailed").GetLocalized();
-    }
 
     public async Task<bool> UpdateCookiesAsync(string accountId, IReadOnlyDictionary<string, string> expectedCookies,
         Dictionary<string, string> newCookies)

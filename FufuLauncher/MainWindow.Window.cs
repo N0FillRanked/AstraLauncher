@@ -72,15 +72,15 @@ public sealed partial class MainWindow
 
     private void CleanupWindowResources()
     {
+        Activated -= OnNewYearActivation;
+        _newYearTimer.Stop();
         _intro?.Dispose();
-        _shopPlanLifetime?.Cancel();
         _memoryOptimizationTimer?.Stop();
         _periodicMemoryTimer?.Stop();
         _gameMemoryTelemetryTimer?.Stop();
         _gameMemoryReleaseTimer?.Stop();
         _messageDismissTimer?.Stop();
         _slideshowTimer?.Stop();
-        _networkMonitorService.Stop();
 
 
         try

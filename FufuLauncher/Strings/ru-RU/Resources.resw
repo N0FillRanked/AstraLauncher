@@ -265,9 +265,6 @@
   <data name="SectionStartupSound" xml:space="preserve">
     <value>Звук запуска</value>
   </data>
-  <data name="SectionCheckinSettings" xml:space="preserve">
-    <value>Настройки отметок</value>
-  </data>
   <data name="SectionAdvancedOptions" xml:space="preserve">
     <value>Расширенные параметры</value>
   </data>
@@ -361,9 +358,6 @@
   <data name="HideGameNewsCard" xml:space="preserve">
     <value>Скрыть карточку новостей</value>
   </data>
-  <data name="HideCheckinCard" xml:space="preserve">
-    <value>Скрыть карточку отметок</value>
-  </data>
   <data name="ShowPresetCard" xml:space="preserve">
     <value>Показать карточку пресетов</value>
   </data>
@@ -393,9 +387,6 @@
   </data>
   <data name="WidgetVideo" xml:space="preserve">
     <value>Видеотека</value>
-  </data>
-  <data name="WidgetBBS" xml:space="preserve">
-    <value>Боевая хроника</value>
   </data>
   <data name="LaunchButtonBgColorTitle" xml:space="preserve">
     <value>Цвет фона кнопки запуска</value>
@@ -480,9 +471,6 @@
   </data>
   <data name="LaunchBtnTextColorTitle" xml:space="preserve">
     <value>Цвет текста кнопки запуска</value>
-  </data>
-  <data name="CheckinTextColorTitle" xml:space="preserve">
-    <value>Цвет и прозрачность текста отметок</value>
   </data>
   <data name="AppLangTitle" xml:space="preserve">
     <value>Язык интерфейса</value>
@@ -754,18 +742,6 @@
   <data name="ClearAudioFile" xml:space="preserve">
     <value>Очистить аудио</value>
   </data>
-  <data name="GameCheckin" xml:space="preserve">
-    <value>Отметка в игре</value>
-  </data>
-  <data name="GameCheckinCaption" xml:space="preserve">
-    <value>Получение ежедневных наград отметок Miyoushe (Камни Истока, мора и т.д.). Ниже можно выбрать другие игры для одновременной отметки.</value>
-  </data>
-  <data name="CommunityCheckin" xml:space="preserve">
-    <value>Отметка сообщества</value>
-  </data>
-  <data name="CommunityCheckinCaption" xml:space="preserve">
-    <value>Отмечайтесь в разделе Genshin Impact на Miyoushe, чтобы получать монеты MiYou</value>
-  </data>
   <data name="Like" xml:space="preserve">
     <value>Нравится</value>
   </data>
@@ -774,24 +750,6 @@
   </data>
   <data name="Share" xml:space="preserve">
     <value>Поделиться</value>
-  </data>
-  <data name="CloudGameCheckin" xml:space="preserve">
-    <value>Отметка облачной игры</value>
-  </data>
-  <data name="CloudGameCheckinCaption" xml:space="preserve">
-    <value>Получение наград облачной игры. Добавьте учётные данные в списке аккаунтов.</value>
-  </data>
-  <data name="AutoCheckinOnLaunch" xml:space="preserve">
-    <value>Автоотметка при запуске</value>
-  </data>
-  <data name="AutoCheckinCaption" xml:space="preserve">
-    <value>Автоматическая отметка при запуске, если ещё не сделана сегодня</value>
-  </data>
-  <data name="BatchCheckin" xml:space="preserve">
-    <value>Пакетная отметка</value>
-  </data>
-  <data name="BatchCheckinCaption" xml:space="preserve">
-    <value>Выполняет отметку по порядку для отмеченных аккаунтов. Нажмите на аккаунт, чтобы настроить опции выше; если выключено — отметка выполняется только для текущего аккаунта</value>
   </data>
   <data name="AccountListTitle" xml:space="preserve">
     <value>Список аккаунтов</value>
@@ -1243,14 +1201,8 @@
   <data name="LatestVersionLabel" xml:space="preserve">
     <value>Последняя версия</value>
   </data>
-  <data name="CheckingEllipsis" xml:space="preserve">
-    <value>Проверка...</value>
-  </data>
   <data name="PreDownloadLabel" xml:space="preserve">
     <value>Предзагрузка</value>
-  </data>
-  <data name="LatestRedeemCodesTitle" xml:space="preserve">
-    <value>Последние промокоды</value>
   </data>
   <data name="CopyBtn" xml:space="preserve">
     <value>Копировать</value>
@@ -1384,9 +1336,6 @@
   </data>
   <data name="Err_FpsMonitorNeedsAdmin" xml:space="preserve">
     <value>Не удалось включить FPS монитор: нужны права администратора.</value>
-  </data>
-  <data name="Msg_NoNewRedeemCodes" xml:space="preserve">
-    <value>Нет новых промокодов</value>
   </data>
   <data name="Err_FetchFailedCheckNetwork" xml:space="preserve">
     <value>Ошибка загрузки. Проверьте сеть.</value>
@@ -1596,9 +1545,6 @@
   <data name="NavSettings" xml:space="preserve">
     <value>Настройки</value>
   </data>
-  <data name="NavCommunity" xml:space="preserve">
-    <value>Сообщество</value>
-  </data>
   <data name="TrayRestartAsAdministrator" xml:space="preserve">
     <value>Перезапустить от имени администратора</value>
   </data>
@@ -1607,9 +1553,6 @@
   </data>
   <data name="TrayExit" xml:space="preserve">
     <value>Выход</value>
-  </data>
-  <data name="SysStatusChecking" xml:space="preserve">
-    <value>Проверка сети...</value>
   </data>
   <data name="NotificationCenter" xml:space="preserve">
     <value>Уведомления</value>
@@ -1661,18 +1604,6 @@
   <data name="HiddenFeatureMessage" xml:space="preserve">
     <value>Функция скрыта. Включите в настройках.</value>
   </data>
-  <data name="RedeemCodeExpired" xml:space="preserve">
-    <value>Напоминание об истечении промокода</value>
-  </data>
-  <data name="RedeemCodeToday" xml:space="preserve">
-    <value>Напоминание о промокоде на сегодня</value>
-  </data>
-  <data name="RedeemCodeNew" xml:space="preserve">
-    <value>Опубликован новый промокод</value>
-  </data>
-  <data name="RedeemCodeExpiring" xml:space="preserve">
-    <value>Промокод скоро истечёт</value>
-  </data>
   <data name="HomeTab_Events" xml:space="preserve">
     <value>События</value>
   </data>
@@ -1682,14 +1613,8 @@
   <data name="HomeTab_News" xml:space="preserve">
     <value>Новости</value>
   </data>
-  <data name="Home_CheckinCard" xml:space="preserve">
-    <value>Отметка</value>
-  </data>
   <data name="Home_RefreshCookie" xml:space="preserve">
     <value>Обновить токен</value>
-  </data>
-  <data name="Home_GoToCheckinConfig" xml:space="preserve">
-    <value>Настройки отметок</value>
   </data>
   <data name="Home_RewardsCalendar" xml:space="preserve">
     <value>Календарь наград</value>
@@ -1745,9 +1670,6 @@
   <data name="Home_WidgetVideo" xml:space="preserve">
     <value>Видео</value>
   </data>
-  <data name="Home_WidgetBBS" xml:space="preserve">
-    <value>Хроника</value>
-  </data>
   <data name="Home_CalculatorTooltip" xml:space="preserve">
     <value>Калькулятор: Рассчитайте материалы, необходимые для развития персонажей и оружия</value>
   </data>
@@ -1796,15 +1718,6 @@
   <data name="Home_CannotLoadCredentials" xml:space="preserve">
     <value>Не удалось загрузить данные аккаунта</value>
   </data>
-  <data name="Home_BBSSecurityTitle" xml:space="preserve">
-    <value>Безопасность</value>
-  </data>
-  <data name="Home_BBSSecurityMessage" xml:space="preserve">
-    <value>Переход на страницу «Боевая хроника» может привести к пометке аккаунта как рискованного и нарушению работы некоторых функций. Продолжить?</value>
-  </data>
-  <data name="Home_BBSConfirm" xml:space="preserve">
-    <value>Подтвердить</value>
-  </data>
   <data name="Home_ErrNoGamePath" xml:space="preserve">
     <value>Путь к игре не задан. Укажите в настройках.</value>
   </data>
@@ -1849,9 +1762,6 @@
   </data>
   <data name="Home_VideoTooltip" xml:space="preserve">
     <value>Видеотека: ролики персонажей и катсцены</value>
-  </data>
-  <data name="Home_BBSTooltip" xml:space="preserve">
-    <value>Хроника: Витой Бездны, Театр «Воображариум» и др.</value>
   </data>
   <data name="OtherPage_Title" xml:space="preserve">
     <value>Другие настройки</value>
@@ -1964,9 +1874,6 @@
   <data name="Account_Login" xml:space="preserve">
     <value>Войти</value>
   </data>
-  <data name="Account_DailyCheckin" xml:space="preserve">
-    <value>Ежедневная отметка</value>
-  </data>
   <data name="Account_SyncAvatarPendant" xml:space="preserve">
     <value>Синхронизировать рамку аватара Miyoushe</value>
   </data>
@@ -1996,9 +1903,6 @@
   </data>
   <data name="Account_Logout" xml:space="preserve">
     <value>Выйти</value>
-  </data>
-  <data name="Account_CommunityFeed" xml:space="preserve">
-    <value>Лента сообщества</value>
   </data>
   <data name="Account_Likes" xml:space="preserve">
     <value>Лайки</value>
@@ -2048,18 +1952,6 @@
   <data name="Account_DeleteBtn" xml:space="preserve">
     <value>Удалить</value>
   </data>
-  <data name="Account_CheckingIn" xml:space="preserve">
-    <value>Отметка...</value>
-  </data>
-  <data name="Account_CheckinComplete" xml:space="preserve">
-    <value>Отметка завершена</value>
-  </data>
-  <data name="Account_CheckinFailed" xml:space="preserve">
-    <value>Отметка не удалась</value>
-  </data>
-  <data name="Account_CheckinException" xml:space="preserve">
-    <value>Ошибка отметки</value>
-  </data>
   <data name="Account_LoginFailed" xml:space="preserve">
     <value>Ошибка входа</value>
   </data>
@@ -2084,14 +1976,8 @@
   <data name="LoginQR_Title" xml:space="preserve">
     <value>Вход по QR</value>
   </data>
-  <data name="LoginQR_MiyousheQR" xml:space="preserve">
-    <value>Вход по QR-коду приложения Miyoushe</value>
-  </data>
   <data name="LoginQR_WebPassport" xml:space="preserve">
     <value>Веб-паспорт</value>
-  </data>
-  <data name="LoginQR_HoYoLABWeb" xml:space="preserve">
-    <value>Веб-вход HoYoLAB</value>
   </data>
   <data name="LoginQR_GameAppId" xml:space="preserve">
     <value>ID приложения:</value>
@@ -2141,15 +2027,6 @@
   <data name="Panel_Resources" xml:space="preserve">
     <value>Управление ресурсами</value>
   </data>
-  <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>Форум игроков, общение и обратная связь</value>
-  </data>
-  <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>Заходите на форум игроков за советами и помощью</value>
-  </data>
-  <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
-  </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>Управление и получение ресурсов</value>
   </data>
@@ -2167,12 +2044,6 @@
   </data>
   <data name="LaunchBtn_Terminating" xml:space="preserve">
     <value>Завершение игры...</value>
-  </data>
-  <data name="Checkin_Signed" xml:space="preserve">
-    <value>Отметка пройдена</value>
-  </data>
-  <data name="Checkin_Unsigned" xml:space="preserve">
-    <value>Отметка не пройдена</value>
   </data>
   <data name="LaunchErr_NoGamePath" xml:space="preserve">
     <value>Путь не задан</value>
@@ -2197,15 +2068,6 @@
   </data>
   <data name="Announcement_OpenInEdge" xml:space="preserve">
     <value>Открыть в Edge</value>
-  </data>
-  <data name="CommunityPage_Back" xml:space="preserve">
-    <value>Назад</value>
-  </data>
-  <data name="CommunityPage_Forward" xml:space="preserve">
-    <value>Вперёд</value>
-  </data>
-  <data name="CommunityPage_Refresh" xml:space="preserve">
-    <value>Обновить</value>
   </data>
   <data name="HelpPage_SearchPlaceholder" xml:space="preserve">
     <value>Поиск по названию или содержимому...</value>
@@ -2281,9 +2143,6 @@
   </data>
   <data name="BackgroundInit_PleaseWait" xml:space="preserve">
     <value>Кэширование может занять время, подождите...</value>
-  </data>
-  <data name="CheckinCalendar_Title" xml:space="preserve">
-    <value>Календарь наград</value>
   </data>
   <data name="CloudCredential_Title" xml:space="preserve">
     <value>Учётные данные облачной игры</value>
@@ -2380,24 +2239,6 @@
   </data>
   <data name="DownloadWindow_Cancel" xml:space="preserve">
     <value>Отмена</value>
-  </data>
-  <data name="BBSWindow_Title" xml:space="preserve">
-    <value>Боевые записи</value>
-  </data>
-  <data name="BBSWindow_SwitchIdentity" xml:space="preserve">
-    <value>Сменить личность</value>
-  </data>
-  <data name="BBSWindow_EnterUrl" xml:space="preserve">
-    <value>Введите URL...</value>
-  </data>
-  <data name="BBSWindow_Go" xml:space="preserve">
-    <value>Перейти</value>
-  </data>
-  <data name="BBSWindow_Save" xml:space="preserve">
-    <value>Сохранить</value>
-  </data>
-  <data name="BBSWindow_Copy" xml:space="preserve">
-    <value>Копировать</value>
   </data>
   <data name="BrowserWindow_Title" xml:space="preserve">
     <value>Браузер</value>
@@ -3189,9 +3030,6 @@
   <data name="GachaAnalysis_GetRecords" xml:space="preserve">
     <value>Получить записи молитв</value>
   </data>
-  <data name="GachaAnalysis_GetViaMiyoushe" xml:space="preserve">
-    <value>Через аккаунт Miyoushe</value>
-  </data>
   <data name="GachaAnalysis_GetViaUrl" xml:space="preserve">
     <value>Через URL</value>
   </data>
@@ -3227,10 +3065,6 @@
   </data>
   <data name="GachaAnalysis_ImportHint" xml:space="preserve">
     <value>Выберите способ импорта записей молитв для анализа</value>
-  </data>
-  <data name="GachaAnalysis_MiyousheDesc" xml:space="preserve">
-    <value>Получить записи напрямую через
-текущий аккаунт Miyoushe</value>
   </data>
   <data name="GachaAnalysis_Recommended" xml:space="preserve">
     <value>Рекомендуется</value>
@@ -3364,12 +3198,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Settings_ContinueVisit" xml:space="preserve">
     <value>Продолжить</value>
   </data>
-  <data name="Settings_CommunityCheckinNote" xml:space="preserve">
-    <value>Информация об отметке сообщества</value>
-  </data>
-  <data name="Settings_CloudCheckinNote" xml:space="preserve">
-    <value>Информация об отметке облачной игры</value>
-  </data>
   <data name="Settings_Notice" xml:space="preserve">
     <value>Уведомление</value>
   </data>
@@ -3402,27 +3230,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="DownloadWindow_InitTask" xml:space="preserve">
     <value>Инициализация задачи...</value>
-  </data>
-  <data name="CommunityPage_WelcomeTitle" xml:space="preserve">
-    <value>Добро пожаловать в VanillaBBS, прочтите следующее</value>
-  </data>
-  <data name="CommunityPage_AuthTitle" xml:space="preserve">
-    <value>Запрос авторизации</value>
-  </data>
-  <data name="CommunityPage_Agree" xml:space="preserve">
-    <value>Согласен</value>
-  </data>
-  <data name="CommunityPage_Deny" xml:space="preserve">
-    <value>Отказать</value>
-  </data>
-  <data name="CommunityPage_Unknown" xml:space="preserve">
-    <value>Неизвестно</value>
-  </data>
-  <data name="CommunityPage_DataRequest" xml:space="preserve">
-    <value>Страница запрашивает доступ к вашим данным:</value>
-  </data>
-  <data name="CommunityPage_ConsentPrompt" xml:space="preserve">
-    <value>Вы согласны предоставить?</value>
   </data>
   <data name="AboutPage_FetchFailed" xml:space="preserve">
     <value>Ошибка получения</value>
@@ -3666,273 +3473,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Status_UnknownError" xml:space="preserve">
     <value>Неизвестная ошибка</value>
   </data>
-  <data name="CheckinCloud_Title" xml:space="preserve">
-    <value>Отметка облачного Genshin</value>
-  </data>
-  <data name="CheckinCloud_MissingCredential" xml:space="preserve">
-    <value>Отсутствуют данные облачной игры (x-rpc-combo_token)</value>
-  </data>
-  <data name="CheckinCloud_TokenExpired" xml:space="preserve">
-    <value>Токен истёк или аккаунт ограничен</value>
-  </data>
-  <data name="CheckinCloud_GainedTime" xml:space="preserve">
-    <value>Получено {0} минут свободного времени</value>
-  </data>
-  <data name="CheckinCloud_CurrentFreeTime" xml:space="preserve">
-    <value>Текущее свободное время: {0}</value>
-  </data>
-  <data name="CheckinCloud_AlreadyCheckedIn" xml:space="preserve">
-    <value>Уже отмечен сегодня или лимит исчерпан</value>
-  </data>
-  <data name="CheckinCloud_PlayCardStatus" xml:space="preserve">
-    <value>Статус карты: {0}, Монеты: {1}</value>
-  </data>
-  <data name="CheckinCloud_Exception" xml:space="preserve">
-    <value>Исключение: {0}</value>
-  </data>
-  <data name="CheckinCloud_HoursMinutes" xml:space="preserve">
-    <value>{0}ч{1}м</value>
-  </data>
-  <data name="CheckinCloud_HoursOnly" xml:space="preserve">
-    <value>{0}ч</value>
-  </data>
-  <data name="CheckinCloud_MinutesOnly" xml:space="preserve">
-    <value>{0}м</value>
-  </data>
-  <data name="CheckinCommunity_Title" xml:space="preserve">
-    <value>Отметка сообщества</value>
-  </data>
-  <data name="CheckinCommunity_GetTaskFailed" xml:space="preserve">
-    <value>Не удалось получить статус задачи. Проверьте cookie.</value>
-  </data>
-  <data name="CheckinCommunity_TodayDone" xml:space="preserve">
-    <value>Выполнено сегодня ({0} монет)</value>
-  </data>
-  <data name="CheckinCommunity_SignDoneSkipped" xml:space="preserve">
-    <value>Отметка сообщества уже выполнена, пропущено</value>
-  </data>
-  <data name="CheckinCommunity_GetPostsFailed" xml:space="preserve">
-    <value>Не удалось получить список постов. Нельзя выполнить чтение/лайк/репост.</value>
-  </data>
-  <data name="CheckinCommunity_ReadDoneSkipped" xml:space="preserve">
-    <value>Чтение уже выполнено, пропущено</value>
-  </data>
-  <data name="CheckinCommunity_LikeDoneSkipped" xml:space="preserve">
-    <value>Лайк уже сделан, пропущено</value>
-  </data>
-  <data name="CheckinCommunity_ShareDoneSkipped" xml:space="preserve">
-    <value>Репост уже сделан, пропущено</value>
-  </data>
-  <data name="CheckinCommunity_GainedCoins" xml:space="preserve">
-    <value>Получено {0} монет (текущий баланс {1})</value>
-  </data>
-  <data name="CheckinCommunity_CurrentCoins" xml:space="preserve">
-    <value>{0} монет</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignRequestFailed" xml:space="preserve">
-    <value>Отметка сообщества: ошибка запроса</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignSuccess" xml:space="preserve">
-    <value>Отметка сообщества успешна</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignCaptcha" xml:space="preserve">
-    <value>Отметка сообщества: капча, пропущено</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignFailed" xml:space="preserve">
-    <value>Ошибка отметки сообщества: {0}</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignException" xml:space="preserve">
-    <value>Исключение отметки сообщества: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadSuccess" xml:space="preserve">
-    <value>Чтение успешно: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadFailed" xml:space="preserve">
-    <value>Ошибка чтения: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadException" xml:space="preserve">
-    <value>Исключение чтения: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_LikeSuccess" xml:space="preserve">
-    <value>Лайк успешен: {0}</value>
-  </data>
-  <data name="CheckinCommunity_LikeFailed" xml:space="preserve">
-    <value>Ошибка лайка: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_LikeException" xml:space="preserve">
-    <value>Исключение лайка: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_ShareSuccess" xml:space="preserve">
-    <value>Репост успешен: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ShareFailed" xml:space="preserve">
-    <value>Ошибка репоста: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_ShareException" xml:space="preserve">
-    <value>Исключение репоста: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_Exception" xml:space="preserve">
-    <value>Исключение: {0}</value>
-  </data>
-  <data name="Checkin_NoBoundAccount" xml:space="preserve">
-    <value>Привязанный аккаунт не обнаружен</value>
-  </data>
-  <data name="Checkin_Reason" xml:space="preserve">
-    <value>, причина: {0}</value>
-  </data>
-  <data name="Checkin_Detail" xml:space="preserve">
-    <value>, детали: {0}</value>
-  </data>
-  <data name="Checkin_GetInfoFailed" xml:space="preserve">
-    <value>Не удалось получить информацию об отметке</value>
-  </data>
-  <data name="Checkin_FirstBindWarning" xml:space="preserve">
-    <value>Аккаунт привязан впервые. Сначала выполните отметку вручную.</value>
-  </data>
-  <data name="Checkin_AlreadySignedToday" xml:space="preserve">
-    <value>Уже отмечен сегодня</value>
-  </data>
-  <data name="Checkin_TodayReward" xml:space="preserve">
-    <value>Сегодняшняя награда: {0}</value>
-  </data>
-  <data name="Checkin_SignRequestFailed" xml:space="preserve">
-    <value>Запрос отметки не удался</value>
-  </data>
-  <data name="Checkin_SignRateLimited" xml:space="preserve">
-    <value>Ошибка отметки, HTTP 429 ограничение</value>
-  </data>
-  <data name="Checkin_ParseResultFailed" xml:space="preserve">
-    <value>Не удалось разобрать результат отметки</value>
-  </data>
-  <data name="Checkin_SignSuccess" xml:space="preserve">
-    <value>Отметка успешна</value>
-  </data>
-  <data name="Checkin_SignFailedApi" xml:space="preserve">
-    <value>Ошибка отметки, API: {0}</value>
-  </data>
-  <data name="Checkin_SignedDays" xml:space="preserve">
-    <value>Отмечено дней: {0}</value>
-  </data>
-  <data name="Checkin_RewardIs" xml:space="preserve">
-    <value>Награда: {0}</value>
-  </data>
-  <data name="Checkin_NoAccountToSign" xml:space="preserve">
-    <value>Нет аккаунтов для отметки</value>
-  </data>
-  <data name="Checkin_ParseAccountListFailed" xml:space="preserve">
-    <value>Не удалось разобрать список аккаунтов</value>
-  </data>
-  <data name="Checkin_GetAccountListException" xml:space="preserve">
-    <value>Исключение получения списка аккаунтов: {0}</value>
-  </data>
-  <data name="Checkin_ParseSignStatusFailed" xml:space="preserve">
-    <value>Не удалось разобрать статус отметки</value>
-  </data>
-  <data name="Checkin_RequestSignStatusException" xml:space="preserve">
-    <value>Исключение запроса статуса отметки: {0}</value>
-  </data>
-  <data name="Checkin_ParseResponseDataFailed" xml:space="preserve">
-    <value>Не удалось разобрать данные ответа списка аккаунтов</value>
-  </data>
-  <data name="Checkin_NetworkRequestException" xml:space="preserve">
-    <value>Исключение сетевого запроса: {0}</value>
-  </data>
-  <data name="Checkin_GetCalendarException" xml:space="preserve">
-    <value>Исключение получения календаря наград: {0}</value>
-  </data>
-  <data name="Checkin_AllAccountsSuccess" xml:space="preserve">
-    <value>Отметка завершена. Все {0} аккаунтов успешно.</value>
-  </data>
-  <data name="Checkin_PartialSuccess" xml:space="preserve">
-    <value>Отметка завершена. {0} успешно, {1} с ошибкой.</value>
-  </data>
-  <data name="Checkin_AllFailed" xml:space="preserve">
-    <value>Отметка не удалась. {0} аккаунтов с ошибками.</value>
-  </data>
-  <data name="Checkin_AllDisabled" xml:space="preserve">
-    <value>Все аккаунты отключены</value>
-  </data>
-  <data name="Checkin_AccountNotFound" xml:space="preserve">
-    <value>Текущий аккаунт не найден</value>
-  </data>
-  <data name="Checkin_AllDone" xml:space="preserve">
-    <value>Всё готово</value>
-  </data>
-  <data name="Checkin_CountFailed" xml:space="preserve">
-    <value>{0} с ошибкой</value>
-  </data>
-  <data name="Checkin_AccountsSuccess" xml:space="preserve">
-    <value>{0} аккаунтов успешно</value>
-  </data>
-  <data name="Checkin_AccountsFailed" xml:space="preserve">
-    <value>{0} с ошибкой</value>
-  </data>
-  <data name="Checkin_GameCheckin" xml:space="preserve">
-    <value>Игровая отметка</value>
-  </data>
-  <data name="Checkin_CloudGameCheckin" xml:space="preserve">
-    <value>Отметка облачной игры</value>
-  </data>
-  <data name="Checkin_CommunityCheckin" xml:space="preserve">
-    <value>Отметка сообщества</value>
-  </data>
-  <data name="Checkin_OSAccountSkipped" xml:space="preserve">
-    <value>OS аккаунт пропущен</value>
-  </data>
-  <data name="Checkin_NoCloudCredential" xml:space="preserve">
-    <value>Не настроены данные облачной игры</value>
-  </data>
-  <data name="Checkin_NotConfiguredCredential" xml:space="preserve">
-    <value>Учётные данные не настроены</value>
-  </data>
-  <data name="Checkin_ConsecutiveDays" xml:space="preserve">
-    <value>{0} дн. подряд | Награда: {1}</value>
-  </data>
-  <data name="Checkin_SuccessFailCount" xml:space="preserve">
-    <value>{0} успешно, {1} с ошибкой</value>
-  </data>
-  <data name="Checkin_GetStatusFailed" xml:space="preserve">
-    <value>Не удалось получить статус</value>
-  </data>
-  <data name="Checkin_SignedToday" xml:space="preserve">
-    <value>Отмечен сегодня</value>
-  </data>
-  <data name="Checkin_UnsignedToday" xml:space="preserve">
-    <value>Не отмечен сегодня</value>
-  </data>
-  <data name="Checkin_NotEnabled" xml:space="preserve">
-    <value>Функция отметки не включена</value>
-  </data>
-  <data name="Checkin_NotDetected" xml:space="preserve">
-    <value>Привязка не обнаружена</value>
-  </data>
-  <data name="Checkin_NotDetectedAccount" xml:space="preserve">
-    <value>Аккаунт не обнаружен</value>
-  </data>
-  <data name="Checkin_FeatureNotEnabled" xml:space="preserve">
-    <value>Функция не включена</value>
-  </data>
-  <data name="Checkin_EnableInConfig" xml:space="preserve">
-    <value>Установите Enable=true в config.json</value>
-  </data>
-  <data name="Checkin_DefaultUser" xml:space="preserve">
-    <value>Пользователь {0}</value>
-  </data>
-  <data name="Checkin_GameCheckinProgress" xml:space="preserve">
-    <value>Игровая отметка...</value>
-  </data>
-  <data name="Checkin_OSAccountSkippedCommunity" xml:space="preserve">
-    <value>OS аккаунт пропущен (отметка сообщества)</value>
-  </data>
-  <data name="Checkin_CommunityCheckinProgress" xml:space="preserve">
-    <value>Отметка сообщества...</value>
-  </data>
-  <data name="Checkin_CloudGameCheckinProgress" xml:space="preserve">
-    <value>Отметка облачной игры...</value>
-  </data>
-  <data name="CheckinGame_Exception" xml:space="preserve">
-    <value>Исключение: {0}</value>
-  </data>
   <data name="Token_InvalidCookie" xml:space="preserve">
     <value>Нет действительного cookie</value>
   </data>
@@ -3971,37 +3511,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Token_RefreshException" xml:space="preserve">
     <value>Исключение при обновлении cookie: {0}</value>
-  </data>
-  <data name="RedeemCode_Expired" xml:space="preserve">
-    <value>Истёк</value>
-  </data>
-  <data name="RedeemCode_ExpiringToday" xml:space="preserve">
-    <value>Истекает сегодня</value>
-  </data>
-  <data name="RedeemCode_HoursLeft" xml:space="preserve">
-    <value>Осталось {0} ч.</value>
-  </data>
-  <data name="RedeemCode_DaysLeft" xml:space="preserve">
-    <value>Осталось {0} дн.</value>
-  </data>
-  <data name="RedeemCode_MoreEvents" xml:space="preserve">
-    <value>...и ещё {0} событий</value>
-  </data>
-  <data name="RedeemCode_NewPublished" xml:space="preserve">
-    <value>Опубликован новый промокод</value>
-  </data>
-  <data name="RedeemCode_NewContent" xml:space="preserve">
-    <value>Новый промокод:
-{0}
-Активируйте в игре!</value>
-  </data>
-  <data name="RedeemCode_ExpiringTitle" xml:space="preserve">
-    <value>Промокод скоро истечёт</value>
-  </data>
-  <data name="RedeemCode_ExpiringContent" xml:space="preserve">
-    <value>Для события {0} доступны промокоды:
-{1}
-Используйте их как можно скорее — срок истекает сегодня!</value>
   </data>
   <data name="HashCheck_Failed" xml:space="preserve">
     <value>Проверка не пройдена</value>
@@ -4335,18 +3844,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="UserInfo_FeatureRemoved" xml:space="preserve">
     <value>Функция удалена</value>
-  </data>
-  <data name="Hoyolab_AsiaServer" xml:space="preserve">
-    <value>Азия</value>
-  </data>
-  <data name="Hoyolab_USAServer" xml:space="preserve">
-    <value>Америка</value>
-  </data>
-  <data name="Hoyolab_EuroServer" xml:space="preserve">
-    <value>Европа</value>
-  </data>
-  <data name="Hoyolab_CHTServer" xml:space="preserve">
-    <value>TW/HK/MO</value>
   </data>
   <data name="FilePicker_MainWindowNull" xml:space="preserve">
     <value>Главное окно не существует, выбор файла невозможен</value>
@@ -4998,45 +4495,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Backpack_ErrDllMissing" xml:space="preserve">
     <value>Отсутствует модуль синхронизации рюкзака modules/backpack.dll.</value>
   </data>
-  <data name="Checkin_SignNow" xml:space="preserve">
-    <value>Отметиться сейчас</value>
-  </data>
-  <data name="Checkin_LoadingStatus" xml:space="preserve">
-    <value>Загрузка статуса...</value>
-  </data>
-  <data name="Checkin_NotLoggedIn" xml:space="preserve">
-    <value>Не авторизован</value>
-  </data>
-  <data name="Checkin_PleaseLogin" xml:space="preserve">
-    <value>Сначала войдите в аккаунт</value>
-  </data>
-  <data name="Checkin_CredentialFailed" xml:space="preserve">
-    <value>Ошибка загрузки учётных данных</value>
-  </data>
-  <data name="Checkin_CredentialUnavailable" xml:space="preserve">
-    <value>Невозможно получить учётные данные</value>
-  </data>
-  <data name="Checkin_CheckingIn" xml:space="preserve">
-    <value>Отметка...</value>
-  </data>
-  <data name="Checkin_Executing" xml:space="preserve">
-    <value>Выполняется отметка...</value>
-  </data>
-  <data name="Checkin_Complete" xml:space="preserve">
-    <value>Отметка завершена</value>
-  </data>
-  <data name="Checkin_PartialFailed" xml:space="preserve">
-    <value>Отметка частично не удалась</value>
-  </data>
-  <data name="Checkin_LoadFailed" xml:space="preserve">
-    <value>Ошибка загрузки</value>
-  </data>
-  <data name="Checkin_ExecuteFailed" xml:space="preserve">
-    <value>Ошибка выполнения</value>
-  </data>
-  <data name="Checkin_AccountLabel" xml:space="preserve">
-    <value>Аккаунт: {0}</value>
-  </data>
   <data name="NotificationPositionTitle" xml:space="preserve">
     <value>Позиция всплывающих уведомлений</value>
   </data>
@@ -5054,57 +4512,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="PositionBottomLeft" xml:space="preserve">
     <value>Снизу слева</value>
-  </data>
-  <data name="UsingHoyolabAccountTitle" xml:space="preserve">
-    <value>Использовать аккаунт Miyoushe/HoYoLAB для входа в игру</value>
-  </data>
-  <data name="UsingHoyolabAccountCaption" xml:space="preserve">
-    <value>При запуске игра откроется под выбранным аккаунтом Miyoushe или HoYoLAB; вводить логин и пароль в игре не потребуется.</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Title" xml:space="preserve">
-    <value>Не удалось включить</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Message" xml:space="preserve">
-    <value>Сначала войдите в аккаунт Miyoushe или HoYoLAB в настройках аккаунта.</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Title" xml:space="preserve">
-    <value>Срок сессии аккаунта истёк</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Message" xml:space="preserve">
-    <value>Чтобы воспользоваться этой функцией, необходимо войти в аккаунт повторно.</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Title" xml:space="preserve">
-    <value>Игра не выбрана</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Message" xml:space="preserve">
-    <value>Сначала выберите каталог установки игры на главной странице.</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Title" xml:space="preserve">
-    <value>Включено</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Message" xml:space="preserve">
-    <value>При следующем запуске игра откроется под аккаунтом Miyoushe/HoYoLAB; повторно вводить логин и пароль не потребуется.</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Title" xml:space="preserve">
-    <value>Не удалось включить</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Message" xml:space="preserve">
-    <value>Эта функция сейчас недоступна для аккаунта. Проверьте состояние входа и повторите попытку.</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Title" xml:space="preserve">
-    <value>Временно недоступно</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Message" xml:space="preserve">
-    <value>Сеть или сервис недоступны. Повторите попытку позже.</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_Title" xml:space="preserve">
-    <value>Аккаунт не соответствует серверу</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_OverseaMsg" xml:space="preserve">
-    <value>Выбранный международный аккаунт HoYoLAB нельзя использовать для запуска китайской версии игры. Переключитесь на аккаунт соответствующего региона.</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_CnMsg" xml:space="preserve">
-    <value>Выбранный китайский аккаунт Miyoushe нельзя использовать для запуска международной версии игры. Переключитесь на аккаунт соответствующего региона.</value>
   </data>
   <data name="HelpPage_TranslateBtn" xml:space="preserve">
     <value>Перевести</value>
@@ -5904,9 +5311,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="PluginSignature_DialogTitle" xml:space="preserve">
     <value>Результаты проверки подписей плагинов</value>
   </data>
-  <data name="PluginSignature_Checking" xml:space="preserve">
-    <value>Проверка подписей плагинов...</value>
-  </data>
   <data name="PluginSignature_NoPlugins" xml:space="preserve">
     <value>DLL-файлы плагинов в папке Plugins не найдены.</value>
   </data>
@@ -6435,15 +5839,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="LangHi" xml:space="preserve">
     <value>हिन्दी</value>
   </data>
-  <data name="Checkin_ConfiguringAccount" xml:space="preserve">
-    <value>Настройка: {0} ({1})</value>
-  </data>
-  <data name="Checkin_SelectAccount" xml:space="preserve">
-    <value>Выберите аккаунт ниже для настройки параметров отметки</value>
-  </data>
-  <data name="Checkin_AccountListCaption" xml:space="preserve">
-    <value>Отметьте аккаунты для пакетной отметки, выберите аккаунт для редактирования параметров</value>
-  </data>
   <data name="Label_ShortcutName" xml:space="preserve">
     <value>Название ярлыка</value>
   </data>
@@ -6527,42 +5922,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="LoginQR_UnknownEmail" xml:space="preserve">
     <value>Неизвестная эл. почта</value>
-  </data>
-  <data name="Checkin_ResignTitle" xml:space="preserve">
-    <value>Дополнительная отметка</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormat" xml:space="preserve">
-    <value>В этом месяце осталось отметок: {0}, карточек доп. отметки: {1}. Выполнить отметку сейчас?</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormatCn" xml:space="preserve">
-    <value>В этом месяце осталось отметок: {0}, стоимость: {1} монет Miyou. Выполнить отметку сейчас?</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoinCn" xml:space="preserve">
-    <value>Недостаточно монет Miyou</value>
-  </data>
-  <data name="Checkin_ResignSuccess" xml:space="preserve">
-    <value>Дополнительная отметка выполнена успешно</value>
-  </data>
-  <data name="Checkin_ResignFailed" xml:space="preserve">
-    <value>Ошибка дополнительной отметки [{0}] {1}</value>
-  </data>
-  <data name="Checkin_ResignLimitExceeded" xml:space="preserve">
-    <value>Лимит дополнительных отметок исчерпан</value>
-  </data>
-  <data name="Checkin_ResignNotSigned" xml:space="preserve">
-    <value>Сначала необходимо выполнить отметку за сегодня</value>
-  </data>
-  <data name="Checkin_ResignNoDate" xml:space="preserve">
-    <value>Нет доступных дат для дополнительной отметки</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoin" xml:space="preserve">
-    <value>Недостаточно карточек дополнительной отметки</value>
-  </data>
-  <data name="Checkin_ResignQueryFailed" xml:space="preserve">
-    <value>Не удалось запросить возможность дополнительной отметки: {0}</value>
-  </data>
-  <data name="Checkin_ResignUnsupported" xml:space="preserve">
-    <value>Дополнительная отметка не поддерживается на этом сервере</value>
   </data>
   <data name="LaunchBtn_Launching" xml:space="preserve">
     <value>Отменить запуск</value>
@@ -6788,18 +6147,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="GachaAnalysis_CacheReadFailed" xml:space="preserve">
     <value>Не удалось прочитать ссылку на историю молитв из игры. Откройте историю молитв заново и повторите попытку.</value>
-  </data>
-  <data name="Checkin_UnsupportedGame" xml:space="preserve">
-    <value>Ежедневная отметка с наградами не настроена для этой игры</value>
-  </data>
-  <data name="Checkin_LoginExpired" xml:space="preserve">
-    <value>Срок сессии истёк, автоматическое обновление не удалось. Войдите в Miyoushe заново перед отметкой</value>
-  </data>
-  <data name="Checkin_GameCaptcha" xml:space="preserve">
-    <value>Для отметки требуется подтверждение безопасности. Пройдите проверку на официальной странице Miyoushe</value>
-  </data>
-  <data name="Checkin_SignNotConfirmed" xml:space="preserve">
-    <value>Статус отметки ещё не подтверждён. Повторите попытку позже</value>
   </data>
   <data name="Settings_ConfigSaveFailedPathHint" xml:space="preserve">
     <value>Путь к базе данных: {0}. Убедитесь, что каталог доступен для записи, а диск доступен.</value>
@@ -7078,228 +6425,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="DeviceInfo_SeedTimeInvalid" xml:space="preserve">
     <value>seed_time должен быть действительной меткой времени Unix в миллисекундах</value>
   </data>
-  <data name="Miyoushe_Title" xml:space="preserve">
-    <value>Miyoushe</value>
-  </data>
-  <data name="Miyoushe_CardHint" xml:space="preserve">
-    <value>Просмотр официальных новостей, записей сообщества и подписок</value>
-  </data>
-  <data name="Miyoushe_Explore" xml:space="preserve">
-    <value>Обзор</value>
-  </data>
-  <data name="Miyoushe_Forum" xml:space="preserve">
-    <value>Сообщество</value>
-  </data>
-  <data name="Miyoushe_News" xml:space="preserve">
-    <value>Официальные новости</value>
-  </data>
-  <data name="Miyoushe_Following" xml:space="preserve">
-    <value>Подписки</value>
-  </data>
-  <data name="Miyoushe_Favorites" xml:space="preserve">
-    <value>Избранное Miyoushe</value>
-  </data>
-  <data name="Miyoushe_Library" xml:space="preserve">
-    <value>Мои материалы</value>
-  </data>
-  <data name="Miyoushe_Bookmarks" xml:space="preserve">
-    <value>Локальные закладки</value>
-  </data>
-  <data name="Miyoushe_History" xml:space="preserve">
-    <value>История просмотров</value>
-  </data>
-  <data name="Miyoushe_MyProfile" xml:space="preserve">
-    <value>Мой профиль</value>
-  </data>
-  <data name="Miyoushe_User" xml:space="preserve">
-    <value>Профиль автора</value>
-  </data>
-  <data name="Miyoushe_Topic" xml:space="preserve">
-    <value>Тема</value>
-  </data>
-  <data name="Miyoushe_Collection" xml:space="preserve">
-    <value>Подборка</value>
-  </data>
-  <data name="Miyoushe_Search" xml:space="preserve">
-    <value>Результаты поиска</value>
-  </data>
-  <data name="Miyoushe_SearchHint" xml:space="preserve">
-    <value>Поиск публикаций или вставка ID публикации / ссылки Miyoushe</value>
-  </data>
-  <data name="Miyoushe_Guest" xml:space="preserve">
-    <value>Гостевой режим</value>
-  </data>
-  <data name="Miyoushe_GuestHint" xml:space="preserve">
-    <value>Публичные материалы доступны без авторизации. Для ленты подписок и избранного выберите китайский аккаунт в лаунчере.</value>
-  </data>
-  <data name="Miyoushe_AccountHint" xml:space="preserve">
-    <value>Переключение действует только для этого окна</value>
-  </data>
-  <data name="Miyoushe_LoginHint" xml:space="preserve">
-    <value>Войдите в китайский аккаунт Miyoushe в управлении аккаунтами лаунчера, затем выберите его здесь. Если сессия истекла, выполните вход повторно.</value>
-  </data>
-  <data name="Miyoushe_IdentityError" xml:space="preserve">
-    <value>Отпечаток устройства аккаунта недоступен, переключено в гостевой режим. Войдите заново в управлении аккаунтами и повторите попытку.</value>
-  </data>
-  <data name="Miyoushe_Refresh" xml:space="preserve">
-    <value>Обновить</value>
-  </data>
-  <data name="Miyoushe_RefreshHint" xml:space="preserve">
-    <value>Обновить текущую страницу (F5)</value>
-  </data>
-  <data name="Miyoushe_Refreshed" xml:space="preserve">
-    <value>Обновлено ({0})</value>
-  </data>
-  <data name="Miyoushe_Empty" xml:space="preserve">
-    <value>Здесь пока нет публикаций</value>
-  </data>
-  <data name="Miyoushe_More" xml:space="preserve">
-    <value>Загрузить ещё</value>
-  </data>
-  <data name="Miyoushe_SelectPost" xml:space="preserve">
-    <value>Выберите публикацию, чтобы начать чтение</value>
-  </data>
-  <data name="Miyoushe_Save" xml:space="preserve">
-    <value>Сохранить локально</value>
-  </data>
-  <data name="Miyoushe_CopyLink" xml:space="preserve">
-    <value>Копировать ссылку</value>
-  </data>
-  <data name="Miyoushe_Original" xml:space="preserve">
-    <value>Открыть оригинал</value>
-  </data>
-  <data name="Miyoushe_Article" xml:space="preserve">
-    <value>Статья</value>
-  </data>
-  <data name="Miyoushe_Comments" xml:space="preserve">
-    <value>Комментарии</value>
-  </data>
-  <data name="Miyoushe_HotReplies" xml:space="preserve">
-    <value>Популярные комментарии</value>
-  </data>
-  <data name="Miyoushe_LatestReplies" xml:space="preserve">
-    <value>Новые комментарии</value>
-  </data>
-  <data name="Miyoushe_OldestReplies" xml:space="preserve">
-    <value>Сначала старые</value>
-  </data>
-  <data name="Miyoushe_OnlyAuthor" xml:space="preserve">
-    <value>Только автор</value>
-  </data>
-  <data name="Miyoushe_Hot" xml:space="preserve">
-    <value>Популярное</value>
-  </data>
-  <data name="Miyoushe_Latest" xml:space="preserve">
-    <value>Новые</value>
-  </data>
-  <data name="Miyoushe_Featured" xml:space="preserve">
-    <value>Рекомендованное</value>
-  </data>
-  <data name="Miyoushe_Notices" xml:space="preserve">
-    <value>Объявления</value>
-  </data>
-  <data name="Miyoushe_Events" xml:space="preserve">
-    <value>События</value>
-  </data>
-  <data name="Miyoushe_NoComments" xml:space="preserve">
-    <value>Пока нет комментариев</value>
-  </data>
-  <data name="Miyoushe_SubReplies" xml:space="preserve">
-    <value>Посмотреть ответы ({0})</value>
-  </data>
-  <data name="Miyoushe_Close" xml:space="preserve">
-    <value>Закрыть</value>
-  </data>
-  <data name="Miyoushe_Image" xml:space="preserve">
-    <value>Просмотр изображения</value>
-  </data>
-  <data name="Miyoushe_OpenImage" xml:space="preserve">
-    <value>Открыть исходное изображение</value>
-  </data>
-  <data name="Miyoushe_LinkCopied" xml:space="preserve">
-    <value>Ссылка на публикацию скопирована</value>
-  </data>
-  <data name="Miyoushe_SearchTooLong" xml:space="preserve">
-    <value>Длина поискового запроса не должна превышать 200 символов</value>
-  </data>
-  <data name="Miyoushe_Retry" xml:space="preserve">
-    <value>Повторить</value>
-  </data>
-  <data name="Miyoushe_Timeout" xml:space="preserve">
-    <value>Время ожидания запроса истекло. Повторите попытку позже.</value>
-  </data>
-  <data name="Miyoushe_Verify" xml:space="preserve">
-    <value>Пройти проверку безопасности</value>
-  </data>
-  <data name="Miyoushe_RiskHint" xml:space="preserve">
-    <value>Miyoushe требует подтверждения безопасности, запросы приостановлены. Пройдите официальную капчу, чтобы повторить действие.</value>
-  </data>
-  <data name="Miyoushe_VerifyHint" xml:space="preserve">
-    <value>Пройдите официальную капчу Miyoushe. Закройте это окно для отмены проверки.</value>
-  </data>
-  <data name="Miyoushe_VerifyLoadError" xml:space="preserve">
-    <value>Не удалось загрузить капчу. Проверьте соединение и повторите попытку или пройдите проверку на официальном сайте Miyoushe.</value>
-  </data>
-  <data name="Miyoushe_VerifyCancelled" xml:space="preserve">
-    <value>Проверка отменена, запросы остаются приостановленными. Нажмите «Повторить», чтобы пройти проверку снова.</value>
-  </data>
-  <data name="Miyoushe_LibraryError" xml:space="preserve">
-    <value>Не удалось прочитать локальные закладки или историю просмотров. Существующий файл сохранён.</value>
-  </data>
-  <data name="Miyoushe_Back" xml:space="preserve">
-    <value>Назад</value>
-  </data>
-  <data name="Miyoushe_RightComments" xml:space="preserve">
-    <value>Комментарии сбоку</value>
-  </data>
-  <data name="Miyoushe_CommentsLayoutHint" xml:space="preserve">
-    <value>Показывать комментарии в боковой панели справа; если отключено — под текстом публикации</value>
-  </data>
-  <data name="Miyoushe_LoadingComments" xml:space="preserve">
-    <value>Загрузка комментариев…</value>
-  </data>
-  <data name="Miyoushe_CommentsUnavailable" xml:space="preserve">
-    <value>Комментарии недоступны. Используйте подсказку выше, чтобы повторить попытку.</value>
-  </data>
-  <data name="Miyoushe_Like" xml:space="preserve">
-    <value>Нравится</value>
-  </data>
-  <data name="Miyoushe_Liked" xml:space="preserve">
-    <value>Понравилось</value>
-  </data>
-  <data name="Miyoushe_PublishComment" xml:space="preserve">
-    <value>Оставить комментарий</value>
-  </data>
-  <data name="Miyoushe_Reply" xml:space="preserve">
-    <value>Ответить</value>
-  </data>
-  <data name="Miyoushe_ReplyTo" xml:space="preserve">
-    <value>Ответ @{0}</value>
-  </data>
-  <data name="Miyoushe_CommentHint" xml:space="preserve">
-    <value>Напишите комментарий (до 1000 символов)</value>
-  </data>
-  <data name="Miyoushe_SendComment" xml:space="preserve">
-    <value>Опубликовать в Miyoushe</value>
-  </data>
-  <data name="Miyoushe_Cancel" xml:space="preserve">
-    <value>Отмена</value>
-  </data>
-  <data name="Miyoushe_VerifyAndSend" xml:space="preserve">
-    <value>Подтвердить и опубликовать</value>
-  </data>
-  <data name="Miyoushe_Resubmit" xml:space="preserve">
-    <value>Опубликовать снова</value>
-  </data>
-  <data name="Miyoushe_CommentSent" xml:space="preserve">
-    <value>Комментарий отправлен; переключено на новые комментарии</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertain" xml:space="preserve">
-    <value>Не удалось подтвердить отправку комментария, черновик сохранён. Проверьте исходную запись и, если комментария нет, опубликуйте заново.</value>
-  </data>
-  <data name="Miyoushe_CommentRiskHint" xml:space="preserve">
-    <value>Miyoushe требует проверки безопасности. Нажмите «Подтвердить и опубликовать», чтобы пройти официальную капчу и отправить комментарий.</value>
-  </data>
   <data name="ModTrust_Title" xml:space="preserve">
     <value>Доверие к подписи кода (FufuLauncher CA)</value>
   </data>
@@ -7403,7 +6528,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Доступ запрещён</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>Этому устройству запрещено использовать Astra Launcher.{0}{0}UID: {1}{0}Причина: {2}{0}{0}Если вы считаете, что это ошибка, вы можете подать апелляцию по адресу (если UID отображается как «-», оставьте поле пустым):{0}{3}{0}{0}Открыть страницу апелляции сейчас? При выборе «Нет» лаунчер закроется.</value>
+    <value>Этому устройству запрещено использовать Astra Launcher.{0}{0}UID: {1}{0}Причина: {2}{0}{0}Если вы считаете, что это ошибка, вы можете подать апелляцию по адресу (если UID отображается как «-», оставьте поле пустым):{0}{3}</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>доступ отозван сервером</value>
@@ -7452,153 +6577,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="GameRole_WorldTree" xml:space="preserve">
     <value>Ирминсуль</value>
-  </data>
-  <data name="MiyousheQr_Title" xml:space="preserve">
-    <value>Сканер QR-кодов с экрана</value>
-  </data>
-  <data name="MiyousheQr_Instructions" xml:space="preserve">
-    <value>«Обычное сканирование» считывает выбранную область один раз; «Непрерывное сканирование» отслеживает новые QR-коды в области. После распознавания вход будет выполнен под текущим аккаунтом Miyoushe. Esc или правая кнопка мыши — отмена.</value>
-  </data>
-  <data name="MiyousheQr_CurrentAccount" xml:space="preserve">
-    <value>Текущий аккаунт Miyoushe</value>
-  </data>
-  <data name="MiyousheQr_Target" xml:space="preserve">
-    <value>Цель входа</value>
-  </data>
-  <data name="MiyousheQr_ConfirmHint" xml:space="preserve">
-    <value>После подтверждения на устройстве с этим QR-кодом будет выполнен вход в указанный аккаунт.</value>
-  </data>
-  <data name="MiyousheQr_Capture" xml:space="preserve">
-    <value>Обычное сканирование</value>
-  </data>
-  <data name="MiyousheQr_Confirm" xml:space="preserve">
-    <value>Подтвердить вход</value>
-  </data>
-  <data name="MiyousheQr_SelectionHint" xml:space="preserve">
-    <value>Выделите область с QR-кодом мышью · Esc или ПКМ для отмены</value>
-  </data>
-  <data name="MiyousheQr_Genshin" xml:space="preserve">
-    <value>Genshin Impact</value>
-  </data>
-  <data name="MiyousheQr_StarRail" xml:space="preserve">
-    <value>Honkai: Star Rail</value>
-  </data>
-  <data name="MiyousheQr_Zzz" xml:space="preserve">
-    <value>Zenless Zone Zero</value>
-  </data>
-  <data name="MiyousheQr_Honkai3" xml:space="preserve">
-    <value>Honkai Impact 3rd</value>
-  </data>
-  <data name="MiyousheQr_PetitPlanet" xml:space="preserve">
-    <value>Petit Planet</value>
-  </data>
-  <data name="MiyousheQr_Passport" xml:space="preserve">
-    <value>Аккаунт miHoYo</value>
-  </data>
-  <data name="MiyousheQr_NoAccount" xml:space="preserve">
-    <value>Сначала войдите в аккаунт Miyoushe в лаунчере.</value>
-  </data>
-  <data name="MiyousheQr_CnOnly" xml:space="preserve">
-    <value>Переключитесь на китайский аккаунт Miyoushe перед сканированием.</value>
-  </data>
-  <data name="MiyousheQr_CredentialsMissing" xml:space="preserve">
-    <value>У текущего аккаунта отсутствуют необходимые данные для сканирования. Войдите в лаунчер заново через приложение Miyoushe.</value>
-  </data>
-  <data name="MiyousheQr_AccountChanged" xml:space="preserve">
-    <value>Текущий аккаунт Miyoushe изменился. Выделите область с QR-кодом заново.</value>
-  </data>
-  <data name="MiyousheQr_Expired" xml:space="preserve">
-    <value>Срок действия QR-кода истёк. Обновите его на целевом устройстве и выделите заново.</value>
-  </data>
-  <data name="MiyousheQr_Unsupported" xml:space="preserve">
-    <value>Этот QR-код входа не поддерживается. Поддерживаются QR-коды аккаунтов miHoYo, а также китайских версий Genshin Impact, Star Rail, ZZZ, Honkai Impact 3rd и Petit Planet.</value>
-  </data>
-  <data name="MiyousheQr_NotFound" xml:space="preserve">
-    <value>В выделенной области не найден QR-код. Выделите весь QR-код целиком, захватив немного пустого пространства вокруг.</value>
-  </data>
-  <data name="MiyousheQr_Multiple" xml:space="preserve">
-    <value>Обнаружено несколько QR-кодов. Нажмите на нужный для входа или нажмите Esc/ПКМ для отмены.</value>
-  </data>
-  <data name="MiyousheQr_Cancelled" xml:space="preserve">
-    <value>Выделение области отменено.</value>
-  </data>
-  <data name="MiyousheQr_Recognizing" xml:space="preserve">
-    <value>Распознавание QR-кода…</value>
-  </data>
-  <data name="MiyousheQr_Ready" xml:space="preserve">
-    <value>QR-код распознан. Проверьте аккаунт и цель входа, затем подтвердите.</value>
-  </data>
-  <data name="MiyousheQr_Confirming" xml:space="preserve">
-    <value>Подтверждение входа…</value>
-  </data>
-  <data name="MiyousheQr_Success" xml:space="preserve">
-    <value>Вход подтверждён. Проверьте целевое устройство.</value>
-  </data>
-  <data name="MiyousheQr_ResultUnknown" xml:space="preserve">
-    <value>Не удалось точно определить результат входа. Проверьте целевое устройство; если вход не выполнен, обновите QR-код и выделите его заново.</value>
-  </data>
-  <data name="MiyousheQr_CaptureFailed" xml:space="preserve">
-    <value>Ошибка выделения экрана или считывания QR-кода. Повторите попытку.</value>
-  </data>
-  <data name="MiyousheQr_HttpError" xml:space="preserve">
-    <value>Ошибка сетевого запроса сервиса сканирования. Обновите QR-код и повторите попытку.</value>
-  </data>
-  <data name="MiyousheQr_ResponseError" xml:space="preserve">
-    <value>Сервис сканирования вернул непредвиденный ответ. Обновите QR-код и повторите попытку.</value>
-  </data>
-  <data name="MiyousheQr_Rejected" xml:space="preserve">
-    <value>Запрос сканирования отклонён. Возможно, истёк срок действия QR-кода или учётных данных. Обновите QR-код; если ошибка повторяется, войдите в аккаунт Miyoushe заново.</value>
-  </data>
-  <data name="MiyousheQr_Continuous" xml:space="preserve">
-    <value>Непрерывное сканирование</value>
-  </data>
-  <data name="MiyousheQr_Stop" xml:space="preserve">
-    <value>Остановить сканирование</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirm" xml:space="preserve">
-    <value>Автоматически подтверждать вход</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirmHint" xml:space="preserve">
-    <value>Если включено перед сканированием, при обнаружении нового поддерживаемого QR-кода вход под текущим аккаунтом Miyoushe будет подтверждён автоматически.</value>
-  </data>
-  <data name="MiyousheQr_Scanning" xml:space="preserve">
-    <value>Ожидание новых QR-кодов в области, подтверждено входов: {0}. Нажмите «Остановить сканирование» для завершения.</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLogin" xml:space="preserve">
-    <value>Остановить сканирование после успешного входа</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLoginHint" xml:space="preserve">
-    <value>Если включено, после успешного входа сканирование прекратится, а рамка выделителя будет скрыта. Отключите, чтобы продолжить сканирование следующих QR-кодов.</value>
-  </data>
-  <data name="MiyousheQr_Stopped" xml:space="preserve">
-    <value>Сканирование остановлено.</value>
-  </data>
-  <data name="MiyousheQr_RegionUnavailable" xml:space="preserve">
-    <value>Выбранная область недоступна. Выделите область с QR-кодом заново.</value>
-  </data>
-  <data name="MiyousheQr_SessionLimit" xml:space="preserve">
-    <value>Достигнут лимит времени непрерывного сканирования. Начните сканирование заново.</value>
-  </data>
-  <data name="Checkin_Game_hkrpg_cn" xml:space="preserve">
-    <value>Honkai: Star Rail</value>
-  </data>
-  <data name="Checkin_Game_nap_cn" xml:space="preserve">
-    <value>Zenless Zone Zero</value>
-  </data>
-  <data name="Checkin_Game_bh3_cn" xml:space="preserve">
-    <value>Honkai Impact 3rd</value>
-  </data>
-  <data name="Checkin_Game_bh2_cn" xml:space="preserve">
-    <value>Houkai Gakuen 2</value>
-  </data>
-  <data name="Checkin_Game_nxx_cn" xml:space="preserve">
-    <value>Tears of Themis</value>
-  </data>
-  <data name="Checkin_Game_hyg_cn" xml:space="preserve">
-    <value>Petit Planet</value>
-  </data>
-  <data name="Checkin_RequestTooFrequent" xml:space="preserve">
-    <value>Слишком много запросов. Пожалуйста, повторите попытку позже</value>
   </data>
   <data name="Plugin_ResinRewardDisable_Title" xml:space="preserve">
     <value>Отключение способа получения наград</value>
@@ -7696,9 +6674,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Account_Server_Global" xml:space="preserve">
     <value>Глобальный сервер</value>
-  </data>
-  <data name="Account_LoginMiyoushe" xml:space="preserve">
-    <value>Войти (Miyoushe / HoYoLAB)</value>
   </data>
   <data name="PluginSettings_ParsePresetFailedDetail_Format" xml:space="preserve">
     <value>Не удалось обработать файл пресета
@@ -7944,9 +6919,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Gacha_UnknownFourStar" xml:space="preserve">
     <value>Неизвестный 4★</value>
   </data>
-  <data name="Main_GenshinCheckinDone" xml:space="preserve">
-    <value>Ежедневная отметка Genshin Impact выполнена</value>
-  </data>
   <data name="PluginStore_LuaTestFailed_Format" xml:space="preserve">
     <value>Ошибка теста скрипта Lua: {0}</value>
   </data>
@@ -8109,9 +7081,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Genshin_RoleMismatch" xml:space="preserve">
     <value>Полученный персонаж не совпадает с выбранным, отображение остановлено.</value>
-  </data>
-  <data name="Main_GenshinCheckinTitle" xml:space="preserve">
-    <value>Отметка Genshin</value>
   </data>
   <data name="PluginSettings_PresetSwitchedTitle" xml:space="preserve">
     <value>Пресет переключен</value>
@@ -8464,9 +7433,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Gacha_ImportCancelledExistingUnchanged" xml:space="preserve">
     <value>Импорт отменен, существующие данные не изменены.</value>
   </data>
-  <data name="Gacha_FetchDoneCheckingImages_Format" xml:space="preserve">
-    <value>Получение завершено, UID {0}, всего {1} записей, проверка изображений...</value>
-  </data>
   <data name="Gacha_AuthCode1002" xml:space="preserve">
     <value>HoYoLAB отклонил параметры (код 1002). Попробуйте «Из игры».</value>
   </data>
@@ -8563,9 +7529,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Plugin_RenameSuccess" xml:space="preserve">
     <value>Успешно переименовано</value>
   </data>
-  <data name="Main_CheckinStateLoading" xml:space="preserve">
-    <value>Загрузка статуса отметки в игре</value>
-  </data>
   <data name="Main_PresetSwitchFailed" xml:space="preserve">
     <value>Ошибка переключения пресета</value>
   </data>
@@ -8621,9 +7584,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="GenshinData_WaitingForData" xml:space="preserve">
     <value>Ожидание загрузки данных...</value>
   </data>
-  <data name="GenshinData_ConnectingMiyoushe" xml:space="preserve">
-    <value>Подключение к Miyoushe...</value>
-  </data>
   <data name="GenshinData_LoginRequired" xml:space="preserve">
     <value>Требуется вход в аккаунт</value>
   </data>
@@ -8671,9 +7631,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Account_MenuTitle" xml:space="preserve">
     <value>Аккаунт</value>
-  </data>
-  <data name="Account_Flyout_CommunityUid" xml:space="preserve">
-    <value>UID сообщества</value>
   </data>
   <data name="Account_Flyout_GameUid" xml:space="preserve">
     <value>UID игры</value>
@@ -8816,9 +7773,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="PluginGameVersion_CardMalformed" xml:space="preserve">
     <value>Неверное требование к версии</value>
   </data>
-  <data name="TrayCheckin" xml:space="preserve">
-    <value>Отметка</value>
-  </data>
   <data name="TranslatePluginContentTitle" xml:space="preserve">
     <value>Переводить текст плагинов</value>
   </data>
@@ -8857,963 +7811,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Settings_Telemetry_Caption" xml:space="preserve">
     <value>Отправлять сведения об использовании для статистики и диагностики</value>
-  </data>
-  <data name="CloudSync_AccountBtn" xml:space="preserve">
-    <value>Облачный архив</value>
-  </data>
-  <data name="CloudSync_AccountFullBtn" xml:space="preserve">
-    <value>Облачный архив Astra Launcher</value>
-  </data>
-  <data name="CloudSync_AccountSectionSubtitle" xml:space="preserve">
-    <value>Просмотр почты, статуса защиты и настроек безопасности</value>
-  </data>
-  <data name="CloudSync_AccountSectionTitle" xml:space="preserve">
-    <value>Данные аккаунта</value>
-  </data>
-  <data name="CloudSync_AchievementBtn" xml:space="preserve">
-    <value>Облако</value>
-  </data>
-  <data name="CloudSync_AchievementConfirmOverwriteMsg" xml:space="preserve">
-    <value>Перезаписать «{0}» текущим прогрессом?</value>
-  </data>
-  <data name="CloudSync_AchievementCurrentProfile" xml:space="preserve">
-    <value>Текущий локальный профиль: {0} (поддерживается хранение нескольких архивов для одного или разных аккаунтов)</value>
-  </data>
-  <data name="CloudSync_AchievementEmptyCloud" xml:space="preserve">
-    <value>В облаке пока нет архивов достижений.</value>
-  </data>
-  <data name="CloudSync_AchievementImportBtn" xml:space="preserve">
-    <value>Импорт</value>
-  </data>
-  <data name="CloudSync_AchievementImportedMsg" xml:space="preserve">
-    <value>Из «{0}» обновлено достижений: {1}.</value>
-  </data>
-  <data name="CloudSync_AchievementImportFailedTitle" xml:space="preserve">
-    <value>Ошибка импорта</value>
-  </data>
-  <data name="CloudSync_AchievementImportSuccessTitle" xml:space="preserve">
-    <value>Импортировано</value>
-  </data>
-  <data name="CloudSync_AchievementInvalidFormatMsg" xml:space="preserve">
-    <value>Неверный формат архива.</value>
-  </data>
-  <data name="CloudSync_AchievementListSummary" xml:space="preserve">
-    <value>Архивов достижений: {0} · Всего {1}/{2} · Занято {3}/{4}</value>
-  </data>
-  <data name="CloudSync_AchievementNotSignedInMsg" xml:space="preserve">
-    <value>Сначала войдите в аккаунт облачного архива Astra Launcher, чтобы управлять облачными архивами достижений.</value>
-  </data>
-  <data name="CloudSync_AchievementStatusSyncedFormat" xml:space="preserve">
-    <value>Синхронизировано {1} достижений из «{0}»</value>
-  </data>
-  <data name="CloudSync_AchievementTitle" xml:space="preserve">
-    <value>Достижения · Облачный архив Astra Launcher</value>
-  </data>
-  <data name="CloudSync_AchievementTooltip" xml:space="preserve">
-    <value>Управление облачными архивами достижений Astra Launcher (Отправка / Импорт / Перезапись / Удаление)</value>
-  </data>
-  <data name="CloudSync_AchievementUploadBtn" xml:space="preserve">
-    <value>Загрузить текущие достижения</value>
-  </data>
-  <data name="CloudSync_ActionSuccessTitleFormat" xml:space="preserve">
-    <value>{0} успешно</value>
-  </data>
-  <data name="CloudSync_ActivateBtn" xml:space="preserve">
-    <value>Активировать</value>
-  </data>
-  <data name="CloudSync_ActivateFailedTitle" xml:space="preserve">
-    <value>Ошибка активации</value>
-  </data>
-  <data name="CloudSync_ActivatePromptEmpty" xml:space="preserve">
-    <value>Введите код активации.</value>
-  </data>
-  <data name="CloudSync_ActivationPlaceholder" xml:space="preserve">
-    <value>Введите код активации</value>
-  </data>
-  <data name="CloudSync_ArchiveNameHeader" xml:space="preserve">
-    <value>Имя архива</value>
-  </data>
-  <data name="CloudSync_ArchiveNamePlaceholder" xml:space="preserve">
-    <value>Латинские буквы, цифры, _, -, .</value>
-  </data>
-  <data name="CloudSync_ArchivesDefaultSubtitle" xml:space="preserve">
-    <value>Войдите для управления архивами</value>
-  </data>
-  <data name="CloudSync_ArchivesEmpty" xml:space="preserve">
-    <value>Облачных архивов пока нет.</value>
-  </data>
-  <data name="CloudSync_ArchivesFilteredEmpty" xml:space="preserve">
-    <value>Архивов по выбранному фильтру нет.</value>
-  </data>
-  <data name="CloudSync_ArchivesLoadFailedTitle" xml:space="preserve">
-    <value>Ошибка загрузки</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedEmpty" xml:space="preserve">
-    <value>Аккаунт заблокирован. Разблокируйте во вкладке Аккаунт и безопасность.</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedHint" xml:space="preserve">
-    <value>Аккаунт заблокирован; доступ отключён</value>
-  </data>
-  <data name="CloudSync_ArchivesSignInEmpty" xml:space="preserve">
-    <value>Войдите для просмотра архивов.</value>
-  </data>
-  <data name="CloudSync_ArchivesSubtitle" xml:space="preserve">
-    <value>Просмотр, сохранение, переименование, перезапись и удаление архивов</value>
-  </data>
-  <data name="CloudSync_ArchivesSummary" xml:space="preserve">
-    <value>{0} / {1} архивов · занято {2} / {3}</value>
-  </data>
-  <data name="CloudSync_ArchivesTitle" xml:space="preserve">
-    <value>Облачные архивы</value>
-  </data>
-  <data name="CloudSync_AuthSubtitle" xml:space="preserve">
-    <value>Войдите, чтобы сохранять и синхронизировать достижения и историю молитв между устройствами.</value>
-  </data>
-  <data name="CloudSync_AuthTitle" xml:space="preserve">
-    <value>Вход или регистрация в облаке Astra Launcher</value>
-  </data>
-  <data name="CloudSync_AutoLoginDesc" xml:space="preserve">
-    <value>Состояние входа безопасно сохранено на этом устройстве</value>
-  </data>
-  <data name="CloudSync_BtnDelete" xml:space="preserve">
-    <value>Удалить</value>
-  </data>
-  <data name="CloudSync_BtnExportSave" xml:space="preserve">
-    <value>Сохранить</value>
-  </data>
-  <data name="CloudSync_BtnMergeToLocal" xml:space="preserve">
-    <value>Объединить</value>
-  </data>
-  <data name="CloudSync_BtnOverwrite" xml:space="preserve">
-    <value>Перезаписать</value>
-  </data>
-  <data name="CloudSync_BtnRename" xml:space="preserve">
-    <value>Переименовать</value>
-  </data>
-  <data name="CloudSync_BusyWaitMsg" xml:space="preserve">
-    <value>Выполняется другая операция. Подождите.</value>
-  </data>
-  <data name="CloudSync_CancelBtn" xml:space="preserve">
-    <value>Отмена</value>
-  </data>
-  <data name="CloudSync_CannotOperateTitle" xml:space="preserve">
-    <value>Недоступно</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpened" xml:space="preserve">
-    <value>Страница открыта в браузере. Ожидание завершения...</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpenFailed" xml:space="preserve">
-    <value>Не удалось открыть браузер.</value>
-  </data>
-  <data name="CloudSync_CaptchaHint" xml:space="preserve">
-    <value>Пройдите проверку ниже. Окно закроется автоматически после завершения.</value>
-  </data>
-  <data name="CloudSync_CaptchaLoadError" xml:space="preserve">
-    <value>Не удалось загрузить страницу. Нажмите Открыть в браузере.</value>
-  </data>
-  <data name="CloudSync_CaptchaOpenBrowser" xml:space="preserve">
-    <value>Открыть в браузере</value>
-  </data>
-  <data name="CloudSync_CaptchaSubmitting" xml:space="preserve">
-    <value>Подтверждение результата...</value>
-  </data>
-  <data name="CloudSync_CaptchaTitle" xml:space="preserve">
-    <value>Проверка безопасности</value>
-  </data>
-  <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>Проверка безопасности - Astra Launcher</value>
-  </data>
-  <data name="CloudSync_CloseBtn" xml:space="preserve">
-    <value>Закрыть</value>
-  </data>
-  <data name="CloudSync_ConfirmBtn" xml:space="preserve">
-    <value>Подтвердить</value>
-  </data>
-  <data name="CloudSync_ConfirmLockBtn" xml:space="preserve">
-    <value>Заблокировать</value>
-  </data>
-  <data name="CloudSync_ConfirmNewPasswordHeader" xml:space="preserve">
-    <value>Подтвердите новый пароль</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteBtn" xml:space="preserve">
-    <value>Перезаписать</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteDiskMsg" xml:space="preserve">
-    <value>Перезаписать «{1}» файлом «{0}»?</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteTitle" xml:space="preserve">
-    <value>Подтверждение перезаписи</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordHeader" xml:space="preserve">
-    <value>Подтвердите пароль</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordPlaceholder" xml:space="preserve">
-    <value>Повторите пароль</value>
-  </data>
-  <data name="CloudSync_ConfirmUnlockBtn" xml:space="preserve">
-    <value>Разблокировать</value>
-  </data>
-  <data name="CloudSync_ContactTip" xml:space="preserve">
-    <value>Если возникнут вопросы, обратитесь по адресу dev@fufu.skin</value>
-  </data>
-  <data name="CloudSync_CycleChallengeBtn" xml:space="preserve">
-    <value>Облако</value>
-  </data>
-  <data name="CloudSync_CycleChallengeConfirmOverwriteMsg" xml:space="preserve">
-    <value>Перезаписать облачный архив «{0}» выбранными локальными данными испытаний?</value>
-  </data>
-  <data name="CloudSync_CycleChallengeEmptyCloud" xml:space="preserve">
-    <value>Облачные архивы испытаний не найдены. Введите имя выше, чтобы отправить данные.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeListSummary" xml:space="preserve">
-    <value>Архивы испытаний: {0} · Всего {1}/{2} · Занято {3}/{4}</value>
-  </data>
-  <data name="CloudSync_CycleChallengeLocalSummaryFormat" xml:space="preserve">
-    <value>Локально: {0} UID · {1} зап. (Бездна {2} / Театр {3} / Натиск {4})</value>
-  </data>
-  <data name="CloudSync_CycleChallengeManageTooltip" xml:space="preserve">
-    <value>Управление облачными архивами испытаний (Витая Бездна / Театр «Воображариум» / Мрачный натиск)</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeFailedTitle" xml:space="preserve">
-    <value>Ошибка объединения испытаний</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeImportBtn" xml:space="preserve">
-    <value>Объединить и импортировать</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSuccessTitle" xml:space="preserve">
-    <value>Данные испытаний объединены</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSummaryFormat" xml:space="preserve">
-    <value>Синхронизировано «{0}»: +{1} новых циклов, {2} улучшено, {3} локальных сохранено (всего {4} зап.).</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeTip" xml:space="preserve">
-    <value>Загрузка объединяет данные без потерь: недостающие циклы добавляются, локальные сохраняются, а дубликаты обновляются только при лучшем результате в облаке.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNoLocalData" xml:space="preserve">
-    <value>В выбранной области нет локальных записей испытаний для отправки.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNotSignedInMsg" xml:space="preserve">
-    <value>Войдите в облачный архив Astra Launcher перед загрузкой или синхронизацией записей испытаний.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceAllUids" xml:space="preserve">
-    <value>Все UID ({0} зап.)</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceHeader" xml:space="preserve">
-    <value>Область отправки</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceSingleUid" xml:space="preserve">
-    <value>UID {0} (Бездна {1} / Театр {2} / Натиск {3})</value>
-  </data>
-  <data name="CloudSync_CycleChallengeTitle" xml:space="preserve">
-    <value>Испытания · Облачный архив Astra Launcher</value>
-  </data>
-  <data name="CloudSync_CycleChallengeUploadBtn" xml:space="preserve">
-    <value>Отправить выбранные испытания в облако</value>
-  </data>
-  <data name="CloudSync_DeleteAccountBtn" xml:space="preserve">
-    <value>Удалить аккаунт и данные</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneDetail" xml:space="preserve">
-    <value>Аккаунт и все данные в облаке удалены навсегда.</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneTitle" xml:space="preserve">
-    <value>Аккаунт удалён</value>
-  </data>
-  <data name="CloudSync_DeleteAccountTitle" xml:space="preserve">
-    <value>Удаление аккаунта навсегда</value>
-  </data>
-  <data name="CloudSync_DeleteAccountWarning" xml:space="preserve">
-    <value>Внимание: удаление аккаунта навсегда удалит все ваши облачные архивы достижений, молитв и данные аккаунта. Это действие нельзя отменить!</value>
-  </data>
-  <data name="CloudSync_DeleteAllBtn" xml:space="preserve">
-    <value>Очистить всё</value>
-  </data>
-  <data name="CloudSync_DeleteAllConfirmBtn" xml:space="preserve">
-    <value>Очистить всё</value>
-  </data>
-  <data name="CloudSync_DeleteAllFailedTitle" xml:space="preserve">
-    <value>Ошибка очистки</value>
-  </data>
-  <data name="CloudSync_DeleteAllMsg" xml:space="preserve">
-    <value>Удалить все архивы достижений и молитв из облака? Аккаунт сохранится, но все файлы в облаке будут безвозвратно удалены.</value>
-  </data>
-  <data name="CloudSync_DeleteAllSuccessTitle" xml:space="preserve">
-    <value>Очищено</value>
-  </data>
-  <data name="CloudSync_DeleteAllTitle" xml:space="preserve">
-    <value>Очистка всех данных</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveMsg" xml:space="preserve">
-    <value>Удалить облачный архив «{0}» навсегда?</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveTitle" xml:space="preserve">
-    <value>Удаление архива</value>
-  </data>
-  <data name="CloudSync_DeleteConfirmBtn" xml:space="preserve">
-    <value>Удалить</value>
-  </data>
-  <data name="CloudSync_DeleteFailedTitle" xml:space="preserve">
-    <value>Ошибка удаления</value>
-  </data>
-  <data name="CloudSync_DeleteSuccessTitle" xml:space="preserve">
-    <value>Удалено</value>
-  </data>
-  <data name="CloudSync_DownloadFailedTitle" xml:space="preserve">
-    <value>Ошибка загрузки</value>
-  </data>
-  <data name="CloudSync_DurationHoursMinsFormat" xml:space="preserve">
-    <value>{0} ч {1} мин</value>
-  </data>
-  <data name="CloudSync_DurationMinsSecsFormat" xml:space="preserve">
-    <value>{0} мин {1} с</value>
-  </data>
-  <data name="CloudSync_DurationSecsFormat" xml:space="preserve">
-    <value>{0} с</value>
-  </data>
-  <data name="CloudSync_EmailHeader" xml:space="preserve">
-    <value>Электронная почта</value>
-  </data>
-  <data name="CloudSync_EmailOtpSentDetail" xml:space="preserve">
-    <value>Код отправлен на {0}. Действует 10 минут.</value>
-  </data>
-  <data name="CloudSync_EmailPlaceholder" xml:space="preserve">
-    <value>Введите адрес эл. почты</value>
-  </data>
-  <data name="CloudSync_ErrAccountNotFound" xml:space="preserve">
-    <value>Аккаунт не найден.</value>
-  </data>
-  <data name="CloudSync_ErrActivationDisabled" xml:space="preserve">
-    <value>Активация кодов недоступна.</value>
-  </data>
-  <data name="CloudSync_ErrActivationExhausted" xml:space="preserve">
-    <value>Лимит использований кода исчерпан.</value>
-  </data>
-  <data name="CloudSync_ErrActivationInvalid" xml:space="preserve">
-    <value>Неверный код активации.</value>
-  </data>
-  <data name="CloudSync_ErrActivationRedeemed" xml:space="preserve">
-    <value>Этот код уже активирован на аккаунте.</value>
-  </data>
-  <data name="CloudSync_ErrArchiveExists" xml:space="preserve">
-    <value>Облачный архив с таким именем уже существует. Чтобы заменить его, включите параметр «Перезаписать при совпадении имени».</value>
-  </data>
-  <data name="CloudSync_ErrArchiveNotFound" xml:space="preserve">
-    <value>Целевой облачный архив не найден. Обновите список и повторите попытку.</value>
-  </data>
-  <data name="CloudSync_ErrAuthRequired" xml:space="preserve">
-    <value>Сессия истекла. Войдите снова.</value>
-  </data>
-  <data name="CloudSync_ErrCaptchaFailed" xml:space="preserve">
-    <value>Проверка не пройдена или истекла.</value>
-  </data>
-  <data name="CloudSync_ErrEmailRegistered" xml:space="preserve">
-    <value>Эта почта уже зарегистрирована.</value>
-  </data>
-  <data name="CloudSync_ErrEnterCodeFirst" xml:space="preserve">
-    <value>Сначала введите код из письма.</value>
-  </data>
-  <data name="CloudSync_ErrFileLimit" xml:space="preserve">
-    <value>Достигнут лимит количества файлов в облаке. Удалите старые архивы или перезапишите существующий.</value>
-  </data>
-  <data name="CloudSync_ErrGeneric" xml:space="preserve">
-    <value>Не удалось выполнить операцию. Проверьте сеть.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidCredentials" xml:space="preserve">
-    <value>Неверная почта или пароль.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidEmail" xml:space="preserve">
-    <value>Введите корректный адрес почты.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidFormat" xml:space="preserve">
-    <value>Проверка формата файла архива не пройдена. Убедитесь, что содержимое файла корректно.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidSlot" xml:space="preserve">
-    <value>Имя архива: 1–64 латинских символа, цифры, _, - или .; должно начинаться с буквы или цифры, не заканчиваться точкой и не содержать две точки подряд.</value>
-  </data>
-  <data name="CloudSync_ErrLocked" xml:space="preserve">
-    <value>Этот аккаунт заблокирован и не может обращаться к облачным архивам или изменять их. Разблокируйте его по электронной почте в разделе «Аккаунт и безопасность» Облачного архива.</value>
-  </data>
-  <data name="CloudSync_ErrOtpAttempts" xml:space="preserve">
-    <value>Слишком много неверных попыток.</value>
-  </data>
-  <data name="CloudSync_ErrOtpCooldown" xml:space="preserve">
-    <value>Подождите немного перед повтором.</value>
-  </data>
-  <data name="CloudSync_ErrOtpExpired" xml:space="preserve">
-    <value>Срок действия кода истёк.</value>
-  </data>
-  <data name="CloudSync_ErrOtpInvalid" xml:space="preserve">
-    <value>Неверный код подтверждения.</value>
-  </data>
-  <data name="CloudSync_ErrPasswordLength" xml:space="preserve">
-    <value>Пароль должен содержать 8–128 символов.</value>
-  </data>
-  <data name="CloudSync_ErrPasswordMismatch" xml:space="preserve">
-    <value>Пароли не совпадают.</value>
-  </data>
-  <data name="CloudSync_ErrPayloadTooLarge" xml:space="preserve">
-    <value>Размер данных превышает лимит.</value>
-  </data>
-  <data name="CloudSync_ErrQuotaExceeded" xml:space="preserve">
-    <value>Дневной лимит операций или квота исчерпаны. Повторите попытку завтра после сброса квоты.</value>
-  </data>
-  <data name="CloudSync_ErrRateLimited" xml:space="preserve">
-    <value>Слишком много запросов.</value>
-  </data>
-  <data name="CloudSync_ErrServiceUnavailable" xml:space="preserve">
-    <value>Облачный сервис временно недоступен. Попробуйте позже.</value>
-  </data>
-  <data name="CloudSync_ErrStorageLimit" xml:space="preserve">
-    <value>Недостаточно места в облачном хранилище. Удалите старые архивы или активируйте код расширения квоты.</value>
-  </data>
-  <data name="CloudSync_ErrUnsupportedDataType" xml:space="preserve">
-    <value>Неподдерживаемый тип архива.</value>
-  </data>
-  <data name="CloudSync_FileFilterJson" xml:space="preserve">
-    <value>Файлы архивов</value>
-  </data>
-  <data name="CloudSync_FilterAll" xml:space="preserve">
-    <value>Все типы</value>
-  </data>
-  <data name="CloudSync_FilterChallenge" xml:space="preserve">
-    <value>Испытания</value>
-  </data>
-  <data name="CloudSync_FilterPlayTime" xml:space="preserve">
-    <value>Время игры</value>
-  </data>
-  <data name="CloudSync_FilterUiaf" xml:space="preserve">
-    <value>Достижения</value>
-  </data>
-  <data name="CloudSync_FilterUigf" xml:space="preserve">
-    <value>История молитв</value>
-  </data>
-  <data name="CloudSync_GachaAllUidsOption" xml:space="preserve">
-    <value>Все локальные аккаунты ({0} UID)</value>
-  </data>
-  <data name="CloudSync_GachaConfirmOverwriteMsg" xml:space="preserve">
-    <value>Перезаписать «{0}» выбранными данными?</value>
-  </data>
-  <data name="CloudSync_GachaEmptyCloud" xml:space="preserve">
-    <value>В облаке пока нет архивов молитв.</value>
-  </data>
-  <data name="CloudSync_GachaEmptyDesc" xml:space="preserve">
-    <value>Синхронизация молитв для нескольких аккаунтов</value>
-  </data>
-  <data name="CloudSync_GachaEmptyTitle" xml:space="preserve">
-    <value>Восстановить / Облако</value>
-  </data>
-  <data name="CloudSync_GachaExportErrorTitle" xml:space="preserve">
-    <value>Ошибка экспорта</value>
-  </data>
-  <data name="CloudSync_GachaImportBtn" xml:space="preserve">
-    <value>Восстановить</value>
-  </data>
-  <data name="CloudSync_GachaImportedMsg" xml:space="preserve">
-    <value>Импортировано аккаунтов: {1} (записей: {2}) из «{0}».</value>
-  </data>
-  <data name="CloudSync_GachaListSummary" xml:space="preserve">
-    <value>Архивов молитв: {0} · Всего {1}/{2} · Занято {3}/{4}</value>
-  </data>
-  <data name="CloudSync_GachaNoLocalDataHint" xml:space="preserve">
-    <value>Нет локальных записей. Можно восстановить ниже.</value>
-  </data>
-  <data name="CloudSync_GachaNoRecordsSelected" xml:space="preserve">
-    <value>Для выбранного аккаунта нет записей.</value>
-  </data>
-  <data name="CloudSync_GachaNotSignedInMsg" xml:space="preserve">
-    <value>Сначала войдите в аккаунт облачного архива Astra Launcher, чтобы управлять облачными архивами молитв.</value>
-  </data>
-  <data name="CloudSync_GachaSourceHeader" xml:space="preserve">
-    <value>Локальный аккаунт для загрузки</value>
-  </data>
-  <data name="CloudSync_GachaTitle" xml:space="preserve">
-    <value>Анализ молитв · Облачный архив Astra Launcher</value>
-  </data>
-  <data name="CloudSync_GachaToolbarBtn" xml:space="preserve">
-    <value>Облако</value>
-  </data>
-  <data name="CloudSync_GachaUidOptionFormat" xml:space="preserve">
-    <value>UID {0} (записей: {1})</value>
-  </data>
-  <data name="CloudSync_GachaUploadBtn" xml:space="preserve">
-    <value>Загрузить выбранные молитвы</value>
-  </data>
-  <data name="CloudSync_GotoUnlockBtn" xml:space="preserve">
-    <value>Разблокировать</value>
-  </data>
-  <data name="CloudSync_HintTitle" xml:space="preserve">
-    <value>Уведомление</value>
-  </data>
-  <data name="CloudSync_InputCurrentPwd" xml:space="preserve">
-    <value>Введите текущий пароль</value>
-  </data>
-  <data name="CloudSync_InputOtpRequired" xml:space="preserve">
-    <value>Введите код подтверждения из письма.</value>
-  </data>
-  <data name="CloudSync_LabelAutoLogin" xml:space="preserve">
-    <value>Автовход</value>
-  </data>
-  <data name="CloudSync_LabelEmail" xml:space="preserve">
-    <value>Почта</value>
-  </data>
-  <data name="CloudSync_LabelLockedAt" xml:space="preserve">
-    <value>Время блокировки</value>
-  </data>
-  <data name="CloudSync_LabelStatus" xml:space="preserve">
-    <value>Статус</value>
-  </data>
-  <data name="CloudSync_LoadingArchivesText" xml:space="preserve">
-    <value>Загрузка списка архивов...</value>
-  </data>
-  <data name="CloudSync_LockAccountBtn" xml:space="preserve">
-    <value>Заблокировать (по почте)</value>
-  </data>
-  <data name="CloudSync_LockBlockedDelete" xml:space="preserve">
-    <value>Невозможно удалить заблокированный аккаунт. Сначала разблокируйте его.</value>
-  </data>
-  <data name="CloudSync_LockDesc" xml:space="preserve">
-    <value>Блокировка запретит доступ к облачным архивам до подтверждения по почте.</value>
-  </data>
-  <data name="CloudSync_LockedBannerDetail" xml:space="preserve">
-    <value>Просмотр квот и архивов заблокирован. Разблокируйте во вкладке Аккаунт и безопасность.</value>
-  </data>
-  <data name="CloudSync_LockedBannerTitle" xml:space="preserve">
-    <value>Аккаунт заблокирован</value>
-  </data>
-  <data name="CloudSync_LockHint" xml:space="preserve">
-    <value>Примечание: при блокировке запрещён просмотр, загрузка и удаление архивов и аккаунта до ручной разблокировки по почте.</value>
-  </data>
-  <data name="CloudSync_LockTitle" xml:space="preserve">
-    <value>Блокировка аккаунта</value>
-  </data>
-  <data name="CloudSync_LoginFailedTitle" xml:space="preserve">
-    <value>Ошибка входа</value>
-  </data>
-  <data name="CloudSync_LogoutBtn" xml:space="preserve">
-    <value>Выйти</value>
-  </data>
-  <data name="CloudSync_LogoutConfirmText" xml:space="preserve">
-    <value>Выйти из аккаунта облака Astra Launcher на этом устройстве?</value>
-  </data>
-  <data name="CloudSync_LogoutRevokeAllCheck" xml:space="preserve">
-    <value>Также выйти на всех остальных устройствах</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessDetail" xml:space="preserve">
-    <value>Локальный вход очищен.</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessTitle" xml:space="preserve">
-    <value>Выход выполнен</value>
-  </data>
-  <data name="CloudSync_ModeLogin" xml:space="preserve">
-    <value>Вход</value>
-  </data>
-  <data name="CloudSync_ModeRegister" xml:space="preserve">
-    <value>Регистрация</value>
-  </data>
-  <data name="CloudSync_ModeReset" xml:space="preserve">
-    <value>Сброс пароля</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccess" xml:space="preserve">
-    <value>Активировано</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccessDetail" xml:space="preserve">
-    <value>Расширение квоты применено.</value>
-  </data>
-  <data name="CloudSync_MsgCancelled" xml:space="preserve">
-    <value>Отменено</value>
-  </data>
-  <data name="CloudSync_MsgCaptchaCancelled" xml:space="preserve">
-    <value>Проверка отменена.</value>
-  </data>
-  <data name="CloudSync_MsgDeleteAllSuccess" xml:space="preserve">
-    <value>Удалено архивов: {0}.</value>
-  </data>
-  <data name="CloudSync_MsgDeleteSuccess" xml:space="preserve">
-    <value>Архив «{0}» удалён.</value>
-  </data>
-  <data name="CloudSync_MsgLockedSuccess" xml:space="preserve">
-    <value>Аккаунт заблокирован.</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedDetail" xml:space="preserve">
-    <value>Вход выполнен, но этот аккаунт заблокирован. Подтвердите электронную почту, чтобы разблокировать доступ к облачным архивам.</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedTitle" xml:space="preserve">
-    <value>Вход выполнен (Заблокирован)</value>
-  </data>
-  <data name="CloudSync_MsgLoginRequiredFirst" xml:space="preserve">
-    <value>Сначала выполните вход.</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccess" xml:space="preserve">
-    <value>Вход выполнен</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccessDetail" xml:space="preserve">
-    <value>Вход выполнен. Облачная синхронизация готова.</value>
-  </data>
-  <data name="CloudSync_MsgOverwritten" xml:space="preserve">
-    <value>Архив «{0}» перезаписан.</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccess" xml:space="preserve">
-    <value>Аккаунт создан</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccessDetail" xml:space="preserve">
-    <value>Регистрация завершена, выполнен вход.</value>
-  </data>
-  <data name="CloudSync_MsgRenameSuccess" xml:space="preserve">
-    <value>Переименовано в «{0}».</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccess" xml:space="preserve">
-    <value>Пароль сброшен</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccessDetail" xml:space="preserve">
-    <value>Войдите с новым паролем.</value>
-  </data>
-  <data name="CloudSync_MsgUnlockedSuccess" xml:space="preserve">
-    <value>Аккаунт разблокирован. Все функции облачных архивов восстановлены.</value>
-  </data>
-  <data name="CloudSync_MsgUploadedNew" xml:space="preserve">
-    <value>Архив «{0}» загружен.</value>
-  </data>
-  <data name="CloudSync_MsgUploadFailedTitle" xml:space="preserve">
-    <value>Ошибка загрузки</value>
-  </data>
-  <data name="CloudSync_MsgUploadSuccess" xml:space="preserve">
-    <value>Загружено</value>
-  </data>
-  <data name="CloudSync_NavAccount" xml:space="preserve">
-    <value>Аккаунт и безопасность</value>
-  </data>
-  <data name="CloudSync_NavArchives" xml:space="preserve">
-    <value>Облачные архивы</value>
-  </data>
-  <data name="CloudSync_NavQuota" xml:space="preserve">
-    <value>Квоты и расширение</value>
-  </data>
-  <data name="CloudSync_NotLockedText" xml:space="preserve">
-    <value>Не заблокирован</value>
-  </data>
-  <data name="CloudSync_NotLoggedInShort" xml:space="preserve">
-    <value>Не выполнен вход</value>
-  </data>
-  <data name="CloudSync_NotSignedInDialogTitle" xml:space="preserve">
-    <value>Требуется вход в облако Astra Launcher</value>
-  </data>
-  <data name="CloudSync_OpenBtn" xml:space="preserve">
-    <value>Открыть</value>
-  </data>
-  <data name="CloudSync_OpenCenterBtn" xml:space="preserve">
-    <value>Открыть облачный архив</value>
-  </data>
-  <data name="CloudSync_OpenFileFailedTitle" xml:space="preserve">
-    <value>Не удалось открыть файл</value>
-  </data>
-  <data name="CloudSync_OtpHeader" xml:space="preserve">
-    <value>Код из письма</value>
-  </data>
-  <data name="CloudSync_OtpPlaceholder" xml:space="preserve">
-    <value>Введите 6-значный код</value>
-  </data>
-  <data name="CloudSync_OtpSendingBtn" xml:space="preserve">
-    <value>Отправка…</value>
-  </data>
-  <data name="CloudSync_OtpResendIn" xml:space="preserve">
-    <value>Повтор через {0} с</value>
-  </data>
-  <data name="CloudSync_OtpSentTitle" xml:space="preserve">
-    <value>Код отправлен</value>
-  </data>
-  <data name="CloudSync_OverwriteExistingCheck" xml:space="preserve">
-    <value>Перезаписать при совпадении имени</value>
-  </data>
-  <data name="CloudSync_OverwriteFailedTitle" xml:space="preserve">
-    <value>Ошибка перезаписи</value>
-  </data>
-  <data name="CloudSync_OverwriteSuccessTitle" xml:space="preserve">
-    <value>Перезаписано</value>
-  </data>
-  <data name="CloudSync_PasswordHeader" xml:space="preserve">
-    <value>Пароль</value>
-  </data>
-  <data name="CloudSync_PasswordNewHeader" xml:space="preserve">
-    <value>Новый пароль</value>
-  </data>
-  <data name="CloudSync_PasswordPlaceholder" xml:space="preserve">
-    <value>Введите пароль (8–128 символов)</value>
-  </data>
-  <data name="CloudSync_ShowPassword" xml:space="preserve">
-    <value>Показать пароль</value>
-  </data>
-  <data name="CloudSync_HidePassword" xml:space="preserve">
-    <value>Скрыть пароль</value>
-  </data>
-  <data name="CloudSync_PasswordRequired" xml:space="preserve">
-    <value>Введите пароль.</value>
-  </data>
-  <data name="CloudSync_PasswordSetHeader" xml:space="preserve">
-    <value>Придумайте пароль</value>
-  </data>
-  <data name="CloudSync_PlayTimeConfirmOverwriteMsg" xml:space="preserve">
-    <value>Перезаписать облачный архив «{0}» локальными данными времени игры?</value>
-  </data>
-  <data name="CloudSync_PlayTimeEmptyCloud" xml:space="preserve">
-    <value>В облаке пока нет архивов времени игры. Введите имя выше и загрузите текущие записи.</value>
-  </data>
-  <data name="CloudSync_PlayTimeListSummary" xml:space="preserve">
-    <value>Архивов времени: {0} · Всего {1}/{2} · {3}/{4}</value>
-  </data>
-  <data name="CloudSync_PlayTimeLocalSummaryFormat" xml:space="preserve">
-    <value>Локальные записи: {0} дн. · Всего {1} (сегментов: {2})</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedAddedFormat" xml:space="preserve">
-    <value>Добавлено +{1} из «{0}». Общее время: {2}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedNoGainFormat" xml:space="preserve">
-    <value>«{0}» проверен: новое время не добавлено (интервалы совпадают или не превышают локальные). Всего: {1}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedOverlapFormat" xml:space="preserve">
-    <value>Добавлено +{1} из «{0}» (исключено пересечений: {2}). Общее время: {3}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeFailedTitle" xml:space="preserve">
-    <value>Не удалось объединить время игры</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeImportBtn" xml:space="preserve">
-    <value>Объединить и импортировать</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeSuccessTitle" xml:space="preserve">
-    <value>Время игры объединено</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeTip" xml:space="preserve">
-    <value>Загрузка выполняется путём суммирования с локальными данными: существующее время никогда не уменьшается, а пересекающиеся интервалы автоматически дедуплицируются.</value>
-  </data>
-  <data name="CloudSync_PlayTimeNotSignedInMsg" xml:space="preserve">
-    <value>Сначала войдите в Облачный архив Astra Launcher, чтобы загрузить или синхронизировать записи времени игры.</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncBtn" xml:space="preserve">
-    <value>Облако</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncTooltip" xml:space="preserve">
-    <value>Загрузить или аддитивно объединить облачные архивы времени игры</value>
-  </data>
-  <data name="CloudSync_PlayTimeTitle" xml:space="preserve">
-    <value>Время игры · Облачный архив Astra Launcher</value>
-  </data>
-  <data name="CloudSync_PlayTimeUploadBtn" xml:space="preserve">
-    <value>Загрузить текущее время игры</value>
-  </data>
-  <data name="CloudSync_QuotaDefaultSubtitle" xml:space="preserve">
-    <value>Обновите для просмотра пространства и лимитов</value>
-  </data>
-  <data name="CloudSync_QuotaDeletesLabel" xml:space="preserve">
-    <value>Удалений за день</value>
-  </data>
-  <data name="CloudSync_QuotaFailedTitle" xml:space="preserve">
-    <value>Ошибка загрузки квоты</value>
-  </data>
-  <data name="CloudSync_QuotaFilesLabel" xml:space="preserve">
-    <value>Файлы архивов</value>
-  </data>
-  <data name="CloudSync_QuotaFilesValue" xml:space="preserve">
-    <value>{0} / {1} файлов (осталось {2})</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadyLocked" xml:space="preserve">
-    <value>Аккаунт заблокирован. Сначала разблокируйте по почте.</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadySignIn" xml:space="preserve">
-    <value>Сначала войдите во вкладке Аккаунт и безопасность.</value>
-  </data>
-  <data name="CloudSync_QuotaOpsLabel" xml:space="preserve">
-    <value>Операций за день</value>
-  </data>
-  <data name="CloudSync_QuotaRefreshBtn" xml:space="preserve">
-    <value>Обновить</value>
-  </data>
-  <data name="CloudSync_QuotaResetInfo" xml:space="preserve">
-    <value>Дата: {0} · Следующий сброс: {1}</value>
-  </data>
-  <data name="CloudSync_QuotaStorageLabel" xml:space="preserve">
-    <value>Облачное хранилище</value>
-  </data>
-  <data name="CloudSync_QuotaStorageValue" xml:space="preserve">
-    <value>{0} / {1} (осталось {2})</value>
-  </data>
-  <data name="CloudSync_QuotaTitle" xml:space="preserve">
-    <value>Хранилище и суточные квоты</value>
-  </data>
-  <data name="CloudSync_QuotaUploadsLabel" xml:space="preserve">
-    <value>Загрузок / перезаписей за день</value>
-  </data>
-  <data name="CloudSync_QuotaUsedRemaining" xml:space="preserve">
-    <value>Использовано {0} / {1} (осталось {2})</value>
-  </data>
-  <data name="CloudSync_ReadFileFailedTitle" xml:space="preserve">
-    <value>Не удалось прочитать файл</value>
-  </data>
-  <data name="CloudSync_RefreshBtn" xml:space="preserve">
-    <value>Обновить</value>
-  </data>
-  <data name="CloudSync_RefreshDoneTitle" xml:space="preserve">
-    <value>Обновлено</value>
-  </data>
-  <data name="CloudSync_RefreshFailedTitle" xml:space="preserve">
-    <value>Ошибка обновления</value>
-  </data>
-  <data name="CloudSync_RefreshListBtn" xml:space="preserve">
-    <value>Обновить</value>
-  </data>
-  <data name="CloudSync_RefreshStatusBtn" xml:space="preserve">
-    <value>Обновить</value>
-  </data>
-  <data name="CloudSync_RefreshStatusResultFormat" xml:space="preserve">
-    <value>Статус аккаунта: {0}.</value>
-  </data>
-  <data name="CloudSync_RegisterFailedTitle" xml:space="preserve">
-    <value>Ошибка регистрации</value>
-  </data>
-  <data name="CloudSync_RenameConfirmBtn" xml:space="preserve">
-    <value>Переименовать</value>
-  </data>
-  <data name="CloudSync_RenameFailedTitle" xml:space="preserve">
-    <value>Ошибка переименования</value>
-  </data>
-  <data name="CloudSync_RenameNewHeader" xml:space="preserve">
-    <value>Новое имя</value>
-  </data>
-  <data name="CloudSync_RenameOldName" xml:space="preserve">
-    <value>Текущее имя: {0}</value>
-  </data>
-  <data name="CloudSync_RenameOverwriteCheck" xml:space="preserve">
-    <value>Перезаписать, если имя занято</value>
-  </data>
-  <data name="CloudSync_RenameSuccessTitle" xml:space="preserve">
-    <value>Переименовано</value>
-  </data>
-  <data name="CloudSync_RenameTitle" xml:space="preserve">
-    <value>Переименование архива</value>
-  </data>
-  <data name="CloudSync_ResetFailedTitle" xml:space="preserve">
-    <value>Ошибка сброса</value>
-  </data>
-  <data name="CloudSync_SaveFileFailedTitle" xml:space="preserve">
-    <value>Не удалось сохранить файл</value>
-  </data>
-  <data name="CloudSync_SaveSuccessDetail" xml:space="preserve">
-    <value>Архив «{0}» сохранён в {1}.</value>
-  </data>
-  <data name="CloudSync_SaveSuccessTitle" xml:space="preserve">
-    <value>Сохранено</value>
-  </data>
-  <data name="CloudSync_SecurityActionsTitle" xml:space="preserve">
-    <value>Безопасность и управление</value>
-  </data>
-  <data name="CloudSync_SelectedFileFormat" xml:space="preserve">
-    <value>Выбрано: {0}</value>
-  </data>
-  <data name="CloudSync_SendFailedTitle" xml:space="preserve">
-    <value>Ошибка отправки</value>
-  </data>
-  <data name="CloudSync_SendingEmail" xml:space="preserve">
-    <value>Отправка письма...</value>
-  </data>
-  <data name="CloudSync_SendOtpBtn" xml:space="preserve">
-    <value>Отправить код</value>
-  </data>
-  <data name="CloudSync_SessionExpiredTitle" xml:space="preserve">
-    <value>Сессия истекла</value>
-  </data>
-  <data name="CloudSync_SettingsCaption" xml:space="preserve">
-    <value>Управление облачным аккаунтом, квотами и синхронизация достижений и молитв</value>
-  </data>
-  <data name="CloudSync_SettingsTitle" xml:space="preserve">
-    <value>Облачный архив Astra Launcher</value>
-  </data>
-  <data name="CloudSync_SizeSummaryFormat" xml:space="preserve">
-    <value>{0} (исх. {1})</value>
-  </data>
-  <data name="CloudSync_StartUploadBtn" xml:space="preserve">
-    <value>Загрузить</value>
-  </data>
-  <data name="CloudSync_StatusLocked" xml:space="preserve">
-    <value>Заблокирован</value>
-  </data>
-  <data name="CloudSync_StatusNormal" xml:space="preserve">
-    <value>Активен</value>
-  </data>
-  <data name="CloudSync_StatusSuffixLocked" xml:space="preserve">
-    <value>{0} · Заблокирован</value>
-  </data>
-  <data name="CloudSync_StatusSuffixNormal" xml:space="preserve">
-    <value>{0} · Активен</value>
-  </data>
-  <data name="CloudSync_SubmitLogin" xml:space="preserve">
-    <value>Войти</value>
-  </data>
-  <data name="CloudSync_SubmitRegister" xml:space="preserve">
-    <value>Зарегистрироваться</value>
-  </data>
-  <data name="CloudSync_SubmitReset" xml:space="preserve">
-    <value>Сбросить пароль</value>
-  </data>
-  <data name="CloudSync_TypeBadgeChallenge" xml:space="preserve">
-    <value>Испытания</value>
-  </data>
-  <data name="CloudSync_TypeBadgePlayTime" xml:space="preserve">
-    <value>Время игры</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUiaf" xml:space="preserve">
-    <value>Достижения</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUigf" xml:space="preserve">
-    <value>Молитвы</value>
-  </data>
-  <data name="CloudSync_UnlockAccountBtn" xml:space="preserve">
-    <value>Разблокировать (по почте)</value>
-  </data>
-  <data name="CloudSync_UnlockDesc" xml:space="preserve">
-    <value>Подтвердите почту, чтобы вернуть доступ к облачным архивам.</value>
-  </data>
-  <data name="CloudSync_UnlockTitle" xml:space="preserve">
-    <value>Разблокировка аккаунта</value>
-  </data>
-  <data name="CloudSync_UpgradeActiveFormat" xml:space="preserve">
-    <value>Активно до: {0}{1}</value>
-  </data>
-  <data name="CloudSync_UpgradeDeltaFormat" xml:space="preserve">
-    <value> (Место +{0}, Файлы +{1}, Загр. +{2}, Удал. +{3}, Опер. +{4})</value>
-  </data>
-  <data name="CloudSync_UpgradeDisclaimer" xml:space="preserve">
-    <value>Коды активации предназначены только для отладки разработчиками и не предназначены для продажи.</value>
-  </data>
-  <data name="CloudSync_UpgradeInactive" xml:space="preserve">
-    <value>Расширение не активно. Введите действительный код для увеличения лимитов.</value>
-  </data>
-  <data name="CloudSync_UpgradeTitle" xml:space="preserve">
-    <value>Код активации квот</value>
-  </data>
-  <data name="CloudSync_UploadDataTypeHeader" xml:space="preserve">
-    <value>Тип данных</value>
-  </data>
-  <data name="CloudSync_UploadFileDialogTitle" xml:space="preserve">
-    <value>Загрузить локальный архив</value>
-  </data>
-  <data name="CloudSync_UploadLocalBtn" xml:space="preserve">
-    <value>Загрузить файл</value>
-  </data>
-  <data name="CloudSync_UploadTypeChallengeOption" xml:space="preserve">
-    <value>Записи испытаний</value>
-  </data>
-  <data name="CloudSync_UploadTypePlayTimeOption" xml:space="preserve">
-    <value>Записи времени игры</value>
-  </data>
-  <data name="CloudSync_UploadTypeUiafOption" xml:space="preserve">
-    <value>Достижения</value>
-  </data>
-  <data name="CloudSync_UploadTypeUigfOption" xml:space="preserve">
-    <value>История молитв</value>
-  </data>
-  <data name="CloudSync_WindowTitle" xml:space="preserve">
-    <value>Облачный архив Astra Launcher</value>
-  </data>
-  <data name="CloudSync_NavHutao" xml:space="preserve">
-    <value>Hutao Cloud</value>
   </data>
   <data name="HutaoSync_SectionTitle" xml:space="preserve">
     <value>Hutao Cloud</value>
@@ -10153,96 +8150,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="HutaoSync_ErrSelectChallengeFirst" xml:space="preserve">
     <value>Выберите хотя бы одну запись испытания для отправки</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentDefault" xml:space="preserve">
-    <value>Текущий активный профиль достижений</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentNamedFormat" xml:space="preserve">
-    <value>Текущий активный профиль ({0})</value>
-  </data>
-  <data name="CloudSync_UiafTargetNamedFormat" xml:space="preserve">
-    <value>Локальный резервный профиль: {0}</value>
-  </data>
-  <data name="CloudSync_UiafTargetNewProfile" xml:space="preserve">
-    <value>Создать новый локальный профиль достижений...</value>
-  </data>
-  <data name="CloudSync_UiafDefaultProfileName" xml:space="preserve">
-    <value>Профиль по умолчанию</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileEmptyErr" xml:space="preserve">
-    <value>Введите название нового профиля достижений</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileExistsErr" xml:space="preserve">
-    <value>Профиль достижений с таким названием уже существует</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailed" xml:space="preserve">
-    <value>Не удалось импортировать архив достижений. Проверьте данные архива.</value>
-  </data>
-  <data name="CloudSync_UiafImportDialogTitle" xml:space="preserve">
-    <value>Импорт архива достижений в программу</value>
-  </data>
-  <data name="CloudSync_UiafImportSummaryFormat" xml:space="preserve">
-    <value>Этот облачный архив содержит записей достижений: {0} (выполнено: {1}). Выберите локальный профиль достижений для импорта:</value>
-  </data>
-  <data name="CloudSync_UiafTargetHeader" xml:space="preserve">
-    <value>Целевой профиль</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileHeader" xml:space="preserve">
-    <value>Название нового профиля</value>
-  </data>
-  <data name="CloudSync_UiafNewProfilePlaceholder" xml:space="preserve">
-    <value>Введите название нового локального профиля</value>
-  </data>
-  <data name="CloudSync_UiafImportTip" xml:space="preserve">
-    <value>При слиянии сохраняется наибольший прогресс и выполненные достижения без перезаписи уже завершённых.</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessTitle" xml:space="preserve">
-    <value>Достижения импортированы</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessFormat" xml:space="preserve">
-    <value>Облачный архив «{0}» импортирован в локальный профиль «{1}»; обновлено достижений: {2}.</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailedTitle" xml:space="preserve">
-    <value>Ошибка импорта достижений</value>
-  </data>
-  <data name="CloudSync_UigfImportDialogTitle" xml:space="preserve">
-    <value>Импорт архива молитв в программу</value>
-  </data>
-  <data name="CloudSync_UigfImportSummary" xml:space="preserve">
-    <value>Выберите UID персонажей для импорта в локальную историю молитв:</value>
-  </data>
-  <data name="CloudSync_UigfImportTip" xml:space="preserve">
-    <value>Записи будут аккуратно объединены по идентификатору без потери вашей текущей локальной истории молитв.</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessTitle" xml:space="preserve">
-    <value>История молитв импортирована</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessFormat" xml:space="preserve">
-    <value>Из архива «{0}» в локальную историю молитв объединено персонажей: {1} (обработано записей: {2}, активный UID: {3}).</value>
-  </data>
-  <data name="CloudSync_UigfMergeFailedTitle" xml:space="preserve">
-    <value>Ошибка импорта истории молитв</value>
-  </data>
-  <data name="CloudSync_ImportConfirmBtn" xml:space="preserve">
-    <value>Импортировать</value>
-  </data>
-  <data name="CloudSync_AccountHutaoTitle" xml:space="preserve">
-    <value>Аккаунт Hutao Cloud</value>
-  </data>
-  <data name="CloudSync_AccountHutaoDesc" xml:space="preserve">
-    <value>Здесь можно войти в аккаунт Hutao Cloud и управлять им. Для сохранения в облачные архивы или отправки из них по-прежнему требуется вход и разблокировка аккаунта облачной синхронизации Astra Launcher.</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedOut" xml:space="preserve">
-    <value>Вход в Hutao Cloud не выполнен</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedInFormat" xml:space="preserve">
-    <value>Выполнен вход: {0}</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignInBtn" xml:space="preserve">
-    <value>Войти</value>
-  </data>
-  <data name="CloudSync_AccountHutaoManageBtn" xml:space="preserve">
-    <value>Управление</value>
   </data>
   <data name="HutaoSync_SubTabAccount" xml:space="preserve">
     <value>Аккаунт Hutao</value>
@@ -11155,262 +9062,11 @@ UIGF v4.x/3.0/2.x</value>
   <data name="CloudCredential_RemoveFailed" xml:space="preserve">
     <value>Не удалось удалить учётные данные. Повторите попытку.</value>
   </data>
-  <data name="Checkin_MoveFailed" xml:space="preserve">
-    <value>Не удалось сохранить порядок отметок</value>
-  </data>
-  <data name="Checkin_MoveFailedMessage" xml:space="preserve">
-    <value>Не удалось сохранить новый порядок отметок. Восстановлен прежний порядок.</value>
-  </data>
   <data name="PluginInstallWindowTitle" xml:space="preserve">
     <value>Установка плагина</value>
   </data>
   <data name="PluginInstallWindowUninstallTitle" xml:space="preserve">
     <value>Удаление плагина</value>
-  </data>
-  <data name="MiyousheShop_Title" xml:space="preserve">
-    <value>Центр обмена</value>
-  </data>
-  <data name="MiyousheShop_GameFilter" xml:space="preserve">
-    <value>Категория товаров</value>
-  </data>
-  <data name="MiyousheShop_ResizeDetails" xml:space="preserve">
-    <value>Изменить ширину панели подробностей товара</value>
-  </data>
-  <data name="MiyousheShop_SelectGoods" xml:space="preserve">
-    <value>Выберите товар для просмотра подробностей</value>
-  </data>
-  <data name="MiyousheShop_Notes" xml:space="preserve">
-    <value>Ограничения и условия обмена</value>
-  </data>
-  <data name="MiyousheShop_OfficialGoods" xml:space="preserve">
-    <value>Открыть в официальном магазине</value>
-  </data>
-  <data name="MiyousheShop_OfficialHistory" xml:space="preserve">
-    <value>Официальная история обменов</value>
-  </data>
-  <data name="MiyousheShop_EmptyGoods" xml:space="preserve">
-    <value>В этой категории пока нет товаров.</value>
-  </data>
-  <data name="MiyousheShop_Price" xml:space="preserve">
-    <value>{0:N0} монет MiYou</value>
-  </data>
-  <data name="MiyousheShop_CoinUnit" xml:space="preserve">
-    <value>монет MiYou</value>
-  </data>
-  <data name="MiyousheShop_Upcoming" xml:space="preserve">
-    <value>Скоро в продаже</value>
-  </data>
-  <data name="MiyousheShop_Unlimited" xml:space="preserve">
-    <value>Неограниченный запас</value>
-  </data>
-  <data name="MiyousheShop_Stock" xml:space="preserve">
-    <value>Осталось: {0:N0} шт.</value>
-  </data>
-  <data name="MiyousheShop_SoldOut" xml:space="preserve">
-    <value>Распродано</value>
-  </data>
-  <data name="MiyousheShop_Unavailable" xml:space="preserve">
-    <value>Временно недоступно</value>
-  </data>
-  <data name="MiyousheShop_BeijingTime" xml:space="preserve">
-    <value>{0:yyyy-MM-dd HH:mm:ss} (пекинское время)</value>
-  </data>
-  <data name="MiyousheShop_CatalogOpening" xml:space="preserve">
-    <value>Открытие: {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_CatalogRestock" xml:space="preserve">
-    <value>Пополнение: {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_StartTime" xml:space="preserve">
-    <value>Начало обмена · пекинское время</value>
-  </data>
-  <data name="MiyousheShop_NextBatchTime" xml:space="preserve">
-    <value>Следующая партия · пекинское время</value>
-  </data>
-  <data name="MiyousheShop_EndTime" xml:space="preserve">
-    <value>Окончание обмена · пекинское время</value>
-  </data>
-  <data name="MiyousheShop_NextBatchQuantity" xml:space="preserve">
-    <value>В следующей партии: {0:N0} шт.</value>
-  </data>
-  <data name="MiyousheShop_Countdown" xml:space="preserve">
-    <value>Через {0} дн. {1:00}:{2:00}:{3:00}</value>
-  </data>
-  <data name="MiyousheShop_Schedule" xml:space="preserve">
-    <value>Обменять при открытии</value>
-  </data>
-  <data name="MiyousheShop_Scheduled" xml:space="preserve">
-    <value>План обмена добавлен</value>
-  </data>
-  <data name="MiyousheShop_Remove" xml:space="preserve">
-    <value>Удалить</value>
-  </data>
-  <data name="MiyousheShop_Notification" xml:space="preserve">
-    <value>План обмена монет MiYou</value>
-  </data>
-  <data name="MiyousheShop_LoadError" xml:space="preserve">
-    <value>Не удалось загрузить список товаров. Обновите и повторите попытку.</value>
-  </data>
-  <data name="MiyousheShop_DetailError" xml:space="preserve">
-    <value>Не удалось загрузить сведения о товаре. Обновите и повторите попытку.</value>
-  </data>
-  <data name="MiyousheShop_OpenError" xml:space="preserve">
-    <value>Не удалось открыть официальный магазин. Откройте Центр обмена в приложении Miyoushe.</value>
-  </data>
-  <data name="MiyousheShop_Plans" xml:space="preserve">
-    <value>Планы обмена</value>
-  </data>
-  <data name="MiyousheShop_BackToGoods" xml:space="preserve">
-    <value>Назад к товарам</value>
-  </data>
-  <data name="MiyousheShop_CommunityGame" xml:space="preserve">
-    <value>Раздел сообщества</value>
-  </data>
-  <data name="MiyousheShop_AllGoods" xml:space="preserve">
-    <value>Все товары</value>
-  </data>
-  <data name="MiyousheShop_ExchangeNow" xml:space="preserve">
-    <value>Обменять сейчас</value>
-  </data>
-  <data name="MiyousheShop_PlanHint" xml:space="preserve">
-    <value>Запланированный обмен автоматически запрашивает 1 шт. в момент открытия партии. Не закрывайте Astra Launcher и оставьте его в системном трее.</value>
-  </data>
-  <data name="MiyousheShop_EmptyPlans" xml:space="preserve">
-    <value>Пока нет планов обмена.</value>
-  </data>
-  <data name="MiyousheShop_PlanPending" xml:space="preserve">
-    <value>Запланировано</value>
-  </data>
-  <data name="MiyousheShop_PlanSubmitting" xml:space="preserve">
-    <value>Подготовка отправки</value>
-  </data>
-  <data name="MiyousheShop_PlanSucceeded" xml:space="preserve">
-    <value>Обменено</value>
-  </data>
-  <data name="MiyousheShop_PlanFailed" xml:space="preserve">
-    <value>Обмен не завершён</value>
-  </data>
-  <data name="MiyousheShop_PlanVerification" xml:space="preserve">
-    <value>Требуется ручная проверка</value>
-  </data>
-  <data name="MiyousheShop_PlanUnknown" xml:space="preserve">
-    <value>Результат неизвестен. Сначала проверьте официальную историю обменов.</value>
-  </data>
-  <data name="MiyousheShop_PlanMissed" xml:space="preserve">
-    <value>Пропущено</value>
-  </data>
-  <data name="MiyousheShop_PlanReviewed" xml:space="preserve">
-    <value>Проверено</value>
-  </data>
-  <data name="MiyousheShop_Target" xml:space="preserve">
-    <value>Получатель</value>
-  </data>
-  <data name="MiyousheShop_Confirm" xml:space="preserve">
-    <value>Подтвердить</value>
-  </data>
-  <data name="MiyousheShop_Cancel" xml:space="preserve">
-    <value>Отмена</value>
-  </data>
-  <data name="MiyousheShop_ConfirmItem" xml:space="preserve">
-    <value>Товар: {0} × 1
-Стоимость: {1}
-Аккаунт: {2}</value>
-  </data>
-  <data name="MiyousheShop_ConfirmScheduled" xml:space="preserve">
-    <value>Запрос на обмен будет автоматически отправлен {0:yyyy-MM-dd HH:mm:ss} (пекинское время).</value>
-  </data>
-  <data name="MiyousheShop_ConfirmImmediate" xml:space="preserve">
-    <value>Подтвердите отправку этого запроса обмена в Miyoushe.</value>
-  </data>
-  <data name="MiyousheShop_LoginRequired" xml:space="preserve">
-    <value>Выберите вошедший аккаунт Miyoushe материкового Китая или войдите заново.</value>
-  </data>
-  <data name="MiyousheShop_Unsupported" xml:space="preserve">
-    <value>Обмен этого товара доступен только в официальном магазине Miyoushe.</value>
-  </data>
-  <data name="MiyousheShop_NoTarget" xml:space="preserve">
-    <value>Не найден привязанный персонаж или адрес доставки. Проверьте данные в Miyoushe и повторите попытку.</value>
-  </data>
-  <data name="MiyousheShop_LimitReached" xml:space="preserve">
-    <value>Этот аккаунт достиг лимита обменов для данного товара.</value>
-  </data>
-  <data name="MiyousheShop_LimitReachedLabel" xml:space="preserve">
-    <value>Достигнут лимит обменов</value>
-  </data>
-  <data name="MiyousheShop_RateLimited" xml:space="preserve">
-    <value>Магазин ограничивает частоту запросов.</value>
-  </data>
-  <data name="MiyousheShop_ManualVerification" xml:space="preserve">
-    <value>Пройдите ручную проверку в официальном магазине Miyoushe.</value>
-  </data>
-  <data name="MiyousheShop_PrepareError" xml:space="preserve">
-    <value>Не удалось подготовить запрос обмена. Проверьте статус входа и сеть.</value>
-  </data>
-  <data name="MiyousheShop_SaleChanged" xml:space="preserve">
-    <value>Доступность товара или время продажи изменились. Обновите страницу.</value>
-  </data>
-  <data name="MiyousheShop_Conflict" xml:space="preserve">
-    <value>План уже существует, продажа уже прошла либо есть обмен, требующий проверки.</value>
-  </data>
-  <data name="MiyousheShop_PlanError" xml:space="preserve">
-    <value>Не удалось прочитать или сохранить планы обмена.</value>
-  </data>
-  <data name="MiyousheShop_Resolve" xml:space="preserve">
-    <value>Отметить проверенным</value>
-  </data>
-  <data name="MiyousheShop_ResolveHint" xml:space="preserve">
-    <value>Сначала проверьте официальную историю обменов в Miyoushe и списание монет MiYou. Подтверждение снимет ограничение на новые отправки этого товара.</value>
-  </data>
-  <data name="MiyoushePendant_Open" xml:space="preserve">
-    <value>Сменить рамку аватара</value>
-  </data>
-  <data name="MiyoushePendant_Hint" xml:space="preserve">
-    <value>Выберите рамку аватара для предпросмотра. Имеющиеся рамки можно надеть сразу.</value>
-  </data>
-  <data name="MiyoushePendant_OwnedOnly" xml:space="preserve">
-    <value>Только имеющиеся</value>
-  </data>
-  <data name="MiyoushePendant_Select" xml:space="preserve">
-    <value>Выберите рамку аватара для предпросмотра</value>
-  </data>
-  <data name="MiyoushePendant_Equip" xml:space="preserve">
-    <value>Использовать эту рамку</value>
-  </data>
-  <data name="MiyoushePendant_Equipped" xml:space="preserve">
-    <value>Используется</value>
-  </data>
-  <data name="MiyoushePendant_Remove" xml:space="preserve">
-    <value>Снять рамку аватара</value>
-  </data>
-  <data name="MiyoushePendant_Author" xml:space="preserve">
-    <value>Автор: {0}</value>
-  </data>
-  <data name="MiyoushePendant_Remain" xml:space="preserve">
-    <value>Осталось {0} дн. {1} ч.</value>
-  </data>
-  <data name="MiyoushePendant_Expired" xml:space="preserve">
-    <value>Срок истёк</value>
-  </data>
-  <data name="MiyoushePendant_NotOwned" xml:space="preserve">
-    <value>Отсутствует</value>
-  </data>
-  <data name="MiyoushePendant_Updated" xml:space="preserve">
-    <value>Рамка аватара обновлена</value>
-  </data>
-  <data name="MiyoushePendant_Removed" xml:space="preserve">
-    <value>Рамка аватара снята</value>
-  </data>
-  <data name="MiyoushePendant_LoginRequired" xml:space="preserve">
-    <value>Сначала выберите вошедший аккаунт Miyoushe</value>
-  </data>
-  <data name="MiyoushePendant_LoadError" xml:space="preserve">
-    <value>Не удалось загрузить рамки аватара. Повторите попытку позже</value>
-  </data>
-  <data name="MiyoushePendant_UpdateError" xml:space="preserve">
-    <value>Не удалось сменить рамку аватара. Повторите попытку позже</value>
-  </data>
-  <data name="MiyoushePendant_Empty" xml:space="preserve">
-    <value>Рамки аватара недоступны.</value>
   </data>
   <data name="Settings_SslCheck_Title" xml:space="preserve">
     <value>Проверка SSL-сертификатов</value>
@@ -11423,12 +9079,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="SslCheck_DialogTitle" xml:space="preserve">
     <value>Проверка SSL-сертификатов</value>
-  </data>
-  <data name="SslCheck_CheckingInitial" xml:space="preserve">
-    <value>Сбор и группировка HTTPS-адресов по домену...</value>
-  </data>
-  <data name="SslCheck_CheckingProgress" xml:space="preserve">
-    <value>Разрешение и проверка уникальных доменов ({0}/{1}): {2}</value>
   </data>
   <data name="SslCheck_NoEndpoints" xml:space="preserve">
     <value>Действительные HTTPS-домены не обнаружены.</value>
@@ -11626,9 +9276,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Account_InvalidLoginRelogin" xml:space="preserve">
     <value>Недействительные данные входа. Войдите в аккаунт сообщества заново.</value>
-  </data>
-  <data name="Account_MissingHoyolabUidCookie" xml:space="preserve">
-    <value>В Cookie отсутствует HoYoLAB UID</value>
   </data>
   <data name="Account_Removed" xml:space="preserve">
     <value>Аккаунт сообщества удалён.</value>
@@ -11901,12 +9548,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Cache_EmptyDownloadedFile" xml:space="preserve">
     <value>Загруженный файл кэша пуст.</value>
   </data>
-  <data name="Checkin_Game_hk4e_cn" xml:space="preserve">
-    <value>Genshin Impact</value>
-  </data>
-  <data name="CheckinCalendar_MonthTitle_Format" xml:space="preserve">
-    <value>Календарь наград за {0}-й месяц</value>
-  </data>
   <data name="CloudCredential_AddUidCapturedTitle_Format" xml:space="preserve">
     <value>Добавить учётные данные облачной игры — {0} (получено)</value>
   </data>
@@ -11936,18 +9577,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Common_Warning" xml:space="preserve">
     <value>Предупреждение</value>
-  </data>
-  <data name="CommunityPage_AccountNickname_Format" xml:space="preserve">
-    <value>Никнейм аккаунта: {0}</value>
-  </data>
-  <data name="CommunityPage_WelcomeDesc" xml:space="preserve">
-    <value>Этот форум создан совместно CodeCubist и Vanilla и размещён на платформе Astra Launcher.
-
-В отличие от QQ-каналов или Miyoushe, он не призван заменить их — его цель в том, чтобы игрокам было проще делиться контентом и быстрее получать ответы. Здесь можно публиковать материалы по играм, задавать вопросы о лаунчере или делиться повседневной жизнью, соблюдая правила сообщества.
-
-Мы также публикуем здесь уведомления об обновлениях программы, а вы можете напрямую общаться с разработчиками.
-
-Сейчас сайт работает в тестовом режиме; если он покажет себя хорошо, мы планируем переработать его и запустить официально.</value>
   </data>
   <data name="ControlPanel_SecurityTipTitle" xml:space="preserve">
     <value>Совет по безопасности</value>
@@ -12392,9 +10021,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="HighCpuUsage_SampleUsage_Format" xml:space="preserve">
     <value>Последняя зафиксированная загрузка ЦП: {0:F1}%</value>
   </data>
-  <data name="HoyolabCheckin_Title" xml:space="preserve">
-    <value>Автоотметка HoYoLAB</value>
-  </data>
   <data name="Inventory_ApiRequestFailed" xml:space="preserve">
     <value>Ошибка запроса к API инвентаря. Проверьте статус входа и авторизации для этого персонажа.</value>
   </data>
@@ -12409,9 +10035,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Inventory_LoginRequired" xml:space="preserve">
     <value>Сначала войдите в аккаунт Miyoushe</value>
-  </data>
-  <data name="Inventory_RequestingMiyoushe" xml:space="preserve">
-    <value>Запрос к Miyoushe...</value>
   </data>
   <data name="Inventory_SyncFailed_Format" xml:space="preserve">
     <value>Ошибка синхронизации: {0}</value>
@@ -12530,12 +10153,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="LoginQR_ScanRejected" xml:space="preserve">
     <value>Запрос сканирования отклонён</value>
   </data>
-  <data name="LoginQR_ScanWithMiyoushe" xml:space="preserve">
-    <value>Отсканируйте QR-код через приложение Miyoushe</value>
-  </data>
-  <data name="LoginQR_ScanWithMiyousheOrGame" xml:space="preserve">
-    <value>Отсканируйте QR-код через Miyoushe или в игре</value>
-  </data>
   <data name="LoginQR_SendCaptchaException_Format" xml:space="preserve">
     <value>Ошибка отправки: {0}</value>
   </data>
@@ -12562,63 +10179,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="MapPage_TopMostOn" xml:space="preserve">
     <value>Поверх всех окон (Вкл.)</value>
-  </data>
-  <data name="Miyoushe_CommentLengthLimit" xml:space="preserve">
-    <value>Комментарий должен содержать от 1 до 1000 символов</value>
-  </data>
-  <data name="Miyoushe_DeviceIdentityIncomplete" xml:space="preserve">
-    <value>Идентификатор устройства аккаунта Miyoushe неполный</value>
-  </data>
-  <data name="Miyoushe_InteractiveFallback" xml:space="preserve">
-    <value>[Интерактивное содержимое: откройте в исходной публикации]</value>
-  </data>
-  <data name="Miyoushe_InvalidId" xml:space="preserve">
-    <value>Недействительный ID Miyoushe</value>
-  </data>
-  <data name="Miyoushe_LibraryLoadFailedIO" xml:space="preserve">
-    <value>Не удалось прочитать локальный файл избранного (исходный файл сохранён). Восстановите его и снова откройте окно</value>
-  </data>
-  <data name="Miyoushe_LoginCnAccountFirst" xml:space="preserve">
-    <value>Сначала войдите в китайский аккаунт Miyoushe в настройках аккаунта, затем выберите его</value>
-  </data>
-  <data name="Miyoushe_NoPendingVerify" xml:space="preserve">
-    <value>Нет ожидающих проверок</value>
-  </data>
-  <data name="Miyoushe_PostUnavailable" xml:space="preserve">
-    <value>Содержимое публикации недоступно</value>
-  </data>
-  <data name="Miyoushe_RateLimitedManual" xml:space="preserve">
-    <value>Превышена частота запросов. Повторите попытку вручную позже</value>
-  </data>
-  <data name="Miyoushe_RateLimitedWait_Format" xml:space="preserve">
-    <value>Превышена частота запросов. Подождите {0} с перед повтором</value>
-  </data>
-  <data name="Miyoushe_ReloginRequired" xml:space="preserve">
-    <value>Войдите в аккаунт Miyoushe заново</value>
-  </data>
-  <data name="Miyoushe_ResponseTooLarge" xml:space="preserve">
-    <value>Размер ответа слишком велик</value>
-  </data>
-  <data name="Miyoushe_SecurityVerifyRequired" xml:space="preserve">
-    <value>Miyoushe требует пройти проверку безопасности</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertainIO" xml:space="preserve">
-    <value>Результат отправки комментария не определён. Сначала проверьте исходную публикацию во избежание дублирования</value>
-  </data>
-  <data name="Miyoushe_UnrecognizedResponse" xml:space="preserve">
-    <value>Miyoushe вернул нераспознанный ответ</value>
-  </data>
-  <data name="Miyoushe_VerifyFailedRetry" xml:space="preserve">
-    <value>Проверка не пройдена. Повторите попытку</value>
-  </data>
-  <data name="Miyoushe_VerifyNoCaptchaProvided" xml:space="preserve">
-    <value>Сервис не предоставил доступную капчу. Пройдите проверку на официальной странице Miyoushe</value>
-  </data>
-  <data name="Miyoushe_VerifyParamsIncomplete" xml:space="preserve">
-    <value>Параметры проверки неполны. Пройдите проверку на официальной странице Miyoushe</value>
-  </data>
-  <data name="Miyoushe_VoteInteractiveFallback" xml:space="preserve">
-    <value>[Опрос: примите участие в исходной публикации]</value>
   </data>
   <data name="ModTrust_AdminRequiredInstall" xml:space="preserve">
     <value>Для установки сертификата требуются права администратора</value>
@@ -12760,9 +10320,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="ModTrust_Policy_AnyEku" xml:space="preserve">
     <value>Сертификат содержит широкое назначение OID (anyExtendedKeyUsage)</value>
-  </data>
-  <data name="ModTrust_Policy_CabForumOid_Format" xml:space="preserve">
-    <value>Сертификат содержит OID политики CA/Browser Forum ({0}, включая политики EV)</value>
   </data>
   <data name="ModTrust_Policy_IsCa" xml:space="preserve">
     <value>Сертификат подписанта является сертификатом ЦС (CA)</value>
@@ -12946,9 +10503,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="ServiceOverview_Title" xml:space="preserve">
     <value>Обзор состояния сервисов</value>
-  </data>
-  <data name="Settings_CloudCheckinNoteDesc" xml:space="preserve">
-    <value>Для отметки в облачной игре требуются учётные данные облачной игры для этого аккаунта; иначе она будет пропущена.</value>
   </data>
   <data name="Settings_CpuWarningDisabledDesc" xml:space="preserve">
     <value>Когда отключено, лаунчер больше не будет предупреждать о длительной высокой загрузке ЦП. Если заметите зависания, перегрев или повышенный разряд батареи, следите за этим и сообщайте о проблеме.</value>

@@ -54,12 +54,7 @@ public partial class SettingsViewModel
         WeakReferenceMessenger.Default.Send(new CardVisibilityChangedMessage());
     }
 
-    partial void OnShowWidgetBBSChanged(bool value)
-    {
-        if (_isInitializing) return;
-        _ = _localSettingsService.SaveSettingAsync("ShowWidgetBBS", value);
-        WeakReferenceMessenger.Default.Send(new CardVisibilityChangedMessage());
-    }
+
 
     partial void OnIsShowPresetCardEnabledChanged(bool value)
     {

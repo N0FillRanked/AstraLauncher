@@ -163,14 +163,6 @@
                                           OnContent="{helpers:Loc Key=OnLabel}" OffContent="{helpers:Loc Key=OffLabel}" />
                         </StackPanel>
 
-                        <StackPanel Grid.Row="3" Grid.Column="1" Style="{StaticResource PluginSettingContainerStyle}"
-                                    Spacing="8">
-                            <TextBlock Style="{StaticResource PluginSettingLabelStyle}"
-                                       Text="{helpers:Loc Key=UsingHoyolabAccountTitle}"
-                                       ToolTipService.ToolTip="{helpers:Loc Key=UsingHoyolabAccountCaption}" />
-                            <ToggleSwitch IsOn="{x:Bind ViewModel.IsUsingHoyolabAccount, Mode=TwoWay}"
-                                          OnContent="{helpers:Loc Key=OnLabel}" OffContent="{helpers:Loc Key=OffLabel}" />
-                        </StackPanel>
 
                         <StackPanel Grid.Row="3" Grid.Column="2" Style="{StaticResource PluginSettingContainerStyle}"
                                     Spacing="8">

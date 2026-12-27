@@ -105,9 +105,6 @@
   <data name="SectionStartupSound" xml:space="preserve">
     <value>Âm thanh khởi động</value>
   </data>
-  <data name="SectionCheckinSettings" xml:space="preserve">
-    <value>Cấu hình điểm danh</value>
-  </data>
   <data name="SectionAdvancedOptions" xml:space="preserve">
     <value>Tùy chọn nâng cao</value>
   </data>
@@ -291,9 +288,6 @@
   <data name="HideGameNewsCard" xml:space="preserve">
     <value>Ẩn thẻ tin tức trò chơi</value>
   </data>
-  <data name="HideCheckinCard" xml:space="preserve">
-    <value>Ẩn thẻ điểm danh</value>
-  </data>
   <data name="ShowPresetCard" xml:space="preserve">
     <value>Hiện thẻ cấu hình nhanh</value>
   </data>
@@ -323,9 +317,6 @@
   </data>
   <data name="WidgetVideo" xml:space="preserve">
     <value>Hiện thư viện video</value>
-  </data>
-  <data name="WidgetBBS" xml:space="preserve">
-    <value>Hiện Chiến tích</value>
   </data>
   <data name="LaunchButtonBgColorTitle" xml:space="preserve">
     <value>Màu nền nút khởi chạy</value>
@@ -428,9 +419,6 @@
   </data>
   <data name="LaunchBtnTextColorTitle" xml:space="preserve">
     <value>Màu chữ &amp; độ mờ đục nút khởi chạy</value>
-  </data>
-  <data name="CheckinTextColorTitle" xml:space="preserve">
-    <value>Màu chữ &amp; độ mờ đục điểm danh</value>
   </data>
   <data name="AppLangTitle" xml:space="preserve">
     <value>Ngôn ngữ hiển thị ứng dụng</value>
@@ -576,57 +564,6 @@
   <data name="InjectionCaption" xml:space="preserve">
     <value>Tiêm tích hợp dùng công cụ sẵn có để nạp plugin; Tiêm độc lập dùng chương trình ngoài — hữu ích khi chế độ tích hợp không tương thích.</value>
   </data>
-  <data name="UsingHoyolabAccountTitle" xml:space="preserve">
-    <value>Đăng nhập trò chơi bằng tài khoản Miyoushe/HoYoLAB</value>
-  </data>
-  <data name="UsingHoyolabAccountCaption" xml:space="preserve">
-    <value>Mở trò chơi trực tiếp bằng tài khoản Miyoushe hoặc HoYoLAB đang chọn, không cần nhập lại mật khẩu trong trò chơi.</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Title" xml:space="preserve">
-    <value>Không thể bật</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Message" xml:space="preserve">
-    <value>Vui lòng đăng nhập tài khoản Miyoushe hoặc HoYoLAB trong mục Cài đặt tài khoản trước.</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Title" xml:space="preserve">
-    <value>Phiên đăng nhập đã hết hạn</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Message" xml:space="preserve">
-    <value>Tài khoản hiện tại cần đăng nhập lại trước khi sử dụng tính năng này.</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Title" xml:space="preserve">
-    <value>Chưa chọn trò chơi</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Message" xml:space="preserve">
-    <value>Vui lòng chọn thư mục cài đặt trò chơi ở trang chủ trước.</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Title" xml:space="preserve">
-    <value>Đã bật</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Message" xml:space="preserve">
-    <value>Lần khởi chạy tới, bạn sẽ vào thẳng trò chơi bằng tài khoản Miyoushe/HoYoLAB mà không cần nhập lại thông tin đăng nhập.</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Title" xml:space="preserve">
-    <value>Không thể bật</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Message" xml:space="preserve">
-    <value>Tài khoản hiện tại chưa thể sử dụng tính năng này. Vui lòng kiểm tra trạng thái đăng nhập và thử lại.</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Title" xml:space="preserve">
-    <value>Tạm thời không khả dụng</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Message" xml:space="preserve">
-    <value>Lỗi mạng hoặc dịch vụ. Vui lòng thử lại sau.</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_Title" xml:space="preserve">
-    <value>Tài khoản không khớp máy chủ</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_OverseaMsg" xml:space="preserve">
-    <value>Tài khoản HoYoLAB Global đã chọn không thể dùng để khởi chạy phiên bản CN. Vui lòng chuyển sang tài khoản khớp với máy chủ hiện tại.</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_CnMsg" xml:space="preserve">
-    <value>Tài khoản Miyoushe CN đã chọn không thể dùng để khởi chạy phiên bản Global. Vui lòng chuyển sang tài khoản khớp với máy chủ hiện tại.</value>
-  </data>
   <data name="RedeemReminderTitle" xml:space="preserve">
     <value>Nhắc nhở mã đổi thưởng</value>
   </data>
@@ -756,18 +693,6 @@
   <data name="ClearAudioFile" xml:space="preserve">
     <value>Xóa tệp âm thanh</value>
   </data>
-  <data name="GameCheckin" xml:space="preserve">
-    <value>Điểm danh trò chơi</value>
-  </data>
-  <data name="GameCheckinCaption" xml:space="preserve">
-    <value>Nhận thưởng điểm danh hàng ngày trên Miyoushe (Nguyên Thạch, Mora, v.v.). Chọn thêm các trò chơi khác bên dưới để điểm danh cùng lúc.</value>
-  </data>
-  <data name="CommunityCheckin" xml:space="preserve">
-    <value>Điểm danh cộng đồng</value>
-  </data>
-  <data name="CommunityCheckinCaption" xml:space="preserve">
-    <value>Điểm danh khu vực Genshin Impact trên Miyoushe để nhận xu MiYou</value>
-  </data>
   <data name="Like" xml:space="preserve">
     <value>Thích</value>
   </data>
@@ -776,33 +701,6 @@
   </data>
   <data name="Share" xml:space="preserve">
     <value>Chia sẻ</value>
-  </data>
-  <data name="CloudGameCheckin" xml:space="preserve">
-    <value>Điểm danh Cloud Game</value>
-  </data>
-  <data name="CloudGameCheckinCaption" xml:space="preserve">
-    <value>Nhận thưởng điểm danh chơi đám mây. Cần thêm thông tin đăng nhập Cloud Game ở danh sách tài khoản bên dưới.</value>
-  </data>
-  <data name="AutoCheckinOnLaunch" xml:space="preserve">
-    <value>Tự động điểm danh khi mở ứng dụng</value>
-  </data>
-  <data name="AutoCheckinCaption" xml:space="preserve">
-    <value>Tự động kiểm tra và điểm danh khi mở ứng dụng nếu hôm nay chưa điểm danh</value>
-  </data>
-  <data name="BatchCheckin" xml:space="preserve">
-    <value>Điểm danh hàng loạt</value>
-  </data>
-  <data name="BatchCheckinCaption" xml:space="preserve">
-    <value>Thực hiện nhiệm vụ theo thứ tự cho các tài khoản đã chọn. Nhấn vào tài khoản để chỉnh tùy chọn riêng; khi tắt chỉ dùng tài khoản hiện tại</value>
-  </data>
-  <data name="Checkin_ConfiguringAccount" xml:space="preserve">
-    <value>Đang cấu hình: {0} ({1})</value>
-  </data>
-  <data name="Checkin_SelectAccount" xml:space="preserve">
-    <value>Chọn một tài khoản bên dưới để cấu hình điểm danh</value>
-  </data>
-  <data name="Checkin_AccountListCaption" xml:space="preserve">
-    <value>Đánh dấu tài khoản để điểm danh hàng loạt, chọn tài khoản để chỉnh tùy chọn</value>
   </data>
   <data name="AccountListTitle" xml:space="preserve">
     <value>Danh sách tài khoản</value>
@@ -1266,14 +1164,8 @@
   <data name="LatestVersionLabel" xml:space="preserve">
     <value>Phiên bản mới nhất</value>
   </data>
-  <data name="CheckingEllipsis" xml:space="preserve">
-    <value>Đang kiểm tra...</value>
-  </data>
   <data name="PreDownloadLabel" xml:space="preserve">
     <value>Tài nguyên tải trước</value>
-  </data>
-  <data name="LatestRedeemCodesTitle" xml:space="preserve">
-    <value>Mã đổi thưởng mới nhất</value>
   </data>
   <data name="CopyBtn" xml:space="preserve">
     <value>Sao chép</value>
@@ -1413,9 +1305,6 @@ Hoặc sao chép lệnh khởi chạy để dùng với Steam hay tập lệnh?<
   </data>
   <data name="Err_FpsMonitorNeedsAdmin" xml:space="preserve">
     <value>Không thể bật theo dõi FPS: tính năng này yêu cầu chạy trình khởi chạy với quyền quản trị viên.</value>
-  </data>
-  <data name="Msg_NoNewRedeemCodes" xml:space="preserve">
-    <value>Hiện chưa có mã đổi thưởng mới</value>
   </data>
   <data name="Err_FetchFailedCheckNetwork" xml:space="preserve">
     <value>Tải thất bại. Vui lòng kiểm tra kết nối mạng.</value>
@@ -1625,9 +1514,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   <data name="NavSettings" xml:space="preserve">
     <value>Cài đặt</value>
   </data>
-  <data name="NavCommunity" xml:space="preserve">
-    <value>Cộng đồng</value>
-  </data>
   <data name="TrayRestartAsAdministrator" xml:space="preserve">
     <value>Khởi động lại với quyền quản trị</value>
   </data>
@@ -1636,9 +1522,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   </data>
   <data name="TrayExit" xml:space="preserve">
     <value>Thoát</value>
-  </data>
-  <data name="SysStatusChecking" xml:space="preserve">
-    <value>Đang kiểm tra trạng thái mạng...</value>
   </data>
   <data name="NotificationCenter" xml:space="preserve">
     <value>Thông báo</value>
@@ -1690,18 +1573,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   <data name="HiddenFeatureMessage" xml:space="preserve">
     <value>Tính năng này đã bị ẩn. Hãy bật lại trong Cài đặt.</value>
   </data>
-  <data name="RedeemCodeExpired" xml:space="preserve">
-    <value>Nhắc nhở mã đổi thưởng hết hạn</value>
-  </data>
-  <data name="RedeemCodeToday" xml:space="preserve">
-    <value>Nhắc nhở mã đổi thưởng hôm nay</value>
-  </data>
-  <data name="RedeemCodeNew" xml:space="preserve">
-    <value>Đã phát hành mã đổi thưởng mới</value>
-  </data>
-  <data name="RedeemCodeExpiring" xml:space="preserve">
-    <value>Mã đổi thưởng sắp hết hạn</value>
-  </data>
   <data name="HomeTab_Events" xml:space="preserve">
     <value>Sự kiện</value>
   </data>
@@ -1711,14 +1582,8 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   <data name="HomeTab_News" xml:space="preserve">
     <value>Tin tức</value>
   </data>
-  <data name="Home_CheckinCard" xml:space="preserve">
-    <value>Điểm danh</value>
-  </data>
   <data name="Home_RefreshCookie" xml:space="preserve">
     <value>Làm mới Cookie</value>
-  </data>
-  <data name="Home_GoToCheckinConfig" xml:space="preserve">
-    <value>Vào cấu hình điểm danh</value>
   </data>
   <data name="Home_RewardsCalendar" xml:space="preserve">
     <value>Lịch phần thưởng</value>
@@ -1774,9 +1639,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   <data name="Home_WidgetVideo" xml:space="preserve">
     <value>Thư viện video</value>
   </data>
-  <data name="Home_WidgetBBS" xml:space="preserve">
-    <value>Chiến tích</value>
-  </data>
   <data name="Home_CalculatorTooltip" xml:space="preserve">
     <value>Tính toán bồi dưỡng: Tính nguyên liệu cần thiết để nâng cấp nhân vật và vũ khí</value>
   </data>
@@ -1825,15 +1687,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   <data name="Home_CannotLoadCredentials" xml:space="preserve">
     <value>Không thể tải thông tin xác thực tài khoản</value>
   </data>
-  <data name="Home_BBSSecurityTitle" xml:space="preserve">
-    <value>Lưu ý bảo mật</value>
-  </data>
-  <data name="Home_BBSSecurityMessage" xml:space="preserve">
-    <value>Truy cập trang Chiến tích có thể khiến tài khoản của bạn bị đánh dấu là tài khoản rủi ro, dẫn đến một số tính năng không hoạt động bình thường. Vẫn tiếp tục?</value>
-  </data>
-  <data name="Home_BBSConfirm" xml:space="preserve">
-    <value>Xác nhận tiếp tục</value>
-  </data>
   <data name="Home_ErrNoGamePath" xml:space="preserve">
     <value>Không tìm thấy đường dẫn trò chơi hợp lệ. Vui lòng thiết lập vị trí trò chơi trong Cài đặt trước.</value>
   </data>
@@ -1878,9 +1731,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   </data>
   <data name="Home_VideoTooltip" xml:space="preserve">
     <value>Thư viện video: Xem các video nhân vật và đoạn cắt cảnh trong trò chơi</value>
-  </data>
-  <data name="Home_BBSTooltip" xml:space="preserve">
-    <value>Chiến tích: Xem dữ liệu chiến tích chi tiết như La Hoàn Thâm Cảnh và Nhà Hát Giả Tưởng</value>
   </data>
   <data name="OtherPage_Title" xml:space="preserve">
     <value>Cài đặt khác</value>
@@ -1993,9 +1843,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   <data name="Account_Login" xml:space="preserve">
     <value>Đăng nhập</value>
   </data>
-  <data name="Account_DailyCheckin" xml:space="preserve">
-    <value>Điểm danh hàng ngày</value>
-  </data>
   <data name="Account_SyncAvatarPendant" xml:space="preserve">
     <value>Đồng bộ khung đại diện Miyoushe</value>
   </data>
@@ -2025,9 +1872,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   </data>
   <data name="Account_Logout" xml:space="preserve">
     <value>Đăng xuất</value>
-  </data>
-  <data name="Account_CommunityFeed" xml:space="preserve">
-    <value>Hoạt động cộng đồng</value>
   </data>
   <data name="Account_Likes" xml:space="preserve">
     <value>Lượt thích</value>
@@ -2077,18 +1921,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   <data name="Account_DeleteBtn" xml:space="preserve">
     <value>Xóa</value>
   </data>
-  <data name="Account_CheckingIn" xml:space="preserve">
-    <value>Đang điểm danh...</value>
-  </data>
-  <data name="Account_CheckinComplete" xml:space="preserve">
-    <value>Điểm danh hoàn tất</value>
-  </data>
-  <data name="Account_CheckinFailed" xml:space="preserve">
-    <value>Điểm danh thất bại</value>
-  </data>
-  <data name="Account_CheckinException" xml:space="preserve">
-    <value>Lỗi điểm danh</value>
-  </data>
   <data name="Account_LoginFailed" xml:space="preserve">
     <value>Đăng nhập thất bại</value>
   </data>
@@ -2113,14 +1945,8 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   <data name="LoginQR_Title" xml:space="preserve">
     <value>Đăng nhập bằng mã QR</value>
   </data>
-  <data name="LoginQR_MiyousheQR" xml:space="preserve">
-    <value>Đăng nhập QR ứng dụng Miyoushe</value>
-  </data>
   <data name="LoginQR_WebPassport" xml:space="preserve">
     <value>Đăng nhập web Passport</value>
-  </data>
-  <data name="LoginQR_HoYoLABWeb" xml:space="preserve">
-    <value>Đăng nhập web HoYoLAB</value>
   </data>
   <data name="LoginQR_GameAppId" xml:space="preserve">
     <value>App ID trò chơi:</value>
@@ -2230,42 +2056,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   <data name="LoginQR_UnknownEmail" xml:space="preserve">
     <value>Email không xác định</value>
   </data>
-  <data name="Checkin_ResignTitle" xml:space="preserve">
-    <value>Điểm danh bù</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormat" xml:space="preserve">
-    <value>Còn {0} lượt điểm danh bù trong tháng này, còn {1} thẻ điểm danh bù. Điểm danh bù ngay?</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormatCn" xml:space="preserve">
-    <value>Còn {0} lượt điểm danh bù trong tháng này, tốn {1} xu Miyou. Điểm danh bù ngay?</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoinCn" xml:space="preserve">
-    <value>Không đủ xu Miyou</value>
-  </data>
-  <data name="Checkin_ResignSuccess" xml:space="preserve">
-    <value>Điểm danh bù thành công</value>
-  </data>
-  <data name="Checkin_ResignFailed" xml:space="preserve">
-    <value>Điểm danh bù thất bại [{0}] {1}</value>
-  </data>
-  <data name="Checkin_ResignLimitExceeded" xml:space="preserve">
-    <value>Đã dùng hết lượt điểm danh bù</value>
-  </data>
-  <data name="Checkin_ResignNotSigned" xml:space="preserve">
-    <value>Vui lòng điểm danh hôm nay trước</value>
-  </data>
-  <data name="Checkin_ResignNoDate" xml:space="preserve">
-    <value>Không có ngày nào có thể điểm danh bù</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoin" xml:space="preserve">
-    <value>Không đủ thẻ điểm danh bù</value>
-  </data>
-  <data name="Checkin_ResignQueryFailed" xml:space="preserve">
-    <value>Tra cứu điều kiện điểm danh bù thất bại: {0}</value>
-  </data>
-  <data name="Checkin_ResignUnsupported" xml:space="preserve">
-    <value>Máy chủ hiện tại không hỗ trợ điểm danh bù</value>
-  </data>
   <data name="Panel_Toolbox" xml:space="preserve">
     <value>Hộp công cụ</value>
   </data>
@@ -2283,15 +2073,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   </data>
   <data name="Panel_Resources" xml:space="preserve">
     <value>Quản lý tài nguyên</value>
-  </data>
-  <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>Diễn đàn người chơi, thảo luận và phản hồi</value>
-  </data>
-  <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>Tham gia diễn đàn người chơi để chia sẻ kinh nghiệm và nhận trợ giúp</value>
-  </data>
-  <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
   </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>Duyệt video và quản lý đoạn cắt cảnh cục bộ</value>
@@ -2320,12 +2101,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   <data name="LaunchCancelled_Msg" xml:space="preserve">
     <value>Đã dừng quy trình khởi chạy trò chơi.</value>
   </data>
-  <data name="Checkin_Signed" xml:space="preserve">
-    <value>Đã điểm danh hôm nay</value>
-  </data>
-  <data name="Checkin_Unsigned" xml:space="preserve">
-    <value>Chưa điểm danh</value>
-  </data>
   <data name="LaunchErr_NoGamePath" xml:space="preserve">
     <value>Chưa thiết lập đường dẫn trò chơi</value>
   </data>
@@ -2349,15 +2124,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   </data>
   <data name="Announcement_OpenInEdge" xml:space="preserve">
     <value>Mở trong Edge</value>
-  </data>
-  <data name="CommunityPage_Back" xml:space="preserve">
-    <value>Quay lại</value>
-  </data>
-  <data name="CommunityPage_Forward" xml:space="preserve">
-    <value>Tiến tới</value>
-  </data>
-  <data name="CommunityPage_Refresh" xml:space="preserve">
-    <value>Làm mới</value>
   </data>
   <data name="HelpPage_SearchPlaceholder" xml:space="preserve">
     <value>Tìm kiếm tiêu đề, tên tệp hoặc nội dung...</value>
@@ -2433,9 +2199,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   </data>
   <data name="BackgroundInit_PleaseWait" xml:space="preserve">
     <value>Việc tạo bộ nhớ đệm có thể mất chút thời gian, vui lòng chờ...</value>
-  </data>
-  <data name="CheckinCalendar_Title" xml:space="preserve">
-    <value>Lịch thưởng điểm danh</value>
   </data>
   <data name="CloudCredential_Title" xml:space="preserve">
     <value>Thông tin game đám mây</value>
@@ -2679,24 +2442,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   </data>
   <data name="DownloadWindow_Cancel" xml:space="preserve">
     <value>Hủy</value>
-  </data>
-  <data name="BBSWindow_Title" xml:space="preserve">
-    <value>Chiến tích</value>
-  </data>
-  <data name="BBSWindow_SwitchIdentity" xml:space="preserve">
-    <value>Đổi danh tính</value>
-  </data>
-  <data name="BBSWindow_EnterUrl" xml:space="preserve">
-    <value>Nhập URL...</value>
-  </data>
-  <data name="BBSWindow_Go" xml:space="preserve">
-    <value>Đi</value>
-  </data>
-  <data name="BBSWindow_Save" xml:space="preserve">
-    <value>Lưu</value>
-  </data>
-  <data name="BBSWindow_Copy" xml:space="preserve">
-    <value>Sao chép</value>
   </data>
   <data name="BrowserWindow_Title" xml:space="preserve">
     <value>Trình duyệt</value>
@@ -3563,9 +3308,6 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
   <data name="GachaAnalysis_GetRecords" xml:space="preserve">
     <value>Lấy lịch sử Cầu Nguyện</value>
   </data>
-  <data name="GachaAnalysis_GetViaMiyoushe" xml:space="preserve">
-    <value>Lấy qua tài khoản Miyoushe</value>
-  </data>
   <data name="GachaAnalysis_GetViaGame" xml:space="preserve">
     <value>Lấy từ trò chơi</value>
   </data>
@@ -3628,10 +3370,6 @@ Hỗ trợ máy chủ CN chính thức, Bilibili và Global mà không cần đ�
   </data>
   <data name="GachaAnalysis_ImportHint" xml:space="preserve">
     <value>Chọn một phương thức để nhập lịch sử Cầu Nguyện và bắt đầu phân tích dữ liệu của bạn</value>
-  </data>
-  <data name="GachaAnalysis_MiyousheDesc" xml:space="preserve">
-    <value>Lấy bản ghi trực tiếp qua
-tài khoản Miyoushe đang đăng nhập</value>
   </data>
   <data name="GachaAnalysis_Recommended" xml:space="preserve">
     <value>Khuyên dùng</value>
@@ -3780,12 +3518,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Settings_ContinueVisit" xml:space="preserve">
     <value>Tiếp tục truy cập</value>
   </data>
-  <data name="Settings_CommunityCheckinNote" xml:space="preserve">
-    <value>Hướng dẫn điểm danh cộng đồng</value>
-  </data>
-  <data name="Settings_CloudCheckinNote" xml:space="preserve">
-    <value>Hướng dẫn điểm danh Cloud Game</value>
-  </data>
   <data name="Settings_Notice" xml:space="preserve">
     <value>Lưu ý</value>
   </data>
@@ -3815,27 +3547,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="DownloadWindow_InitTask" xml:space="preserve">
     <value>Đang khởi tạo tác vụ...</value>
-  </data>
-  <data name="CommunityPage_WelcomeTitle" xml:space="preserve">
-    <value>Chào mừng đến với VanillaBBS, vui lòng đọc kỹ hướng dẫn sau</value>
-  </data>
-  <data name="CommunityPage_AuthTitle" xml:space="preserve">
-    <value>Yêu cầu cấp quyền</value>
-  </data>
-  <data name="CommunityPage_Agree" xml:space="preserve">
-    <value>Đồng ý</value>
-  </data>
-  <data name="CommunityPage_Deny" xml:space="preserve">
-    <value>Từ chối</value>
-  </data>
-  <data name="CommunityPage_Unknown" xml:space="preserve">
-    <value>Không xác định</value>
-  </data>
-  <data name="CommunityPage_DataRequest" xml:space="preserve">
-    <value>Trang web hiện tại yêu cầu truy cập các dữ liệu sau của bạn:</value>
-  </data>
-  <data name="CommunityPage_ConsentPrompt" xml:space="preserve">
-    <value>Bạn có đồng ý cung cấp không?</value>
   </data>
   <data name="AboutPage_FetchFailed" xml:space="preserve">
     <value>Lấy thông tin thất bại</value>
@@ -4079,300 +3790,6 @@ Các tệp đã tìm:
   <data name="Status_UnknownError" xml:space="preserve">
     <value>Lỗi không xác định</value>
   </data>
-  <data name="CheckinCloud_Title" xml:space="preserve">
-    <value>Điểm danh Cloud Genshin</value>
-  </data>
-  <data name="CheckinCloud_MissingCredential" xml:space="preserve">
-    <value>Thiếu thông tin xác thực Cloud Game (x-rpc-combo_token)</value>
-  </data>
-  <data name="CheckinCloud_TokenExpired" xml:space="preserve">
-    <value>Token hết hạn hoặc tài khoản bị hạn chế</value>
-  </data>
-  <data name="CheckinCloud_GainedTime" xml:space="preserve">
-    <value>Nhận được {0} phút miễn phí</value>
-  </data>
-  <data name="CheckinCloud_CurrentFreeTime" xml:space="preserve">
-    <value>Thời gian miễn phí hiện tại: {0}</value>
-  </data>
-  <data name="CheckinCloud_AlreadyCheckedIn" xml:space="preserve">
-    <value>Hôm nay đã điểm danh hoặc đã đạt giới hạn</value>
-  </data>
-  <data name="CheckinCloud_PlayCardStatus" xml:space="preserve">
-    <value>Trạng thái thẻ chơi: {0}, Xu Miyou: {1}</value>
-  </data>
-  <data name="CheckinCloud_Exception" xml:space="preserve">
-    <value>Ngoại lệ: {0}</value>
-  </data>
-  <data name="CheckinCloud_HoursMinutes" xml:space="preserve">
-    <value>{0} giờ {1} phút</value>
-  </data>
-  <data name="CheckinCloud_HoursOnly" xml:space="preserve">
-    <value>{0} giờ</value>
-  </data>
-  <data name="CheckinCloud_MinutesOnly" xml:space="preserve">
-    <value>{0} phút</value>
-  </data>
-  <data name="CheckinCommunity_Title" xml:space="preserve">
-    <value>Điểm danh cộng đồng</value>
-  </data>
-  <data name="CheckinCommunity_GetTaskFailed" xml:space="preserve">
-    <value>Lấy trạng thái nhiệm vụ thất bại. Vui lòng kiểm tra Cookie.</value>
-  </data>
-  <data name="CheckinCommunity_TodayDone" xml:space="preserve">
-    <value>Đã hoàn thành hôm nay ({0} Xu Miyou)</value>
-  </data>
-  <data name="CheckinCommunity_SignDoneSkipped" xml:space="preserve">
-    <value>Điểm danh cộng đồng đã xong, bỏ qua</value>
-  </data>
-  <data name="CheckinCommunity_GetPostsFailed" xml:space="preserve">
-    <value>Lấy danh sách bài viết thất bại. Không thể xem/thích/chia sẻ.</value>
-  </data>
-  <data name="CheckinCommunity_ReadDoneSkipped" xml:space="preserve">
-    <value>Xem bài đã xong, bỏ qua</value>
-  </data>
-  <data name="CheckinCommunity_LikeDoneSkipped" xml:space="preserve">
-    <value>Thích bài đã xong, bỏ qua</value>
-  </data>
-  <data name="CheckinCommunity_ShareDoneSkipped" xml:space="preserve">
-    <value>Chia sẻ đã xong, bỏ qua</value>
-  </data>
-  <data name="CheckinCommunity_GainedCoins" xml:space="preserve">
-    <value>Nhận được {0} Xu Miyou (hiện có {1})</value>
-  </data>
-  <data name="CheckinCommunity_CurrentCoins" xml:space="preserve">
-    <value>{0} Xu Miyou</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignRequestFailed" xml:space="preserve">
-    <value>Điểm danh cộng đồng Genshin: yêu cầu thất bại</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignSuccess" xml:space="preserve">
-    <value>Điểm danh cộng đồng Genshin thành công</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignCaptcha" xml:space="preserve">
-    <value>Điểm danh cộng đồng Genshin: gặp CAPTCHA, đã bỏ qua</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignFailed" xml:space="preserve">
-    <value>Điểm danh cộng đồng Genshin thất bại: {0}</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignException" xml:space="preserve">
-    <value>Ngoại lệ điểm danh cộng đồng Genshin: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadSuccess" xml:space="preserve">
-    <value>Xem bài thành công: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadFailed" xml:space="preserve">
-    <value>Xem bài thất bại: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadException" xml:space="preserve">
-    <value>Ngoại lệ xem bài: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_LikeSuccess" xml:space="preserve">
-    <value>Thích bài thành công: {0}</value>
-  </data>
-  <data name="CheckinCommunity_LikeFailed" xml:space="preserve">
-    <value>Thích bài thất bại: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_LikeException" xml:space="preserve">
-    <value>Ngoại lệ thích bài: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_ShareSuccess" xml:space="preserve">
-    <value>Chia sẻ thành công: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ShareFailed" xml:space="preserve">
-    <value>Chia sẻ thất bại: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_ShareException" xml:space="preserve">
-    <value>Ngoại lệ chia sẻ: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_Exception" xml:space="preserve">
-    <value>Ngoại lệ: {0}</value>
-  </data>
-  <data name="Checkin_NoBoundAccount" xml:space="preserve">
-    <value>Chưa phát hiện tài khoản liên kết</value>
-  </data>
-  <data name="Checkin_Reason" xml:space="preserve">
-    <value>, lý do: {0}</value>
-  </data>
-  <data name="Checkin_Detail" xml:space="preserve">
-    <value>, chi tiết: {0}</value>
-  </data>
-  <data name="Checkin_GetInfoFailed" xml:space="preserve">
-    <value>Lấy thông tin điểm danh thất bại</value>
-  </data>
-  <data name="Checkin_FirstBindWarning" xml:space="preserve">
-    <value>lần đầu liên kết, vui lòng điểm danh thủ công một lần trước.</value>
-  </data>
-  <data name="Checkin_AlreadySignedToday" xml:space="preserve">
-    <value>Hôm nay đã điểm danh rồi</value>
-  </data>
-  <data name="Checkin_TodayReward" xml:space="preserve">
-    <value>Phần thưởng hôm nay là {0}</value>
-  </data>
-  <data name="Checkin_SignRequestFailed" xml:space="preserve">
-    <value>Yêu cầu điểm danh lần này thất bại</value>
-  </data>
-  <data name="Checkin_SignRateLimited" xml:space="preserve">
-    <value>Điểm danh thất bại, bị giới hạn tốc độ HTTP 429</value>
-  </data>
-  <data name="Checkin_ParseResultFailed" xml:space="preserve">
-    <value>Phân tích kết quả điểm danh thất bại</value>
-  </data>
-  <data name="Checkin_SignSuccess" xml:space="preserve">
-    <value>Điểm danh thành công</value>
-  </data>
-  <data name="Checkin_SignFailedApi" xml:space="preserve">
-    <value>Điểm danh thất bại, API báo: {0}</value>
-  </data>
-  <data name="Checkin_SignedDays" xml:space="preserve">
-    <value>Đã điểm danh {0} ngày</value>
-  </data>
-  <data name="Checkin_RewardIs" xml:space="preserve">
-    <value>Phần thưởng là {0}</value>
-  </data>
-  <data name="Checkin_NoAccountToSign" xml:space="preserve">
-    <value>Không có tài khoản khả dụng để điểm danh</value>
-  </data>
-  <data name="Checkin_ParseAccountListFailed" xml:space="preserve">
-    <value>Phân tích danh sách tài khoản thất bại</value>
-  </data>
-  <data name="Checkin_GetAccountListException" xml:space="preserve">
-    <value>Ngoại lệ lấy danh sách tài khoản: {0}</value>
-  </data>
-  <data name="Checkin_ParseSignStatusFailed" xml:space="preserve">
-    <value>Phân tích trạng thái điểm danh thất bại</value>
-  </data>
-  <data name="Checkin_RequestSignStatusException" xml:space="preserve">
-    <value>Ngoại lệ yêu cầu trạng thái điểm danh: {0}</value>
-  </data>
-  <data name="Checkin_ParseResponseDataFailed" xml:space="preserve">
-    <value>Phân tích dữ liệu phản hồi danh sách tài khoản thất bại</value>
-  </data>
-  <data name="Checkin_NetworkRequestException" xml:space="preserve">
-    <value>Ngoại lệ yêu cầu mạng: {0}</value>
-  </data>
-  <data name="Checkin_GetCalendarException" xml:space="preserve">
-    <value>Ngoại lệ lấy lịch phần thưởng: {0}</value>
-  </data>
-  <data name="Checkin_AllAccountsSuccess" xml:space="preserve">
-    <value>Điểm danh hoàn tất. Cả {0} tài khoản đều thành công.</value>
-  </data>
-  <data name="Checkin_PartialSuccess" xml:space="preserve">
-    <value>Điểm danh hoàn tất. {0} thành công, {1} thất bại.</value>
-  </data>
-  <data name="Checkin_AllFailed" xml:space="preserve">
-    <value>Điểm danh thất bại. {0} tài khoản gặp lỗi.</value>
-  </data>
-  <data name="Checkin_AllDisabled" xml:space="preserve">
-    <value>Tất cả tài khoản đã bị vô hiệu hóa</value>
-  </data>
-  <data name="Checkin_AccountNotFound" xml:space="preserve">
-    <value>Không tìm thấy tài khoản hiện tại</value>
-  </data>
-  <data name="Checkin_AllDone" xml:space="preserve">
-    <value>Hoàn tất tất cả</value>
-  </data>
-  <data name="Checkin_CountFailed" xml:space="preserve">
-    <value>{0} thất bại</value>
-  </data>
-  <data name="Checkin_AccountsSuccess" xml:space="preserve">
-    <value>{0} tài khoản thành công</value>
-  </data>
-  <data name="Checkin_AccountsFailed" xml:space="preserve">
-    <value>{0} thất bại</value>
-  </data>
-  <data name="Checkin_UnsupportedGame" xml:space="preserve">
-    <value>Trò chơi này chưa cấu hình điểm danh phần thưởng hằng ngày</value>
-  </data>
-  <data name="CheckinCommunity_LoginRequired" xml:space="preserve">
-    <value>Hãy đăng nhập lại Miyoushe trong trình khởi chạy để tiếp tục điểm danh cộng đồng.</value>
-  </data>
-  <data name="CheckinCommunity_VerificationDisabled" xml:space="preserve">
-    <value>Điểm danh cộng đồng cần xác minh bảo mật. Hãy tắt "Chặn cửa sổ xác minh CAPTCHA kiểm soát rủi ro" trong Cài đặt rồi thử lại.</value>
-  </data>
-  <data name="CheckinCommunity_VerificationUnavailable" xml:space="preserve">
-    <value>Miyoushe không cung cấp mã xác minh có thể hoàn thành trên máy tính. Vui lòng thử lại sau.</value>
-  </data>
-  <data name="CheckinCommunity_VerificationCancelled" xml:space="preserve">
-    <value>Đã hủy xác minh bảo mật. Điểm danh cộng đồng chưa hoàn tất.</value>
-  </data>
-  <data name="CheckinCommunity_VerificationFailed" xml:space="preserve">
-    <value>Điểm danh cộng đồng không vượt qua xác minh bảo mật. Vui lòng thử lại sau.</value>
-  </data>
-  <data name="Checkin_LoginExpired" xml:space="preserve">
-    <value>Phiên đăng nhập đã hết hạn và không thể tự động làm mới. Vui lòng đăng nhập lại Miyoushe trước khi điểm danh.</value>
-  </data>
-  <data name="Checkin_GameCaptcha" xml:space="preserve">
-    <value>Cần xác minh bảo mật. Vui lòng hoàn thành trên trang chính thức của Miyoushe.</value>
-  </data>
-  <data name="Checkin_SignNotConfirmed" xml:space="preserve">
-    <value>Chưa xác nhận được trạng thái điểm danh. Vui lòng thử lại sau.</value>
-  </data>
-  <data name="Checkin_GameCheckin" xml:space="preserve">
-    <value>Điểm danh game</value>
-  </data>
-  <data name="Checkin_CloudGameCheckin" xml:space="preserve">
-    <value>Điểm danh Cloud Game</value>
-  </data>
-  <data name="Checkin_CommunityCheckin" xml:space="preserve">
-    <value>Điểm danh cộng đồng</value>
-  </data>
-  <data name="Checkin_OSAccountSkipped" xml:space="preserve">
-    <value>Đã bỏ qua tài khoản OS</value>
-  </data>
-  <data name="Checkin_NoCloudCredential" xml:space="preserve">
-    <value>Chưa cấu hình thông tin xác thực Cloud Game</value>
-  </data>
-  <data name="Checkin_NotConfiguredCredential" xml:space="preserve">
-    <value>Chưa cấu hình thông tin xác thực</value>
-  </data>
-  <data name="Checkin_ConsecutiveDays" xml:space="preserve">
-    <value>Liên tiếp {0} ngày | Nhận: {1}</value>
-  </data>
-  <data name="Checkin_SuccessFailCount" xml:space="preserve">
-    <value>{0} thành công, {1} thất bại</value>
-  </data>
-  <data name="Checkin_GetStatusFailed" xml:space="preserve">
-    <value>Lấy trạng thái thất bại</value>
-  </data>
-  <data name="Checkin_SignedToday" xml:space="preserve">
-    <value>Hôm nay đã điểm danh</value>
-  </data>
-  <data name="Checkin_UnsignedToday" xml:space="preserve">
-    <value>Hôm nay chưa điểm danh</value>
-  </data>
-  <data name="Checkin_NotEnabled" xml:space="preserve">
-    <value>Chưa bật tính năng điểm danh</value>
-  </data>
-  <data name="Checkin_NotDetected" xml:space="preserve">
-    <value>Không phát hiện liên kết</value>
-  </data>
-  <data name="Checkin_NotDetectedAccount" xml:space="preserve">
-    <value>Không phát hiện tài khoản</value>
-  </data>
-  <data name="Checkin_FeatureNotEnabled" xml:space="preserve">
-    <value>Tính năng chưa được bật</value>
-  </data>
-  <data name="Checkin_EnableInConfig" xml:space="preserve">
-    <value>Đặt Enable=true trong config.json</value>
-  </data>
-  <data name="Checkin_DefaultUser" xml:space="preserve">
-    <value>Người dùng {0}</value>
-  </data>
-  <data name="Checkin_GameCheckinProgress" xml:space="preserve">
-    <value>Đang điểm danh game...</value>
-  </data>
-  <data name="Checkin_OSAccountSkippedCommunity" xml:space="preserve">
-    <value>Đã bỏ qua điểm danh cộng đồng cho tài khoản OS</value>
-  </data>
-  <data name="Checkin_CommunityCheckinProgress" xml:space="preserve">
-    <value>Đang điểm danh cộng đồng...</value>
-  </data>
-  <data name="Checkin_CloudGameCheckinProgress" xml:space="preserve">
-    <value>Đang điểm danh Cloud Game...</value>
-  </data>
-  <data name="CheckinGame_Exception" xml:space="preserve">
-    <value>Ngoại lệ: {0}</value>
-  </data>
   <data name="Token_InvalidCookie" xml:space="preserve">
     <value>Không có Cookie hợp lệ</value>
   </data>
@@ -4411,33 +3828,6 @@ Các tệp đã tìm:
   </data>
   <data name="Token_RefreshException" xml:space="preserve">
     <value>Đã xảy ra ngoại lệ khi làm mới Cookie: {0}</value>
-  </data>
-  <data name="RedeemCode_Expired" xml:space="preserve">
-    <value>Đã hết hạn</value>
-  </data>
-  <data name="RedeemCode_ExpiringToday" xml:space="preserve">
-    <value>Hết hạn hôm nay</value>
-  </data>
-  <data name="RedeemCode_HoursLeft" xml:space="preserve">
-    <value>Còn {0} giờ</value>
-  </data>
-  <data name="RedeemCode_DaysLeft" xml:space="preserve">
-    <value>Còn {0} ngày</value>
-  </data>
-  <data name="RedeemCode_MoreEvents" xml:space="preserve">
-    <value>...và {0} sự kiện khác</value>
-  </data>
-  <data name="RedeemCode_NewPublished" xml:space="preserve">
-    <value>Đã có mã đổi thưởng mới</value>
-  </data>
-  <data name="RedeemCode_NewContent" xml:space="preserve">
-    <value>Phát hiện sự kiện mã đổi thưởng mới:\n{0}\nVui lòng đổi trong game sớm!</value>
-  </data>
-  <data name="RedeemCode_ExpiringTitle" xml:space="preserve">
-    <value>Mã đổi thưởng sắp hết hạn</value>
-  </data>
-  <data name="RedeemCode_ExpiringContent" xml:space="preserve">
-    <value>Sự kiện {0} có mã đổi thưởng khả dụng:\n{1}\nVui lòng sử dụng trong game sớm nhất có thể, mã sẽ hết hạn sau hôm nay!</value>
   </data>
   <data name="HashCheck_Failed" xml:space="preserve">
     <value>Xác minh thất bại</value>
@@ -4777,18 +4167,6 @@ Các tệp đã tìm:
   </data>
   <data name="UserInfo_FeatureRemoved" xml:space="preserve">
     <value>Tính năng đã bị gỡ bỏ</value>
-  </data>
-  <data name="Hoyolab_AsiaServer" xml:space="preserve">
-    <value>Máy chủ Asia</value>
-  </data>
-  <data name="Hoyolab_USAServer" xml:space="preserve">
-    <value>Máy chủ America</value>
-  </data>
-  <data name="Hoyolab_EuroServer" xml:space="preserve">
-    <value>Máy chủ Europe</value>
-  </data>
-  <data name="Hoyolab_CHTServer" xml:space="preserve">
-    <value>Máy chủ TW/HK/MO</value>
   </data>
   <data name="FilePicker_MainWindowNull" xml:space="preserve">
     <value>Cửa sổ chính không tồn tại, không thể mở hộp thoại chọn tệp</value>
@@ -5721,45 +5099,6 @@ Bạn vẫn muốn chạy chứ? (Không khuyến nghị)</value>
   <data name="Backpack_ErrDllMissing" xml:space="preserve">
     <value>Thiếu mô-đun đồng bộ túi đồ modules/backpack.dll.</value>
   </data>
-  <data name="Checkin_PartialFailed" xml:space="preserve">
-    <value>Điểm danh thất bại một phần</value>
-  </data>
-  <data name="Checkin_SignNow" xml:space="preserve">
-    <value>Điểm danh ngay</value>
-  </data>
-  <data name="Checkin_LoadingStatus" xml:space="preserve">
-    <value>Đang tải trạng thái...</value>
-  </data>
-  <data name="Checkin_Executing" xml:space="preserve">
-    <value>Đang thực hiện điểm danh...</value>
-  </data>
-  <data name="Checkin_NotLoggedIn" xml:space="preserve">
-    <value>Chưa đăng nhập</value>
-  </data>
-  <data name="Checkin_Complete" xml:space="preserve">
-    <value>Điểm danh hoàn tất</value>
-  </data>
-  <data name="Checkin_CredentialFailed" xml:space="preserve">
-    <value>Tải thông tin xác thực thất bại</value>
-  </data>
-  <data name="Checkin_ExecuteFailed" xml:space="preserve">
-    <value>Thực thi thất bại</value>
-  </data>
-  <data name="Checkin_CredentialUnavailable" xml:space="preserve">
-    <value>Không thể lấy thông tin xác thực tài khoản</value>
-  </data>
-  <data name="Checkin_LoadFailed" xml:space="preserve">
-    <value>Tải thất bại</value>
-  </data>
-  <data name="Checkin_PleaseLogin" xml:space="preserve">
-    <value>Vui lòng đăng nhập trước</value>
-  </data>
-  <data name="Checkin_CheckingIn" xml:space="preserve">
-    <value>Đang điểm danh...</value>
-  </data>
-  <data name="Checkin_AccountLabel" xml:space="preserve">
-    <value>Tài khoản: {0}</value>
-  </data>
   <data name="RemoveCloudCredentialTooltip" xml:space="preserve">
     <value>Xóa thông tin xác thực Cloud Gaming</value>
   </data>
@@ -6682,9 +6021,6 @@ Nhấn nút bên dưới để mở trình duyệt và tải thủ công.</value
   <data name="PluginSignature_DialogTitle" xml:space="preserve">
     <value>Kết quả xác minh chữ ký plugin</value>
   </data>
-  <data name="PluginSignature_Checking" xml:space="preserve">
-    <value>Đang xác minh chữ ký plugin...</value>
-  </data>
   <data name="PluginSignature_NoPlugins" xml:space="preserve">
     <value>Không tìm thấy DLL plugin nào trong thư mục Plugins.</value>
   </data>
@@ -6907,231 +6243,6 @@ Nhấn nút bên dưới để mở trình duyệt và tải thủ công.</value
   <data name="DeviceInfo_ResetFailed" xml:space="preserve">
     <value>Đặt lại thất bại. Vui lòng kiểm tra mạng và thử lại.</value>
   </data>
-  <data name="Miyoushe_Title" xml:space="preserve">
-    <value>Miyoushe</value>
-  </data>
-  <data name="Miyoushe_CardHint" xml:space="preserve">
-    <value>Duyệt tin tức chính thức, bài viết cộng đồng và tác giả đang theo dõi</value>
-  </data>
-  <data name="Miyoushe_Explore" xml:space="preserve">
-    <value>Khám phá</value>
-  </data>
-  <data name="Miyoushe_Forum" xml:space="preserve">
-    <value>Cộng đồng</value>
-  </data>
-  <data name="Miyoushe_News" xml:space="preserve">
-    <value>Tin tức chính thức</value>
-  </data>
-  <data name="Miyoushe_Following" xml:space="preserve">
-    <value>Đang theo dõi</value>
-  </data>
-  <data name="Miyoushe_Favorites" xml:space="preserve">
-    <value>Mục yêu thích Miyoushe</value>
-  </data>
-  <data name="Miyoushe_Library" xml:space="preserve">
-    <value>Nội dung của tôi</value>
-  </data>
-  <data name="Miyoushe_Bookmarks" xml:space="preserve">
-    <value>Dấu trang cục bộ</value>
-  </data>
-  <data name="Miyoushe_History" xml:space="preserve">
-    <value>Lịch sử xem</value>
-  </data>
-  <data name="Miyoushe_MyProfile" xml:space="preserve">
-    <value>Trang cá nhân</value>
-  </data>
-  <data name="Miyoushe_User" xml:space="preserve">
-    <value>Trang tác giả</value>
-  </data>
-  <data name="Miyoushe_Topic" xml:space="preserve">
-    <value>Chủ đề</value>
-  </data>
-  <data name="Miyoushe_Collection" xml:space="preserve">
-    <value>Bộ sưu tập</value>
-  </data>
-  <data name="Miyoushe_Search" xml:space="preserve">
-    <value>Kết quả tìm kiếm</value>
-  </data>
-  <data name="Miyoushe_SearchHint" xml:space="preserve">
-    <value>Tìm bài viết, hoặc dán ID bài viết / liên kết Miyoushe</value>
-  </data>
-  <data name="Miyoushe_Guest" xml:space="preserve">
-    <value>Khách</value>
-  </data>
-  <data name="Miyoushe_GuestHint" xml:space="preserve">
-    <value>Có thể xem bài viết công khai ở chế độ khách. Chọn tài khoản máy chủ CN để xem bảng tin và mục yêu thích.</value>
-  </data>
-  <data name="Miyoushe_AccountHint" xml:space="preserve">
-    <value>Việc chuyển đổi chỉ áp dụng cho cửa sổ này</value>
-  </data>
-  <data name="Miyoushe_LoginHint" xml:space="preserve">
-    <value>Đăng nhập tài khoản máy chủ CN trong mục quản lý tài khoản của trình khởi chạy, sau đó chọn tại đây. Hãy đăng nhập lại nếu phiên đã hết hạn.</value>
-  </data>
-  <data name="Miyoushe_IdentityError" xml:space="preserve">
-    <value>Dấu vân tay thiết bị của tài khoản không khả dụng. Đã chuyển sang chế độ khách. Vui lòng đăng nhập lại trong quản lý tài khoản và thử lại.</value>
-  </data>
-  <data name="Miyoushe_Refresh" xml:space="preserve">
-    <value>Làm mới</value>
-  </data>
-  <data name="Miyoushe_RefreshHint" xml:space="preserve">
-    <value>Làm mới trang hiện tại (F5)</value>
-  </data>
-  <data name="Miyoushe_Refreshed" xml:space="preserve">
-    <value>Đã làm mới ({0})</value>
-  </data>
-  <data name="Miyoushe_Empty" xml:space="preserve">
-    <value>Chưa có bài viết nào</value>
-  </data>
-  <data name="Miyoushe_More" xml:space="preserve">
-    <value>Tải thêm</value>
-  </data>
-  <data name="Miyoushe_SelectPost" xml:space="preserve">
-    <value>Chọn một bài viết để bắt đầu đọc</value>
-  </data>
-  <data name="Miyoushe_Save" xml:space="preserve">
-    <value>Lưu cục bộ</value>
-  </data>
-  <data name="Miyoushe_CopyLink" xml:space="preserve">
-    <value>Sao chép liên kết</value>
-  </data>
-  <data name="Miyoushe_Original" xml:space="preserve">
-    <value>Mở bài gốc</value>
-  </data>
-  <data name="Miyoushe_Article" xml:space="preserve">
-    <value>Bài viết</value>
-  </data>
-  <data name="Miyoushe_Comments" xml:space="preserve">
-    <value>Bình luận</value>
-  </data>
-  <data name="Miyoushe_HotReplies" xml:space="preserve">
-    <value>Bình luận nổi bật</value>
-  </data>
-  <data name="Miyoushe_LatestReplies" xml:space="preserve">
-    <value>Bình luận mới nhất</value>
-  </data>
-  <data name="Miyoushe_OldestReplies" xml:space="preserve">
-    <value>Bình luận cũ nhất</value>
-  </data>
-  <data name="Miyoushe_OnlyAuthor" xml:space="preserve">
-    <value>Chỉ xem tác giả</value>
-  </data>
-  <data name="Miyoushe_Hot" xml:space="preserve">
-    <value>Phổ biến</value>
-  </data>
-  <data name="Miyoushe_Latest" xml:space="preserve">
-    <value>Mới nhất</value>
-  </data>
-  <data name="Miyoushe_Featured" xml:space="preserve">
-    <value>Nổi bật</value>
-  </data>
-  <data name="Miyoushe_Notices" xml:space="preserve">
-    <value>Thông báo</value>
-  </data>
-  <data name="Miyoushe_Events" xml:space="preserve">
-    <value>Sự kiện</value>
-  </data>
-  <data name="Miyoushe_NoComments" xml:space="preserve">
-    <value>Chưa có bình luận</value>
-  </data>
-  <data name="Miyoushe_SubReplies" xml:space="preserve">
-    <value>Xem {0} phản hồi</value>
-  </data>
-  <data name="Miyoushe_Close" xml:space="preserve">
-    <value>Đóng</value>
-  </data>
-  <data name="Miyoushe_Image" xml:space="preserve">
-    <value>Xem hình ảnh</value>
-  </data>
-  <data name="Miyoushe_OpenImage" xml:space="preserve">
-    <value>Mở ảnh gốc</value>
-  </data>
-  <data name="Miyoushe_LinkCopied" xml:space="preserve">
-    <value>Đã sao chép liên kết bài viết</value>
-  </data>
-  <data name="Miyoushe_SearchTooLong" xml:space="preserve">
-    <value>Nội dung tìm kiếm tối đa 200 ký tự</value>
-  </data>
-  <data name="Miyoushe_Retry" xml:space="preserve">
-    <value>Thử lại</value>
-  </data>
-  <data name="Miyoushe_Timeout" xml:space="preserve">
-    <value>Hết thời gian chờ yêu cầu. Vui lòng thử lại.</value>
-  </data>
-  <data name="Miyoushe_Verify" xml:space="preserve">
-    <value>Hoàn tất xác minh</value>
-  </data>
-  <data name="Miyoushe_RiskHint" xml:space="preserve">
-    <value>Miyoushe yêu cầu xác minh bảo mật. Các yêu cầu đã tạm dừng. Hoàn tất mã xác minh chính thức để thử lại thao tác vừa rồi.</value>
-  </data>
-  <data name="Miyoushe_VerifyHint" xml:space="preserve">
-    <value>Vui lòng hoàn tất mã xác minh chính thức của Miyoushe. Đóng cửa sổ này để hủy.</value>
-  </data>
-  <data name="Miyoushe_VerifyLoadError" xml:space="preserve">
-    <value>Tải mã xác minh thất bại. Vui lòng kiểm tra mạng và thử lại, hoặc xác minh trên trang web chính thức của Miyoushe.</value>
-  </data>
-  <data name="Miyoushe_VerifyResultError" xml:space="preserve">
-    <value>Kết quả xác minh chưa đầy đủ. Vui lòng thử lại.</value>
-  </data>
-  <data name="Miyoushe_VerifyCancelled" xml:space="preserve">
-    <value>Đã hủy xác minh. Các yêu cầu vẫn đang tạm dừng. Nhấn thử lại để xác minh lại.</value>
-  </data>
-  <data name="Miyoushe_LibraryError" xml:space="preserve">
-    <value>Không thể đọc dấu trang hoặc lịch sử cục bộ. Tệp hiện có đã được giữ lại.</value>
-  </data>
-  <data name="Miyoushe_Back" xml:space="preserve">
-    <value>Quay lại</value>
-  </data>
-  <data name="Miyoushe_RightComments" xml:space="preserve">
-    <value>Bình luận bên phải</value>
-  </data>
-  <data name="Miyoushe_CommentsLayoutHint" xml:space="preserve">
-    <value>Hiển thị bình luận ở thanh bên phải; tắt để đặt bên dưới bài viết</value>
-  </data>
-  <data name="Miyoushe_LoadingComments" xml:space="preserve">
-    <value>Đang tải bình luận…</value>
-  </data>
-  <data name="Miyoushe_CommentsUnavailable" xml:space="preserve">
-    <value>Không thể tải bình luận. Hãy dùng thông báo phía trên để thử lại.</value>
-  </data>
-  <data name="Miyoushe_Like" xml:space="preserve">
-    <value>Thích</value>
-  </data>
-  <data name="Miyoushe_Liked" xml:space="preserve">
-    <value>Đã thích</value>
-  </data>
-  <data name="Miyoushe_PublishComment" xml:space="preserve">
-    <value>Bình luận</value>
-  </data>
-  <data name="Miyoushe_Reply" xml:space="preserve">
-    <value>Trả lời</value>
-  </data>
-  <data name="Miyoushe_ReplyTo" xml:space="preserve">
-    <value>Trả lời @{0}</value>
-  </data>
-  <data name="Miyoushe_CommentHint" xml:space="preserve">
-    <value>Viết bình luận (tối đa 1000 ký tự)</value>
-  </data>
-  <data name="Miyoushe_SendComment" xml:space="preserve">
-    <value>Đăng lên Miyoushe</value>
-  </data>
-  <data name="Miyoushe_Cancel" xml:space="preserve">
-    <value>Hủy</value>
-  </data>
-  <data name="Miyoushe_VerifyAndSend" xml:space="preserve">
-    <value>Xác minh và đăng</value>
-  </data>
-  <data name="Miyoushe_Resubmit" xml:space="preserve">
-    <value>Đăng lại</value>
-  </data>
-  <data name="Miyoushe_CommentSent" xml:space="preserve">
-    <value>Đã gửi bình luận; đang hiển thị bình luận mới nhất</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertain" xml:space="preserve">
-    <value>Không thể xác nhận kết quả gửi. Bản nháp của bạn đã được giữ lại. Hãy kiểm tra bài viết gốc trước khi đăng lại.</value>
-  </data>
-  <data name="Miyoushe_CommentRiskHint" xml:space="preserve">
-    <value>Miyoushe yêu cầu xác minh bảo mật. Chọn Xác minh và đăng để hoàn tất mã xác minh chính thức và gửi bình luận này.</value>
-  </data>
   <data name="ModTrust_Title" xml:space="preserve">
     <value>Độ tin cậy chữ ký mã (FufuLauncher CA)</value>
   </data>
@@ -7309,7 +6420,7 @@ Xem chi tiết tại Cài đặt → Bảo mật → Độ tin cậy chữ ký m
     <value>Từ chối truy cập</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>Thiết bị này đã bị chặn sử dụng Astra Launcher.{0}{0}UID: {1}{0}Lý do: {2}{0}{0}Nếu bạn cho rằng đây là nhầm lẫn, bạn có thể gửi khiếu nại tại địa chỉ sau (nếu UID hiển thị là "-", hãy để trống trong biểu mẫu):{0}{3}{0}{0}Mở trang khiếu nại ngay bây giờ? Chọn Không sẽ đóng trình khởi chạy.</value>
+    <value>Thiết bị này đã bị chặn sử dụng Astra Launcher.{0}{0}UID: {1}{0}Lý do: {2}{0}{0}Nếu bạn cho rằng đây là nhầm lẫn, bạn có thể gửi khiếu nại tại địa chỉ sau (nếu UID hiển thị là "-", hãy để trống trong biểu mẫu):{0}{3}</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>quyền truy cập đã bị máy chủ thu hồi</value>
@@ -7358,132 +6469,6 @@ Xem chi tiết tại Cài đặt → Bảo mật → Độ tin cậy chữ ký m
   </data>
   <data name="GameRole_WorldTree" xml:space="preserve">
     <value>Irminsul</value>
-  </data>
-  <data name="MiyousheQr_Title" xml:space="preserve">
-    <value>Quét mã QR màn hình</value>
-  </data>
-  <data name="MiyousheQr_Instructions" xml:space="preserve">
-    <value>"Quét một lần" chỉ đọc vùng đã chọn một lần. "Quét liên tục" liên tục theo dõi mã QR mới trong vùng đã chọn. Xác nhận đăng nhập bằng tài khoản Miyoushe hiện tại. Nhấn Esc hoặc chuột phải để hủy chọn.</value>
-  </data>
-  <data name="MiyousheQr_CurrentAccount" xml:space="preserve">
-    <value>Tài khoản Miyoushe hiện tại</value>
-  </data>
-  <data name="MiyousheQr_Target" xml:space="preserve">
-    <value>Mục tiêu đăng nhập</value>
-  </data>
-  <data name="MiyousheQr_ConfirmHint" xml:space="preserve">
-    <value>Khi xác nhận, thiết bị hiển thị mã QR này sẽ đăng nhập vào tài khoản ở trên.</value>
-  </data>
-  <data name="MiyousheQr_Capture" xml:space="preserve">
-    <value>Quét một lần</value>
-  </data>
-  <data name="MiyousheQr_Confirm" xml:space="preserve">
-    <value>Xác nhận đăng nhập</value>
-  </data>
-  <data name="MiyousheQr_SelectionHint" xml:space="preserve">
-    <value>Kéo chuột để khoanh vùng mã QR · Esc hoặc chuột phải để hủy</value>
-  </data>
-  <data name="MiyousheQr_Genshin" xml:space="preserve">
-    <value>Genshin Impact</value>
-  </data>
-  <data name="MiyousheQr_StarRail" xml:space="preserve">
-    <value>Honkai: Star Rail</value>
-  </data>
-  <data name="MiyousheQr_Zzz" xml:space="preserve">
-    <value>Zenless Zone Zero</value>
-  </data>
-  <data name="MiyousheQr_Honkai3" xml:space="preserve">
-    <value>Honkai Impact 3rd</value>
-  </data>
-  <data name="MiyousheQr_PetitPlanet" xml:space="preserve">
-    <value>Petit Planet</value>
-  </data>
-  <data name="MiyousheQr_Passport" xml:space="preserve">
-    <value>Tài khoản miHoYo</value>
-  </data>
-  <data name="MiyousheQr_NoAccount" xml:space="preserve">
-    <value>Vui lòng đăng nhập Miyoushe trong trình khởi chạy trước.</value>
-  </data>
-  <data name="MiyousheQr_CnOnly" xml:space="preserve">
-    <value>Vui lòng chuyển sang tài khoản Miyoushe máy chủ CN trước khi quét.</value>
-  </data>
-  <data name="MiyousheQr_CredentialsMissing" xml:space="preserve">
-    <value>Tài khoản hiện tại thiếu thông tin xác thực cần thiết để quét. Vui lòng dùng ứng dụng Miyoushe quét mã đăng nhập lại trình khởi chạy.</value>
-  </data>
-  <data name="MiyousheQr_AccountChanged" xml:space="preserve">
-    <value>Tài khoản Miyoushe hiện tại đã thay đổi. Vui lòng khoanh vùng mã QR lại.</value>
-  </data>
-  <data name="MiyousheQr_Expired" xml:space="preserve">
-    <value>Mã QR đã hết hạn. Vui lòng làm mới mã trên thiết bị đích rồi khoanh vùng lại.</value>
-  </data>
-  <data name="MiyousheQr_Unsupported" xml:space="preserve">
-    <value>Mã QR đăng nhập không được hỗ trợ. Hỗ trợ mã đăng nhập miHoYo Passport và mã đăng nhập máy chủ CN của Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd và Petit Planet.</value>
-  </data>
-  <data name="MiyousheQr_NotFound" xml:space="preserve">
-    <value>Không tìm thấy mã QR. Vui lòng khoanh vùng toàn bộ mã QR và chừa khoảng trống xung quanh.</value>
-  </data>
-  <data name="MiyousheQr_Multiple" xml:space="preserve">
-    <value>Phát hiện nhiều mã QR. Nhấn vào vùng màu xanh để chọn một mã. Nhấn Esc hoặc chuột phải để hủy.</value>
-  </data>
-  <data name="MiyousheQr_Cancelled" xml:space="preserve">
-    <value>Đã hủy khoanh vùng.</value>
-  </data>
-  <data name="MiyousheQr_Recognizing" xml:space="preserve">
-    <value>Đang nhận diện mã QR…</value>
-  </data>
-  <data name="MiyousheQr_Ready" xml:space="preserve">
-    <value>Đã nhận diện mã QR. Vui lòng kiểm tra tài khoản và mục tiêu đăng nhập rồi xác nhận.</value>
-  </data>
-  <data name="MiyousheQr_Confirming" xml:space="preserve">
-    <value>Đang xác nhận đăng nhập…</value>
-  </data>
-  <data name="MiyousheQr_Success" xml:space="preserve">
-    <value>Đã xác nhận đăng nhập. Vui lòng kiểm tra thiết bị đích.</value>
-  </data>
-  <data name="MiyousheQr_ResultUnknown" xml:space="preserve">
-    <value>Không thể xác định kết quả đăng nhập. Hãy kiểm tra thiết bị đích trước. Nếu chưa đăng nhập, hãy làm mới mã QR rồi khoanh vùng lại.</value>
-  </data>
-  <data name="MiyousheQr_CaptureFailed" xml:space="preserve">
-    <value>Khoanh vùng màn hình hoặc đọc mã QR thất bại. Vui lòng thử lại.</value>
-  </data>
-  <data name="MiyousheQr_HttpError" xml:space="preserve">
-    <value>Không thể kết nối đến dịch vụ quét mã. Vui lòng làm mới mã QR và thử lại.</value>
-  </data>
-  <data name="MiyousheQr_ResponseError" xml:space="preserve">
-    <value>Dịch vụ quét mã trả về kết quả không hợp lệ. Vui lòng làm mới mã QR và thử lại.</value>
-  </data>
-  <data name="MiyousheQr_Rejected" xml:space="preserve">
-    <value>Yêu cầu quét mã bị từ chối. Mã QR có thể đã hết hạn hoặc thông tin xác thực không hợp lệ. Hãy làm mới mã QR, hoặc đăng nhập lại Miyoushe nếu vẫn thất bại.</value>
-  </data>
-  <data name="MiyousheQr_Continuous" xml:space="preserve">
-    <value>Quét liên tục</value>
-  </data>
-  <data name="MiyousheQr_Stop" xml:space="preserve">
-    <value>Dừng quét</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirm" xml:space="preserve">
-    <value>Tự động xác nhận đăng nhập</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirmHint" xml:space="preserve">
-    <value>Chọn trước khi quét để lập tức xác nhận các mã QR mới được hỗ trợ bằng tài khoản Miyoushe hiện tại.</value>
-  </data>
-  <data name="MiyousheQr_Scanning" xml:space="preserve">
-    <value>Đang chờ mã QR mới trong vùng chọn. Đã xác nhận {0} lượt. Nhấn "Dừng quét" để kết thúc.</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLogin" xml:space="preserve">
-    <value>Dừng quét sau khi đăng nhập</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLoginHint" xml:space="preserve">
-    <value>Dừng quét liên tục và xóa khung chọn sau khi đăng nhập thành công. Bỏ chọn để tiếp tục quét các mã QR tiếp theo.</value>
-  </data>
-  <data name="MiyousheQr_Stopped" xml:space="preserve">
-    <value>Đã dừng quét.</value>
-  </data>
-  <data name="MiyousheQr_RegionUnavailable" xml:space="preserve">
-    <value>Vùng đã chọn không khả dụng. Vui lòng khoanh vùng mã QR lại.</value>
-  </data>
-  <data name="MiyousheQr_SessionLimit" xml:space="preserve">
-    <value>Phiên quét liên tục đã đạt giới hạn. Vui lòng bắt đầu phiên mới.</value>
   </data>
   <data name="PluginConfigPage_AutoSaveHint" xml:space="preserve">
     <value>Thay đổi sẽ được tự động lưu</value>
@@ -7541,27 +6526,6 @@ Xem chi tiết tại Cài đặt → Bảo mật → Độ tin cậy chữ ký m
   </data>
   <data name="PluginSettings_ExpandHeader" xml:space="preserve">
     <value>Mở rộng thanh tiêu đề</value>
-  </data>
-  <data name="Checkin_Game_hkrpg_cn" xml:space="preserve">
-    <value>Honkai: Star Rail</value>
-  </data>
-  <data name="Checkin_Game_nap_cn" xml:space="preserve">
-    <value>Zenless Zone Zero</value>
-  </data>
-  <data name="Checkin_Game_bh3_cn" xml:space="preserve">
-    <value>Honkai Impact 3rd</value>
-  </data>
-  <data name="Checkin_Game_bh2_cn" xml:space="preserve">
-    <value>Houkai Gakuen 2</value>
-  </data>
-  <data name="Checkin_Game_nxx_cn" xml:space="preserve">
-    <value>Tears of Themis</value>
-  </data>
-  <data name="Checkin_Game_hyg_cn" xml:space="preserve">
-    <value>Petit Planet</value>
-  </data>
-  <data name="Checkin_RequestTooFrequent" xml:space="preserve">
-    <value>Yêu cầu quá thường xuyên. Vui lòng thử lại sau.</value>
   </data>
   <data name="AchievementWindow_DataActions" xml:space="preserve">
     <value>Thao tác dữ liệu</value>
@@ -7861,9 +6825,6 @@ Xem chi tiết tại Cài đặt → Bảo mật → Độ tin cậy chữ ký m
   <data name="Account_Server_Global" xml:space="preserve">
     <value>Máy chủ Global</value>
   </data>
-  <data name="Account_LoginMiyoushe" xml:space="preserve">
-    <value>Đăng nhập (Miyoushe / HoYoLAB)</value>
-  </data>
   <data name="PluginSettings_ParsePresetFailedDetail_Format" xml:space="preserve">
     <value>Không thể phân tích tệp thiết lập sẵn
 Chi tiết: {0}</value>
@@ -8108,9 +7069,6 @@ Chi tiết: {0}</value>
   <data name="Gacha_UnknownFourStar" xml:space="preserve">
     <value>4 sao không xác định</value>
   </data>
-  <data name="Main_GenshinCheckinDone" xml:space="preserve">
-    <value>Đã hoàn tất điểm danh hàng ngày Genshin Impact</value>
-  </data>
   <data name="PluginStore_LuaTestFailed_Format" xml:space="preserve">
     <value>Kiểm thử tập lệnh Lua thất bại: {0}</value>
   </data>
@@ -8273,9 +7231,6 @@ Chi tiết: {0}</value>
   </data>
   <data name="Genshin_RoleMismatch" xml:space="preserve">
     <value>Nhân vật trả về không khớp với lựa chọn hiện tại; ngừng hiển thị.</value>
-  </data>
-  <data name="Main_GenshinCheckinTitle" xml:space="preserve">
-    <value>Điểm danh Genshin</value>
   </data>
   <data name="PluginSettings_PresetSwitchedTitle" xml:space="preserve">
     <value>Đã chuyển thiết lập sẵn</value>
@@ -8628,9 +7583,6 @@ Chi tiết: {0}</value>
   <data name="Gacha_ImportCancelledExistingUnchanged" xml:space="preserve">
     <value>Đã hủy nhập; dữ liệu hiện có không thay đổi.</value>
   </data>
-  <data name="Gacha_FetchDoneCheckingImages_Format" xml:space="preserve">
-    <value>Lấy dữ liệu hoàn tất (UID {0}, {1} bản ghi); đang kiểm tra tài nguyên ảnh...</value>
-  </data>
   <data name="Gacha_AuthCode1002" xml:space="preserve">
     <value>HoYoLAB từ chối tham số xác thực của nhân vật (mã 1002). Hãy thử 'Lấy qua trò chơi'.</value>
   </data>
@@ -8727,9 +7679,6 @@ Chi tiết: {0}</value>
   <data name="Plugin_RenameSuccess" xml:space="preserve">
     <value>Đổi tên thành công</value>
   </data>
-  <data name="Main_CheckinStateLoading" xml:space="preserve">
-    <value>Đang tải trạng thái điểm danh trò chơi</value>
-  </data>
   <data name="Main_PresetSwitchFailed" xml:space="preserve">
     <value>Chuyển cấu hình sẵn thất bại</value>
   </data>
@@ -8784,9 +7733,6 @@ Chi tiết: {0}</value>
   </data>
   <data name="GenshinData_WaitingForData" xml:space="preserve">
     <value>Đang chờ tải dữ liệu...</value>
-  </data>
-  <data name="GenshinData_ConnectingMiyoushe" xml:space="preserve">
-    <value>Đang kết nối tới Miyoushe...</value>
   </data>
   <data name="GenshinData_LoginRequired" xml:space="preserve">
     <value>Yêu cầu đăng nhập tài khoản</value>
@@ -9172,9 +8118,6 @@ Chi tiết: {0}</value>
   <data name="Account_MenuTitle" xml:space="preserve">
     <value>Tài khoản</value>
   </data>
-  <data name="Account_Flyout_CommunityUid" xml:space="preserve">
-    <value>UID cộng đồng</value>
-  </data>
   <data name="Account_Flyout_GameUid" xml:space="preserve">
     <value>UID trò chơi</value>
   </data>
@@ -9316,12 +8259,6 @@ Chi tiết: {0}</value>
   <data name="CloudCredential_RemoveFailed" xml:space="preserve">
     <value>Không thể xóa thông tin xác thực. Vui lòng thử lại.</value>
   </data>
-  <data name="Checkin_MoveFailed" xml:space="preserve">
-    <value>Không thể lưu thứ tự điểm danh</value>
-  </data>
-  <data name="Checkin_MoveFailedMessage" xml:space="preserve">
-    <value>Không thể lưu thứ tự điểm danh mới. Đã khôi phục thứ tự trước đó.</value>
-  </data>
   <data name="PluginGameVersion_Blocked_Format" xml:space="preserve">
     <value>Phiên bản trò chơi {0} không nằm trong yêu cầu của plugin: {1}</value>
   </data>
@@ -9351,9 +8288,6 @@ Chi tiết: {0}</value>
   </data>
   <data name="PluginInstallWindowUninstallTitle" xml:space="preserve">
     <value>Gỡ cài đặt plugin</value>
-  </data>
-  <data name="TrayCheckin" xml:space="preserve">
-    <value>Điểm danh</value>
   </data>
   <data name="TranslatePluginContentTitle" xml:space="preserve">
     <value>Dịch văn bản plugin</value>
@@ -9394,1203 +8328,6 @@ Chi tiết: {0}</value>
   <data name="Settings_Telemetry_Caption" xml:space="preserve">
     <value>Gửi thông tin sử dụng để thống kê và khắc phục sự cố</value>
   </data>
-  <data name="MiyousheShop_Title" xml:space="preserve">
-    <value>Trung tâm đổi thưởng</value>
-  </data>
-  <data name="MiyousheShop_GameFilter" xml:space="preserve">
-    <value>Danh mục vật phẩm</value>
-  </data>
-  <data name="MiyousheShop_ResizeDetails" xml:space="preserve">
-    <value>Thay đổi kích thước khung chi tiết vật phẩm</value>
-  </data>
-  <data name="MiyousheShop_SelectGoods" xml:space="preserve">
-    <value>Chọn một vật phẩm để xem chi tiết</value>
-  </data>
-  <data name="MiyousheShop_Notes" xml:space="preserve">
-    <value>Giới hạn đổi thưởng và chi tiết</value>
-  </data>
-  <data name="MiyousheShop_OfficialGoods" xml:space="preserve">
-    <value>Xem trong cửa hàng chính thức</value>
-  </data>
-  <data name="MiyousheShop_OfficialHistory" xml:space="preserve">
-    <value>Xem lịch sử đổi thưởng chính thức</value>
-  </data>
-  <data name="MiyousheShop_EmptyGoods" xml:space="preserve">
-    <value>Không có vật phẩm nào trong danh mục này.</value>
-  </data>
-  <data name="MiyousheShop_Price" xml:space="preserve">
-    <value>{0:N0} Xu MiYou</value>
-  </data>
-  <data name="MiyousheShop_CoinUnit" xml:space="preserve">
-    <value>Xu MiYou</value>
-  </data>
-  <data name="MiyousheShop_Upcoming" xml:space="preserve">
-    <value>Sắp mở bán</value>
-  </data>
-  <data name="MiyousheShop_Unlimited" xml:space="preserve">
-    <value>Không giới hạn số lượng</value>
-  </data>
-  <data name="MiyousheShop_Stock" xml:space="preserve">
-    <value>Còn {0:N0} trong kho</value>
-  </data>
-  <data name="MiyousheShop_SoldOut" xml:space="preserve">
-    <value>Hết hàng</value>
-  </data>
-  <data name="MiyousheShop_Unavailable" xml:space="preserve">
-    <value>Không khả dụng</value>
-  </data>
-  <data name="MiyousheShop_BeijingTime" xml:space="preserve">
-    <value>{0:yyyy-MM-dd HH:mm:ss} giờ Bắc Kinh</value>
-  </data>
-  <data name="MiyousheShop_CatalogOpening" xml:space="preserve">
-    <value>Mở bán {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_CatalogRestock" xml:space="preserve">
-    <value>Bổ sung {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_StartTime" xml:space="preserve">
-    <value>Bắt đầu mở bán · giờ Bắc Kinh</value>
-  </data>
-  <data name="MiyousheShop_NextBatchTime" xml:space="preserve">
-    <value>Đợt tiếp theo · giờ Bắc Kinh</value>
-  </data>
-  <data name="MiyousheShop_EndTime" xml:space="preserve">
-    <value>Kết thúc mở bán · giờ Bắc Kinh</value>
-  </data>
-  <data name="MiyousheShop_NextBatchQuantity" xml:space="preserve">
-    <value>{0:N0} vật phẩm trong đợt tiếp theo</value>
-  </data>
-  <data name="MiyousheShop_Countdown" xml:space="preserve">
-    <value>Bắt đầu sau {0} ngày {1:00}:{2:00}:{3:00}</value>
-  </data>
-  <data name="MiyousheShop_Schedule" xml:space="preserve">
-    <value>Đổi khi mở bán</value>
-  </data>
-  <data name="MiyousheShop_Scheduled" xml:space="preserve">
-    <value>Đã thêm kế hoạch đổi thưởng</value>
-  </data>
-  <data name="MiyousheShop_Remove" xml:space="preserve">
-    <value>Xóa</value>
-  </data>
-  <data name="MiyousheShop_Notification" xml:space="preserve">
-    <value>Đổi thưởng Xu MiYou</value>
-  </data>
-  <data name="MiyousheShop_LoadError" xml:space="preserve">
-    <value>Không thể tải danh sách vật phẩm. Vui lòng làm mới để thử lại.</value>
-  </data>
-  <data name="MiyousheShop_DetailError" xml:space="preserve">
-    <value>Không thể tải chi tiết vật phẩm. Vui lòng làm mới để thử lại.</value>
-  </data>
-  <data name="MiyousheShop_OpenError" xml:space="preserve">
-    <value>Không thể mở cửa hàng chính thức. Vui lòng mở Trung tâm đổi thưởng trong ứng dụng Miyoushe.</value>
-  </data>
-  <data name="MiyousheShop_Plans" xml:space="preserve">
-    <value>Kế hoạch đổi thưởng</value>
-  </data>
-  <data name="MiyousheShop_BackToGoods" xml:space="preserve">
-    <value>Quay lại danh sách vật phẩm</value>
-  </data>
-  <data name="MiyousheShop_CommunityGame" xml:space="preserve">
-    <value>Chuyên mục cộng đồng</value>
-  </data>
-  <data name="MiyousheShop_AllGoods" xml:space="preserve">
-    <value>Tất cả vật phẩm</value>
-  </data>
-  <data name="MiyousheShop_ExchangeNow" xml:space="preserve">
-    <value>Đổi ngay</value>
-  </data>
-  <data name="MiyousheShop_PlanHint" xml:space="preserve">
-    <value>Kế hoạch hẹn giờ sẽ gửi yêu cầu cho 1 vật phẩm khi bắt đầu mở bán. Hãy giữ Astra Launcher đang chạy hoặc ở khay hệ thống.</value>
-  </data>
-  <data name="MiyousheShop_EmptyPlans" xml:space="preserve">
-    <value>Chưa có kế hoạch đổi thưởng nào.</value>
-  </data>
-  <data name="MiyousheShop_PlanPending" xml:space="preserve">
-    <value>Đã lên lịch</value>
-  </data>
-  <data name="MiyousheShop_PlanSubmitting" xml:space="preserve">
-    <value>Đang gửi</value>
-  </data>
-  <data name="MiyousheShop_PlanSucceeded" xml:space="preserve">
-    <value>Đã đổi thành công</value>
-  </data>
-  <data name="MiyousheShop_PlanFailed" xml:space="preserve">
-    <value>Đổi thưởng thất bại</value>
-  </data>
-  <data name="MiyousheShop_PlanVerification" xml:space="preserve">
-    <value>Yêu cầu xác minh</value>
-  </data>
-  <data name="MiyousheShop_PlanUnknown" xml:space="preserve">
-    <value>Không rõ kết quả. Vui lòng kiểm tra lịch sử đổi thưởng chính thức.</value>
-  </data>
-  <data name="MiyousheShop_PlanMissed" xml:space="preserve">
-    <value>Đã bỏ lỡ</value>
-  </data>
-  <data name="MiyousheShop_PlanReviewed" xml:space="preserve">
-    <value>Đã kiểm tra</value>
-  </data>
-  <data name="MiyousheShop_Target" xml:space="preserve">
-    <value>Đổi cho</value>
-  </data>
-  <data name="MiyousheShop_Confirm" xml:space="preserve">
-    <value>Xác nhận</value>
-  </data>
-  <data name="MiyousheShop_Cancel" xml:space="preserve">
-    <value>Hủy</value>
-  </data>
-  <data name="MiyousheShop_ConfirmItem" xml:space="preserve">
-    <value>Vật phẩm: {0} × 1\nChi phí: {1}\nTài khoản: {2}</value>
-  </data>
-  <data name="MiyousheShop_ConfirmScheduled" xml:space="preserve">
-    <value>Yêu cầu đổi thưởng sẽ được gửi tự động vào lúc {0:yyyy-MM-dd HH:mm:ss} giờ Bắc Kinh.</value>
-  </data>
-  <data name="MiyousheShop_ConfirmImmediate" xml:space="preserve">
-    <value>Xác nhận để gửi yêu cầu đổi thưởng này tới Miyoushe.</value>
-  </data>
-  <data name="MiyousheShop_LoginRequired" xml:space="preserve">
-    <value>Vui lòng chọn một tài khoản Miyoushe CN đã đăng nhập, hoặc đăng nhập lại.</value>
-  </data>
-  <data name="MiyousheShop_Unsupported" xml:space="preserve">
-    <value>Vui lòng đổi vật phẩm này trong cửa hàng chính thức.</value>
-  </data>
-  <data name="MiyousheShop_NoTarget" xml:space="preserve">
-    <value>Không tìm thấy nhân vật liên kết hoặc địa chỉ giao hàng. Vui lòng kiểm tra trong Miyoushe và thử lại.</value>
-  </data>
-  <data name="MiyousheShop_LimitReached" xml:space="preserve">
-    <value>Tài khoản này đã đạt giới hạn đổi vật phẩm này.</value>
-  </data>
-  <data name="MiyousheShop_LimitReachedLabel" xml:space="preserve">
-    <value>Đã đạt giới hạn đổi thưởng</value>
-  </data>
-  <data name="MiyousheShop_RateLimited" xml:space="preserve">
-    <value>Cửa hàng đang giới hạn tần suất yêu cầu.</value>
-  </data>
-  <data name="MiyousheShop_ManualVerification" xml:space="preserve">
-    <value>Vui lòng hoàn tất xác minh trong cửa hàng chính thức.</value>
-  </data>
-  <data name="MiyousheShop_PrepareError" xml:space="preserve">
-    <value>Không thể chuẩn bị yêu cầu đổi thưởng. Vui lòng kiểm tra đăng nhập và mạng.</value>
-  </data>
-  <data name="MiyousheShop_SaleChanged" xml:space="preserve">
-    <value>Tình trạng vật phẩm hoặc thời gian mở bán đã thay đổi. Vui lòng làm mới để kiểm tra.</value>
-  </data>
-  <data name="MiyousheShop_Conflict" xml:space="preserve">
-    <value>Kế hoạch đã tồn tại, đợt mở bán đã qua, hoặc có yêu cầu đổi thưởng cần kiểm tra.</value>
-  </data>
-  <data name="MiyousheShop_PlanError" xml:space="preserve">
-    <value>Không thể đọc hoặc lưu kế hoạch đổi thưởng.</value>
-  </data>
-  <data name="MiyousheShop_Resolve" xml:space="preserve">
-    <value>Đánh dấu đã kiểm tra</value>
-  </data>
-  <data name="MiyousheShop_ResolveHint" xml:space="preserve">
-    <value>Vui lòng kiểm tra lịch sử đổi thưởng chính thức và số dư xu trước. Xác nhận sẽ mở khóa các lần gửi tiếp theo cho vật phẩm này.</value>
-  </data>
-  <data name="MiyoushePendant_Open" xml:space="preserve">
-    <value>Đổi khung ảnh đại diện</value>
-  </data>
-  <data name="MiyoushePendant_Hint" xml:space="preserve">
-    <value>Chọn một khung để xem trước. Các khung bạn sở hữu có thể trang bị trực tiếp.</value>
-  </data>
-  <data name="MiyoushePendant_OwnedOnly" xml:space="preserve">
-    <value>Chỉ hiện đã sở hữu</value>
-  </data>
-  <data name="MiyoushePendant_Select" xml:space="preserve">
-    <value>Chọn một khung ảnh đại diện để xem trước</value>
-  </data>
-  <data name="MiyoushePendant_Equip" xml:space="preserve">
-    <value>Dùng khung này</value>
-  </data>
-  <data name="MiyoushePendant_Equipped" xml:space="preserve">
-    <value>Đang sử dụng</value>
-  </data>
-  <data name="MiyoushePendant_Remove" xml:space="preserve">
-    <value>Gỡ khung ảnh đại diện</value>
-  </data>
-  <data name="MiyoushePendant_Author" xml:space="preserve">
-    <value>Tác giả: {0}</value>
-  </data>
-  <data name="MiyoushePendant_Remain" xml:space="preserve">
-    <value>Còn {0} ngày {1} giờ</value>
-  </data>
-  <data name="MiyoushePendant_Expired" xml:space="preserve">
-    <value>Đã hết hạn</value>
-  </data>
-  <data name="MiyoushePendant_NotOwned" xml:space="preserve">
-    <value>Chưa sở hữu</value>
-  </data>
-  <data name="MiyoushePendant_Updated" xml:space="preserve">
-    <value>Đã cập nhật khung ảnh đại diện</value>
-  </data>
-  <data name="MiyoushePendant_Removed" xml:space="preserve">
-    <value>Đã gỡ khung ảnh đại diện</value>
-  </data>
-  <data name="MiyoushePendant_LoginRequired" xml:space="preserve">
-    <value>Vui lòng chọn một tài khoản Miyoushe đã đăng nhập trước</value>
-  </data>
-  <data name="MiyoushePendant_LoadError" xml:space="preserve">
-    <value>Không thể tải khung ảnh đại diện. Vui lòng thử lại sau.</value>
-  </data>
-  <data name="MiyoushePendant_UpdateError" xml:space="preserve">
-    <value>Không thể cập nhật khung ảnh đại diện. Vui lòng thử lại sau.</value>
-  </data>
-  <data name="MiyoushePendant_Empty" xml:space="preserve">
-    <value>Chưa có khung ảnh đại diện nào.</value>
-  </data>
-  <data name="CloudSync_AccountBtn" xml:space="preserve">
-    <value>Lưu trữ đám mây</value>
-  </data>
-  <data name="CloudSync_AccountFullBtn" xml:space="preserve">
-    <value>Lưu trữ đám mây Astra Launcher</value>
-  </data>
-  <data name="CloudSync_AccountSectionSubtitle" xml:space="preserve">
-    <value>Xem email liên kết, trạng thái tài khoản và các tùy chọn bảo mật</value>
-  </data>
-  <data name="CloudSync_AccountSectionTitle" xml:space="preserve">
-    <value>Thông tin tài khoản</value>
-  </data>
-  <data name="CloudSync_AchievementBtn" xml:space="preserve">
-    <value>Bản lưu đám mây</value>
-  </data>
-  <data name="CloudSync_AchievementConfirmOverwriteMsg" xml:space="preserve">
-    <value>Ghi đè bản lưu đám mây "{0}" bằng tiến độ Thành Tựu hiện tại của bạn?</value>
-  </data>
-  <data name="CloudSync_AchievementCurrentProfile" xml:space="preserve">
-    <value>Hồ sơ cục bộ hiện tại: {0} (hỗ trợ nhiều bản lưu cho cùng tài khoản hoặc khác tài khoản)</value>
-  </data>
-  <data name="CloudSync_AchievementEmptyCloud" xml:space="preserve">
-    <value>Chưa có bản lưu Thành Tựu trên đám mây. Nhập tên ở trên để tải lên.</value>
-  </data>
-  <data name="CloudSync_AchievementImportBtn" xml:space="preserve">
-    <value>Nhập</value>
-  </data>
-  <data name="CloudSync_AchievementImportedMsg" xml:space="preserve">
-    <value>Đã nhập "{0}", cập nhật {1} Thành Tựu.</value>
-  </data>
-  <data name="CloudSync_AchievementImportFailedTitle" xml:space="preserve">
-    <value>Nhập thất bại</value>
-  </data>
-  <data name="CloudSync_AchievementImportSuccessTitle" xml:space="preserve">
-    <value>Đã nhập</value>
-  </data>
-  <data name="CloudSync_AchievementInvalidFormatMsg" xml:space="preserve">
-    <value>Định dạng bản lưu đám mây không hợp lệ.</value>
-  </data>
-  <data name="CloudSync_AchievementListSummary" xml:space="preserve">
-    <value>{0} bản lưu Thành Tựu · Tổng {1}/{2} · Đã dùng {3}/{4}</value>
-  </data>
-  <data name="CloudSync_AchievementNotSignedInMsg" xml:space="preserve">
-    <value>Vui lòng đăng nhập Lưu trữ đám mây Astra Launcher trước khi quản lý bản lưu Thành Tựu.</value>
-  </data>
-  <data name="CloudSync_AchievementStatusSyncedFormat" xml:space="preserve">
-    <value>Đã đồng bộ {1} Thành Tựu từ đám mây "{0}"</value>
-  </data>
-  <data name="CloudSync_AchievementTitle" xml:space="preserve">
-    <value>Thành Tựu · Lưu trữ đám mây Astra Launcher</value>
-  </data>
-  <data name="CloudSync_AchievementTooltip" xml:space="preserve">
-    <value>Quản lý bản lưu Thành Tựu trên đám mây Astra Launcher (Tải lên / Nhập / Ghi đè / Xóa)</value>
-  </data>
-  <data name="CloudSync_AchievementUploadBtn" xml:space="preserve">
-    <value>Tải tiến độ Thành Tựu hiện tại lên</value>
-  </data>
-  <data name="CloudSync_ActionSuccessTitleFormat" xml:space="preserve">
-    <value>{0} thành công</value>
-  </data>
-  <data name="CloudSync_ActivateBtn" xml:space="preserve">
-    <value>Đổi mã</value>
-  </data>
-  <data name="CloudSync_ActivateFailedTitle" xml:space="preserve">
-    <value>Đổi mã thất bại</value>
-  </data>
-  <data name="CloudSync_ActivatePromptEmpty" xml:space="preserve">
-    <value>Vui lòng nhập mã kích hoạt.</value>
-  </data>
-  <data name="CloudSync_ActivationPlaceholder" xml:space="preserve">
-    <value>Nhập mã kích hoạt</value>
-  </data>
-  <data name="CloudSync_ArchiveNameHeader" xml:space="preserve">
-    <value>Tên bản lưu</value>
-  </data>
-  <data name="CloudSync_ArchiveNamePlaceholder" xml:space="preserve">
-    <value>Chỉ dùng chữ cái, số, _, -, .</value>
-  </data>
-  <data name="CloudSync_ArchivesDefaultSubtitle" xml:space="preserve">
-    <value>Đăng nhập để xem và quản lý các bản lưu đám mây đã tải lên</value>
-  </data>
-  <data name="CloudSync_ArchivesEmpty" xml:space="preserve">
-    <value>Chưa có bản lưu đám mây nào.</value>
-  </data>
-  <data name="CloudSync_ArchivesFilteredEmpty" xml:space="preserve">
-    <value>Không có bản lưu đám mây nào khớp với bộ lọc này.</value>
-  </data>
-  <data name="CloudSync_ArchivesLoadFailedTitle" xml:space="preserve">
-    <value>Tải thất bại</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedEmpty" xml:space="preserve">
-    <value>Tài khoản đang bị khóa. Xác minh qua email trong Tài khoản &amp; Bảo mật để mở khóa.</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedHint" xml:space="preserve">
-    <value>Tài khoản đã bị khóa; quyền truy cập bản lưu đám mây tạm thời bị tắt</value>
-  </data>
-  <data name="CloudSync_ArchivesSignInEmpty" xml:space="preserve">
-    <value>Vui lòng đăng nhập để xem các bản lưu đám mây.</value>
-  </data>
-  <data name="CloudSync_ArchivesSubtitle" xml:space="preserve">
-    <value>Xem, lưu, đổi tên, ghi đè hoặc xóa các bản lưu đám mây đã lưu</value>
-  </data>
-  <data name="CloudSync_ArchivesSummary" xml:space="preserve">
-    <value>{0} / {1} bản lưu · Đã dùng {2} / {3}</value>
-  </data>
-  <data name="CloudSync_ArchivesTitle" xml:space="preserve">
-    <value>Bản lưu đám mây</value>
-  </data>
-  <data name="CloudSync_AuthSubtitle" xml:space="preserve">
-    <value>Đăng nhập để sao lưu và đồng bộ an toàn Thành Tựu cùng lịch sử Cầu Nguyện giữa các thiết bị.</value>
-  </data>
-  <data name="CloudSync_AuthTitle" xml:space="preserve">
-    <value>Đăng nhập hoặc đăng ký tài khoản đám mây Astra Launcher</value>
-  </data>
-  <data name="CloudSync_AutoLoginDesc" xml:space="preserve">
-    <value>Trạng thái đăng nhập đã được lưu an toàn trên thiết bị này</value>
-  </data>
-  <data name="CloudSync_BtnDelete" xml:space="preserve">
-    <value>Xóa</value>
-  </data>
-  <data name="CloudSync_BtnExportSave" xml:space="preserve">
-    <value>Lưu</value>
-  </data>
-  <data name="CloudSync_BtnMergeToLocal" xml:space="preserve">
-    <value>Gộp</value>
-  </data>
-  <data name="CloudSync_BtnOverwrite" xml:space="preserve">
-    <value>Ghi đè</value>
-  </data>
-  <data name="CloudSync_BtnRename" xml:space="preserve">
-    <value>Đổi tên</value>
-  </data>
-  <data name="CloudSync_BusyWaitMsg" xml:space="preserve">
-    <value>Một tác vụ khác đang chạy. Vui lòng thử lại sau giây lát.</value>
-  </data>
-  <data name="CloudSync_CancelBtn" xml:space="preserve">
-    <value>Hủy</value>
-  </data>
-  <data name="CloudSync_CannotOperateTitle" xml:space="preserve">
-    <value>Không thể thực hiện</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpened" xml:space="preserve">
-    <value>Đã mở trang xác minh trên trình duyệt. Đang chờ hoàn tất...</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpenFailed" xml:space="preserve">
-    <value>Không thể mở trình duyệt hệ thống.</value>
-  </data>
-  <data name="CloudSync_CaptchaHint" xml:space="preserve">
-    <value>Vui lòng hoàn tất xác minh bên dưới. Cửa sổ này sẽ tự động đóng sau khi xong.</value>
-  </data>
-  <data name="CloudSync_CaptchaLoadError" xml:space="preserve">
-    <value>Không thể tải trang xác minh. Nhấn Mở trong trình duyệt để tiếp tục.</value>
-  </data>
-  <data name="CloudSync_CaptchaOpenBrowser" xml:space="preserve">
-    <value>Mở trong trình duyệt</value>
-  </data>
-  <data name="CloudSync_CaptchaSubmitting" xml:space="preserve">
-    <value>Đang xác nhận kết quả xác minh...</value>
-  </data>
-  <data name="CloudSync_CaptchaTitle" xml:space="preserve">
-    <value>Xác minh bảo mật</value>
-  </data>
-  <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>Xác minh bảo mật - Astra Launcher</value>
-  </data>
-  <data name="CloudSync_CloseBtn" xml:space="preserve">
-    <value>Đóng</value>
-  </data>
-  <data name="CloudSync_ConfirmBtn" xml:space="preserve">
-    <value>Xác nhận</value>
-  </data>
-  <data name="CloudSync_ConfirmLockBtn" xml:space="preserve">
-    <value>Xác nhận khóa</value>
-  </data>
-  <data name="CloudSync_ConfirmNewPasswordHeader" xml:space="preserve">
-    <value>Xác nhận mật khẩu mới</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteBtn" xml:space="preserve">
-    <value>Ghi đè</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteDiskMsg" xml:space="preserve">
-    <value>Ghi đè bản lưu đám mây "{1}" bằng "{0}"?</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteTitle" xml:space="preserve">
-    <value>Xác nhận ghi đè</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordHeader" xml:space="preserve">
-    <value>Xác nhận mật khẩu</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordPlaceholder" xml:space="preserve">
-    <value>Nhập lại mật khẩu</value>
-  </data>
-  <data name="CloudSync_ConfirmUnlockBtn" xml:space="preserve">
-    <value>Xác nhận mở khóa</value>
-  </data>
-  <data name="CloudSync_ContactTip" xml:space="preserve">
-    <value>Nếu có thắc mắc, vui lòng liên hệ dev@fufu.skin</value>
-  </data>
-  <data name="CloudSync_CycleChallengeBtn" xml:space="preserve">
-    <value>Đồng bộ đám mây</value>
-  </data>
-  <data name="CloudSync_CycleChallengeConfirmOverwriteMsg" xml:space="preserve">
-    <value>Ghi đè bản lưu thử thách đám mây "{0}" bằng dữ liệu thử thách cục bộ đã chọn?</value>
-  </data>
-  <data name="CloudSync_CycleChallengeEmptyCloud" xml:space="preserve">
-    <value>Chưa có bản lưu thử thách định kỳ trên đám mây. Nhập tên ở trên để tải dữ liệu cục bộ lên.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeListSummary" xml:space="preserve">
-    <value>Bản lưu thử thách {0} · Tổng {1}/{2} · Đã dùng {3}/{4}</value>
-  </data>
-  <data name="CloudSync_CycleChallengeLocalSummaryFormat" xml:space="preserve">
-    <value>Cục bộ: {0} UID · {1} bản ghi (La Hoàn {2} / Nhà Hát {3} / Ảo Cảnh {4})</value>
-  </data>
-  <data name="CloudSync_CycleChallengeManageTooltip" xml:space="preserve">
-    <value>Quản lý bản lưu đám mây thử thách định kỳ (La Hoàn Thâm Cảnh / Nhà Hát Giả Tưởng / Ảo Cảnh Hiểm Ác)</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeFailedTitle" xml:space="preserve">
-    <value>Gộp dữ liệu thử thách định kỳ thất bại</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeImportBtn" xml:space="preserve">
-    <value>Gộp &amp; Nhập</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSuccessTitle" xml:space="preserve">
-    <value>Đã gộp dữ liệu thử thách định kỳ</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSummaryFormat" xml:space="preserve">
-    <value>Đã đồng bộ "{0}": +{1} kỳ mới, {2} được nâng cấp, giữ nguyên {3} cục bộ (tổng {4} bản ghi).</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeTip" xml:space="preserve">
-    <value>Tải xuống sẽ gộp theo nguyên tắc tăng dần: các kỳ còn thiếu sẽ được bổ sung, kỳ chỉ có ở cục bộ được giữ nguyên, và kỳ trùng lặp chỉ cập nhật khi bản lưu đám mây có số sao cao hơn, tầng/màn sâu hơn hoặc vượt nhanh hơn.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNoLocalData" xml:space="preserve">
-    <value>Không tìm thấy bản ghi thử thách định kỳ cục bộ nào trong phạm vi đã chọn.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNotSignedInMsg" xml:space="preserve">
-    <value>Vui lòng đăng nhập Lưu trữ đám mây Astra Launcher trước khi tải lên hoặc đồng bộ bản ghi thử thách định kỳ.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceAllUids" xml:space="preserve">
-    <value>Tất cả UID ({0} bản ghi)</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceHeader" xml:space="preserve">
-    <value>Phạm vi dữ liệu tải lên</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceSingleUid" xml:space="preserve">
-    <value>UID {0} (La Hoàn {1} / Nhà Hát {2} / Ảo Cảnh {3})</value>
-  </data>
-  <data name="CloudSync_CycleChallengeTitle" xml:space="preserve">
-    <value>Thử thách định kỳ · Lưu trữ đám mây Astra Launcher</value>
-  </data>
-  <data name="CloudSync_CycleChallengeUploadBtn" xml:space="preserve">
-    <value>Tải các thử thách đã chọn lên đám mây</value>
-  </data>
-  <data name="CloudSync_DeleteAccountBtn" xml:space="preserve">
-    <value>Xóa tài khoản &amp; dữ liệu</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneDetail" xml:space="preserve">
-    <value>Tài khoản và toàn bộ bản lưu đám mây của bạn đã bị xóa vĩnh viễn.</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneTitle" xml:space="preserve">
-    <value>Đã xóa tài khoản</value>
-  </data>
-  <data name="CloudSync_DeleteAccountTitle" xml:space="preserve">
-    <value>Xóa vĩnh viễn tài khoản</value>
-  </data>
-  <data name="CloudSync_DeleteAccountWarning" xml:space="preserve">
-    <value>Cảnh báo: Xóa tài khoản sẽ xóa vĩnh viễn toàn bộ bản lưu đám mây và thông tin tài khoản. Thao tác này không thể hoàn tác!</value>
-  </data>
-  <data name="CloudSync_DeleteAllBtn" xml:space="preserve">
-    <value>Xóa toàn bộ dữ liệu đám mây</value>
-  </data>
-  <data name="CloudSync_DeleteAllConfirmBtn" xml:space="preserve">
-    <value>Xóa tất cả</value>
-  </data>
-  <data name="CloudSync_DeleteAllFailedTitle" xml:space="preserve">
-    <value>Xóa thất bại</value>
-  </data>
-  <data name="CloudSync_DeleteAllMsg" xml:space="preserve">
-    <value>Xóa toàn bộ bản lưu Thành Tựu và Cầu Nguyện trên đám mây? Tài khoản của bạn vẫn giữ nguyên, nhưng mọi tệp đám mây sẽ bị xóa vĩnh viễn.</value>
-  </data>
-  <data name="CloudSync_DeleteAllSuccessTitle" xml:space="preserve">
-    <value>Đã xóa sạch</value>
-  </data>
-  <data name="CloudSync_DeleteAllTitle" xml:space="preserve">
-    <value>Xóa toàn bộ dữ liệu đám mây</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveMsg" xml:space="preserve">
-    <value>Xóa vĩnh viễn bản lưu đám mây "{0}"? Thao tác này không thể hoàn tác.</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveTitle" xml:space="preserve">
-    <value>Xóa bản lưu đám mây</value>
-  </data>
-  <data name="CloudSync_DeleteConfirmBtn" xml:space="preserve">
-    <value>Xóa</value>
-  </data>
-  <data name="CloudSync_DeleteFailedTitle" xml:space="preserve">
-    <value>Xóa thất bại</value>
-  </data>
-  <data name="CloudSync_DeleteSuccessTitle" xml:space="preserve">
-    <value>Đã xóa</value>
-  </data>
-  <data name="CloudSync_DownloadFailedTitle" xml:space="preserve">
-    <value>Tải xuống thất bại</value>
-  </data>
-  <data name="CloudSync_DurationHoursMinsFormat" xml:space="preserve">
-    <value>{0} giờ {1} phút</value>
-  </data>
-  <data name="CloudSync_DurationMinsSecsFormat" xml:space="preserve">
-    <value>{0} phút {1} giây</value>
-  </data>
-  <data name="CloudSync_DurationSecsFormat" xml:space="preserve">
-    <value>{0} giây</value>
-  </data>
-  <data name="CloudSync_EmailHeader" xml:space="preserve">
-    <value>Địa chỉ email</value>
-  </data>
-  <data name="CloudSync_EmailOtpSentDetail" xml:space="preserve">
-    <value>Đã gửi mã xác minh đến {0}. Có hiệu lực trong 10 phút.</value>
-  </data>
-  <data name="CloudSync_EmailPlaceholder" xml:space="preserve">
-    <value>Nhập địa chỉ email của bạn</value>
-  </data>
-  <data name="CloudSync_ErrAccountNotFound" xml:space="preserve">
-    <value>Không tìm thấy tài khoản nào với email này.</value>
-  </data>
-  <data name="CloudSync_ErrActivationDisabled" xml:space="preserve">
-    <value>Tính năng đổi mã kích hoạt hiện chưa khả dụng.</value>
-  </data>
-  <data name="CloudSync_ErrActivationExhausted" xml:space="preserve">
-    <value>Mã kích hoạt này đã hết lượt đổi.</value>
-  </data>
-  <data name="CloudSync_ErrActivationInvalid" xml:space="preserve">
-    <value>Mã kích hoạt không hợp lệ.</value>
-  </data>
-  <data name="CloudSync_ErrActivationRedeemed" xml:space="preserve">
-    <value>Mã kích hoạt này đã được đổi trên tài khoản này.</value>
-  </data>
-  <data name="CloudSync_ErrArchiveExists" xml:space="preserve">
-    <value>Đã tồn tại bản lưu có tên này. Hãy bật tùy chọn ghi đè để thay thế.</value>
-  </data>
-  <data name="CloudSync_ErrArchiveNotFound" xml:space="preserve">
-    <value>Không tìm thấy bản lưu. Vui lòng làm mới danh sách và thử lại.</value>
-  </data>
-  <data name="CloudSync_ErrAuthRequired" xml:space="preserve">
-    <value>Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.</value>
-  </data>
-  <data name="CloudSync_ErrCaptchaFailed" xml:space="preserve">
-    <value>Xác minh bảo mật đã hết hạn hoặc thất bại. Vui lòng thử lại.</value>
-  </data>
-  <data name="CloudSync_ErrEmailRegistered" xml:space="preserve">
-    <value>Email này đã được đăng ký.</value>
-  </data>
-  <data name="CloudSync_ErrEnterCodeFirst" xml:space="preserve">
-    <value>Vui lòng lấy và nhập mã xác minh email.</value>
-  </data>
-  <data name="CloudSync_ErrFileLimit" xml:space="preserve">
-    <value>Đã đạt giới hạn số lượng tệp lưu. Hãy xóa bớt bản lưu cũ hoặc ghi đè một bản có sẵn.</value>
-  </data>
-  <data name="CloudSync_ErrGeneric" xml:space="preserve">
-    <value>Thao tác thất bại. Vui lòng kiểm tra kết nối mạng và thử lại.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidCredentials" xml:space="preserve">
-    <value>Email hoặc mật khẩu không đúng.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidEmail" xml:space="preserve">
-    <value>Vui lòng nhập địa chỉ email hợp lệ.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidFormat" xml:space="preserve">
-    <value>Kiểm tra tệp lưu thất bại. Vui lòng kiểm tra định dạng tệp có hợp lệ không.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidSlot" xml:space="preserve">
-    <value>Tên bản lưu gồm 1-64 ký tự chữ cái, số, _, - hoặc ., phải bắt đầu bằng chữ/số, không kết thúc bằng dấu chấm và không có hai dấu chấm liên tiếp.</value>
-  </data>
-  <data name="CloudSync_ErrLocked" xml:space="preserve">
-    <value>Tài khoản này đang bị khóa nên không thể truy cập hoặc chỉnh sửa bản lưu đám mây. Vui lòng mở khóa bằng xác minh email trong Lưu trữ đám mây.</value>
-  </data>
-  <data name="CloudSync_ErrOtpAttempts" xml:space="preserve">
-    <value>Bạn đã nhập sai quá nhiều lần. Vui lòng yêu cầu mã mới.</value>
-  </data>
-  <data name="CloudSync_ErrOtpCooldown" xml:space="preserve">
-    <value>Thao tác quá nhanh. Vui lòng đợi một lát rồi thử lại.</value>
-  </data>
-  <data name="CloudSync_ErrOtpExpired" xml:space="preserve">
-    <value>Mã xác minh đã hết hạn. Vui lòng yêu cầu mã mới.</value>
-  </data>
-  <data name="CloudSync_ErrOtpInvalid" xml:space="preserve">
-    <value>Mã xác minh không chính xác.</value>
-  </data>
-  <data name="CloudSync_ErrPasswordLength" xml:space="preserve">
-    <value>Mật khẩu phải dài từ 8-128 ký tự.</value>
-  </data>
-  <data name="CloudSync_ErrPasswordMismatch" xml:space="preserve">
-    <value>Mật khẩu xác nhận không khớp.</value>
-  </data>
-  <data name="CloudSync_ErrPayloadTooLarge" xml:space="preserve">
-    <value>Dung lượng tải lên vượt quá giới hạn cho phép.</value>
-  </data>
-  <data name="CloudSync_ErrQuotaExceeded" xml:space="preserve">
-    <value>Đã đạt hạn mức thao tác hàng ngày. Vui lòng thử lại vào ngày mai sau khi đặt lại.</value>
-  </data>
-  <data name="CloudSync_ErrRateLimited" xml:space="preserve">
-    <value>Quá nhiều yêu cầu. Vui lòng thử lại sau.</value>
-  </data>
-  <data name="CloudSync_ErrServiceUnavailable" xml:space="preserve">
-    <value>Dịch vụ đám mây tạm thời không khả dụng. Vui lòng thử lại sau.</value>
-  </data>
-  <data name="CloudSync_ErrStorageLimit" xml:space="preserve">
-    <value>Không đủ dung lượng đám mây. Hãy xóa bản lưu cũ hoặc đổi mã nâng cấp.</value>
-  </data>
-  <data name="CloudSync_ErrUnsupportedDataType" xml:space="preserve">
-    <value>Loại dữ liệu bản lưu không được hỗ trợ.</value>
-  </data>
-  <data name="CloudSync_FileFilterJson" xml:space="preserve">
-    <value>Tệp bản lưu</value>
-  </data>
-  <data name="CloudSync_FilterAll" xml:space="preserve">
-    <value>Tất cả loại</value>
-  </data>
-  <data name="CloudSync_FilterChallenge" xml:space="preserve">
-    <value>Thử thách định kỳ</value>
-  </data>
-  <data name="CloudSync_FilterPlayTime" xml:space="preserve">
-    <value>Thời gian chơi</value>
-  </data>
-  <data name="CloudSync_FilterUiaf" xml:space="preserve">
-    <value>Thành Tựu</value>
-  </data>
-  <data name="CloudSync_FilterUigf" xml:space="preserve">
-    <value>Lịch sử Cầu Nguyện</value>
-  </data>
-  <data name="CloudSync_GachaAllUidsOption" xml:space="preserve">
-    <value>Gộp tất cả tài khoản cục bộ ({0} UID)</value>
-  </data>
-  <data name="CloudSync_GachaConfirmOverwriteMsg" xml:space="preserve">
-    <value>Ghi đè bản lưu đám mây "{0}" bằng dữ liệu Cầu Nguyện đã chọn?</value>
-  </data>
-  <data name="CloudSync_GachaEmptyCloud" xml:space="preserve">
-    <value>Chưa có bản lưu Cầu Nguyện trên đám mây.</value>
-  </data>
-  <data name="CloudSync_GachaEmptyDesc" xml:space="preserve">
-    <value>Đồng bộ bản lưu Cầu Nguyện đa tài khoản từ đám mây</value>
-  </data>
-  <data name="CloudSync_GachaEmptyTitle" xml:space="preserve">
-    <value>Khôi phục / Quản lý đám mây</value>
-  </data>
-  <data name="CloudSync_GachaExportErrorTitle" xml:space="preserve">
-    <value>Xuất thất bại</value>
-  </data>
-  <data name="CloudSync_GachaImportBtn" xml:space="preserve">
-    <value>Khôi phục</value>
-  </data>
-  <data name="CloudSync_GachaImportedMsg" xml:space="preserve">
-    <value>Đã nhập {1} tài khoản ({2} bản ghi) từ "{0}".</value>
-  </data>
-  <data name="CloudSync_GachaListSummary" xml:space="preserve">
-    <value>{0} bản lưu Cầu Nguyện · Tổng {1}/{2} · Đã dùng {3}/{4}</value>
-  </data>
-  <data name="CloudSync_GachaNoLocalDataHint" xml:space="preserve">
-    <value>Chưa có lịch sử Cầu Nguyện cục bộ. Bạn vẫn có thể khôi phục từ danh sách bản lưu đám mây bên dưới.</value>
-  </data>
-  <data name="CloudSync_GachaNoRecordsSelected" xml:space="preserve">
-    <value>Không có bản ghi Cầu Nguyện hợp lệ nào cho tài khoản đã chọn.</value>
-  </data>
-  <data name="CloudSync_GachaNotSignedInMsg" xml:space="preserve">
-    <value>Vui lòng đăng nhập Lưu trữ đám mây Astra Launcher trước khi quản lý bản lưu Cầu Nguyện.</value>
-  </data>
-  <data name="CloudSync_GachaSourceHeader" xml:space="preserve">
-    <value>Dữ liệu tài khoản cục bộ cần tải lên</value>
-  </data>
-  <data name="CloudSync_GachaTitle" xml:space="preserve">
-    <value>Phân tích Cầu Nguyện · Lưu trữ đám mây Astra Launcher</value>
-  </data>
-  <data name="CloudSync_GachaToolbarBtn" xml:space="preserve">
-    <value>Đồng bộ đám mây</value>
-  </data>
-  <data name="CloudSync_GachaUidOptionFormat" xml:space="preserve">
-    <value>UID {0} ({1} bản ghi)</value>
-  </data>
-  <data name="CloudSync_GachaUploadBtn" xml:space="preserve">
-    <value>Tải lịch sử Cầu Nguyện đã chọn lên</value>
-  </data>
-  <data name="CloudSync_GotoUnlockBtn" xml:space="preserve">
-    <value>Đi tới mở khóa</value>
-  </data>
-  <data name="CloudSync_HintTitle" xml:space="preserve">
-    <value>Thông báo</value>
-  </data>
-  <data name="CloudSync_InputCurrentPwd" xml:space="preserve">
-    <value>Nhập mật khẩu hiện tại để xác nhận</value>
-  </data>
-  <data name="CloudSync_InputOtpRequired" xml:space="preserve">
-    <value>Vui lòng nhập mã xác minh email.</value>
-  </data>
-  <data name="CloudSync_LabelAutoLogin" xml:space="preserve">
-    <value>Tự động đăng nhập</value>
-  </data>
-  <data name="CloudSync_LabelEmail" xml:space="preserve">
-    <value>Email</value>
-  </data>
-  <data name="CloudSync_LabelLockedAt" xml:space="preserve">
-    <value>Khóa lúc</value>
-  </data>
-  <data name="CloudSync_LabelStatus" xml:space="preserve">
-    <value>Trạng thái</value>
-  </data>
-  <data name="CloudSync_LoadingArchivesText" xml:space="preserve">
-    <value>Đang tải bản lưu đám mây...</value>
-  </data>
-  <data name="CloudSync_LockAccountBtn" xml:space="preserve">
-    <value>Khóa tài khoản (Xác minh email)</value>
-  </data>
-  <data name="CloudSync_LockBlockedDelete" xml:space="preserve">
-    <value>Không thể xóa tài khoản đang bị khóa. Vui lòng mở khóa qua xác minh email trước.</value>
-  </data>
-  <data name="CloudSync_LockDesc" xml:space="preserve">
-    <value>Khóa tài khoản sẽ chặn quyền truy cập bản lưu đám mây và ngăn xóa tài khoản cho đến khi bạn tự xác minh qua email để mở khóa.</value>
-  </data>
-  <data name="CloudSync_LockedBannerDetail" xml:space="preserve">
-    <value>Không thể xem hạn mức hoặc quản lý bản lưu đám mây khi đang bị khóa. Hãy mở khóa trong Tài khoản &amp; Bảo mật.</value>
-  </data>
-  <data name="CloudSync_LockedBannerTitle" xml:space="preserve">
-    <value>Tài khoản đã bị khóa</value>
-  </data>
-  <data name="CloudSync_LockHint" xml:space="preserve">
-    <value>Lưu ý: Khóa tài khoản sẽ tạm dừng việc xem, tải lên hoặc xóa bản lưu đám mây và ngăn xóa tài khoản cho đến khi bạn mở khóa thủ công qua xác minh email.</value>
-  </data>
-  <data name="CloudSync_LockTitle" xml:space="preserve">
-    <value>Khóa tài khoản</value>
-  </data>
-  <data name="CloudSync_LoginFailedTitle" xml:space="preserve">
-    <value>Đăng nhập thất bại</value>
-  </data>
-  <data name="CloudSync_LogoutBtn" xml:space="preserve">
-    <value>Đăng xuất</value>
-  </data>
-  <data name="CloudSync_LogoutConfirmText" xml:space="preserve">
-    <value>Đăng xuất khỏi tài khoản lưu trữ đám mây Astra Launcher trên thiết bị này?</value>
-  </data>
-  <data name="CloudSync_LogoutRevokeAllCheck" xml:space="preserve">
-    <value>Đồng thời đăng xuất trên tất cả các thiết bị khác</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessDetail" xml:space="preserve">
-    <value>Đã xóa trạng thái đăng nhập cục bộ.</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessTitle" xml:space="preserve">
-    <value>Đã đăng xuất</value>
-  </data>
-  <data name="CloudSync_ModeLogin" xml:space="preserve">
-    <value>Đăng nhập</value>
-  </data>
-  <data name="CloudSync_ModeRegister" xml:space="preserve">
-    <value>Đăng ký</value>
-  </data>
-  <data name="CloudSync_ModeReset" xml:space="preserve">
-    <value>Đặt lại mật khẩu</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccess" xml:space="preserve">
-    <value>Đã đổi mã</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccessDetail" xml:space="preserve">
-    <value>Đổi mã kích hoạt thành công. Hạn mức nâng cấp đã có hiệu lực.</value>
-  </data>
-  <data name="CloudSync_MsgCancelled" xml:space="preserve">
-    <value>Đã hủy</value>
-  </data>
-  <data name="CloudSync_MsgCaptchaCancelled" xml:space="preserve">
-    <value>Đã hủy xác minh bảo mật.</value>
-  </data>
-  <data name="CloudSync_MsgDeleteAllSuccess" xml:space="preserve">
-    <value>Đã xóa {0} bản lưu đám mây.</value>
-  </data>
-  <data name="CloudSync_MsgDeleteSuccess" xml:space="preserve">
-    <value>Đã xóa bản lưu đám mây "{0}".</value>
-  </data>
-  <data name="CloudSync_MsgLockedSuccess" xml:space="preserve">
-    <value>Tài khoản của bạn hiện đã bị khóa.</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedDetail" xml:space="preserve">
-    <value>Đã đăng nhập, nhưng tài khoản này đang bị khóa. Vui lòng xác minh qua email để mở khóa trước khi truy cập bản lưu đám mây.</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedTitle" xml:space="preserve">
-    <value>Đã đăng nhập (Tài khoản bị khóa)</value>
-  </data>
-  <data name="CloudSync_MsgLoginRequiredFirst" xml:space="preserve">
-    <value>Vui lòng đăng nhập trước.</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccess" xml:space="preserve">
-    <value>Đã đăng nhập</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccessDetail" xml:space="preserve">
-    <value>Đăng nhập thành công. Đồng bộ đám mây đã sẵn sàng.</value>
-  </data>
-  <data name="CloudSync_MsgOverwritten" xml:space="preserve">
-    <value>Đã ghi đè bản lưu đám mây "{0}".</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccess" xml:space="preserve">
-    <value>Đã tạo tài khoản</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccessDetail" xml:space="preserve">
-    <value>Đăng ký tài khoản thành công và đã tự động đăng nhập.</value>
-  </data>
-  <data name="CloudSync_MsgRenameSuccess" xml:space="preserve">
-    <value>Đã đổi tên thành "{0}".</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccess" xml:space="preserve">
-    <value>Đã đặt lại mật khẩu</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccessDetail" xml:space="preserve">
-    <value>Đã cập nhật mật khẩu. Vui lòng đăng nhập bằng mật khẩu mới.</value>
-  </data>
-  <data name="CloudSync_MsgUnlockedSuccess" xml:space="preserve">
-    <value>Đã mở khóa tài khoản. Các tính năng lưu trữ đám mây đã được khôi phục.</value>
-  </data>
-  <data name="CloudSync_MsgUploadedNew" xml:space="preserve">
-    <value>Đã tải lên bản lưu "{0}".</value>
-  </data>
-  <data name="CloudSync_MsgUploadFailedTitle" xml:space="preserve">
-    <value>Tải lên thất bại</value>
-  </data>
-  <data name="CloudSync_MsgUploadSuccess" xml:space="preserve">
-    <value>Đã tải lên</value>
-  </data>
-  <data name="CloudSync_NavAccount" xml:space="preserve">
-    <value>Tài khoản &amp; Bảo mật</value>
-  </data>
-  <data name="CloudSync_NavArchives" xml:space="preserve">
-    <value>Bản lưu đám mây</value>
-  </data>
-  <data name="CloudSync_NavQuota" xml:space="preserve">
-    <value>Hạn mức &amp; Nâng cấp</value>
-  </data>
-  <data name="CloudSync_NotLockedText" xml:space="preserve">
-    <value>Chưa khóa</value>
-  </data>
-  <data name="CloudSync_NotLoggedInShort" xml:space="preserve">
-    <value>Chưa đăng nhập</value>
-  </data>
-  <data name="CloudSync_NotSignedInDialogTitle" xml:space="preserve">
-    <value>Chưa đăng nhập đám mây Astra Launcher</value>
-  </data>
-  <data name="CloudSync_OpenBtn" xml:space="preserve">
-    <value>Mở</value>
-  </data>
-  <data name="CloudSync_OpenCenterBtn" xml:space="preserve">
-    <value>Mở Lưu trữ đám mây</value>
-  </data>
-  <data name="CloudSync_OpenFileFailedTitle" xml:space="preserve">
-    <value>Mở tệp thất bại</value>
-  </data>
-  <data name="CloudSync_OtpHeader" xml:space="preserve">
-    <value>Mã xác minh email</value>
-  </data>
-  <data name="CloudSync_OtpPlaceholder" xml:space="preserve">
-    <value>Nhập mã 6 chữ số</value>
-  </data>
-  <data name="CloudSync_OtpSendingBtn" xml:space="preserve">
-    <value>Đang gửi…</value>
-  </data>
-  <data name="CloudSync_OtpResendIn" xml:space="preserve">
-    <value>Gửi lại sau {0} giây</value>
-  </data>
-  <data name="CloudSync_OtpSentTitle" xml:space="preserve">
-    <value>Đã gửi mã</value>
-  </data>
-  <data name="CloudSync_OverwriteExistingCheck" xml:space="preserve">
-    <value>Ghi đè nếu đã tồn tại bản lưu cùng tên</value>
-  </data>
-  <data name="CloudSync_OverwriteFailedTitle" xml:space="preserve">
-    <value>Ghi đè thất bại</value>
-  </data>
-  <data name="CloudSync_OverwriteSuccessTitle" xml:space="preserve">
-    <value>Đã ghi đè</value>
-  </data>
-  <data name="CloudSync_PasswordHeader" xml:space="preserve">
-    <value>Mật khẩu</value>
-  </data>
-  <data name="CloudSync_PasswordNewHeader" xml:space="preserve">
-    <value>Mật khẩu mới</value>
-  </data>
-  <data name="CloudSync_PasswordPlaceholder" xml:space="preserve">
-    <value>Nhập mật khẩu từ 8-128 ký tự</value>
-  </data>
-  <data name="CloudSync_ShowPassword" xml:space="preserve">
-    <value>Hiện mật khẩu</value>
-  </data>
-  <data name="CloudSync_HidePassword" xml:space="preserve">
-    <value>Ẩn mật khẩu</value>
-  </data>
-  <data name="CloudSync_PasswordRequired" xml:space="preserve">
-    <value>Vui lòng nhập mật khẩu.</value>
-  </data>
-  <data name="CloudSync_PasswordSetHeader" xml:space="preserve">
-    <value>Mật khẩu</value>
-  </data>
-  <data name="CloudSync_PlayTimeConfirmOverwriteMsg" xml:space="preserve">
-    <value>Ghi đè bản lưu đám mây "{0}" bằng dữ liệu thời gian chơi cục bộ?</value>
-  </data>
-  <data name="CloudSync_PlayTimeEmptyCloud" xml:space="preserve">
-    <value>Chưa có bản lưu thời gian chơi trên đám mây. Nhập tên ở trên để tải bản ghi hiện tại lên.</value>
-  </data>
-  <data name="CloudSync_PlayTimeListSummary" xml:space="preserve">
-    <value>{0} bản lưu thời gian chơi · Tổng {1}/{2} · {3}/{4}</value>
-  </data>
-  <data name="CloudSync_PlayTimeLocalSummaryFormat" xml:space="preserve">
-    <value>Bản ghi cục bộ: {0} ngày · Tổng {1} ({2} đoạn)</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedAddedFormat" xml:space="preserve">
-    <value>Đã cộng thêm +{1} từ "{0}". Tổng thời gian chơi: {2}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedNoGainFormat" xml:space="preserve">
-    <value>Đã đồng bộ "{0}": không có thời gian chơi mới (các khoảng thời gian bị trùng hoặc không vượt quá tổng cục bộ). Tổng: {1}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedOverlapFormat" xml:space="preserve">
-    <value>Đã cộng thêm +{1} từ "{0}" (đã lọc trùng {2} khoảng thời gian chồng lấp). Tổng: {3}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeFailedTitle" xml:space="preserve">
-    <value>Gộp thời gian chơi thất bại</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeImportBtn" xml:space="preserve">
-    <value>Gộp &amp; Nhập</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeSuccessTitle" xml:space="preserve">
-    <value>Đã gộp thời gian chơi</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeTip" xml:space="preserve">
-    <value>Tải xuống sẽ cộng dồn vào bản ghi cục bộ: thời gian chơi hiện có không bao giờ giảm, và các khoảng thời gian chồng lấp sẽ tự động được loại bỏ trùng lặp.</value>
-  </data>
-  <data name="CloudSync_PlayTimeNotSignedInMsg" xml:space="preserve">
-    <value>Vui lòng đăng nhập Lưu trữ đám mây Astra Launcher trước để tải lên hoặc đồng bộ bản ghi thời gian chơi.</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncBtn" xml:space="preserve">
-    <value>Đồng bộ đám mây</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncTooltip" xml:space="preserve">
-    <value>Tải lên hoặc gộp cộng dồn bản lưu thời gian chơi trên đám mây</value>
-  </data>
-  <data name="CloudSync_PlayTimeTitle" xml:space="preserve">
-    <value>Thời gian chơi · Lưu trữ đám mây Astra Launcher</value>
-  </data>
-  <data name="CloudSync_PlayTimeUploadBtn" xml:space="preserve">
-    <value>Tải thời gian chơi hiện tại lên</value>
-  </data>
-  <data name="CloudSync_QuotaDefaultSubtitle" xml:space="preserve">
-    <value>Làm mới để xem dung lượng hiện tại và chi tiết mức dùng hàng ngày</value>
-  </data>
-  <data name="CloudSync_QuotaDeletesLabel" xml:space="preserve">
-    <value>Số lần xóa hàng ngày</value>
-  </data>
-  <data name="CloudSync_QuotaFailedTitle" xml:space="preserve">
-    <value>Không thể tải hạn mức</value>
-  </data>
-  <data name="CloudSync_QuotaFilesLabel" xml:space="preserve">
-    <value>Tệp bản lưu</value>
-  </data>
-  <data name="CloudSync_QuotaFilesValue" xml:space="preserve">
-    <value>{0} / {1} tệp (còn {2})</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadyLocked" xml:space="preserve">
-    <value>Tài khoản đang bị khóa. Xác minh qua email để mở khóa trước khi xem hạn mức.</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadySignIn" xml:space="preserve">
-    <value>Vui lòng đăng nhập tài khoản đám mây Astra Launcher trong mục Tài khoản &amp; Bảo mật.</value>
-  </data>
-  <data name="CloudSync_QuotaOpsLabel" xml:space="preserve">
-    <value>Thao tác hàng ngày</value>
-  </data>
-  <data name="CloudSync_QuotaRefreshBtn" xml:space="preserve">
-    <value>Làm mới</value>
-  </data>
-  <data name="CloudSync_QuotaResetInfo" xml:space="preserve">
-    <value>Ngày: {0} · Đặt lại tiếp theo: {1}</value>
-  </data>
-  <data name="CloudSync_QuotaStorageLabel" xml:space="preserve">
-    <value>Dung lượng đám mây</value>
-  </data>
-  <data name="CloudSync_QuotaStorageValue" xml:space="preserve">
-    <value>{0} / {1} (còn {2})</value>
-  </data>
-  <data name="CloudSync_QuotaTitle" xml:space="preserve">
-    <value>Dung lượng đám mây &amp; Hạn mức hàng ngày</value>
-  </data>
-  <data name="CloudSync_QuotaUploadsLabel" xml:space="preserve">
-    <value>Số lần tải lên / ghi đè hàng ngày</value>
-  </data>
-  <data name="CloudSync_QuotaUsedRemaining" xml:space="preserve">
-    <value>Đã dùng {0} / {1} (còn {2})</value>
-  </data>
-  <data name="CloudSync_ReadFileFailedTitle" xml:space="preserve">
-    <value>Đọc tệp thất bại</value>
-  </data>
-  <data name="CloudSync_RefreshBtn" xml:space="preserve">
-    <value>Làm mới</value>
-  </data>
-  <data name="CloudSync_RefreshDoneTitle" xml:space="preserve">
-    <value>Đã làm mới</value>
-  </data>
-  <data name="CloudSync_RefreshFailedTitle" xml:space="preserve">
-    <value>Làm mới thất bại</value>
-  </data>
-  <data name="CloudSync_RefreshListBtn" xml:space="preserve">
-    <value>Làm mới</value>
-  </data>
-  <data name="CloudSync_RefreshStatusBtn" xml:space="preserve">
-    <value>Làm mới</value>
-  </data>
-  <data name="CloudSync_RefreshStatusResultFormat" xml:space="preserve">
-    <value>Trạng thái tài khoản: {0}.</value>
-  </data>
-  <data name="CloudSync_RegisterFailedTitle" xml:space="preserve">
-    <value>Đăng ký thất bại</value>
-  </data>
-  <data name="CloudSync_RenameConfirmBtn" xml:space="preserve">
-    <value>Đổi tên</value>
-  </data>
-  <data name="CloudSync_RenameFailedTitle" xml:space="preserve">
-    <value>Đổi tên thất bại</value>
-  </data>
-  <data name="CloudSync_RenameNewHeader" xml:space="preserve">
-    <value>Tên bản lưu mới</value>
-  </data>
-  <data name="CloudSync_RenameOldName" xml:space="preserve">
-    <value>Tên hiện tại: {0}</value>
-  </data>
-  <data name="CloudSync_RenameOverwriteCheck" xml:space="preserve">
-    <value>Ghi đè nếu tên đích đã tồn tại</value>
-  </data>
-  <data name="CloudSync_RenameSuccessTitle" xml:space="preserve">
-    <value>Đã đổi tên</value>
-  </data>
-  <data name="CloudSync_RenameTitle" xml:space="preserve">
-    <value>Đổi tên bản lưu đám mây</value>
-  </data>
-  <data name="CloudSync_ResetFailedTitle" xml:space="preserve">
-    <value>Đặt lại mật khẩu thất bại</value>
-  </data>
-  <data name="CloudSync_SaveFileFailedTitle" xml:space="preserve">
-    <value>Lưu tệp thất bại</value>
-  </data>
-  <data name="CloudSync_SaveSuccessDetail" xml:space="preserve">
-    <value>Đã lưu bản lưu đám mây "{0}" tới {1}.</value>
-  </data>
-  <data name="CloudSync_SaveSuccessTitle" xml:space="preserve">
-    <value>Đã lưu</value>
-  </data>
-  <data name="CloudSync_SecurityActionsTitle" xml:space="preserve">
-    <value>Bảo mật &amp; Tài khoản</value>
-  </data>
-  <data name="CloudSync_SelectedFileFormat" xml:space="preserve">
-    <value>Đã chọn: {0}</value>
-  </data>
-  <data name="CloudSync_SendFailedTitle" xml:space="preserve">
-    <value>Gửi thất bại</value>
-  </data>
-  <data name="CloudSync_SendingEmail" xml:space="preserve">
-    <value>Đang gửi email xác minh...</value>
-  </data>
-  <data name="CloudSync_SendOtpBtn" xml:space="preserve">
-    <value>Gửi mã</value>
-  </data>
-  <data name="CloudSync_SessionExpiredTitle" xml:space="preserve">
-    <value>Phiên đăng nhập đã hết hạn</value>
-  </data>
-  <data name="CloudSync_SettingsCaption" xml:space="preserve">
-    <value>Quản lý tài khoản đám mây, dung lượng và hạn mức hàng ngày, cũng như đồng bộ Thành Tựu và lịch sử Cầu Nguyện</value>
-  </data>
-  <data name="CloudSync_SettingsTitle" xml:space="preserve">
-    <value>Lưu trữ đám mây Astra Launcher</value>
-  </data>
-  <data name="CloudSync_SizeSummaryFormat" xml:space="preserve">
-    <value>{0} (gốc {1})</value>
-  </data>
-  <data name="CloudSync_StartUploadBtn" xml:space="preserve">
-    <value>Tải lên</value>
-  </data>
-  <data name="CloudSync_StatusLocked" xml:space="preserve">
-    <value>Đã khóa</value>
-  </data>
-  <data name="CloudSync_StatusNormal" xml:space="preserve">
-    <value>Bình thường</value>
-  </data>
-  <data name="CloudSync_StatusSuffixLocked" xml:space="preserve">
-    <value>{0} · Đã khóa</value>
-  </data>
-  <data name="CloudSync_StatusSuffixNormal" xml:space="preserve">
-    <value>{0} · Bình thường</value>
-  </data>
-  <data name="CloudSync_SubmitLogin" xml:space="preserve">
-    <value>Đăng nhập</value>
-  </data>
-  <data name="CloudSync_SubmitRegister" xml:space="preserve">
-    <value>Đăng ký &amp; Đăng nhập</value>
-  </data>
-  <data name="CloudSync_SubmitReset" xml:space="preserve">
-    <value>Đặt lại mật khẩu</value>
-  </data>
-  <data name="CloudSync_TypeBadgeChallenge" xml:space="preserve">
-    <value>Thử thách định kỳ</value>
-  </data>
-  <data name="CloudSync_TypeBadgePlayTime" xml:space="preserve">
-    <value>Thời gian chơi</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUiaf" xml:space="preserve">
-    <value>Thành Tựu</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUigf" xml:space="preserve">
-    <value>Cầu Nguyện</value>
-  </data>
-  <data name="CloudSync_UnlockAccountBtn" xml:space="preserve">
-    <value>Mở khóa tài khoản (Xác minh email)</value>
-  </data>
-  <data name="CloudSync_UnlockDesc" xml:space="preserve">
-    <value>Hoàn tất xác minh email để mở khóa tài khoản và khôi phục quyền truy cập lưu trữ đám mây.</value>
-  </data>
-  <data name="CloudSync_UnlockTitle" xml:space="preserve">
-    <value>Mở khóa tài khoản</value>
-  </data>
-  <data name="CloudSync_UpgradeActiveFormat" xml:space="preserve">
-    <value>Gói nâng cấp có hiệu lực đến: {0}{1}</value>
-  </data>
-  <data name="CloudSync_UpgradeDeltaFormat" xml:space="preserve">
-    <value> (Dung lượng +{0}, Tệp +{1}, Tải lên +{2}, Xóa +{3}, Thao tác +{4})</value>
-  </data>
-  <data name="CloudSync_UpgradeDisclaimer" xml:space="preserve">
-    <value>Mã đổi chỉ dùng cho mục đích gỡ lỗi của nhà phát triển và không thể mua.</value>
-  </data>
-  <data name="CloudSync_UpgradeInactive" xml:space="preserve">
-    <value>Chưa kích hoạt gói nâng cấp. Đổi một mã kích hoạt hợp lệ để mở rộng dung lượng và giới hạn hàng ngày.</value>
-  </data>
-  <data name="CloudSync_UpgradeTitle" xml:space="preserve">
-    <value>Mã nâng cấp hạn mức</value>
-  </data>
-  <data name="CloudSync_UploadDataTypeHeader" xml:space="preserve">
-    <value>Loại dữ liệu</value>
-  </data>
-  <data name="CloudSync_UploadFileDialogTitle" xml:space="preserve">
-    <value>Tải lên bản lưu cục bộ</value>
-  </data>
-  <data name="CloudSync_UploadLocalBtn" xml:space="preserve">
-    <value>Tải tệp cục bộ lên</value>
-  </data>
-  <data name="CloudSync_UploadTypeChallengeOption" xml:space="preserve">
-    <value>Bản ghi thử thách định kỳ</value>
-  </data>
-  <data name="CloudSync_UploadTypePlayTimeOption" xml:space="preserve">
-    <value>Bản ghi thời gian chơi</value>
-  </data>
-  <data name="CloudSync_UploadTypeUiafOption" xml:space="preserve">
-    <value>Thành Tựu</value>
-  </data>
-  <data name="CloudSync_UploadTypeUigfOption" xml:space="preserve">
-    <value>Lịch sử Cầu Nguyện</value>
-  </data>
-  <data name="CloudSync_WindowTitle" xml:space="preserve">
-    <value>Lưu trữ đám mây Astra Launcher</value>
-  </data>
   <data name="Settings_SslCheck_Title" xml:space="preserve">
     <value>Kiểm tra chứng chỉ SSL</value>
   </data>
@@ -10602,12 +8339,6 @@ Chi tiết: {0}</value>
   </data>
   <data name="SslCheck_DialogTitle" xml:space="preserve">
     <value>Kết quả kiểm tra chứng chỉ SSL</value>
-  </data>
-  <data name="SslCheck_CheckingInitial" xml:space="preserve">
-    <value>Đang thu thập và gộp nhóm các địa chỉ HTTPS theo tên miền...</value>
-  </data>
-  <data name="SslCheck_CheckingProgress" xml:space="preserve">
-    <value>Đang phân giải và kiểm tra các tên miền duy nhất ({0}/{1}): {2}</value>
   </data>
   <data name="SslCheck_NoEndpoints" xml:space="preserve">
     <value>Không tìm thấy tên miền HTTPS hợp lệ nào.</value>
@@ -10755,9 +8486,6 @@ Chi tiết: {0}</value>
   </data>
   <data name="SslCheck_QuicSummary_Timeout" xml:space="preserve">
     <value>QUIC quá hạn</value>
-  </data>
-  <data name="CloudSync_NavHutao" xml:space="preserve">
-    <value>Hutao Cloud</value>
   </data>
   <data name="HutaoSync_SectionTitle" xml:space="preserve">
     <value>Hutao Cloud</value>
@@ -11097,96 +8825,6 @@ Chi tiết: {0}</value>
   </data>
   <data name="HutaoSync_ErrSelectChallengeFirst" xml:space="preserve">
     <value>Vui lòng chọn ít nhất một bản ghi khiêu chiến để tải lên</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentDefault" xml:space="preserve">
-    <value>Hồ sơ Thành Tựu đang sử dụng</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentNamedFormat" xml:space="preserve">
-    <value>Hồ sơ đang sử dụng ({0})</value>
-  </data>
-  <data name="CloudSync_UiafTargetNamedFormat" xml:space="preserve">
-    <value>Hồ sơ sao lưu cục bộ: {0}</value>
-  </data>
-  <data name="CloudSync_UiafTargetNewProfile" xml:space="preserve">
-    <value>Tạo hồ sơ Thành Tựu cục bộ mới...</value>
-  </data>
-  <data name="CloudSync_UiafDefaultProfileName" xml:space="preserve">
-    <value>Hồ sơ mặc định</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileEmptyErr" xml:space="preserve">
-    <value>Vui lòng nhập tên cho hồ sơ Thành Tựu mới</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileExistsErr" xml:space="preserve">
-    <value>Đã tồn tại hồ sơ Thành Tựu cùng tên</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailed" xml:space="preserve">
-    <value>Nhập bản lưu Thành Tựu thất bại. Vui lòng kiểm tra dữ liệu bản lưu.</value>
-  </data>
-  <data name="CloudSync_UiafImportDialogTitle" xml:space="preserve">
-    <value>Nhập bản lưu Thành Tựu vào phần mềm</value>
-  </data>
-  <data name="CloudSync_UiafImportSummaryFormat" xml:space="preserve">
-    <value>Bản lưu đám mây này chứa {0} bản ghi Thành Tựu ({1} đã hoàn thành). Chọn hồ sơ Thành Tựu cục bộ muốn nhập vào:</value>
-  </data>
-  <data name="CloudSync_UiafTargetHeader" xml:space="preserve">
-    <value>Hồ sơ đích</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileHeader" xml:space="preserve">
-    <value>Tên hồ sơ mới</value>
-  </data>
-  <data name="CloudSync_UiafNewProfilePlaceholder" xml:space="preserve">
-    <value>Nhập tên hồ sơ cục bộ mới</value>
-  </data>
-  <data name="CloudSync_UiafImportTip" xml:space="preserve">
-    <value>Khi gộp sẽ giữ lại tiến độ cao hơn và các Thành Tựu đã hoàn thành, không ghi đè những mục đã xong.</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessTitle" xml:space="preserve">
-    <value>Đã nhập Thành Tựu</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessFormat" xml:space="preserve">
-    <value>Đã nhập bản lưu đám mây '{0}' vào hồ sơ cục bộ '{1}' và cập nhật {2} Thành Tựu.</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailedTitle" xml:space="preserve">
-    <value>Nhập Thành Tựu thất bại</value>
-  </data>
-  <data name="CloudSync_UigfImportDialogTitle" xml:space="preserve">
-    <value>Nhập bản lưu Cầu Nguyện vào phần mềm</value>
-  </data>
-  <data name="CloudSync_UigfImportSummary" xml:space="preserve">
-    <value>Chọn UID nhân vật muốn nhập vào Lịch sử Cầu Nguyện cục bộ:</value>
-  </data>
-  <data name="CloudSync_UigfImportTip" xml:space="preserve">
-    <value>Các bản ghi sẽ được gộp gọn gàng theo ID mà không làm mất lịch sử Cầu Nguyện cục bộ hiện có.</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessTitle" xml:space="preserve">
-    <value>Đã nhập lịch sử Cầu Nguyện</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessFormat" xml:space="preserve">
-    <value>Đã gộp {1} nhân vật ({2} bản ghi đã xử lý, UID hiện tại {3}) từ bản lưu '{0}' vào Lịch sử Cầu Nguyện cục bộ.</value>
-  </data>
-  <data name="CloudSync_UigfMergeFailedTitle" xml:space="preserve">
-    <value>Nhập lịch sử Cầu Nguyện thất bại</value>
-  </data>
-  <data name="CloudSync_ImportConfirmBtn" xml:space="preserve">
-    <value>Nhập</value>
-  </data>
-  <data name="CloudSync_AccountHutaoTitle" xml:space="preserve">
-    <value>Tài khoản Hutao Cloud</value>
-  </data>
-  <data name="CloudSync_AccountHutaoDesc" xml:space="preserve">
-    <value>Đăng nhập và quản lý tài khoản Hutao Cloud của bạn tại đây. Khi lưu vào hoặc tải lên từ bản lưu đám mây, bạn vẫn cần đăng nhập và mở khóa tài khoản Đồng bộ Đám mây Astra Launcher.</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedOut" xml:space="preserve">
-    <value>Chưa đăng nhập Hutao Cloud</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedInFormat" xml:space="preserve">
-    <value>Đã đăng nhập với tên: {0}</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignInBtn" xml:space="preserve">
-    <value>Đăng nhập</value>
-  </data>
-  <data name="CloudSync_AccountHutaoManageBtn" xml:space="preserve">
-    <value>Quản lý</value>
   </data>
   <data name="HutaoSync_SubTabAccount" xml:space="preserve">
     <value>Tài khoản Hutao</value>
@@ -11649,9 +9287,6 @@ Không thể tải tiểu sử.</value>
   <data name="Account_InvalidLoginRelogin" xml:space="preserve">
     <value>Thông tin đăng nhập không hợp lệ. Vui lòng đăng nhập lại tài khoản cộng đồng.</value>
   </data>
-  <data name="Account_MissingHoyolabUidCookie" xml:space="preserve">
-    <value>Thiếu HoYoLAB UID trong Cookie</value>
-  </data>
   <data name="Account_Removed" xml:space="preserve">
     <value>Đã xóa tài khoản cộng đồng.</value>
   </data>
@@ -11929,12 +9564,6 @@ Tiếp tục?</value>
   <data name="Cache_EmptyDownloadedFile" xml:space="preserve">
     <value>Tệp bộ nhớ đệm tải về bị trống.</value>
   </data>
-  <data name="Checkin_Game_hk4e_cn" xml:space="preserve">
-    <value>Genshin Impact</value>
-  </data>
-  <data name="CheckinCalendar_MonthTitle_Format" xml:space="preserve">
-    <value>Lịch điểm danh tháng {0}</value>
-  </data>
   <data name="CloudCredential_AddUidCapturedTitle_Format" xml:space="preserve">
     <value>Thêm thông tin đăng nhập Cloud Gaming - {0} (Đã lấy)</value>
   </data>
@@ -11970,18 +9599,6 @@ Tiếp tục?</value>
   </data>
   <data name="Common_Warning" xml:space="preserve">
     <value>Cảnh báo</value>
-  </data>
-  <data name="CommunityPage_AccountNickname_Format" xml:space="preserve">
-    <value>Biệt danh tài khoản: {0}</value>
-  </data>
-  <data name="CommunityPage_WelcomeDesc" xml:space="preserve">
-    <value>Diễn đàn này do CodeCubist và Vanilla đồng sáng lập và được vận hành thông qua Astra Launcher.
-
-Khác với QQ Channels hay Miyoushe, diễn đàn không nhằm thay thế chúng mà giúp người chơi chia sẻ dễ dàng hơn và nhận giải đáp nhanh hơn. Bạn có thể đăng nội dung trò chơi, hỏi về trình khởi chạy hoặc chia sẻ đời sống hàng ngày miễn là tuân thủ quy định cộng đồng.
-
-Chúng tôi cũng đăng thông báo cập nhật phần mềm tại đây và bạn có thể trò chuyện trực tiếp với nhà phát triển.
-
-Trang web hiện đang trong giai đoạn vận hành thử nghiệm; nếu đạt hiệu quả tốt, chúng tôi dự kiến sẽ tái cấu trúc và ra mắt chính thức.</value>
   </data>
   <data name="ControlPanel_SecurityTipTitle" xml:space="preserve">
     <value>Lưu ý bảo mật</value>
@@ -12426,9 +10043,6 @@ Người dùng Global vẫn có thể nhập lịch sử Cầu Nguyện thông q
   <data name="HighCpuUsage_SampleUsage_Format" xml:space="preserve">
     <value>Mức sử dụng CPU lấy mẫu gần nhất: {0:F1}%</value>
   </data>
-  <data name="HoyolabCheckin_Title" xml:space="preserve">
-    <value>Tự động điểm danh HoYoLAB</value>
-  </data>
   <data name="Inventory_ApiRequestFailed" xml:space="preserve">
     <value>Yêu cầu API túi đồ thất bại. Vui lòng kiểm tra trạng thái đăng nhập và ủy quyền của nhân vật này.</value>
   </data>
@@ -12443,9 +10057,6 @@ Người dùng Global vẫn có thể nhập lịch sử Cầu Nguyện thông q
   </data>
   <data name="Inventory_LoginRequired" xml:space="preserve">
     <value>Vui lòng đăng nhập tài khoản Miyoushe trước</value>
-  </data>
-  <data name="Inventory_RequestingMiyoushe" xml:space="preserve">
-    <value>Đang truy vấn Miyoushe...</value>
   </data>
   <data name="Inventory_SyncFailed_Format" xml:space="preserve">
     <value>Đồng bộ thất bại: {0}</value>
@@ -12564,12 +10175,6 @@ Người dùng Global vẫn có thể nhập lịch sử Cầu Nguyện thông q
   <data name="LoginQR_ScanRejected" xml:space="preserve">
     <value>Yêu cầu quét bị từ chối</value>
   </data>
-  <data name="LoginQR_ScanWithMiyoushe" xml:space="preserve">
-    <value>Quét mã QR bằng ứng dụng Miyoushe</value>
-  </data>
-  <data name="LoginQR_ScanWithMiyousheOrGame" xml:space="preserve">
-    <value>Quét mã QR bằng Miyoushe hoặc trong trò chơi</value>
-  </data>
   <data name="LoginQR_SendCaptchaException_Format" xml:space="preserve">
     <value>Lỗi gửi: {0}</value>
   </data>
@@ -12596,63 +10201,6 @@ Người dùng Global vẫn có thể nhập lịch sử Cầu Nguyện thông q
   </data>
   <data name="MapPage_TopMostOn" xml:space="preserve">
     <value>Luôn ở trên cùng (Bật)</value>
-  </data>
-  <data name="Miyoushe_CommentLengthLimit" xml:space="preserve">
-    <value>Bình luận phải dài từ 1 đến 1000 ký tự</value>
-  </data>
-  <data name="Miyoushe_DeviceIdentityIncomplete" xml:space="preserve">
-    <value>Thông tin định danh thiết bị của tài khoản Miyoushe không đầy đủ</value>
-  </data>
-  <data name="Miyoushe_InteractiveFallback" xml:space="preserve">
-    <value>[Nội dung tương tác: xem trong bài viết gốc]</value>
-  </data>
-  <data name="Miyoushe_InvalidId" xml:space="preserve">
-    <value>ID Miyoushe không hợp lệ</value>
-  </data>
-  <data name="Miyoushe_LibraryLoadFailedIO" xml:space="preserve">
-    <value>Không thể đọc tệp mục yêu thích cục bộ (tệp gốc đã được giữ lại). Hãy sửa tệp và mở lại cửa sổ.</value>
-  </data>
-  <data name="Miyoushe_LoginCnAccountFirst" xml:space="preserve">
-    <value>Hãy đăng nhập tài khoản Miyoushe CN trong phần Tài khoản trước, sau đó chọn tài khoản đó</value>
-  </data>
-  <data name="Miyoushe_NoPendingVerify" xml:space="preserve">
-    <value>Không có xác minh nào đang chờ xử lý</value>
-  </data>
-  <data name="Miyoushe_PostUnavailable" xml:space="preserve">
-    <value>Nội dung bài viết không khả dụng</value>
-  </data>
-  <data name="Miyoushe_RateLimitedManual" xml:space="preserve">
-    <value>Đã chạm giới hạn tần suất. Vui lòng thử lại thủ công sau.</value>
-  </data>
-  <data name="Miyoushe_RateLimitedWait_Format" xml:space="preserve">
-    <value>Đã chạm giới hạn tần suất. Chờ {0} giây trước khi thử lại.</value>
-  </data>
-  <data name="Miyoushe_ReloginRequired" xml:space="preserve">
-    <value>Vui lòng đăng nhập lại tài khoản Miyoushe</value>
-  </data>
-  <data name="Miyoushe_ResponseTooLarge" xml:space="preserve">
-    <value>Nội dung phản hồi quá lớn</value>
-  </data>
-  <data name="Miyoushe_SecurityVerifyRequired" xml:space="preserve">
-    <value>Miyoushe yêu cầu hoàn tất xác minh bảo mật</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertainIO" xml:space="preserve">
-    <value>Chưa thể xác định kết quả gửi bình luận. Hãy kiểm tra bài viết gốc trước để tránh trả lời trùng lặp.</value>
-  </data>
-  <data name="Miyoushe_UnrecognizedResponse" xml:space="preserve">
-    <value>Miyoushe trả về phản hồi không nhận dạng được</value>
-  </data>
-  <data name="Miyoushe_VerifyFailedRetry" xml:space="preserve">
-    <value>Xác minh thất bại. Vui lòng thử lại.</value>
-  </data>
-  <data name="Miyoushe_VerifyNoCaptchaProvided" xml:space="preserve">
-    <value>Dịch vụ không cung cấp mã CAPTCHA hợp lệ. Hãy hoàn tất xác minh trên trang chính thức của Miyoushe.</value>
-  </data>
-  <data name="Miyoushe_VerifyParamsIncomplete" xml:space="preserve">
-    <value>Tham số xác minh không đầy đủ. Hãy hoàn tất xác minh trên trang chính thức của Miyoushe.</value>
-  </data>
-  <data name="Miyoushe_VoteInteractiveFallback" xml:space="preserve">
-    <value>[Bình chọn: tham gia trong bài viết gốc]</value>
   </data>
   <data name="ModTrust_AdminRequiredInstall" xml:space="preserve">
     <value>Cần quyền quản trị viên để cài đặt chứng chỉ</value>
@@ -12794,9 +10342,6 @@ Người dùng Global vẫn có thể nhập lịch sử Cầu Nguyện thông q
   </data>
   <data name="ModTrust_Policy_AnyEku" xml:space="preserve">
     <value>Chứng chỉ chứa anyExtendedKeyUsage</value>
-  </data>
-  <data name="ModTrust_Policy_CabForumOid_Format" xml:space="preserve">
-    <value>Chứng chỉ chứa OID chính sách CA/Browser Forum ({0}, bao gồm chính sách EV)</value>
   </data>
   <data name="ModTrust_Policy_IsCa" xml:space="preserve">
     <value>Chứng chỉ người ký là chứng chỉ CA</value>
@@ -12983,9 +10528,6 @@ Người dùng Global vẫn có thể nhập lịch sử Cầu Nguyện thông q
   </data>
   <data name="ServiceOverview_Title" xml:space="preserve">
     <value>Tổng quan trạng thái dịch vụ</value>
-  </data>
-  <data name="Settings_CloudCheckinNoteDesc" xml:space="preserve">
-    <value>Điểm danh chơi game đám mây yêu cầu thông tin đăng nhập chơi game đám mây cho tài khoản tương ứng; nếu không sẽ bị bỏ qua.</value>
   </data>
   <data name="Settings_CpuWarningDisabledDesc" xml:space="preserve">
     <value>Khi tắt, trình khởi chạy sẽ không còn cảnh báo khi mức sử dụng CPU cao kéo dài. Nếu gặp tình trạng giật lag, nóng máy hoặc hao pin bất thường, vui lòng tự theo dõi và báo lỗi.</value>
@@ -13975,9 +11517,6 @@ Tiếp tục truy cập trang dự án?</value>
   </data>
   <data name="Video_SpeedOverlay_Format" xml:space="preserve">
     <value>Đang tua nhanh {0}</value>
-  </data>
-  <data name="Community_OpBadge" xml:space="preserve">
-    <value>  · Chủ bài viết</value>
   </data>
   <data name="GameRole_Server_Celestia" xml:space="preserve">
     <value>Celestia</value>

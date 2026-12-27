@@ -12,7 +12,6 @@ namespace FufuLauncher.Views;
 
 public sealed partial class HighCpuUsageWarningWindow : Window
 {
-    private FeedbackWindow? _feedbackWindow;
 
     public HighCpuUsageWarningWindow(double cpuUsage)
     {
@@ -52,12 +51,7 @@ public sealed partial class HighCpuUsageWarningWindow : Window
         Close();
     }
 
-    private void OnFeedbackClick(object sender, RoutedEventArgs e)
-    {
-        _feedbackWindow ??= new FeedbackWindow();
-        _feedbackWindow.Closed += (_, _) => _feedbackWindow = null;
-        _feedbackWindow.Activate();
-    }
+
 
     private void OnExitClick(object sender, RoutedEventArgs e)
     {

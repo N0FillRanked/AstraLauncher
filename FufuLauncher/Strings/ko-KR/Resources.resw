@@ -265,9 +265,6 @@ Pull Request 제출은 코딩 능력이 있는 사용자가 개발 진행을 돕
   <data name="SectionStartupSound" xml:space="preserve">
     <value>시작 사운드</value>
   </data>
-  <data name="SectionCheckinSettings" xml:space="preserve">
-    <value>출석 체크 설정</value>
-  </data>
   <data name="SectionAdvancedOptions" xml:space="preserve">
     <value>고급 옵션</value>
   </data>
@@ -361,9 +358,6 @@ Pull Request 제출은 코딩 능력이 있는 사용자가 개발 진행을 돕
   <data name="HideGameNewsCard" xml:space="preserve">
     <value>게임 소식 카드 숨기기</value>
   </data>
-  <data name="HideCheckinCard" xml:space="preserve">
-    <value>출석 체크 카드 숨기기</value>
-  </data>
   <data name="ShowPresetCard" xml:space="preserve">
     <value>빠른 프리셋 카드 표시</value>
   </data>
@@ -393,9 +387,6 @@ Pull Request 제출은 코딩 능력이 있는 사용자가 개발 진행을 돕
   </data>
   <data name="WidgetVideo" xml:space="preserve">
     <value>비디오 라이브러리 표시</value>
-  </data>
-  <data name="WidgetBBS" xml:space="preserve">
-    <value>전투 기록 표시</value>
   </data>
   <data name="LaunchButtonBgColorTitle" xml:space="preserve">
     <value>실행 버튼 배경 색상</value>
@@ -480,9 +471,6 @@ Pull Request 제출은 코딩 능력이 있는 사용자가 개발 진행을 돕
   </data>
   <data name="LaunchBtnTextColorTitle" xml:space="preserve">
     <value>실행 버튼 텍스트 색상 및 불투명도</value>
-  </data>
-  <data name="CheckinTextColorTitle" xml:space="preserve">
-    <value>게임 출석 체크 텍스트 색상 및 불투명도</value>
   </data>
   <data name="AppLangTitle" xml:space="preserve">
     <value>앱 표시 언어</value>
@@ -754,18 +742,6 @@ Pull Request 제출은 코딩 능력이 있는 사용자가 개발 진행을 돕
   <data name="ClearAudioFile" xml:space="preserve">
     <value>오디오 파일 지우기</value>
   </data>
-  <data name="GameCheckin" xml:space="preserve">
-    <value>게임 출석 체크</value>
-  </data>
-  <data name="GameCheckinCaption" xml:space="preserve">
-    <value>Miyoushe 일일 출석 보상을 수령합니다(원석, 모라 등). 아래에서 함께 출석할 다른 게임도 선택할 수 있습니다.</value>
-  </data>
-  <data name="CommunityCheckin" xml:space="preserve">
-    <value>커뮤니티 출석 체크</value>
-  </data>
-  <data name="CommunityCheckinCaption" xml:space="preserve">
-    <value>Miyoushe 원신 게시판에서 출석 체크하고 미유 코인 받기</value>
-  </data>
   <data name="Like" xml:space="preserve">
     <value>좋아요</value>
   </data>
@@ -774,24 +750,6 @@ Pull Request 제출은 코딩 능력이 있는 사용자가 개발 진행을 돕
   </data>
   <data name="Share" xml:space="preserve">
     <value>공유</value>
-  </data>
-  <data name="CloudGameCheckin" xml:space="preserve">
-    <value>클라우드 게임 출석 체크</value>
-  </data>
-  <data name="CloudGameCheckinCaption" xml:space="preserve">
-    <value>클라우드 게임 출석 보상을 수령합니다. 계정 목록에 클라우드 게임 자격 증명을 추가해야 합니다.</value>
-  </data>
-  <data name="AutoCheckinOnLaunch" xml:space="preserve">
-    <value>실행 시 자동 출석 체크</value>
-  </data>
-  <data name="AutoCheckinCaption" xml:space="preserve">
-    <value>오늘 아직 출석 체크하지 않았다면 실행 시 자동으로 체크합니다</value>
-  </data>
-  <data name="BatchCheckin" xml:space="preserve">
-    <value>일괄 출석 체크</value>
-  </data>
-  <data name="BatchCheckinCaption" xml:space="preserve">
-    <value>체크된 모든 계정에 대해 출석 작업 실행, 그렇지 않으면 현재 계정만 사용</value>
   </data>
   <data name="AccountListTitle" xml:space="preserve">
     <value>계정 목록</value>
@@ -1243,14 +1201,8 @@ Pull Request 제출은 코딩 능력이 있는 사용자가 개발 진행을 돕
   <data name="LatestVersionLabel" xml:space="preserve">
     <value>최신 버전</value>
   </data>
-  <data name="CheckingEllipsis" xml:space="preserve">
-    <value>확인 중...</value>
-  </data>
   <data name="PreDownloadLabel" xml:space="preserve">
     <value>사전 다운로드 리소스</value>
-  </data>
-  <data name="LatestRedeemCodesTitle" xml:space="preserve">
-    <value>최신 리딤 코드</value>
   </data>
   <data name="CopyBtn" xml:space="preserve">
     <value>복사</value>
@@ -1384,9 +1336,6 @@ Pull Request 제출은 코딩 능력이 있는 사용자가 개발 진행을 돕
   </data>
   <data name="Err_FpsMonitorNeedsAdmin" xml:space="preserve">
     <value>FPS 모니터링을 활성화하지 못했습니다: 이 기능은 런처를 관리자 권한으로 실행해야 합니다.</value>
-  </data>
-  <data name="Msg_NoNewRedeemCodes" xml:space="preserve">
-    <value>현재 새로운 리딤 코드가 없습니다</value>
   </data>
   <data name="Err_FetchFailedCheckNetwork" xml:space="preserve">
     <value>가져오기에 실패했습니다. 네트워크 연결을 확인하세요.</value>
@@ -1596,9 +1545,6 @@ Pull Request 제출은 코딩 능력이 있는 사용자가 개발 진행을 돕
   <data name="NavSettings" xml:space="preserve">
     <value>설정</value>
   </data>
-  <data name="NavCommunity" xml:space="preserve">
-    <value>커뮤니티</value>
-  </data>
   <data name="TrayRestartAsAdministrator" xml:space="preserve">
     <value>관리자 권한으로 다시 시작</value>
   </data>
@@ -1607,9 +1553,6 @@ Pull Request 제출은 코딩 능력이 있는 사용자가 개발 진행을 돕
   </data>
   <data name="TrayExit" xml:space="preserve">
     <value>종료</value>
-  </data>
-  <data name="SysStatusChecking" xml:space="preserve">
-    <value>네트워크 상태 확인 중...</value>
   </data>
   <data name="NotificationCenter" xml:space="preserve">
     <value>알림</value>
@@ -1661,18 +1604,6 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   <data name="HiddenFeatureMessage" xml:space="preserve">
     <value>이 기능은 숨겨져 있습니다. 설정에서 다시 활성화하세요.</value>
   </data>
-  <data name="RedeemCodeExpired" xml:space="preserve">
-    <value>리딤 코드 만료 알림</value>
-  </data>
-  <data name="RedeemCodeToday" xml:space="preserve">
-    <value>오늘의 리딤 코드 알림</value>
-  </data>
-  <data name="RedeemCodeNew" xml:space="preserve">
-    <value>새 리딤 코드 공개됨</value>
-  </data>
-  <data name="RedeemCodeExpiring" xml:space="preserve">
-    <value>리딤 코드 곧 만료</value>
-  </data>
   <data name="HomeTab_Events" xml:space="preserve">
     <value>이벤트</value>
   </data>
@@ -1682,14 +1613,8 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   <data name="HomeTab_News" xml:space="preserve">
     <value>소식</value>
   </data>
-  <data name="Home_CheckinCard" xml:space="preserve">
-    <value>출석 체크</value>
-  </data>
   <data name="Home_RefreshCookie" xml:space="preserve">
     <value>토큰 새로고침</value>
-  </data>
-  <data name="Home_GoToCheckinConfig" xml:space="preserve">
-    <value>출석 체크 설정으로 이동</value>
   </data>
   <data name="Home_RewardsCalendar" xml:space="preserve">
     <value>보상 달력</value>
@@ -1745,9 +1670,6 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   <data name="Home_WidgetVideo" xml:space="preserve">
     <value>비디오 라이브러리</value>
   </data>
-  <data name="Home_WidgetBBS" xml:space="preserve">
-    <value>전투 기록</value>
-  </data>
   <data name="Home_CalculatorTooltip" xml:space="preserve">
     <value>계산기: 캐릭터와 무기 육성에 필요한 재료를 계산</value>
   </data>
@@ -1796,15 +1718,6 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   <data name="Home_CannotLoadCredentials" xml:space="preserve">
     <value>계정 자격 증명을 로드할 수 없습니다</value>
   </data>
-  <data name="Home_BBSSecurityTitle" xml:space="preserve">
-    <value>보안 알림</value>
-  </data>
-  <data name="Home_BBSSecurityMessage" xml:space="preserve">
-    <value>전투 기록 페이지에 접근하면 계정이 위험 계정으로 표시되어 일부 기능이 제대로 작동하지 않을 수 있습니다. 계속하시겠습니까?</value>
-  </data>
-  <data name="Home_BBSConfirm" xml:space="preserve">
-    <value>확인</value>
-  </data>
   <data name="Home_ErrNoGamePath" xml:space="preserve">
     <value>유효한 게임 경로를 찾을 수 없습니다. 먼저 설정에서 게임 위치를 지정하세요.</value>
   </data>
@@ -1849,9 +1762,6 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   </data>
   <data name="Home_VideoTooltip" xml:space="preserve">
     <value>비디오 라이브러리: 캐릭터 데모 및 게임 내 컷신을 감상하세요</value>
-  </data>
-  <data name="Home_BBSTooltip" xml:space="preserve">
-    <value>전투 기록: 나선 비경, 환상극 등 상세 전투 기록을 확인하세요</value>
   </data>
   <data name="OtherPage_Title" xml:space="preserve">
     <value>기타 설정</value>
@@ -1964,9 +1874,6 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   <data name="Account_Login" xml:space="preserve">
     <value>로그인</value>
   </data>
-  <data name="Account_DailyCheckin" xml:space="preserve">
-    <value>일일 출석 체크</value>
-  </data>
   <data name="Account_SyncAvatarPendant" xml:space="preserve">
     <value>Miyoushe 프로필 테두리 동기화</value>
   </data>
@@ -1996,9 +1903,6 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   </data>
   <data name="Account_Logout" xml:space="preserve">
     <value>로그아웃</value>
-  </data>
-  <data name="Account_CommunityFeed" xml:space="preserve">
-    <value>커뮤니티 피드</value>
   </data>
   <data name="Account_Likes" xml:space="preserve">
     <value>좋아요</value>
@@ -2048,18 +1952,6 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   <data name="Account_DeleteBtn" xml:space="preserve">
     <value>삭제</value>
   </data>
-  <data name="Account_CheckingIn" xml:space="preserve">
-    <value>출석 체크 중...</value>
-  </data>
-  <data name="Account_CheckinComplete" xml:space="preserve">
-    <value>출석 체크 완료</value>
-  </data>
-  <data name="Account_CheckinFailed" xml:space="preserve">
-    <value>출석 체크 실패</value>
-  </data>
-  <data name="Account_CheckinException" xml:space="preserve">
-    <value>출석 체크 오류</value>
-  </data>
   <data name="Account_LoginFailed" xml:space="preserve">
     <value>로그인 실패</value>
   </data>
@@ -2084,14 +1976,8 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   <data name="LoginQR_Title" xml:space="preserve">
     <value>QR 코드 로그인</value>
   </data>
-  <data name="LoginQR_MiyousheQR" xml:space="preserve">
-    <value>Miyoushe 앱 QR 로그인</value>
-  </data>
   <data name="LoginQR_WebPassport" xml:space="preserve">
     <value>웹 패스포트 로그인</value>
-  </data>
-  <data name="LoginQR_HoYoLABWeb" xml:space="preserve">
-    <value>HoYoLAB 웹 로그인</value>
   </data>
   <data name="LoginQR_GameAppId" xml:space="preserve">
     <value>게임 앱 ID:</value>
@@ -2141,15 +2027,6 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   <data name="Panel_Resources" xml:space="preserve">
     <value>리소스 관리</value>
   </data>
-  <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>플레이어 포럼, 정보 공유 및 피드백</value>
-  </data>
-  <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>플레이어 포럼에서 정보를 공유하고 도움을 받으세요</value>
-  </data>
-  <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
-  </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>미디어 및 리소스 라이브러리</value>
   </data>
@@ -2167,12 +2044,6 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   </data>
   <data name="LaunchBtn_Terminating" xml:space="preserve">
     <value>게임 종료 중...</value>
-  </data>
-  <data name="Checkin_Signed" xml:space="preserve">
-    <value>오늘 출석 완료</value>
-  </data>
-  <data name="Checkin_Unsigned" xml:space="preserve">
-    <value>출석 미완료</value>
   </data>
   <data name="LaunchErr_NoGamePath" xml:space="preserve">
     <value>게임 경로가 설정되지 않음</value>
@@ -2197,15 +2068,6 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   </data>
   <data name="Announcement_OpenInEdge" xml:space="preserve">
     <value>Edge에서 열기</value>
-  </data>
-  <data name="CommunityPage_Back" xml:space="preserve">
-    <value>뒤로</value>
-  </data>
-  <data name="CommunityPage_Forward" xml:space="preserve">
-    <value>앞으로</value>
-  </data>
-  <data name="CommunityPage_Refresh" xml:space="preserve">
-    <value>새로고침</value>
   </data>
   <data name="HelpPage_SearchPlaceholder" xml:space="preserve">
     <value>제목, 파일명 또는 내용 검색...</value>
@@ -2281,9 +2143,6 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   </data>
   <data name="BackgroundInit_PleaseWait" xml:space="preserve">
     <value>캐싱에 시간이 걸릴 수 있습니다. 잠시만 기다려 주세요...</value>
-  </data>
-  <data name="CheckinCalendar_Title" xml:space="preserve">
-    <value>출석 보상 달력</value>
   </data>
   <data name="CloudCredential_Title" xml:space="preserve">
     <value>클라우드 게임 자격 증명</value>
@@ -2380,24 +2239,6 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   </data>
   <data name="DownloadWindow_Cancel" xml:space="preserve">
     <value>취소</value>
-  </data>
-  <data name="BBSWindow_Title" xml:space="preserve">
-    <value>전투 기록</value>
-  </data>
-  <data name="BBSWindow_SwitchIdentity" xml:space="preserve">
-    <value>신원 전환</value>
-  </data>
-  <data name="BBSWindow_EnterUrl" xml:space="preserve">
-    <value>URL 입력...</value>
-  </data>
-  <data name="BBSWindow_Go" xml:space="preserve">
-    <value>이동</value>
-  </data>
-  <data name="BBSWindow_Save" xml:space="preserve">
-    <value>저장</value>
-  </data>
-  <data name="BBSWindow_Copy" xml:space="preserve">
-    <value>복사</value>
   </data>
   <data name="BrowserWindow_Title" xml:space="preserve">
     <value>브라우저</value>
@@ -3189,9 +3030,6 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   <data name="GachaAnalysis_GetRecords" xml:space="preserve">
     <value>기원 기록 가져오기</value>
   </data>
-  <data name="GachaAnalysis_GetViaMiyoushe" xml:space="preserve">
-    <value>Miyoushe 계정으로 가져오기</value>
-  </data>
   <data name="GachaAnalysis_GetViaUrl" xml:space="preserve">
     <value>URL로 가져오기</value>
   </data>
@@ -3227,10 +3065,6 @@ Microsoft 웹사이트로 이동하여 다운로드 및 설치하시겠습니까
   </data>
   <data name="GachaAnalysis_ImportHint" xml:space="preserve">
     <value>기원 기록을 가져올 방법을 선택하고 기원 데이터 분석을 시작하세요</value>
-  </data>
-  <data name="GachaAnalysis_MiyousheDesc" xml:space="preserve">
-    <value>로그인된 Miyoushe
-계정을 통해 직접 가져오기</value>
   </data>
   <data name="GachaAnalysis_Recommended" xml:space="preserve">
     <value>권장</value>
@@ -3364,12 +3198,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Settings_ContinueVisit" xml:space="preserve">
     <value>계속</value>
   </data>
-  <data name="Settings_CommunityCheckinNote" xml:space="preserve">
-    <value>커뮤니티 출석 체크 정보</value>
-  </data>
-  <data name="Settings_CloudCheckinNote" xml:space="preserve">
-    <value>클라우드 게임 출석 체크 정보</value>
-  </data>
   <data name="Settings_Notice" xml:space="preserve">
     <value>알림</value>
   </data>
@@ -3402,27 +3230,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="DownloadWindow_InitTask" xml:space="preserve">
     <value>작업 초기화 중...</value>
-  </data>
-  <data name="CommunityPage_WelcomeTitle" xml:space="preserve">
-    <value>VanillaBBS에 오신 것을 환영합니다. 다음 내용을 읽어주세요</value>
-  </data>
-  <data name="CommunityPage_AuthTitle" xml:space="preserve">
-    <value>권한 요청</value>
-  </data>
-  <data name="CommunityPage_Agree" xml:space="preserve">
-    <value>동의</value>
-  </data>
-  <data name="CommunityPage_Deny" xml:space="preserve">
-    <value>거부</value>
-  </data>
-  <data name="CommunityPage_Unknown" xml:space="preserve">
-    <value>알 수 없음</value>
-  </data>
-  <data name="CommunityPage_DataRequest" xml:space="preserve">
-    <value>현재 페이지에서 다음 데이터에 대한 접근을 요청합니다:</value>
-  </data>
-  <data name="CommunityPage_ConsentPrompt" xml:space="preserve">
-    <value>제공에 동의하시겠습니까?</value>
   </data>
   <data name="AboutPage_FetchFailed" xml:space="preserve">
     <value>가져오기 실패</value>
@@ -3666,273 +3473,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Status_UnknownError" xml:space="preserve">
     <value>알 수 없는 오류</value>
   </data>
-  <data name="CheckinCloud_Title" xml:space="preserve">
-    <value>클라우드 원신 출석 체크</value>
-  </data>
-  <data name="CheckinCloud_MissingCredential" xml:space="preserve">
-    <value>클라우드 게임 자격 증명(x-rpc-combo_token) 누락</value>
-  </data>
-  <data name="CheckinCloud_TokenExpired" xml:space="preserve">
-    <value>토큰이 만료되었거나 계정이 제한되었습니다</value>
-  </data>
-  <data name="CheckinCloud_GainedTime" xml:space="preserve">
-    <value>{0}분의 무료 시간 획득</value>
-  </data>
-  <data name="CheckinCloud_CurrentFreeTime" xml:space="preserve">
-    <value>현재 무료 시간: {0}</value>
-  </data>
-  <data name="CheckinCloud_AlreadyCheckedIn" xml:space="preserve">
-    <value>오늘 이미 출석했거나 한도에 도달했습니다</value>
-  </data>
-  <data name="CheckinCloud_PlayCardStatus" xml:space="preserve">
-    <value>플레이 카드 상태: {0}, 미유 코인: {1}</value>
-  </data>
-  <data name="CheckinCloud_Exception" xml:space="preserve">
-    <value>예외: {0}</value>
-  </data>
-  <data name="CheckinCloud_HoursMinutes" xml:space="preserve">
-    <value>{0}시간 {1}분</value>
-  </data>
-  <data name="CheckinCloud_HoursOnly" xml:space="preserve">
-    <value>{0}시간</value>
-  </data>
-  <data name="CheckinCloud_MinutesOnly" xml:space="preserve">
-    <value>{0}분</value>
-  </data>
-  <data name="CheckinCommunity_Title" xml:space="preserve">
-    <value>커뮤니티 출석 체크</value>
-  </data>
-  <data name="CheckinCommunity_GetTaskFailed" xml:space="preserve">
-    <value>작업 상태를 가져오지 못했습니다. 쿠키를 확인하세요.</value>
-  </data>
-  <data name="CheckinCommunity_TodayDone" xml:space="preserve">
-    <value>오늘 완료 ({0} 미유 코인)</value>
-  </data>
-  <data name="CheckinCommunity_SignDoneSkipped" xml:space="preserve">
-    <value>커뮤니티 출석 이미 완료, 건너뜀</value>
-  </data>
-  <data name="CheckinCommunity_GetPostsFailed" xml:space="preserve">
-    <value>게시물 목록을 가져오지 못했습니다. 읽기/좋아요/공유를 수행할 수 없습니다.</value>
-  </data>
-  <data name="CheckinCommunity_ReadDoneSkipped" xml:space="preserve">
-    <value>읽기 이미 완료, 건너뜀</value>
-  </data>
-  <data name="CheckinCommunity_LikeDoneSkipped" xml:space="preserve">
-    <value>좋아요 이미 완료, 건너뜀</value>
-  </data>
-  <data name="CheckinCommunity_ShareDoneSkipped" xml:space="preserve">
-    <value>공유 이미 완료, 건너뜀</value>
-  </data>
-  <data name="CheckinCommunity_GainedCoins" xml:space="preserve">
-    <value>{0} 미유 코인 획득 (현재 {1})</value>
-  </data>
-  <data name="CheckinCommunity_CurrentCoins" xml:space="preserve">
-    <value>{0} 미유 코인</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignRequestFailed" xml:space="preserve">
-    <value>원신 커뮤니티 출석: 요청 실패</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignSuccess" xml:space="preserve">
-    <value>원신 커뮤니티 출석 성공</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignCaptcha" xml:space="preserve">
-    <value>원신 커뮤니티 출석: CAPTCHA 발생, 건너뜀</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignFailed" xml:space="preserve">
-    <value>원신 커뮤니티 출석 실패: {0}</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignException" xml:space="preserve">
-    <value>원신 커뮤니티 출석 예외: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadSuccess" xml:space="preserve">
-    <value>읽기 성공: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadFailed" xml:space="preserve">
-    <value>읽기 실패: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadException" xml:space="preserve">
-    <value>읽기 예외: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_LikeSuccess" xml:space="preserve">
-    <value>좋아요 성공: {0}</value>
-  </data>
-  <data name="CheckinCommunity_LikeFailed" xml:space="preserve">
-    <value>좋아요 실패: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_LikeException" xml:space="preserve">
-    <value>좋아요 예외: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_ShareSuccess" xml:space="preserve">
-    <value>공유 성공: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ShareFailed" xml:space="preserve">
-    <value>공유 실패: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_ShareException" xml:space="preserve">
-    <value>공유 예외: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_Exception" xml:space="preserve">
-    <value>예외: {0}</value>
-  </data>
-  <data name="Checkin_NoBoundAccount" xml:space="preserve">
-    <value>연동된 계정이 감지되지 않았습니다</value>
-  </data>
-  <data name="Checkin_Reason" xml:space="preserve">
-    <value>, 사유: {0}</value>
-  </data>
-  <data name="Checkin_Detail" xml:space="preserve">
-    <value>, 세부 정보: {0}</value>
-  </data>
-  <data name="Checkin_GetInfoFailed" xml:space="preserve">
-    <value>출석 정보를 가져오지 못했습니다</value>
-  </data>
-  <data name="Checkin_FirstBindWarning" xml:space="preserve">
-    <value>처음 연동되었습니다. 먼저 수동으로 한 번 출석 체크해 주세요.</value>
-  </data>
-  <data name="Checkin_AlreadySignedToday" xml:space="preserve">
-    <value>오늘 이미 출석했습니다</value>
-  </data>
-  <data name="Checkin_TodayReward" xml:space="preserve">
-    <value>오늘의 보상은 {0}입니다</value>
-  </data>
-  <data name="Checkin_SignRequestFailed" xml:space="preserve">
-    <value>이 출석 요청이 실패했습니다</value>
-  </data>
-  <data name="Checkin_SignRateLimited" xml:space="preserve">
-    <value>출석 실패, HTTP 429 속도 제한</value>
-  </data>
-  <data name="Checkin_ParseResultFailed" xml:space="preserve">
-    <value>출석 결과를 구문 분석하지 못했습니다</value>
-  </data>
-  <data name="Checkin_SignSuccess" xml:space="preserve">
-    <value>출석 성공</value>
-  </data>
-  <data name="Checkin_SignFailedApi" xml:space="preserve">
-    <value>출석 실패, API 응답: {0}</value>
-  </data>
-  <data name="Checkin_SignedDays" xml:space="preserve">
-    <value>{0}일 연속 출석</value>
-  </data>
-  <data name="Checkin_RewardIs" xml:space="preserve">
-    <value>보상은 {0}입니다</value>
-  </data>
-  <data name="Checkin_NoAccountToSign" xml:space="preserve">
-    <value>출석할 계정이 없습니다</value>
-  </data>
-  <data name="Checkin_ParseAccountListFailed" xml:space="preserve">
-    <value>계정 목록을 구문 분석하지 못했습니다</value>
-  </data>
-  <data name="Checkin_GetAccountListException" xml:space="preserve">
-    <value>계정 목록 가져오기 예외: {0}</value>
-  </data>
-  <data name="Checkin_ParseSignStatusFailed" xml:space="preserve">
-    <value>출석 상태를 구문 분석하지 못했습니다</value>
-  </data>
-  <data name="Checkin_RequestSignStatusException" xml:space="preserve">
-    <value>출석 상태 요청 예외: {0}</value>
-  </data>
-  <data name="Checkin_ParseResponseDataFailed" xml:space="preserve">
-    <value>계정 목록 응답 데이터를 구문 분석하지 못했습니다</value>
-  </data>
-  <data name="Checkin_NetworkRequestException" xml:space="preserve">
-    <value>네트워크 요청 예외: {0}</value>
-  </data>
-  <data name="Checkin_GetCalendarException" xml:space="preserve">
-    <value>보상 달력 가져오기 예외: {0}</value>
-  </data>
-  <data name="Checkin_AllAccountsSuccess" xml:space="preserve">
-    <value>출석 완료. {0}개 계정 모두 성공.</value>
-  </data>
-  <data name="Checkin_PartialSuccess" xml:space="preserve">
-    <value>출석 완료. {0} 성공, {1} 실패.</value>
-  </data>
-  <data name="Checkin_AllFailed" xml:space="preserve">
-    <value>출석 실패. {0}개 계정에서 오류 발생.</value>
-  </data>
-  <data name="Checkin_AllDisabled" xml:space="preserve">
-    <value>모든 계정이 비활성화되었습니다</value>
-  </data>
-  <data name="Checkin_AccountNotFound" xml:space="preserve">
-    <value>현재 계정을 찾을 수 없습니다</value>
-  </data>
-  <data name="Checkin_AllDone" xml:space="preserve">
-    <value>모두 완료</value>
-  </data>
-  <data name="Checkin_CountFailed" xml:space="preserve">
-    <value>{0} 실패</value>
-  </data>
-  <data name="Checkin_AccountsSuccess" xml:space="preserve">
-    <value>{0}개 계정 성공</value>
-  </data>
-  <data name="Checkin_AccountsFailed" xml:space="preserve">
-    <value>{0} 실패</value>
-  </data>
-  <data name="Checkin_GameCheckin" xml:space="preserve">
-    <value>게임 출석 체크</value>
-  </data>
-  <data name="Checkin_CloudGameCheckin" xml:space="preserve">
-    <value>클라우드 게임 출석 체크</value>
-  </data>
-  <data name="Checkin_CommunityCheckin" xml:space="preserve">
-    <value>커뮤니티 출석 체크</value>
-  </data>
-  <data name="Checkin_OSAccountSkipped" xml:space="preserve">
-    <value>OS 계정 건너뜀</value>
-  </data>
-  <data name="Checkin_NoCloudCredential" xml:space="preserve">
-    <value>클라우드 게임 자격 증명이 구성되지 않음</value>
-  </data>
-  <data name="Checkin_NotConfiguredCredential" xml:space="preserve">
-    <value>자격 증명이 구성되지 않음</value>
-  </data>
-  <data name="Checkin_ConsecutiveDays" xml:space="preserve">
-    <value>{0}일 연속 | 보상: {1}</value>
-  </data>
-  <data name="Checkin_SuccessFailCount" xml:space="preserve">
-    <value>{0} 성공, {1} 실패</value>
-  </data>
-  <data name="Checkin_GetStatusFailed" xml:space="preserve">
-    <value>상태를 가져오지 못했습니다</value>
-  </data>
-  <data name="Checkin_SignedToday" xml:space="preserve">
-    <value>오늘 출석 완료</value>
-  </data>
-  <data name="Checkin_UnsignedToday" xml:space="preserve">
-    <value>오늘 출석 안 함</value>
-  </data>
-  <data name="Checkin_NotEnabled" xml:space="preserve">
-    <value>출석 기능이 활성화되지 않음</value>
-  </data>
-  <data name="Checkin_NotDetected" xml:space="preserve">
-    <value>연동 감지되지 않음</value>
-  </data>
-  <data name="Checkin_NotDetectedAccount" xml:space="preserve">
-    <value>계정이 감지되지 않음</value>
-  </data>
-  <data name="Checkin_FeatureNotEnabled" xml:space="preserve">
-    <value>기능이 활성화되지 않음</value>
-  </data>
-  <data name="Checkin_EnableInConfig" xml:space="preserve">
-    <value>config.json에서 Enable=true로 설정하세요</value>
-  </data>
-  <data name="Checkin_DefaultUser" xml:space="preserve">
-    <value>사용자{0}</value>
-  </data>
-  <data name="Checkin_GameCheckinProgress" xml:space="preserve">
-    <value>게임 출석 체크 중...</value>
-  </data>
-  <data name="Checkin_OSAccountSkippedCommunity" xml:space="preserve">
-    <value>OS 계정 커뮤니티 출석 건너뜀</value>
-  </data>
-  <data name="Checkin_CommunityCheckinProgress" xml:space="preserve">
-    <value>커뮤니티 출석 체크 중...</value>
-  </data>
-  <data name="Checkin_CloudGameCheckinProgress" xml:space="preserve">
-    <value>클라우드 게임 출석 체크 중...</value>
-  </data>
-  <data name="CheckinGame_Exception" xml:space="preserve">
-    <value>예외: {0}</value>
-  </data>
   <data name="Token_InvalidCookie" xml:space="preserve">
     <value>유효한 쿠키가 제공되지 않았습니다</value>
   </data>
@@ -3971,33 +3511,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Token_RefreshException" xml:space="preserve">
     <value>쿠키 새로고침 중 예외 발생: {0}</value>
-  </data>
-  <data name="RedeemCode_Expired" xml:space="preserve">
-    <value>만료됨</value>
-  </data>
-  <data name="RedeemCode_ExpiringToday" xml:space="preserve">
-    <value>오늘 만료</value>
-  </data>
-  <data name="RedeemCode_HoursLeft" xml:space="preserve">
-    <value>{0}시간 남음</value>
-  </data>
-  <data name="RedeemCode_DaysLeft" xml:space="preserve">
-    <value>{0}일 남음</value>
-  </data>
-  <data name="RedeemCode_MoreEvents" xml:space="preserve">
-    <value>...외 {0}개 이벤트</value>
-  </data>
-  <data name="RedeemCode_NewPublished" xml:space="preserve">
-    <value>새 리딤 코드 공개됨</value>
-  </data>
-  <data name="RedeemCode_NewContent" xml:space="preserve">
-    <value>새 리딤 코드 이벤트 발견:\n{0}\n게임 내에서 빠르게 교환하세요!</value>
-  </data>
-  <data name="RedeemCode_ExpiringTitle" xml:space="preserve">
-    <value>리딤 코드 곧 만료</value>
-  </data>
-  <data name="RedeemCode_ExpiringContent" xml:space="preserve">
-    <value>이벤트 {0}에 사용 가능한 코드:\n{1}\n가능한 빨리 게임 내에서 사용하세요. 오늘 이후 만료됩니다!</value>
   </data>
   <data name="HashCheck_Failed" xml:space="preserve">
     <value>검증 실패</value>
@@ -4331,18 +3844,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="UserInfo_FeatureRemoved" xml:space="preserve">
     <value>기능 제거됨</value>
-  </data>
-  <data name="Hoyolab_AsiaServer" xml:space="preserve">
-    <value>아시아 서버</value>
-  </data>
-  <data name="Hoyolab_USAServer" xml:space="preserve">
-    <value>미국 서버</value>
-  </data>
-  <data name="Hoyolab_EuroServer" xml:space="preserve">
-    <value>유럽 서버</value>
-  </data>
-  <data name="Hoyolab_CHTServer" xml:space="preserve">
-    <value>TW/HK/MO 서버</value>
   </data>
   <data name="FilePicker_MainWindowNull" xml:space="preserve">
     <value>메인 창이 존재하지 않아 파일 선택기를 열 수 없습니다</value>
@@ -4994,45 +4495,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Backpack_ErrDllMissing" xml:space="preserve">
     <value>인벤토리 동기화 모듈 modules/backpack.dll이 없습니다.</value>
   </data>
-  <data name="Checkin_PartialFailed" xml:space="preserve">
-    <value>출석 체크 일부 실패</value>
-  </data>
-  <data name="Checkin_SignNow" xml:space="preserve">
-    <value>지금 출석 체크</value>
-  </data>
-  <data name="Checkin_LoadingStatus" xml:space="preserve">
-    <value>상태 로딩 중...</value>
-  </data>
-  <data name="Checkin_Executing" xml:space="preserve">
-    <value>출석 체크 수행 중...</value>
-  </data>
-  <data name="Checkin_NotLoggedIn" xml:space="preserve">
-    <value>로그인되지 않음</value>
-  </data>
-  <data name="Checkin_Complete" xml:space="preserve">
-    <value>출석 체크 완료</value>
-  </data>
-  <data name="Checkin_CredentialFailed" xml:space="preserve">
-    <value>자격 증명 로드 실패</value>
-  </data>
-  <data name="Checkin_ExecuteFailed" xml:space="preserve">
-    <value>실행 실패</value>
-  </data>
-  <data name="Checkin_CredentialUnavailable" xml:space="preserve">
-    <value>자격 증명을 가져올 수 없습니다</value>
-  </data>
-  <data name="Checkin_LoadFailed" xml:space="preserve">
-    <value>로드 실패</value>
-  </data>
-  <data name="Checkin_PleaseLogin" xml:space="preserve">
-    <value>먼저 로그인하세요</value>
-  </data>
-  <data name="Checkin_CheckingIn" xml:space="preserve">
-    <value>출석 체크 중...</value>
-  </data>
-  <data name="Checkin_AccountLabel" xml:space="preserve">
-    <value>계정: {0}</value>
-  </data>
   <data name="NotificationPositionTitle" xml:space="preserve">
     <value>알림 팝업 위치</value>
   </data>
@@ -5050,57 +4512,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="PositionBottomLeft" xml:space="preserve">
     <value>왼쪽 하단</value>
-  </data>
-  <data name="UsingHoyolabAccountTitle" xml:space="preserve">
-    <value>Miyoushe / HoYoLAB 계정으로 게임에 직접 로그인</value>
-  </data>
-  <data name="UsingHoyolabAccountCaption" xml:space="preserve">
-    <value>게임 시작 시 현재 선택된 Miyoushe 또는 HoYoLAB 계정으로 게임에 직접 진입하며, 게임 내에서 계정과 비밀번호를 다시 입력할 필요가 없습니다.</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Title" xml:space="preserve">
-    <value>사용할 수 없음</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Message" xml:space="preserve">
-    <value>먼저 계정 설정에서 Miyoushe 또는 HoYoLAB 계정에 로그인해 주세요.</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Title" xml:space="preserve">
-    <value>계정 로그인이 만료되었습니다</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Message" xml:space="preserve">
-    <value>이 기능을 사용하려면 먼저 현재 계정을 다시 로그인해야 합니다.</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Title" xml:space="preserve">
-    <value>게임이 선택되지 않음</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Message" xml:space="preserve">
-    <value>먼저 메인 페이지에서 게임 설치 경로를 선택해 주세요.</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Title" xml:space="preserve">
-    <value>사용 설정됨</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Message" xml:space="preserve">
-    <value>다음 게임 시작 시 Miyoushe / HoYoLAB 계정으로 게임에 직접 진입하며, 계정과 비밀번호를 다시 입력할 필요가 없습니다.</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Title" xml:space="preserve">
-    <value>사용 설정 실패</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Message" xml:space="preserve">
-    <value>현재 계정으로는 일시적으로 이 기능을 사용할 수 없습니다. 계정 로그인 상태를 확인한 후 다시 시도해 주세요.</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Title" xml:space="preserve">
-    <value>일시적으로 사용 불가</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Message" xml:space="preserve">
-    <value>네트워크 또는 서비스에 문제가 있습니다. 잠시 후 다시 시도해 주세요.</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_Title" xml:space="preserve">
-    <value>계정과 서버가 일치하지 않음</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_OverseaMsg" xml:space="preserve">
-    <value>현재 선택된 HoYoLAB 글로벌 서버 계정으로는 중국 서버 게임을 시작할 수 없습니다. 해당 지역 계정으로 전환해 주세요.</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_CnMsg" xml:space="preserve">
-    <value>현재 선택된 Miyoushe 중국 서버 계정으로는 글로벌 서버 게임을 시작할 수 없습니다. 해당 지역 계정으로 전환해 주세요.</value>
   </data>
   <data name="HelpPage_TranslateBtn" xml:space="preserve">
     <value>번역</value>
@@ -5900,9 +5311,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="PluginSignature_DialogTitle" xml:space="preserve">
     <value>플러그인 서명 검증 결과</value>
   </data>
-  <data name="PluginSignature_Checking" xml:space="preserve">
-    <value>플러그인 서명 검증 중...</value>
-  </data>
   <data name="PluginSignature_NoPlugins" xml:space="preserve">
     <value>Plugins 폴더에서 플러그인 DLL을 찾을 수 없습니다.</value>
   </data>
@@ -6431,15 +5839,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="LangHi" xml:space="preserve">
     <value>힌디어</value>
   </data>
-  <data name="Checkin_ConfiguringAccount" xml:space="preserve">
-    <value>설정 중: {0}({1})</value>
-  </data>
-  <data name="Checkin_SelectAccount" xml:space="preserve">
-    <value>아래에서 출석 체크 옵션을 설정할 계정을 선택하세요</value>
-  </data>
-  <data name="Checkin_AccountListCaption" xml:space="preserve">
-    <value>일괄 출석 체크에 포함할 계정을 선택하고, 계정을 클릭하여 옵션을 편집하세요</value>
-  </data>
   <data name="Label_ShortcutName" xml:space="preserve">
     <value>바로가기 이름</value>
   </data>
@@ -6523,42 +5922,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="LoginQR_UnknownEmail" xml:space="preserve">
     <value>알 수 없는 이메일</value>
-  </data>
-  <data name="Checkin_ResignTitle" xml:space="preserve">
-    <value>보충 출석</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormat" xml:space="preserve">
-    <value>이번 달 남은 보충 출석 횟수는 {0}회이며, 보충 출석 카드가 {1}장 남았습니다. 보충 출석하시겠습니까?</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormatCn" xml:space="preserve">
-    <value>이번 달 남은 보충 출석 횟수는 {0}회이며, {1} 미유 코인이 소모됩니다. 보충 출석하시겠습니까?</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoinCn" xml:space="preserve">
-    <value>미유 코인 부족</value>
-  </data>
-  <data name="Checkin_ResignSuccess" xml:space="preserve">
-    <value>보충 출석 완료</value>
-  </data>
-  <data name="Checkin_ResignFailed" xml:space="preserve">
-    <value>보충 출석 실패 [{0}] {1}</value>
-  </data>
-  <data name="Checkin_ResignLimitExceeded" xml:space="preserve">
-    <value>보충 출석 가능 횟수를 모두 소모했습니다</value>
-  </data>
-  <data name="Checkin_ResignNotSigned" xml:space="preserve">
-    <value>오늘 출석 체크를 먼저 완료해야 합니다</value>
-  </data>
-  <data name="Checkin_ResignNoDate" xml:space="preserve">
-    <value>보충 출석 가능한 날짜가 없습니다</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoin" xml:space="preserve">
-    <value>보충 출석 카드 부족</value>
-  </data>
-  <data name="Checkin_ResignQueryFailed" xml:space="preserve">
-    <value>보충 출석 자격 조회 실패: {0}</value>
-  </data>
-  <data name="Checkin_ResignUnsupported" xml:space="preserve">
-    <value>현재 서버에서는 보충 출석을 지원하지 않습니다</value>
   </data>
   <data name="LaunchBtn_Launching" xml:space="preserve">
     <value>실행 취소</value>
@@ -6784,18 +6147,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   </data>
   <data name="GachaAnalysis_CacheReadFailed" xml:space="preserve">
     <value>게임 내 기원 링크를 읽을 수 없습니다. 기원 기록을 다시 열고 재시도해 주세요.</value>
-  </data>
-  <data name="Checkin_UnsupportedGame" xml:space="preserve">
-    <value>이 게임은 일일 출석 체크가 설정되지 않았습니다</value>
-  </data>
-  <data name="Checkin_LoginExpired" xml:space="preserve">
-    <value>로그인 자격 증명이 만료되었으며 자동 갱신에 실패했습니다. Miyoushe에 다시 로그인한 후 출석 체크해 주세요</value>
-  </data>
-  <data name="Checkin_GameCaptcha" xml:space="preserve">
-    <value>출석 체크에 보안 인증이 필요합니다. Miyoushe 공식 웹페이지에서 인증을 완료해 주세요</value>
-  </data>
-  <data name="Checkin_SignNotConfirmed" xml:space="preserve">
-    <value>출석 체크 상태가 아직 확인되지 않았습니다. 잠시 후 다시 시도해 주세요</value>
   </data>
   <data name="Settings_ConfigSaveFailedPathHint" xml:space="preserve">
     <value>데이터베이스 경로: {0}, 해당 디렉터리에 쓰기 권한이 있는지, 디스크를 사용할 수 있는지 확인해 주세요.</value>
@@ -7074,228 +6425,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   <data name="DeviceInfo_SeedTimeInvalid" xml:space="preserve">
     <value>seed_time은 올바른 Unix 밀리초 타임스탬프여야 합니다</value>
   </data>
-  <data name="Miyoushe_Title" xml:space="preserve">
-    <value>Miyoushe</value>
-  </data>
-  <data name="Miyoushe_CardHint" xml:space="preserve">
-    <value>공식 소식, 커뮤니티 게시글 및 팔로우한 작성자 둘러보기</value>
-  </data>
-  <data name="Miyoushe_Explore" xml:space="preserve">
-    <value>탐색</value>
-  </data>
-  <data name="Miyoushe_Forum" xml:space="preserve">
-    <value>커뮤니티 홈</value>
-  </data>
-  <data name="Miyoushe_News" xml:space="preserve">
-    <value>공식 소식</value>
-  </data>
-  <data name="Miyoushe_Following" xml:space="preserve">
-    <value>팔로우</value>
-  </data>
-  <data name="Miyoushe_Favorites" xml:space="preserve">
-    <value>Miyoushe 즐겨찾기</value>
-  </data>
-  <data name="Miyoushe_Library" xml:space="preserve">
-    <value>내 콘텐츠</value>
-  </data>
-  <data name="Miyoushe_Bookmarks" xml:space="preserve">
-    <value>로컬 북마크</value>
-  </data>
-  <data name="Miyoushe_History" xml:space="preserve">
-    <value>열람 기록</value>
-  </data>
-  <data name="Miyoushe_MyProfile" xml:space="preserve">
-    <value>내 프로필</value>
-  </data>
-  <data name="Miyoushe_User" xml:space="preserve">
-    <value>작성자 프로필</value>
-  </data>
-  <data name="Miyoushe_Topic" xml:space="preserve">
-    <value>주제</value>
-  </data>
-  <data name="Miyoushe_Collection" xml:space="preserve">
-    <value>컬렉션</value>
-  </data>
-  <data name="Miyoushe_Search" xml:space="preserve">
-    <value>검색 결과</value>
-  </data>
-  <data name="Miyoushe_SearchHint" xml:space="preserve">
-    <value>게시글 검색 또는 게시글 ID / 링크 붙여넣기</value>
-  </data>
-  <data name="Miyoushe_Guest" xml:space="preserve">
-    <value>게스트 열람</value>
-  </data>
-  <data name="Miyoushe_GuestHint" xml:space="preserve">
-    <value>공개 콘텐츠는 로그인 없이 열람할 수 있습니다. 개인 피드 및 즐겨찾기는 런처에서 중국 서버 계정을 선택해야 합니다.</value>
-  </data>
-  <data name="Miyoushe_AccountHint" xml:space="preserve">
-    <value>계정 전환은 이 창에만 적용됩니다</value>
-  </data>
-  <data name="Miyoushe_LoginHint" xml:space="preserve">
-    <value>런처 계정 관리에서 Miyoushe 중국 서버 계정으로 로그인한 후 선택해 주세요. 로그인이 만료된 경우 다시 로그인하세요.</value>
-  </data>
-  <data name="Miyoushe_IdentityError" xml:space="preserve">
-    <value>계정의 기기 식별자를 사용할 수 없어 게스트 모드로 전환되었습니다. 계정 관리에서 다시 로그인한 후 재시도하세요.</value>
-  </data>
-  <data name="Miyoushe_Refresh" xml:space="preserve">
-    <value>새로고침</value>
-  </data>
-  <data name="Miyoushe_RefreshHint" xml:space="preserve">
-    <value>현재 페이지 새로고침 (F5)</value>
-  </data>
-  <data name="Miyoushe_Refreshed" xml:space="preserve">
-    <value>새로고침됨 ({0})</value>
-  </data>
-  <data name="Miyoushe_Empty" xml:space="preserve">
-    <value>게시글이 없습니다</value>
-  </data>
-  <data name="Miyoushe_More" xml:space="preserve">
-    <value>더 보기</value>
-  </data>
-  <data name="Miyoushe_SelectPost" xml:space="preserve">
-    <value>게시글을 선택하여 읽기 시작</value>
-  </data>
-  <data name="Miyoushe_Save" xml:space="preserve">
-    <value>로컬 저장</value>
-  </data>
-  <data name="Miyoushe_CopyLink" xml:space="preserve">
-    <value>링크 복사</value>
-  </data>
-  <data name="Miyoushe_Original" xml:space="preserve">
-    <value>원문 보기</value>
-  </data>
-  <data name="Miyoushe_Article" xml:space="preserve">
-    <value>본문</value>
-  </data>
-  <data name="Miyoushe_Comments" xml:space="preserve">
-    <value>댓글</value>
-  </data>
-  <data name="Miyoushe_HotReplies" xml:space="preserve">
-    <value>인기 댓글</value>
-  </data>
-  <data name="Miyoushe_LatestReplies" xml:space="preserve">
-    <value>최신 댓글</value>
-  </data>
-  <data name="Miyoushe_OldestReplies" xml:space="preserve">
-    <value>등록순 댓글</value>
-  </data>
-  <data name="Miyoushe_OnlyAuthor" xml:space="preserve">
-    <value>작성자 글만 보기</value>
-  </data>
-  <data name="Miyoushe_Hot" xml:space="preserve">
-    <value>인기</value>
-  </data>
-  <data name="Miyoushe_Latest" xml:space="preserve">
-    <value>최신 등록</value>
-  </data>
-  <data name="Miyoushe_Featured" xml:space="preserve">
-    <value>추천</value>
-  </data>
-  <data name="Miyoushe_Notices" xml:space="preserve">
-    <value>공지</value>
-  </data>
-  <data name="Miyoushe_Events" xml:space="preserve">
-    <value>이벤트</value>
-  </data>
-  <data name="Miyoushe_NoComments" xml:space="preserve">
-    <value>댓글이 없습니다</value>
-  </data>
-  <data name="Miyoushe_SubReplies" xml:space="preserve">
-    <value>답글 {0}개 보기</value>
-  </data>
-  <data name="Miyoushe_Close" xml:space="preserve">
-    <value>닫기</value>
-  </data>
-  <data name="Miyoushe_Image" xml:space="preserve">
-    <value>이미지 보기</value>
-  </data>
-  <data name="Miyoushe_OpenImage" xml:space="preserve">
-    <value>원본 이미지 열기</value>
-  </data>
-  <data name="Miyoushe_LinkCopied" xml:space="preserve">
-    <value>게시글 링크가 복사되었습니다</value>
-  </data>
-  <data name="Miyoushe_SearchTooLong" xml:space="preserve">
-    <value>검색어는 최대 200자까지 입력할 수 있습니다</value>
-  </data>
-  <data name="Miyoushe_Retry" xml:space="preserve">
-    <value>재시도</value>
-  </data>
-  <data name="Miyoushe_Timeout" xml:space="preserve">
-    <value>요청 시간이 초과되었습니다. 잠시 후 다시 시도해 주세요</value>
-  </data>
-  <data name="Miyoushe_Verify" xml:space="preserve">
-    <value>보안 인증 완료</value>
-  </data>
-  <data name="Miyoushe_RiskHint" xml:space="preserve">
-    <value>Miyoushe 보안 인증이 필요하여 후속 요청이 일시 중지되었습니다. 공식 인증을 완료하면 이전 작업을 다시 시도합니다.</value>
-  </data>
-  <data name="Miyoushe_VerifyHint" xml:space="preserve">
-    <value>Miyoushe 공식 인증 코드를 완료해 주세요. 이 창을 닫으면 인증이 취소됩니다.</value>
-  </data>
-  <data name="Miyoushe_VerifyLoadError" xml:space="preserve">
-    <value>보안 인증 로드에 실패했습니다. 네트워크를 확인한 후 다시 시도하거나 Miyoushe 공식 웹페이지에서 인증해 주세요.</value>
-  </data>
-  <data name="Miyoushe_VerifyCancelled" xml:space="preserve">
-    <value>인증이 취소되었으며 요청이 여전히 일시 중지된 상태입니다. 재시도를 클릭하여 다시 인증할 수 있습니다.</value>
-  </data>
-  <data name="Miyoushe_LibraryError" xml:space="preserve">
-    <value>로컬 즐겨찾기 또는 열람 기록을 읽지 못했습니다. 기존 파일은 유지됩니다.</value>
-  </data>
-  <data name="Miyoushe_Back" xml:space="preserve">
-    <value>상위로 돌아가기</value>
-  </data>
-  <data name="Miyoushe_RightComments" xml:space="preserve">
-    <value>우측 댓글 표시</value>
-  </data>
-  <data name="Miyoushe_CommentsLayoutHint" xml:space="preserve">
-    <value>활성화하면 댓글이 우측 사이드바에 표시되고, 비활성화하면 본문 아래에 이어집니다</value>
-  </data>
-  <data name="Miyoushe_LoadingComments" xml:space="preserve">
-    <value>댓글 불러오는 중…</value>
-  </data>
-  <data name="Miyoushe_CommentsUnavailable" xml:space="preserve">
-    <value>댓글을 아직 불러오지 못했습니다. 위의 안내를 참고하여 다시 시도해 주세요</value>
-  </data>
-  <data name="Miyoushe_Like" xml:space="preserve">
-    <value>좋아요</value>
-  </data>
-  <data name="Miyoushe_Liked" xml:space="preserve">
-    <value>좋아요 완료</value>
-  </data>
-  <data name="Miyoushe_PublishComment" xml:space="preserve">
-    <value>댓글 작성</value>
-  </data>
-  <data name="Miyoushe_Reply" xml:space="preserve">
-    <value>답글</value>
-  </data>
-  <data name="Miyoushe_ReplyTo" xml:space="preserve">
-    <value>@{0}님에게 답글</value>
-  </data>
-  <data name="Miyoushe_CommentHint" xml:space="preserve">
-    <value>댓글을 입력하세요 (최대 1000자)</value>
-  </data>
-  <data name="Miyoushe_SendComment" xml:space="preserve">
-    <value>Miyoushe에 등록</value>
-  </data>
-  <data name="Miyoushe_Cancel" xml:space="preserve">
-    <value>취소</value>
-  </data>
-  <data name="Miyoushe_VerifyAndSend" xml:space="preserve">
-    <value>인증 및 등록</value>
-  </data>
-  <data name="Miyoushe_Resubmit" xml:space="preserve">
-    <value>다시 등록</value>
-  </data>
-  <data name="Miyoushe_CommentSent" xml:space="preserve">
-    <value>댓글이 등록되었습니다. 최신 댓글로 전환합니다</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertain" xml:space="preserve">
-    <value>등록 결과를 확인할 수 없지만 임시 보관되었습니다. 원본 게시글을 확인한 후 등록되지 않았을 경우 다시 시도해 주세요.</value>
-  </data>
-  <data name="Miyoushe_CommentRiskHint" xml:space="preserve">
-    <value>Miyoushe 보안 인증이 필요합니다. '인증 및 등록'을 클릭하여 공식 인증을 완료한 후 댓글을 제출하세요.</value>
-  </data>
   <data name="ModTrust_Title" xml:space="preserve">
     <value>코드 서명 신뢰 (FufuLauncher CA)</value>
   </data>
@@ -7403,7 +6532,7 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
     <value>액세스 거부됨</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>이 기기는 Astra Launcher 사용이 차단되었습니다.{0}{0}UID: {1}{0}사유: {2}{0}{0}오류라고 생각되시면 다음 주소에서 이의 제기를 제출할 수 있습니다(UID가 "-"로 표시되는 경우 비워 두셔도 됩니다):{0}{3}{0}{0}지금 이의 제기 페이지를 여시겠습니까? '아니요'를 선택하면 런처가 종료됩니다.</value>
+    <value>이 기기는 Astra Launcher 사용이 차단되었습니다.{0}{0}UID: {1}{0}사유: {2}{0}{0}오류라고 생각되시면 다음 주소에서 이의 제기를 제출할 수 있습니다(UID가 "-"로 표시되는 경우 비워 두셔도 됩니다):{0}{3}</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>서버에 의해 액세스가 취소되었습니다</value>
@@ -7452,153 +6581,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   </data>
   <data name="GameRole_WorldTree" xml:space="preserve">
     <value>세계수</value>
-  </data>
-  <data name="MiyousheQr_Title" xml:space="preserve">
-    <value>화면 QR 스캔</value>
-  </data>
-  <data name="MiyousheQr_Instructions" xml:space="preserve">
-    <value>「일반 스캔」은 선택한 영역을 한 번만 인식합니다. 「연속 스캔」은 선택한 영역 내의 새로운 QR 코드를 지속적으로 감지합니다. 인식 후 현재 Miyoushe 계정으로 로그인합니다. Esc 또는 마우스 우클릭으로 선택을 취소할 수 있습니다.</value>
-  </data>
-  <data name="MiyousheQr_CurrentAccount" xml:space="preserve">
-    <value>현재 Miyoushe 계정</value>
-  </data>
-  <data name="MiyousheQr_Target" xml:space="preserve">
-    <value>로그인 대상</value>
-  </data>
-  <data name="MiyousheQr_ConfirmHint" xml:space="preserve">
-    <value>확인하면 해당 QR 코드를 표시한 기기에서 위의 계정으로 로그인됩니다.</value>
-  </data>
-  <data name="MiyousheQr_Capture" xml:space="preserve">
-    <value>일반 스캔</value>
-  </data>
-  <data name="MiyousheQr_Confirm" xml:space="preserve">
-    <value>로그인 확인</value>
-  </data>
-  <data name="MiyousheQr_SelectionHint" xml:space="preserve">
-    <value>마우스로 드래그하여 QR 코드 선택 · Esc 또는 우클릭으로 취소</value>
-  </data>
-  <data name="MiyousheQr_Genshin" xml:space="preserve">
-    <value>원신</value>
-  </data>
-  <data name="MiyousheQr_StarRail" xml:space="preserve">
-    <value>붕괴: 스타레일</value>
-  </data>
-  <data name="MiyousheQr_Zzz" xml:space="preserve">
-    <value>젠레스 존 제로</value>
-  </data>
-  <data name="MiyousheQr_Honkai3" xml:space="preserve">
-    <value>붕괴3rd</value>
-  </data>
-  <data name="MiyousheQr_PetitPlanet" xml:space="preserve">
-    <value>쁘띠플래닛</value>
-  </data>
-  <data name="MiyousheQr_Passport" xml:space="preserve">
-    <value>miHoYo 통행증</value>
-  </data>
-  <data name="MiyousheQr_NoAccount" xml:space="preserve">
-    <value>먼저 런처에서 Miyoushe 계정에 로그인하세요.</value>
-  </data>
-  <data name="MiyousheQr_CnOnly" xml:space="preserve">
-    <value>Miyoushe 중국 서버 계정으로 전환한 후 스캔하세요.</value>
-  </data>
-  <data name="MiyousheQr_CredentialsMissing" xml:space="preserve">
-    <value>현재 계정에 스캔에 필요한 인증 정보가 없습니다. Miyoushe 앱으로 런처에 다시 스캔 로그인하세요.</value>
-  </data>
-  <data name="MiyousheQr_AccountChanged" xml:space="preserve">
-    <value>현재 Miyoushe 계정이 변경되었습니다. QR 코드를 다시 선택하세요.</value>
-  </data>
-  <data name="MiyousheQr_Expired" xml:space="preserve">
-    <value>QR 코드가 만료되었습니다. 대상 기기에서 새로고침한 후 다시 선택하세요.</value>
-  </data>
-  <data name="MiyousheQr_Unsupported" xml:space="preserve">
-    <value>지원되지 않는 로그인 QR 코드입니다. 통행증 및 원신, 스타레일, 젠레스 존 제로, 붕괴3rd, 쁘띠플래닛 중국 서버 로그인 QR 코드를 지원합니다.</value>
-  </data>
-  <data name="MiyousheQr_NotFound" xml:space="preserve">
-    <value>선택 영역에서 QR 코드를 인식하지 못했습니다. QR 코드 전체를 주변 여백과 함께 선택하세요.</value>
-  </data>
-  <data name="MiyousheQr_Multiple" xml:space="preserve">
-    <value>여러 개의 QR 코드가 인식되었습니다. 로그인할 QR 코드를 클릭하여 선택하세요.</value>
-  </data>
-  <data name="MiyousheQr_Cancelled" xml:space="preserve">
-    <value>영역 선택이 취소되었습니다.</value>
-  </data>
-  <data name="MiyousheQr_Recognizing" xml:space="preserve">
-    <value>QR 코드 인식 중…</value>
-  </data>
-  <data name="MiyousheQr_Ready" xml:space="preserve">
-    <value>QR 코드가 인식되었습니다. 계정과 로그인 대상을 확인한 후 승인하세요.</value>
-  </data>
-  <data name="MiyousheQr_Confirming" xml:space="preserve">
-    <value>로그인 승인 중…</value>
-  </data>
-  <data name="MiyousheQr_Success" xml:space="preserve">
-    <value>로그인이 확인되었습니다. 대상 기기를 확인하세요.</value>
-  </data>
-  <data name="MiyousheQr_ResultUnknown" xml:space="preserve">
-    <value>로그인 결과를 확인할 수 없습니다. 먼저 대상 기기를 확인하세요. 로그인되지 않았다면 QR 코드를 새로고침하고 다시 선택하세요.</value>
-  </data>
-  <data name="MiyousheQr_CaptureFailed" xml:space="preserve">
-    <value>화면 캡처 또는 QR 코드 인식에 실패했습니다. 다시 시도하세요.</value>
-  </data>
-  <data name="MiyousheQr_HttpError" xml:space="preserve">
-    <value>스캔 서비스 네트워크 요청 실패. QR 코드를 새로고침한 후 다시 시도하세요.</value>
-  </data>
-  <data name="MiyousheQr_ResponseError" xml:space="preserve">
-    <value>스캔 서비스에서 알 수 없는 결과를 반환했습니다. QR 코드를 새로고침한 후 다시 시도하세요.</value>
-  </data>
-  <data name="MiyousheQr_Rejected" xml:space="preserve">
-    <value>스캔 요청이 거부되었습니다. QR 코드가 만료되었거나 인증 정보가 유효하지 않습니다. QR 코드를 새로고침하세요. 계속 실패할 경우 Miyoushe 계정에 다시 로그인하세요.</value>
-  </data>
-  <data name="MiyousheQr_Continuous" xml:space="preserve">
-    <value>연속 스캔</value>
-  </data>
-  <data name="MiyousheQr_Stop" xml:space="preserve">
-    <value>스캔 중지</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirm" xml:space="preserve">
-    <value>로그인 자동 확인</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirmHint" xml:space="preserve">
-    <value>스캔 전 선택하면 지원되는 새로운 QR 코드가 인식되는 즉시 현재 Miyoushe 계정으로 로그인을 승인합니다.</value>
-  </data>
-  <data name="MiyousheQr_Scanning" xml:space="preserve">
-    <value>영역 내 새로운 QR 코드를 대기 중입니다. {0}회 확인되었습니다. 「스캔 중지」를 클릭하여 종료할 수 있습니다.</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLogin" xml:space="preserve">
-    <value>로그인 성공 후 스캔 중지</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLoginHint" xml:space="preserve">
-    <value>선택하면 로그인 성공 시 연속 스캔을 중지하고 스캔 영역을 닫습니다. 선택을 해제하면 이후의 QR 코드도 계속 스캔합니다.</value>
-  </data>
-  <data name="MiyousheQr_Stopped" xml:space="preserve">
-    <value>스캔이 중지되었습니다.</value>
-  </data>
-  <data name="MiyousheQr_RegionUnavailable" xml:space="preserve">
-    <value>선택한 영역을 더 이상 사용할 수 없습니다. QR 코드 영역을 다시 선택하세요.</value>
-  </data>
-  <data name="MiyousheQr_SessionLimit" xml:space="preserve">
-    <value>이번 연속 스캔 세션 한도에 도달했습니다. 스캔을 다시 시작하세요.</value>
-  </data>
-  <data name="Checkin_Game_hkrpg_cn" xml:space="preserve">
-    <value>붕괴: 스타레일</value>
-  </data>
-  <data name="Checkin_Game_nap_cn" xml:space="preserve">
-    <value>젠레스 존 제로</value>
-  </data>
-  <data name="Checkin_Game_bh3_cn" xml:space="preserve">
-    <value>붕괴3rd</value>
-  </data>
-  <data name="Checkin_Game_bh2_cn" xml:space="preserve">
-    <value>붕괴학원2</value>
-  </data>
-  <data name="Checkin_Game_nxx_cn" xml:space="preserve">
-    <value>미정사건부</value>
-  </data>
-  <data name="Checkin_Game_hyg_cn" xml:space="preserve">
-    <value>쁘띠플래닛</value>
-  </data>
-  <data name="Checkin_RequestTooFrequent" xml:space="preserve">
-    <value>요청이 너무 빈번합니다. 잠시 후 다시 시도하세요</value>
   </data>
   <data name="Plugin_ResinRewardDisable_Title" xml:space="preserve">
     <value>보상 수령 방식 끄기</value>
@@ -7696,9 +6678,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   </data>
   <data name="Account_Server_Global" xml:space="preserve">
     <value>글로벌 서버</value>
-  </data>
-  <data name="Account_LoginMiyoushe" xml:space="preserve">
-    <value>로그인 (Miyoushe / HoYoLAB)</value>
   </data>
   <data name="PluginSettings_ParsePresetFailedDetail_Format" xml:space="preserve">
     <value>프리셋 파일을 구문 분석할 수 없습니다
@@ -7944,9 +6923,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   <data name="Gacha_UnknownFourStar" xml:space="preserve">
     <value>알 수 없는 4성</value>
   </data>
-  <data name="Main_GenshinCheckinDone" xml:space="preserve">
-    <value>원신 일일 출석체크 완료</value>
-  </data>
   <data name="PluginStore_LuaTestFailed_Format" xml:space="preserve">
     <value>Lua 스크립트 테스트 실패: {0}</value>
   </data>
@@ -8109,9 +7085,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   </data>
   <data name="Genshin_RoleMismatch" xml:space="preserve">
     <value>요청된 캐릭터가 현재 선택된 캐릭터와 일치하지 않아 표시를 중단합니다.</value>
-  </data>
-  <data name="Main_GenshinCheckinTitle" xml:space="preserve">
-    <value>원신 출석체크</value>
   </data>
   <data name="PluginSettings_PresetSwitchedTitle" xml:space="preserve">
     <value>프리셋이 전환되었습니다</value>
@@ -8464,9 +7437,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   <data name="Gacha_ImportCancelledExistingUnchanged" xml:space="preserve">
     <value>가져오기가 취소되었으며 기존 데이터는 유지됩니다.</value>
   </data>
-  <data name="Gacha_FetchDoneCheckingImages_Format" xml:space="preserve">
-    <value>가져오기 완료, UID {0}, 총 {1}개 기록, 이미지 리소스 확인 중...</value>
-  </data>
   <data name="Gacha_AuthCode1002" xml:space="preserve">
     <value>Miyoushe에서 인증 매개변수를 거부했습니다 (코드 1002). '게임에서 가져오기'를 시도해 보세요.</value>
   </data>
@@ -8563,9 +7533,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   <data name="Plugin_RenameSuccess" xml:space="preserve">
     <value>이름 바꾸기 성공</value>
   </data>
-  <data name="Main_CheckinStateLoading" xml:space="preserve">
-    <value>게임 체크인 상태 로드 중</value>
-  </data>
   <data name="Main_PresetSwitchFailed" xml:space="preserve">
     <value>프리셋 전환 실패</value>
   </data>
@@ -8621,9 +7588,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   <data name="GenshinData_WaitingForData" xml:space="preserve">
     <value>데이터 로딩 대기 중...</value>
   </data>
-  <data name="GenshinData_ConnectingMiyoushe" xml:space="preserve">
-    <value>Miyoushe에 연결 중...</value>
-  </data>
   <data name="GenshinData_LoginRequired" xml:space="preserve">
     <value>계정 로그인이 필요합니다</value>
   </data>
@@ -8671,9 +7635,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   </data>
   <data name="Account_MenuTitle" xml:space="preserve">
     <value>계정</value>
-  </data>
-  <data name="Account_Flyout_CommunityUid" xml:space="preserve">
-    <value>커뮤니티 UID</value>
   </data>
   <data name="Account_Flyout_GameUid" xml:space="preserve">
     <value>게임 UID</value>
@@ -8816,9 +7777,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   <data name="PluginGameVersion_CardMalformed" xml:space="preserve">
     <value>버전 선언이 잘못됨</value>
   </data>
-  <data name="TrayCheckin" xml:space="preserve">
-    <value>출석 체크</value>
-  </data>
   <data name="TranslatePluginContentTitle" xml:space="preserve">
     <value>플러그인 내용 번역</value>
   </data>
@@ -8857,963 +7815,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   </data>
   <data name="Settings_Telemetry_Caption" xml:space="preserve">
     <value>통계 및 문제 진단을 위해 사용 정보를 전송합니다</value>
-  </data>
-  <data name="CloudSync_AccountBtn" xml:space="preserve">
-    <value>클라우드 센터</value>
-  </data>
-  <data name="CloudSync_AccountFullBtn" xml:space="preserve">
-    <value>Astra Launcher 클라우드 아카이브</value>
-  </data>
-  <data name="CloudSync_AccountSectionSubtitle" xml:space="preserve">
-    <value>연결된 이메일, 보호 상태 및 보안 옵션을 확인합니다</value>
-  </data>
-  <data name="CloudSync_AccountSectionTitle" xml:space="preserve">
-    <value>계정 정보</value>
-  </data>
-  <data name="CloudSync_AchievementBtn" xml:space="preserve">
-    <value>클라우드 아카이브</value>
-  </data>
-  <data name="CloudSync_AchievementConfirmOverwriteMsg" xml:space="preserve">
-    <value>현재 업적 진행도로 클라우드 아카이브 "{0}"을(를) 덮어쓰시겠습니까?</value>
-  </data>
-  <data name="CloudSync_AchievementCurrentProfile" xml:space="preserve">
-    <value>현재 프로필: {0} (단일/다중 계정 여러 개 업로드 지원)</value>
-  </data>
-  <data name="CloudSync_AchievementEmptyCloud" xml:space="preserve">
-    <value>클라우드에 업적 아카이브가 없습니다.</value>
-  </data>
-  <data name="CloudSync_AchievementImportBtn" xml:space="preserve">
-    <value>가져오기</value>
-  </data>
-  <data name="CloudSync_AchievementImportedMsg" xml:space="preserve">
-    <value>"{0}"에서 {1}개의 업적을 업데이트했습니다.</value>
-  </data>
-  <data name="CloudSync_AchievementImportFailedTitle" xml:space="preserve">
-    <value>가져오기 실패</value>
-  </data>
-  <data name="CloudSync_AchievementImportSuccessTitle" xml:space="preserve">
-    <value>가져오기 완료</value>
-  </data>
-  <data name="CloudSync_AchievementInvalidFormatMsg" xml:space="preserve">
-    <value>아카이브 데이터 형식이 올바르지 않습니다.</value>
-  </data>
-  <data name="CloudSync_AchievementListSummary" xml:space="preserve">
-    <value>업적 {0}개 · 전체 {1}/{2} · {3}/{4} 사용</value>
-  </data>
-  <data name="CloudSync_AchievementNotSignedInMsg" xml:space="preserve">
-    <value>먼저 Astra Launcher 클라우드 계정에 로그인하세요.</value>
-  </data>
-  <data name="CloudSync_AchievementStatusSyncedFormat" xml:space="preserve">
-    <value>"{0}"에서 {1}개 업적 동기화됨</value>
-  </data>
-  <data name="CloudSync_AchievementTitle" xml:space="preserve">
-    <value>업적 추적 · Astra Launcher 클라우드 아카이브</value>
-  </data>
-  <data name="CloudSync_AchievementTooltip" xml:space="preserve">
-    <value>Astra Launcher 클라우드 업적 아카이브 관리 (업로드 / 가져오기 / 덮어쓰기 / 삭제)</value>
-  </data>
-  <data name="CloudSync_AchievementUploadBtn" xml:space="preserve">
-    <value>현재 업적 업로드</value>
-  </data>
-  <data name="CloudSync_ActionSuccessTitleFormat" xml:space="preserve">
-    <value>{0} 완료</value>
-  </data>
-  <data name="CloudSync_ActivateBtn" xml:space="preserve">
-    <value>적용</value>
-  </data>
-  <data name="CloudSync_ActivateFailedTitle" xml:space="preserve">
-    <value>적용 실패</value>
-  </data>
-  <data name="CloudSync_ActivatePromptEmpty" xml:space="preserve">
-    <value>코드를 입력하세요.</value>
-  </data>
-  <data name="CloudSync_ActivationPlaceholder" xml:space="preserve">
-    <value>활성화 코드 입력</value>
-  </data>
-  <data name="CloudSync_ArchiveNameHeader" xml:space="preserve">
-    <value>아카이브 이름</value>
-  </data>
-  <data name="CloudSync_ArchiveNamePlaceholder" xml:space="preserve">
-    <value>영문, 숫자, _, -, .만 가능</value>
-  </data>
-  <data name="CloudSync_ArchivesDefaultSubtitle" xml:space="preserve">
-    <value>로그인 후 클라우드 아카이브를 관리할 수 있습니다</value>
-  </data>
-  <data name="CloudSync_ArchivesEmpty" xml:space="preserve">
-    <value>클라우드 아카이브가 없습니다.</value>
-  </data>
-  <data name="CloudSync_ArchivesFilteredEmpty" xml:space="preserve">
-    <value>선택한 필터에 해당하는 아카이브가 없습니다.</value>
-  </data>
-  <data name="CloudSync_ArchivesLoadFailedTitle" xml:space="preserve">
-    <value>불러오기 실패</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedEmpty" xml:space="preserve">
-    <value>계정이 잠겨 있습니다. 계정 및 보안에서 잠금을 해제하세요.</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedHint" xml:space="preserve">
-    <value>계정이 잠겨 있어 아카이브에 접근할 수 없습니다</value>
-  </data>
-  <data name="CloudSync_ArchivesSignInEmpty" xml:space="preserve">
-    <value>아카이브를 보려면 로그인하세요.</value>
-  </data>
-  <data name="CloudSync_ArchivesSubtitle" xml:space="preserve">
-    <value>업로드된 아카이브를 조회, 저장, 이름 변경, 덮어쓰기 또는 삭제합니다</value>
-  </data>
-  <data name="CloudSync_ArchivesSummary" xml:space="preserve">
-    <value>{0} / {1}개 · {2} / {3} 사용 중</value>
-  </data>
-  <data name="CloudSync_ArchivesTitle" xml:space="preserve">
-    <value>클라우드 아카이브 목록</value>
-  </data>
-  <data name="CloudSync_AuthSubtitle" xml:space="preserve">
-    <value>로그인하여 여러 기기 간에 업적 진행도와 기원 기록을 안전하게 백업하세요.</value>
-  </data>
-  <data name="CloudSync_AuthTitle" xml:space="preserve">
-    <value>Astra Launcher 클라우드 로그인 또는 가입</value>
-  </data>
-  <data name="CloudSync_AutoLoginDesc" xml:space="preserve">
-    <value>이 기기에 로그인 상태가 안전하게 저장됨</value>
-  </data>
-  <data name="CloudSync_BtnDelete" xml:space="preserve">
-    <value>삭제</value>
-  </data>
-  <data name="CloudSync_BtnExportSave" xml:space="preserve">
-    <value>저장</value>
-  </data>
-  <data name="CloudSync_BtnMergeToLocal" xml:space="preserve">
-    <value>병합</value>
-  </data>
-  <data name="CloudSync_BtnOverwrite" xml:space="preserve">
-    <value>덮어쓰기</value>
-  </data>
-  <data name="CloudSync_BtnRename" xml:space="preserve">
-    <value>이름 변경</value>
-  </data>
-  <data name="CloudSync_BusyWaitMsg" xml:space="preserve">
-    <value>다른 작업이 진행 중입니다. 잠시 후 다시 시도하세요.</value>
-  </data>
-  <data name="CloudSync_CancelBtn" xml:space="preserve">
-    <value>취소</value>
-  </data>
-  <data name="CloudSync_CannotOperateTitle" xml:space="preserve">
-    <value>작업 불가</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpened" xml:space="preserve">
-    <value>브라우저에서 인증 페이지를 열었습니다. 완료를 기다리는 중...</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpenFailed" xml:space="preserve">
-    <value>시스템 브라우저를 열 수 없습니다.</value>
-  </data>
-  <data name="CloudSync_CaptchaHint" xml:space="preserve">
-    <value>아래 보안 인증을 완료하세요. 완료되면 창이 자동으로 닫힙니다.</value>
-  </data>
-  <data name="CloudSync_CaptchaLoadError" xml:space="preserve">
-    <value>인증 페이지를 불러오지 못했습니다. 브라우저에서 열기를 클릭해 주세요.</value>
-  </data>
-  <data name="CloudSync_CaptchaOpenBrowser" xml:space="preserve">
-    <value>브라우저에서 열기</value>
-  </data>
-  <data name="CloudSync_CaptchaSubmitting" xml:space="preserve">
-    <value>인증 결과를 확인하는 중...</value>
-  </data>
-  <data name="CloudSync_CaptchaTitle" xml:space="preserve">
-    <value>보안 인증</value>
-  </data>
-  <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>보안 인증 - Astra Launcher</value>
-  </data>
-  <data name="CloudSync_CloseBtn" xml:space="preserve">
-    <value>닫기</value>
-  </data>
-  <data name="CloudSync_ConfirmBtn" xml:space="preserve">
-    <value>확인</value>
-  </data>
-  <data name="CloudSync_ConfirmLockBtn" xml:space="preserve">
-    <value>잠금 확인</value>
-  </data>
-  <data name="CloudSync_ConfirmNewPasswordHeader" xml:space="preserve">
-    <value>새 비밀번호 확인</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteBtn" xml:space="preserve">
-    <value>덮어쓰기</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteDiskMsg" xml:space="preserve">
-    <value>"{0}" 파일로 클라우드 아카이브 "{1}"을(를) 덮어쓰시겠습니까?</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteTitle" xml:space="preserve">
-    <value>덮어쓰기 확인</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordHeader" xml:space="preserve">
-    <value>비밀번호 확인</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordPlaceholder" xml:space="preserve">
-    <value>비밀번호 다시 입력</value>
-  </data>
-  <data name="CloudSync_ConfirmUnlockBtn" xml:space="preserve">
-    <value>해제 확인</value>
-  </data>
-  <data name="CloudSync_ContactTip" xml:space="preserve">
-    <value>문제가 있을 경우 dev@fufu.skin으로 문의해 주세요</value>
-  </data>
-  <data name="CloudSync_CycleChallengeBtn" xml:space="preserve">
-    <value>클라우드 동기화</value>
-  </data>
-  <data name="CloudSync_CycleChallengeConfirmOverwriteMsg" xml:space="preserve">
-    <value>선택한 로컬 주기 도전 기록으로 클라우드 아카이브 "{0}"을(를) 덮어쓰시겠습니까?</value>
-  </data>
-  <data name="CloudSync_CycleChallengeEmptyCloud" xml:space="preserve">
-    <value>클라우드에 주기 도전 아카이브가 없습니다. 위에서 범위와 이름을 입력하여 업로드하세요.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeListSummary" xml:space="preserve">
-    <value>도전 아카이브 {0}개 · 전체 {1}/{2} · 사용량 {3}/{4}</value>
-  </data>
-  <data name="CloudSync_CycleChallengeLocalSummaryFormat" xml:space="preserve">
-    <value>로컬: UID {0}개 · 총 {1}개 기록(나선 {2} / 환상극 {3} / 지맥 {4})</value>
-  </data>
-  <data name="CloudSync_CycleChallengeManageTooltip" xml:space="preserve">
-    <value>주기 도전 클라우드 아카이브 관리 (나선 비경 / 환상극 / 지맥 제압전)</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeFailedTitle" xml:space="preserve">
-    <value>주기 도전 데이터 동기화 실패</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeImportBtn" xml:space="preserve">
-    <value>병합 및 가져오기</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSuccessTitle" xml:space="preserve">
-    <value>주기 도전 데이터 동기화 완료</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSummaryFormat" xml:space="preserve">
-    <value>"{0}" 동기화 완료: +{1}개 회차 추가, {2}개 기록 업그레이드, {3}개 로컬 유지(총 {4}개 기록).</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeTip" xml:space="preserve">
-    <value>다운로드 시 누적 병합됩니다. 누락된 회차만 추가되고 로컬에만 있는 회차는 그대로 유지되며, 동일 회차는 클라우드 기록의 별 수·단계·클리어 시간이 더 우수할 때만 업그레이드됩니다.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNoLocalData" xml:space="preserve">
-    <value>선택한 범위에 업로드할 로컬 주기 도전 기록이 없습니다.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNotSignedInMsg" xml:space="preserve">
-    <value>주기 도전 기록을 업로드하거나 동기화하려면 먼저 Astra Launcher 클라우드 아카이브에 로그인하세요.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceAllUids" xml:space="preserve">
-    <value>모든 UID(총 {0}개 기록)</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceHeader" xml:space="preserve">
-    <value>업로드 데이터 범위</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceSingleUid" xml:space="preserve">
-    <value>UID {0}(나선 비경 {1} / 환상극 {2} / 지맥 {3})</value>
-  </data>
-  <data name="CloudSync_CycleChallengeTitle" xml:space="preserve">
-    <value>주기 도전 · Astra Launcher 클라우드 아카이브</value>
-  </data>
-  <data name="CloudSync_CycleChallengeUploadBtn" xml:space="preserve">
-    <value>선택한 도전 기록 클라우드에 업로드</value>
-  </data>
-  <data name="CloudSync_DeleteAccountBtn" xml:space="preserve">
-    <value>계정 및 데이터 삭제</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneDetail" xml:space="preserve">
-    <value>계정과 모든 클라우드 데이터가 영구 삭제되었습니다.</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneTitle" xml:space="preserve">
-    <value>계정 삭제됨</value>
-  </data>
-  <data name="CloudSync_DeleteAccountTitle" xml:space="preserve">
-    <value>계정 영구 삭제</value>
-  </data>
-  <data name="CloudSync_DeleteAccountWarning" xml:space="preserve">
-    <value>경고: 계정을 삭제하면 모든 클라우드 아카이브와 계정 정보가 영구 삭제되며 복구할 수 없습니다!</value>
-  </data>
-  <data name="CloudSync_DeleteAllBtn" xml:space="preserve">
-    <value>클라우드 데이터 전체 삭제</value>
-  </data>
-  <data name="CloudSync_DeleteAllConfirmBtn" xml:space="preserve">
-    <value>전체 삭제</value>
-  </data>
-  <data name="CloudSync_DeleteAllFailedTitle" xml:space="preserve">
-    <value>삭제 실패</value>
-  </data>
-  <data name="CloudSync_DeleteAllMsg" xml:space="preserve">
-    <value>현재 계정의 모든 클라우드 업적과 기원 아카이브를 삭제하시겠습니까? (계정은 유지되지만 모든 클라우드 파일이 영구적으로 삭제되므로 신중하게 진행해 주세요)</value>
-  </data>
-  <data name="CloudSync_DeleteAllSuccessTitle" xml:space="preserve">
-    <value>삭제 완료</value>
-  </data>
-  <data name="CloudSync_DeleteAllTitle" xml:space="preserve">
-    <value>전체 클라우드 데이터 삭제</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveMsg" xml:space="preserve">
-    <value>클라우드 아카이브 "{0}"을(를) 영구 삭제하시겠습니까?</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveTitle" xml:space="preserve">
-    <value>아카이브 삭제</value>
-  </data>
-  <data name="CloudSync_DeleteConfirmBtn" xml:space="preserve">
-    <value>삭제</value>
-  </data>
-  <data name="CloudSync_DeleteFailedTitle" xml:space="preserve">
-    <value>삭제 실패</value>
-  </data>
-  <data name="CloudSync_DeleteSuccessTitle" xml:space="preserve">
-    <value>삭제됨</value>
-  </data>
-  <data name="CloudSync_DownloadFailedTitle" xml:space="preserve">
-    <value>다운로드 실패</value>
-  </data>
-  <data name="CloudSync_DurationHoursMinsFormat" xml:space="preserve">
-    <value>{0}시간 {1}분</value>
-  </data>
-  <data name="CloudSync_DurationMinsSecsFormat" xml:space="preserve">
-    <value>{0}분 {1}초</value>
-  </data>
-  <data name="CloudSync_DurationSecsFormat" xml:space="preserve">
-    <value>{0}초</value>
-  </data>
-  <data name="CloudSync_EmailHeader" xml:space="preserve">
-    <value>이메일 주소</value>
-  </data>
-  <data name="CloudSync_EmailOtpSentDetail" xml:space="preserve">
-    <value>{0}(으)로 인증 코드를 보냈습니다. 10분 이내에 입력하세요.</value>
-  </data>
-  <data name="CloudSync_EmailPlaceholder" xml:space="preserve">
-    <value>이메일 주소를 입력하세요</value>
-  </data>
-  <data name="CloudSync_ErrAccountNotFound" xml:space="preserve">
-    <value>해당 이메일 계정을 찾을 수 없습니다.</value>
-  </data>
-  <data name="CloudSync_ErrActivationDisabled" xml:space="preserve">
-    <value>코드 적용 기능이 비활성화되어 있습니다.</value>
-  </data>
-  <data name="CloudSync_ErrActivationExhausted" xml:space="preserve">
-    <value>코드 사용 가능 횟수가 모두 소진되었습니다.</value>
-  </data>
-  <data name="CloudSync_ErrActivationInvalid" xml:space="preserve">
-    <value>유효하지 않은 코드입니다.</value>
-  </data>
-  <data name="CloudSync_ErrActivationRedeemed" xml:space="preserve">
-    <value>이미 사용된 코드입니다.</value>
-  </data>
-  <data name="CloudSync_ErrArchiveExists" xml:space="preserve">
-    <value>같은 이름의 아카이브가 이미 있습니다. 덮어쓰기 옵션을 사용하세요.</value>
-  </data>
-  <data name="CloudSync_ErrArchiveNotFound" xml:space="preserve">
-    <value>아카이브를 찾을 수 없습니다.</value>
-  </data>
-  <data name="CloudSync_ErrAuthRequired" xml:space="preserve">
-    <value>로그인이 만료되었습니다. 다시 로그인하세요.</value>
-  </data>
-  <data name="CloudSync_ErrCaptchaFailed" xml:space="preserve">
-    <value>보안 인증에 실패했거나 만료되었습니다.</value>
-  </data>
-  <data name="CloudSync_ErrEmailRegistered" xml:space="preserve">
-    <value>이미 등록된 이메일입니다.</value>
-  </data>
-  <data name="CloudSync_ErrEnterCodeFirst" xml:space="preserve">
-    <value>이메일 인증 코드를 먼저 입력하세요.</value>
-  </data>
-  <data name="CloudSync_ErrFileLimit" xml:space="preserve">
-    <value>아카이브 개수 한도에 도달했습니다. 기존 아카이브를 삭제하거나 덮어쓰세요.</value>
-  </data>
-  <data name="CloudSync_ErrGeneric" xml:space="preserve">
-    <value>요청을 완료하지 못했습니다. 네트워크를 확인하고 다시 시도하세요.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidCredentials" xml:space="preserve">
-    <value>이메일 또는 비밀번호가 올바르지 않습니다.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidEmail" xml:space="preserve">
-    <value>올바른 이메일 주소를 입력하세요.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidFormat" xml:space="preserve">
-    <value>아카이브 형식 검증에 실패했습니다.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidSlot" xml:space="preserve">
-    <value>아카이브 이름은 1~64자의 영문자, 숫자, _, -, .만 사용할 수 있으며, 영문자 또는 숫자로 시작하고 마침표로 끝나거나 마침표가 연속(..)될 수 없습니다.</value>
-  </data>
-  <data name="CloudSync_ErrLocked" xml:space="preserve">
-    <value>계정이 잠겨 있습니다. 먼저 이메일 인증으로 잠금을 해제하세요.</value>
-  </data>
-  <data name="CloudSync_ErrOtpAttempts" xml:space="preserve">
-    <value>입력 시도 횟수를 초과했습니다. 새 코드를 발급받으세요.</value>
-  </data>
-  <data name="CloudSync_ErrOtpCooldown" xml:space="preserve">
-    <value>요청이 너무 잦습니다. 잠시 후 다시 시도하세요.</value>
-  </data>
-  <data name="CloudSync_ErrOtpExpired" xml:space="preserve">
-    <value>인증 코드가 만료되었습니다.</value>
-  </data>
-  <data name="CloudSync_ErrOtpInvalid" xml:space="preserve">
-    <value>인증 코드가 올바르지 않습니다.</value>
-  </data>
-  <data name="CloudSync_ErrPasswordLength" xml:space="preserve">
-    <value>비밀번호는 8~128자여야 합니다.</value>
-  </data>
-  <data name="CloudSync_ErrPasswordMismatch" xml:space="preserve">
-    <value>비밀번호가 일치하지 않습니다.</value>
-  </data>
-  <data name="CloudSync_ErrPayloadTooLarge" xml:space="preserve">
-    <value>업로드 크기가 허용 한도를 초과했습니다.</value>
-  </data>
-  <data name="CloudSync_ErrQuotaExceeded" xml:space="preserve">
-    <value>일일 한도에 도달했습니다. 초기화 후 다시 시도하세요.</value>
-  </data>
-  <data name="CloudSync_ErrRateLimited" xml:space="preserve">
-    <value>요청이 너무 많습니다. 잠시 후 다시 시도하세요.</value>
-  </data>
-  <data name="CloudSync_ErrServiceUnavailable" xml:space="preserve">
-    <value>클라우드 서비스를 일시적으로 사용할 수 없습니다. 잠시 후 다시 시도하세요.</value>
-  </data>
-  <data name="CloudSync_ErrStorageLimit" xml:space="preserve">
-    <value>클라우드 용량이 부족합니다. 기존 파일을 삭제하거나 용량을 확장하세요.</value>
-  </data>
-  <data name="CloudSync_ErrUnsupportedDataType" xml:space="preserve">
-    <value>지원되지 않는 데이터 유형입니다.</value>
-  </data>
-  <data name="CloudSync_FileFilterJson" xml:space="preserve">
-    <value>아카이브 파일</value>
-  </data>
-  <data name="CloudSync_FilterAll" xml:space="preserve">
-    <value>전체</value>
-  </data>
-  <data name="CloudSync_FilterChallenge" xml:space="preserve">
-    <value>주기 도전</value>
-  </data>
-  <data name="CloudSync_FilterPlayTime" xml:space="preserve">
-    <value>플레이 시간</value>
-  </data>
-  <data name="CloudSync_FilterUiaf" xml:space="preserve">
-    <value>업적 기록</value>
-  </data>
-  <data name="CloudSync_FilterUigf" xml:space="preserve">
-    <value>기원 기록</value>
-  </data>
-  <data name="CloudSync_GachaAllUidsOption" xml:space="preserve">
-    <value>모든 로컬 계정 병합 (총 {0}개 UID)</value>
-  </data>
-  <data name="CloudSync_GachaConfirmOverwriteMsg" xml:space="preserve">
-    <value>선택한 데이터로 클라우드 아카이브 "{0}"을(를) 덮어쓰시겠습니까?</value>
-  </data>
-  <data name="CloudSync_GachaEmptyCloud" xml:space="preserve">
-    <value>클라우드에 기원 아카이브가 없습니다.</value>
-  </data>
-  <data name="CloudSync_GachaEmptyDesc" xml:space="preserve">
-    <value>여러 계정의 클라우드 기원 아카이브 동기화</value>
-  </data>
-  <data name="CloudSync_GachaEmptyTitle" xml:space="preserve">
-    <value>클라우드 복원 / 관리</value>
-  </data>
-  <data name="CloudSync_GachaExportErrorTitle" xml:space="preserve">
-    <value>내보내기 실패</value>
-  </data>
-  <data name="CloudSync_GachaImportBtn" xml:space="preserve">
-    <value>복원</value>
-  </data>
-  <data name="CloudSync_GachaImportedMsg" xml:space="preserve">
-    <value>"{0}"에서 {1}개 계정({2}건)을 가져왔습니다.</value>
-  </data>
-  <data name="CloudSync_GachaListSummary" xml:space="preserve">
-    <value>기원 {0}개 · 전체 {1}/{2} · {3}/{4} 사용</value>
-  </data>
-  <data name="CloudSync_GachaNoLocalDataHint" xml:space="preserve">
-    <value>로컬 기원 기록이 없습니다. 아래에서 클라우드 기록을 복원할 수 있습니다.</value>
-  </data>
-  <data name="CloudSync_GachaNoRecordsSelected" xml:space="preserve">
-    <value>선택한 계정에 유효한 기원 기록이 없습니다.</value>
-  </data>
-  <data name="CloudSync_GachaNotSignedInMsg" xml:space="preserve">
-    <value>먼저 Astra Launcher 클라우드 계정에 로그인하세요.</value>
-  </data>
-  <data name="CloudSync_GachaSourceHeader" xml:space="preserve">
-    <value>업로드할 계정 선택</value>
-  </data>
-  <data name="CloudSync_GachaTitle" xml:space="preserve">
-    <value>기원 분석 · Astra Launcher 클라우드 아카이브</value>
-  </data>
-  <data name="CloudSync_GachaToolbarBtn" xml:space="preserve">
-    <value>클라우드 관리</value>
-  </data>
-  <data name="CloudSync_GachaUidOptionFormat" xml:space="preserve">
-    <value>UID {0} ({1}개 기록)</value>
-  </data>
-  <data name="CloudSync_GachaUploadBtn" xml:space="preserve">
-    <value>선택한 기원 기록 업로드</value>
-  </data>
-  <data name="CloudSync_GotoUnlockBtn" xml:space="preserve">
-    <value>해제하러 가기</value>
-  </data>
-  <data name="CloudSync_HintTitle" xml:space="preserve">
-    <value>안내</value>
-  </data>
-  <data name="CloudSync_InputCurrentPwd" xml:space="preserve">
-    <value>확인을 위해 현재 비밀번호 입력</value>
-  </data>
-  <data name="CloudSync_InputOtpRequired" xml:space="preserve">
-    <value>이메일 인증 코드를 먼저 입력하세요.</value>
-  </data>
-  <data name="CloudSync_LabelAutoLogin" xml:space="preserve">
-    <value>자동 로그인</value>
-  </data>
-  <data name="CloudSync_LabelEmail" xml:space="preserve">
-    <value>연결된 이메일</value>
-  </data>
-  <data name="CloudSync_LabelLockedAt" xml:space="preserve">
-    <value>잠금 시각</value>
-  </data>
-  <data name="CloudSync_LabelStatus" xml:space="preserve">
-    <value>계정 상태</value>
-  </data>
-  <data name="CloudSync_LoadingArchivesText" xml:space="preserve">
-    <value>클라우드 아카이브 불러오는 중...</value>
-  </data>
-  <data name="CloudSync_LockAccountBtn" xml:space="preserve">
-    <value>계정 잠금 (이메일 인증)</value>
-  </data>
-  <data name="CloudSync_LockBlockedDelete" xml:space="preserve">
-    <value>잠긴 상태에서는 계정을 삭제할 수 없습니다. 먼저 잠금을 해제하세요.</value>
-  </data>
-  <data name="CloudSync_LockDesc" xml:space="preserve">
-    <value>잠금 시 수동 이메일 인증으로 해제하기 전까지 모든 클라우드 접근과 계정 삭제가 제한됩니다.</value>
-  </data>
-  <data name="CloudSync_LockedBannerDetail" xml:space="preserve">
-    <value>잠긴 상태에서는 할당량 조회나 아카이브 관리가 불가합니다. 계정 및 보안에서 잠금을 해제하세요.</value>
-  </data>
-  <data name="CloudSync_LockedBannerTitle" xml:space="preserve">
-    <value>계정 잠김</value>
-  </data>
-  <data name="CloudSync_LockHint" xml:space="preserve">
-    <value>안내: 계정이 잠기면 이메일 인증으로 직접 해제할 때까지 클라우드 데이터 접근 및 계정 삭제가 차단됩니다.</value>
-  </data>
-  <data name="CloudSync_LockTitle" xml:space="preserve">
-    <value>계정 잠금</value>
-  </data>
-  <data name="CloudSync_LoginFailedTitle" xml:space="preserve">
-    <value>로그인 실패</value>
-  </data>
-  <data name="CloudSync_LogoutBtn" xml:space="preserve">
-    <value>로그아웃</value>
-  </data>
-  <data name="CloudSync_LogoutConfirmText" xml:space="preserve">
-    <value>현재 Astra Launcher 클라우드 계정에서 로그아웃하시겠습니까?</value>
-  </data>
-  <data name="CloudSync_LogoutRevokeAllCheck" xml:space="preserve">
-    <value>다른 모든 기기에서도 함께 로그아웃</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessDetail" xml:space="preserve">
-    <value>로컬 로그인 상태가 삭제되었습니다.</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessTitle" xml:space="preserve">
-    <value>로그아웃됨</value>
-  </data>
-  <data name="CloudSync_ModeLogin" xml:space="preserve">
-    <value>로그인</value>
-  </data>
-  <data name="CloudSync_ModeRegister" xml:space="preserve">
-    <value>회원가입</value>
-  </data>
-  <data name="CloudSync_ModeReset" xml:space="preserve">
-    <value>비밀번호 재설정</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccess" xml:space="preserve">
-    <value>적용 완료</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccessDetail" xml:space="preserve">
-    <value>할당량 확장이 즉시 적용되었습니다.</value>
-  </data>
-  <data name="CloudSync_MsgCancelled" xml:space="preserve">
-    <value>취소됨</value>
-  </data>
-  <data name="CloudSync_MsgCaptchaCancelled" xml:space="preserve">
-    <value>보안 인증이 취소되었습니다.</value>
-  </data>
-  <data name="CloudSync_MsgDeleteAllSuccess" xml:space="preserve">
-    <value>총 {0}개의 클라우드 아카이브를 삭제했습니다.</value>
-  </data>
-  <data name="CloudSync_MsgDeleteSuccess" xml:space="preserve">
-    <value>"{0}" 아카이브를 삭제했습니다.</value>
-  </data>
-  <data name="CloudSync_MsgLockedSuccess" xml:space="preserve">
-    <value>계정이 잠겼습니다.</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedDetail" xml:space="preserve">
-    <value>로그인되었으나 계정이 잠겨 있습니다. 이메일 인증으로 해제 후 이용하세요.</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedTitle" xml:space="preserve">
-    <value>로그인됨 (계정 잠김)</value>
-  </data>
-  <data name="CloudSync_MsgLoginRequiredFirst" xml:space="preserve">
-    <value>먼저 로그인하세요.</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccess" xml:space="preserve">
-    <value>로그인 성공</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccessDetail" xml:space="preserve">
-    <value>로그인되었습니다. 클라우드 동기화를 사용할 수 있습니다.</value>
-  </data>
-  <data name="CloudSync_MsgOverwritten" xml:space="preserve">
-    <value>"{0}" 아카이브를 덮어썼습니다.</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccess" xml:space="preserve">
-    <value>가입 완료</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccessDetail" xml:space="preserve">
-    <value>계정이 생성되고 로그인되었습니다.</value>
-  </data>
-  <data name="CloudSync_MsgRenameSuccess" xml:space="preserve">
-    <value>"{0}"(으)로 변경되었습니다.</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccess" xml:space="preserve">
-    <value>재설정 완료</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccessDetail" xml:space="preserve">
-    <value>비밀번호가 변경되었습니다. 새 비밀번호로 로그인하세요.</value>
-  </data>
-  <data name="CloudSync_MsgUnlockedSuccess" xml:space="preserve">
-    <value>계정 잠금이 해제되었습니다.</value>
-  </data>
-  <data name="CloudSync_MsgUploadedNew" xml:space="preserve">
-    <value>"{0}" 아카이브가 업로드되었습니다.</value>
-  </data>
-  <data name="CloudSync_MsgUploadFailedTitle" xml:space="preserve">
-    <value>업로드 실패</value>
-  </data>
-  <data name="CloudSync_MsgUploadSuccess" xml:space="preserve">
-    <value>업로드 완료</value>
-  </data>
-  <data name="CloudSync_NavAccount" xml:space="preserve">
-    <value>계정 및 보안</value>
-  </data>
-  <data name="CloudSync_NavArchives" xml:space="preserve">
-    <value>클라우드 아카이브</value>
-  </data>
-  <data name="CloudSync_NavQuota" xml:space="preserve">
-    <value>할당량 및 확장</value>
-  </data>
-  <data name="CloudSync_NotLockedText" xml:space="preserve">
-    <value>잠기지 않음</value>
-  </data>
-  <data name="CloudSync_NotLoggedInShort" xml:space="preserve">
-    <value>로그아웃됨</value>
-  </data>
-  <data name="CloudSync_NotSignedInDialogTitle" xml:space="preserve">
-    <value>Astra Launcher 클라우드 로그인 필요</value>
-  </data>
-  <data name="CloudSync_OpenBtn" xml:space="preserve">
-    <value>열기</value>
-  </data>
-  <data name="CloudSync_OpenCenterBtn" xml:space="preserve">
-    <value>클라우드 센터 열기</value>
-  </data>
-  <data name="CloudSync_OpenFileFailedTitle" xml:space="preserve">
-    <value>파일 열기 실패</value>
-  </data>
-  <data name="CloudSync_OtpHeader" xml:space="preserve">
-    <value>이메일 인증 코드</value>
-  </data>
-  <data name="CloudSync_OtpPlaceholder" xml:space="preserve">
-    <value>6자리 인증 코드 입력</value>
-  </data>
-  <data name="CloudSync_OtpSendingBtn" xml:space="preserve">
-    <value>보내는 중…</value>
-  </data>
-  <data name="CloudSync_OtpResendIn" xml:space="preserve">
-    <value>{0}초 후 다시 보내기</value>
-  </data>
-  <data name="CloudSync_OtpSentTitle" xml:space="preserve">
-    <value>코드 전송됨</value>
-  </data>
-  <data name="CloudSync_OverwriteExistingCheck" xml:space="preserve">
-    <value>같은 이름이 있으면 덮어쓰기</value>
-  </data>
-  <data name="CloudSync_OverwriteFailedTitle" xml:space="preserve">
-    <value>덮어쓰기 실패</value>
-  </data>
-  <data name="CloudSync_OverwriteSuccessTitle" xml:space="preserve">
-    <value>덮어쓰기 완료</value>
-  </data>
-  <data name="CloudSync_PasswordHeader" xml:space="preserve">
-    <value>비밀번호</value>
-  </data>
-  <data name="CloudSync_PasswordNewHeader" xml:space="preserve">
-    <value>새 비밀번호</value>
-  </data>
-  <data name="CloudSync_PasswordPlaceholder" xml:space="preserve">
-    <value>8~128자 비밀번호 입력</value>
-  </data>
-  <data name="CloudSync_ShowPassword" xml:space="preserve">
-    <value>비밀번호 표시</value>
-  </data>
-  <data name="CloudSync_HidePassword" xml:space="preserve">
-    <value>비밀번호 숨기기</value>
-  </data>
-  <data name="CloudSync_PasswordRequired" xml:space="preserve">
-    <value>비밀번호를 입력하세요.</value>
-  </data>
-  <data name="CloudSync_PasswordSetHeader" xml:space="preserve">
-    <value>비밀번호 설정</value>
-  </data>
-  <data name="CloudSync_PlayTimeConfirmOverwriteMsg" xml:space="preserve">
-    <value>현재 로컬 플레이 시간 기록으로 클라우드 아카이브 "{0}"을(를) 덮어쓰시겠습니까?</value>
-  </data>
-  <data name="CloudSync_PlayTimeEmptyCloud" xml:space="preserve">
-    <value>클라우드에 플레이 시간 아카이브가 없습니다. 위에 이름을 입력하고 현재 기록을 업로드하세요.</value>
-  </data>
-  <data name="CloudSync_PlayTimeListSummary" xml:space="preserve">
-    <value>플레이 시간 {0}개 · 전체 {1}/{2} · {3}/{4}</value>
-  </data>
-  <data name="CloudSync_PlayTimeLocalSummaryFormat" xml:space="preserve">
-    <value>로컬 기록: {0}일 · 총 {1} ({2}개 구간)</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedAddedFormat" xml:space="preserve">
-    <value>"{0}"에서 +{1} 누적되었습니다. 총 플레이 시간: {2}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedNoGainFormat" xml:space="preserve">
-    <value>"{0}" 확인 완료: 추가된 시간이 없습니다(구간 중복 또는 기존 기록 이하). 총 {1}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedOverlapFormat" xml:space="preserve">
-    <value>"{0}"에서 +{1} 누적되었습니다(중복 구간 {2} 자동 제거). 총 {3}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeFailedTitle" xml:space="preserve">
-    <value>플레이 시간 병합 실패</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeImportBtn" xml:space="preserve">
-    <value>병합 가져오기</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeSuccessTitle" xml:space="preserve">
-    <value>플레이 시간 병합 완료</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeTip" xml:space="preserve">
-    <value>다운로드 시 기존 로컬 데이터에 누적 병합됩니다. 기존 기록은 줄어들지 않으며 중복된 시간대는 자동으로 중복 제거됩니다.</value>
-  </data>
-  <data name="CloudSync_PlayTimeNotSignedInMsg" xml:space="preserve">
-    <value>플레이 시간 기록을 업로드하거나 동기화하려면 먼저 Astra Launcher 클라우드 아카이브에 로그인하세요.</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncBtn" xml:space="preserve">
-    <value>클라우드 동기화</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncTooltip" xml:space="preserve">
-    <value>클라우드 플레이 시간 아카이브 업로드 또는 누적 병합</value>
-  </data>
-  <data name="CloudSync_PlayTimeTitle" xml:space="preserve">
-    <value>플레이 시간 · Astra Launcher 클라우드 아카이브</value>
-  </data>
-  <data name="CloudSync_PlayTimeUploadBtn" xml:space="preserve">
-    <value>현재 플레이 시간 업로드</value>
-  </data>
-  <data name="CloudSync_QuotaDefaultSubtitle" xml:space="preserve">
-    <value>새로고침하여 현재 공간 및 일일 사용량을 확인하세요</value>
-  </data>
-  <data name="CloudSync_QuotaDeletesLabel" xml:space="preserve">
-    <value>일일 삭제</value>
-  </data>
-  <data name="CloudSync_QuotaFailedTitle" xml:space="preserve">
-    <value>할당량 조회 실패</value>
-  </data>
-  <data name="CloudSync_QuotaFilesLabel" xml:space="preserve">
-    <value>저장된 파일 수</value>
-  </data>
-  <data name="CloudSync_QuotaFilesValue" xml:space="preserve">
-    <value>{0} / {1}개 (남음 {2}개)</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadyLocked" xml:space="preserve">
-    <value>계정이 잠겨 있어 확인할 수 없습니다. 먼저 잠금을 해제하세요.</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadySignIn" xml:space="preserve">
-    <value>먼저 계정 및 보안에서 로그인하세요.</value>
-  </data>
-  <data name="CloudSync_QuotaOpsLabel" xml:space="preserve">
-    <value>일일 총 작업 수</value>
-  </data>
-  <data name="CloudSync_QuotaRefreshBtn" xml:space="preserve">
-    <value>새로고침</value>
-  </data>
-  <data name="CloudSync_QuotaResetInfo" xml:space="preserve">
-    <value>기준일: {0} · 다음 초기화: {1}</value>
-  </data>
-  <data name="CloudSync_QuotaStorageLabel" xml:space="preserve">
-    <value>클라우드 저장 공간</value>
-  </data>
-  <data name="CloudSync_QuotaStorageValue" xml:space="preserve">
-    <value>{0} / {1} (남음 {2})</value>
-  </data>
-  <data name="CloudSync_QuotaTitle" xml:space="preserve">
-    <value>클라우드 공간 및 일일 할당량</value>
-  </data>
-  <data name="CloudSync_QuotaUploadsLabel" xml:space="preserve">
-    <value>일일 업로드 / 덮어쓰기</value>
-  </data>
-  <data name="CloudSync_QuotaUsedRemaining" xml:space="preserve">
-    <value>{0} / {1} 사용 (남음 {2})</value>
-  </data>
-  <data name="CloudSync_ReadFileFailedTitle" xml:space="preserve">
-    <value>파일 읽기 실패</value>
-  </data>
-  <data name="CloudSync_RefreshBtn" xml:space="preserve">
-    <value>새로고침</value>
-  </data>
-  <data name="CloudSync_RefreshDoneTitle" xml:space="preserve">
-    <value>새로고침됨</value>
-  </data>
-  <data name="CloudSync_RefreshFailedTitle" xml:space="preserve">
-    <value>새로고침 실패</value>
-  </data>
-  <data name="CloudSync_RefreshListBtn" xml:space="preserve">
-    <value>새로고침</value>
-  </data>
-  <data name="CloudSync_RefreshStatusBtn" xml:space="preserve">
-    <value>새로고침</value>
-  </data>
-  <data name="CloudSync_RefreshStatusResultFormat" xml:space="preserve">
-    <value>현재 계정 상태: {0}.</value>
-  </data>
-  <data name="CloudSync_RegisterFailedTitle" xml:space="preserve">
-    <value>가입 실패</value>
-  </data>
-  <data name="CloudSync_RenameConfirmBtn" xml:space="preserve">
-    <value>변경</value>
-  </data>
-  <data name="CloudSync_RenameFailedTitle" xml:space="preserve">
-    <value>이름 변경 실패</value>
-  </data>
-  <data name="CloudSync_RenameNewHeader" xml:space="preserve">
-    <value>새 이름</value>
-  </data>
-  <data name="CloudSync_RenameOldName" xml:space="preserve">
-    <value>기존 이름: {0}</value>
-  </data>
-  <data name="CloudSync_RenameOverwriteCheck" xml:space="preserve">
-    <value>대상 이름이 이미 존재하면 덮어쓰기</value>
-  </data>
-  <data name="CloudSync_RenameSuccessTitle" xml:space="preserve">
-    <value>변경 완료</value>
-  </data>
-  <data name="CloudSync_RenameTitle" xml:space="preserve">
-    <value>이름 변경</value>
-  </data>
-  <data name="CloudSync_ResetFailedTitle" xml:space="preserve">
-    <value>재설정 실패</value>
-  </data>
-  <data name="CloudSync_SaveFileFailedTitle" xml:space="preserve">
-    <value>파일 저장 실패</value>
-  </data>
-  <data name="CloudSync_SaveSuccessDetail" xml:space="preserve">
-    <value>클라우드 아카이브 "{0}"을(를) {1}에 저장했습니다.</value>
-  </data>
-  <data name="CloudSync_SaveSuccessTitle" xml:space="preserve">
-    <value>저장 완료</value>
-  </data>
-  <data name="CloudSync_SecurityActionsTitle" xml:space="preserve">
-    <value>보안 및 계정 작업</value>
-  </data>
-  <data name="CloudSync_SelectedFileFormat" xml:space="preserve">
-    <value>선택됨: {0}</value>
-  </data>
-  <data name="CloudSync_SendFailedTitle" xml:space="preserve">
-    <value>전송 실패</value>
-  </data>
-  <data name="CloudSync_SendingEmail" xml:space="preserve">
-    <value>인증 메일을 보내는 중...</value>
-  </data>
-  <data name="CloudSync_SendOtpBtn" xml:space="preserve">
-    <value>코드 전송</value>
-  </data>
-  <data name="CloudSync_SessionExpiredTitle" xml:space="preserve">
-    <value>로그인 만료</value>
-  </data>
-  <data name="CloudSync_SettingsCaption" xml:space="preserve">
-    <value>클라우드 계정, 저장 공간 및 일일 할당량을 관리하고 업적과 기원 기록을 동기화합니다</value>
-  </data>
-  <data name="CloudSync_SettingsTitle" xml:space="preserve">
-    <value>Astra Launcher 클라우드 아카이브</value>
-  </data>
-  <data name="CloudSync_SizeSummaryFormat" xml:space="preserve">
-    <value>{0} (원본 {1})</value>
-  </data>
-  <data name="CloudSync_StartUploadBtn" xml:space="preserve">
-    <value>업로드</value>
-  </data>
-  <data name="CloudSync_StatusLocked" xml:space="preserve">
-    <value>잠김</value>
-  </data>
-  <data name="CloudSync_StatusNormal" xml:space="preserve">
-    <value>정상</value>
-  </data>
-  <data name="CloudSync_StatusSuffixLocked" xml:space="preserve">
-    <value>{0} · 잠김</value>
-  </data>
-  <data name="CloudSync_StatusSuffixNormal" xml:space="preserve">
-    <value>{0} · 정상</value>
-  </data>
-  <data name="CloudSync_SubmitLogin" xml:space="preserve">
-    <value>로그인</value>
-  </data>
-  <data name="CloudSync_SubmitRegister" xml:space="preserve">
-    <value>가입 및 로그인</value>
-  </data>
-  <data name="CloudSync_SubmitReset" xml:space="preserve">
-    <value>비밀번호 재설정</value>
-  </data>
-  <data name="CloudSync_TypeBadgeChallenge" xml:space="preserve">
-    <value>주기 도전</value>
-  </data>
-  <data name="CloudSync_TypeBadgePlayTime" xml:space="preserve">
-    <value>플레이 시간</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUiaf" xml:space="preserve">
-    <value>업적</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUigf" xml:space="preserve">
-    <value>기원</value>
-  </data>
-  <data name="CloudSync_UnlockAccountBtn" xml:space="preserve">
-    <value>잠금 해제 (이메일 인증)</value>
-  </data>
-  <data name="CloudSync_UnlockDesc" xml:space="preserve">
-    <value>연결된 이메일 인증을 완료하면 잠금이 해제됩니다.</value>
-  </data>
-  <data name="CloudSync_UnlockTitle" xml:space="preserve">
-    <value>계정 잠금 해제</value>
-  </data>
-  <data name="CloudSync_UpgradeActiveFormat" xml:space="preserve">
-    <value>확장 만료일: {0}{1}</value>
-  </data>
-  <data name="CloudSync_UpgradeDeltaFormat" xml:space="preserve">
-    <value> (공간 +{0}, 파일 +{1}, 업로드 +{2}, 삭제 +{3}, 작업 +{4})</value>
-  </data>
-  <data name="CloudSync_UpgradeDisclaimer" xml:space="preserve">
-    <value>교환 코드는 개발자 디버깅 전용이며 유료 구매로 제공되지 않습니다.</value>
-  </data>
-  <data name="CloudSync_UpgradeInactive" xml:space="preserve">
-    <value>적용된 확장 플랜이 없습니다. 유효한 코드로 용량과 일일 한도를 늘릴 수 있습니다.</value>
-  </data>
-  <data name="CloudSync_UpgradeTitle" xml:space="preserve">
-    <value>확장 코드</value>
-  </data>
-  <data name="CloudSync_UploadDataTypeHeader" xml:space="preserve">
-    <value>데이터 유형</value>
-  </data>
-  <data name="CloudSync_UploadFileDialogTitle" xml:space="preserve">
-    <value>로컬 아카이브 업로드</value>
-  </data>
-  <data name="CloudSync_UploadLocalBtn" xml:space="preserve">
-    <value>로컬 파일 업로드</value>
-  </data>
-  <data name="CloudSync_UploadTypeChallengeOption" xml:space="preserve">
-    <value>주기 도전 기록</value>
-  </data>
-  <data name="CloudSync_UploadTypePlayTimeOption" xml:space="preserve">
-    <value>플레이 시간 기록</value>
-  </data>
-  <data name="CloudSync_UploadTypeUiafOption" xml:space="preserve">
-    <value>업적 기록</value>
-  </data>
-  <data name="CloudSync_UploadTypeUigfOption" xml:space="preserve">
-    <value>기원 기록</value>
-  </data>
-  <data name="CloudSync_WindowTitle" xml:space="preserve">
-    <value>Astra Launcher 클라우드 아카이브</value>
-  </data>
-  <data name="CloudSync_NavHutao" xml:space="preserve">
-    <value>호두 클라우드</value>
   </data>
   <data name="HutaoSync_SectionTitle" xml:space="preserve">
     <value>호두 클라우드</value>
@@ -10153,96 +8154,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   </data>
   <data name="HutaoSync_ErrSelectChallengeFirst" xml:space="preserve">
     <value>업로드할 도전 기록을 최소 한 건 선택해 주세요</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentDefault" xml:space="preserve">
-    <value>현재 사용 중인 업적 프로필</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentNamedFormat" xml:space="preserve">
-    <value>현재 사용 중인 업적 프로필 ({0})</value>
-  </data>
-  <data name="CloudSync_UiafTargetNamedFormat" xml:space="preserve">
-    <value>로컬 백업 프로필: {0}</value>
-  </data>
-  <data name="CloudSync_UiafTargetNewProfile" xml:space="preserve">
-    <value>새 독립 로컬 업적 프로필 만들기...</value>
-  </data>
-  <data name="CloudSync_UiafDefaultProfileName" xml:space="preserve">
-    <value>기본 프로필</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileEmptyErr" xml:space="preserve">
-    <value>새 업적 프로필 이름을 입력해 주세요</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileExistsErr" xml:space="preserve">
-    <value>같은 이름의 업적 프로필이 이미 존재합니다. 다른 이름을 입력해 주세요.</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailed" xml:space="preserve">
-    <value>업적 아카이브를 가져오지 못했습니다. 아카이브 데이터가 올바른지 확인해 주세요.</value>
-  </data>
-  <data name="CloudSync_UiafImportDialogTitle" xml:space="preserve">
-    <value>업적 아카이브를 프로그램으로 가져오기</value>
-  </data>
-  <data name="CloudSync_UiafImportSummaryFormat" xml:space="preserve">
-    <value>이 클라우드 업적 아카이브에는 {0}개의 업적 기록({1}개 완료)이 포함되어 있습니다. 가져올 로컬 업적 프로필을 선택하세요:</value>
-  </data>
-  <data name="CloudSync_UiafTargetHeader" xml:space="preserve">
-    <value>대상 프로필</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileHeader" xml:space="preserve">
-    <value>새 프로필 이름</value>
-  </data>
-  <data name="CloudSync_UiafNewProfilePlaceholder" xml:space="preserve">
-    <value>새 로컬 업적 프로필 이름 입력</value>
-  </data>
-  <data name="CloudSync_UiafImportTip" xml:space="preserve">
-    <value>가져올 때 대상 프로필과 자동으로 병합되며, 더 높은 진행도와 완료된 업적만 유지하고 기존 완료 기록은 덮어쓰지 않습니다.</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessTitle" xml:space="preserve">
-    <value>업적 가져오기 완료</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessFormat" xml:space="preserve">
-    <value>클라우드 아카이브 '{0}'을(를) 로컬 프로필 '{1}'(으)로 가져와 {2}개의 업적 진행도를 업데이트했습니다.</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailedTitle" xml:space="preserve">
-    <value>업적 가져오기 실패</value>
-  </data>
-  <data name="CloudSync_UigfImportDialogTitle" xml:space="preserve">
-    <value>기원 아카이브를 프로그램으로 가져오기</value>
-  </data>
-  <data name="CloudSync_UigfImportSummary" xml:space="preserve">
-    <value>로컬 기원 분석 라이브러리로 가져올 캐릭터 UID를 선택하세요:</value>
-  </data>
-  <data name="CloudSync_UigfImportTip" xml:space="preserve">
-    <value>기록 ID를 기준으로 중복을 제거하며 안전하게 병합하므로 기존 로컬 기원 기록이 손실되지 않습니다.</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessTitle" xml:space="preserve">
-    <value>기원 기록 가져오기 완료</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessFormat" xml:space="preserve">
-    <value>클라우드 아카이브 '{0}'에서 캐릭터 {1}명(총 {2}건, 활성 UID {3})의 기록을 로컬 기원 분석 라이브러리로 병합했습니다.</value>
-  </data>
-  <data name="CloudSync_UigfMergeFailedTitle" xml:space="preserve">
-    <value>기원 기록 가져오기 실패</value>
-  </data>
-  <data name="CloudSync_ImportConfirmBtn" xml:space="preserve">
-    <value>가져오기</value>
-  </data>
-  <data name="CloudSync_AccountHutaoTitle" xml:space="preserve">
-    <value>호두 클라우드 계정</value>
-  </data>
-  <data name="CloudSync_AccountHutaoDesc" xml:space="preserve">
-    <value>여기서 호두 클라우드 계정을 로그인하고 관리할 수 있습니다. 클라우드 아카이브에 저장하거나 업로드하려면 Astra Launcher 클라우드 계정의 로그인 및 잠금 해제가 필요합니다.</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedOut" xml:space="preserve">
-    <value>호두 클라우드에 로그인되지 않음</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedInFormat" xml:space="preserve">
-    <value>로그인됨: {0}</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignInBtn" xml:space="preserve">
-    <value>로그인</value>
-  </data>
-  <data name="CloudSync_AccountHutaoManageBtn" xml:space="preserve">
-    <value>관리</value>
   </data>
   <data name="HutaoSync_SubTabAccount" xml:space="preserve">
     <value>호두 계정</value>
@@ -11140,262 +9051,11 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   <data name="CloudCredential_RemoveFailed" xml:space="preserve">
     <value>자격 증명을 삭제하지 못했습니다. 다시 시도해 주세요.</value>
   </data>
-  <data name="Checkin_MoveFailed" xml:space="preserve">
-    <value>출석 순서 저장 실패</value>
-  </data>
-  <data name="Checkin_MoveFailedMessage" xml:space="preserve">
-    <value>새 출석 순서를 저장하지 못하여 이전 순서로 복원되었습니다.</value>
-  </data>
   <data name="PluginInstallWindowTitle" xml:space="preserve">
     <value>플러그인 설치</value>
   </data>
   <data name="PluginInstallWindowUninstallTitle" xml:space="preserve">
     <value>플러그인 제거</value>
-  </data>
-  <data name="MiyousheShop_Title" xml:space="preserve">
-    <value>교환 센터</value>
-  </data>
-  <data name="MiyousheShop_GameFilter" xml:space="preserve">
-    <value>상품 분류</value>
-  </data>
-  <data name="MiyousheShop_ResizeDetails" xml:space="preserve">
-    <value>상품 상세 정보 창 너비 조절</value>
-  </data>
-  <data name="MiyousheShop_SelectGoods" xml:space="preserve">
-    <value>상품을 선택하여 상세 정보 보기</value>
-  </data>
-  <data name="MiyousheShop_Notes" xml:space="preserve">
-    <value>교환 제한 및 안내</value>
-  </data>
-  <data name="MiyousheShop_OfficialGoods" xml:space="preserve">
-    <value>공식 스토어에서 보기</value>
-  </data>
-  <data name="MiyousheShop_OfficialHistory" xml:space="preserve">
-    <value>공식 내역 보기</value>
-  </data>
-  <data name="MiyousheShop_EmptyGoods" xml:space="preserve">
-    <value>이 분류에는 현재 상품이 없습니다.</value>
-  </data>
-  <data name="MiyousheShop_Price" xml:space="preserve">
-    <value>{0:N0} 미유 코인</value>
-  </data>
-  <data name="MiyousheShop_CoinUnit" xml:space="preserve">
-    <value>미유 코인</value>
-  </data>
-  <data name="MiyousheShop_Upcoming" xml:space="preserve">
-    <value>판매 예정</value>
-  </data>
-  <data name="MiyousheShop_Unlimited" xml:space="preserve">
-    <value>재고 무제한</value>
-  </data>
-  <data name="MiyousheShop_Stock" xml:space="preserve">
-    <value>남은 수량 {0:N0}개</value>
-  </data>
-  <data name="MiyousheShop_SoldOut" xml:space="preserve">
-    <value>품절</value>
-  </data>
-  <data name="MiyousheShop_Unavailable" xml:space="preserve">
-    <value>현재 교환 불가</value>
-  </data>
-  <data name="MiyousheShop_BeijingTime" xml:space="preserve">
-    <value>베이징 시간 {0:yyyy-MM-dd HH:mm:ss}</value>
-  </data>
-  <data name="MiyousheShop_CatalogOpening" xml:space="preserve">
-    <value>판매 시작 {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_CatalogRestock" xml:space="preserve">
-    <value>재입고 {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_StartTime" xml:space="preserve">
-    <value>교환 시작 · 베이징 시간</value>
-  </data>
-  <data name="MiyousheShop_NextBatchTime" xml:space="preserve">
-    <value>다음 회차 오픈 · 베이징 시간</value>
-  </data>
-  <data name="MiyousheShop_EndTime" xml:space="preserve">
-    <value>교환 마감 · 베이징 시간</value>
-  </data>
-  <data name="MiyousheShop_NextBatchQuantity" xml:space="preserve">
-    <value>다음 회차 총 {0:N0}개</value>
-  </data>
-  <data name="MiyousheShop_Countdown" xml:space="preserve">
-    <value>{0}일 {1:00}:{2:00}:{3:00} 남음</value>
-  </data>
-  <data name="MiyousheShop_Schedule" xml:space="preserve">
-    <value>오픈 시 자동 교환</value>
-  </data>
-  <data name="MiyousheShop_Scheduled" xml:space="preserve">
-    <value>교환 계획이 추가되었습니다</value>
-  </data>
-  <data name="MiyousheShop_Remove" xml:space="preserve">
-    <value>제거</value>
-  </data>
-  <data name="MiyousheShop_Notification" xml:space="preserve">
-    <value>미유 코인 교환 계획</value>
-  </data>
-  <data name="MiyousheShop_LoadError" xml:space="preserve">
-    <value>상품 목록을 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.</value>
-  </data>
-  <data name="MiyousheShop_DetailError" xml:space="preserve">
-    <value>상품 상세 정보를 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.</value>
-  </data>
-  <data name="MiyousheShop_OpenError" xml:space="preserve">
-    <value>공식 스토어를 열 수 없습니다. Miyoushe 앱의 교환 센터에서 확인해 주세요.</value>
-  </data>
-  <data name="MiyousheShop_Plans" xml:space="preserve">
-    <value>교환 계획</value>
-  </data>
-  <data name="MiyousheShop_BackToGoods" xml:space="preserve">
-    <value>상품으로 돌아가기</value>
-  </data>
-  <data name="MiyousheShop_CommunityGame" xml:space="preserve">
-    <value>커뮤니티 게시판</value>
-  </data>
-  <data name="MiyousheShop_AllGoods" xml:space="preserve">
-    <value>전체 상품</value>
-  </data>
-  <data name="MiyousheShop_ExchangeNow" xml:space="preserve">
-    <value>즉시 교환</value>
-  </data>
-  <data name="MiyousheShop_PlanHint" xml:space="preserve">
-    <value>예약 계획은 해당 회차가 시작될 때 상품 1개의 교환을 자동으로 제출합니다. 런처를 실행 중이거나 트레이에 유지해 주세요.</value>
-  </data>
-  <data name="MiyousheShop_EmptyPlans" xml:space="preserve">
-    <value>등록된 교환 계획이 없습니다.</value>
-  </data>
-  <data name="MiyousheShop_PlanPending" xml:space="preserve">
-    <value>대기 중</value>
-  </data>
-  <data name="MiyousheShop_PlanSubmitting" xml:space="preserve">
-    <value>제출 준비 중</value>
-  </data>
-  <data name="MiyousheShop_PlanSucceeded" xml:space="preserve">
-    <value>교환 성공</value>
-  </data>
-  <data name="MiyousheShop_PlanFailed" xml:space="preserve">
-    <value>교환 미완료</value>
-  </data>
-  <data name="MiyousheShop_PlanVerification" xml:space="preserve">
-    <value>수동 인증 필요</value>
-  </data>
-  <data name="MiyousheShop_PlanUnknown" xml:space="preserve">
-    <value>결과 확인 필요 · 먼저 공식 교환 내역을 확인해 주세요</value>
-  </data>
-  <data name="MiyousheShop_PlanMissed" xml:space="preserve">
-    <value>놓침</value>
-  </data>
-  <data name="MiyousheShop_PlanReviewed" xml:space="preserve">
-    <value>확인 완료</value>
-  </data>
-  <data name="MiyousheShop_Target" xml:space="preserve">
-    <value>교환 대상</value>
-  </data>
-  <data name="MiyousheShop_Confirm" xml:space="preserve">
-    <value>확인</value>
-  </data>
-  <data name="MiyousheShop_Cancel" xml:space="preserve">
-    <value>취소</value>
-  </data>
-  <data name="MiyousheShop_ConfirmItem" xml:space="preserve">
-    <value>상품: {0} × 1
-소모: {1}
-계정: {2}</value>
-  </data>
-  <data name="MiyousheShop_ConfirmScheduled" xml:space="preserve">
-    <value>베이징 시간 {0:yyyy-MM-dd HH:mm:ss}에 자동으로 교환이 제출됩니다.</value>
-  </data>
-  <data name="MiyousheShop_ConfirmImmediate" xml:space="preserve">
-    <value>확인하면 Miyoushe에 교환 요청을 제출합니다.</value>
-  </data>
-  <data name="MiyousheShop_LoginRequired" xml:space="preserve">
-    <value>로그인된 중국 서버 Miyoushe 계정을 선택하거나 다시 로그인한 후 시도해 주세요.</value>
-  </data>
-  <data name="MiyousheShop_Unsupported" xml:space="preserve">
-    <value>이 상품은 Miyoushe 공식 스토어에서 교환해야 합니다.</value>
-  </data>
-  <data name="MiyousheShop_NoTarget" xml:space="preserve">
-    <value>이 상품에 필요한 연동 캐릭터 또는 배송 주소를 찾을 수 없습니다. Miyoushe에서 확인한 후 다시 시도해 주세요.</value>
-  </data>
-  <data name="MiyousheShop_LimitReached" xml:space="preserve">
-    <value>이 계정은 해당 상품의 교환 횟수 제한에 도달했습니다.</value>
-  </data>
-  <data name="MiyousheShop_LimitReachedLabel" xml:space="preserve">
-    <value>교환 한도 도달</value>
-  </data>
-  <data name="MiyousheShop_RateLimited" xml:space="preserve">
-    <value>스토어 요청 빈도가 제한되었습니다.</value>
-  </data>
-  <data name="MiyousheShop_ManualVerification" xml:space="preserve">
-    <value>Miyoushe 공식 스토어에서 수동 인증을 완료해 주세요.</value>
-  </data>
-  <data name="MiyousheShop_PrepareError" xml:space="preserve">
-    <value>교환 요청을 준비할 수 없습니다. 로그인 상태와 네트워크를 확인해 주세요.</value>
-  </data>
-  <data name="MiyousheShop_SaleChanged" xml:space="preserve">
-    <value>상품 상태 또는 판매 시간이 변경되었습니다. 새로고침하여 확인해 주세요.</value>
-  </data>
-  <data name="MiyousheShop_Conflict" xml:space="preserve">
-    <value>이미 계획이 존재하거나 회차가 지났거나 확인이 필요한 교환이 있습니다.</value>
-  </data>
-  <data name="MiyousheShop_PlanError" xml:space="preserve">
-    <value>교환 계획을 읽거나 저장할 수 없습니다.</value>
-  </data>
-  <data name="MiyousheShop_Resolve" xml:space="preserve">
-    <value>확인 완료로 표시</value>
-  </data>
-  <data name="MiyousheShop_ResolveHint" xml:space="preserve">
-    <value>먼저 Miyoushe 공식 교환 내역과 미유 코인 차감 여부를 확인해 주세요. 확인을 누르면 이 상품의 제출 제한이 해제됩니다.</value>
-  </data>
-  <data name="MiyoushePendant_Open" xml:space="preserve">
-    <value>프로필 테두리 변경</value>
-  </data>
-  <data name="MiyoushePendant_Hint" xml:space="preserve">
-    <value>프로필 테두리를 선택하여 미리 보고, 보유 중인 테두리는 바로 착용할 수 있습니다.</value>
-  </data>
-  <data name="MiyoushePendant_OwnedOnly" xml:space="preserve">
-    <value>보유 중인 항목만 보기</value>
-  </data>
-  <data name="MiyoushePendant_Select" xml:space="preserve">
-    <value>미리 볼 프로필 테두리를 선택하세요</value>
-  </data>
-  <data name="MiyoushePendant_Equip" xml:space="preserve">
-    <value>이 테두리 사용</value>
-  </data>
-  <data name="MiyoushePendant_Equipped" xml:space="preserve">
-    <value>현재 착용 중</value>
-  </data>
-  <data name="MiyoushePendant_Remove" xml:space="preserve">
-    <value>프로필 테두리 해제</value>
-  </data>
-  <data name="MiyoushePendant_Author" xml:space="preserve">
-    <value>작성자: {0}</value>
-  </data>
-  <data name="MiyoushePendant_Remain" xml:space="preserve">
-    <value>{0}일 {1}시간 남음</value>
-  </data>
-  <data name="MiyoushePendant_Expired" xml:space="preserve">
-    <value>만료됨</value>
-  </data>
-  <data name="MiyoushePendant_NotOwned" xml:space="preserve">
-    <value>미보유</value>
-  </data>
-  <data name="MiyoushePendant_Updated" xml:space="preserve">
-    <value>프로필 테두리가 변경되었습니다</value>
-  </data>
-  <data name="MiyoushePendant_Removed" xml:space="preserve">
-    <value>프로필 테두리를 해제했습니다</value>
-  </data>
-  <data name="MiyoushePendant_LoginRequired" xml:space="preserve">
-    <value>먼저 로그인된 Miyoushe 계정을 선택해 주세요</value>
-  </data>
-  <data name="MiyoushePendant_LoadError" xml:space="preserve">
-    <value>프로필 테두리를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요</value>
-  </data>
-  <data name="MiyoushePendant_UpdateError" xml:space="preserve">
-    <value>프로필 테두리를 변경하지 못했습니다. 잠시 후 다시 시도해 주세요</value>
-  </data>
-  <data name="MiyoushePendant_Empty" xml:space="preserve">
-    <value>사용 가능한 프로필 테두리가 없습니다.</value>
   </data>
   <data name="Settings_SslCheck_Title" xml:space="preserve">
     <value>SSL 인증서 검증</value>
@@ -11408,12 +9068,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   </data>
   <data name="SslCheck_DialogTitle" xml:space="preserve">
     <value>SSL 인증서 검증 결과</value>
-  </data>
-  <data name="SslCheck_CheckingInitial" xml:space="preserve">
-    <value>도메인별로 HTTPS 주소를 수집 및 통합하는 중...</value>
-  </data>
-  <data name="SslCheck_CheckingProgress" xml:space="preserve">
-    <value>고유 도메인 확인 및 검증 중 ({0}/{1}): {2}</value>
   </data>
   <data name="SslCheck_NoEndpoints" xml:space="preserve">
     <value>유효한 HTTPS 도메인이 감지되지 않았습니다.</value>
@@ -11611,9 +9265,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   </data>
   <data name="Account_InvalidLoginRelogin" xml:space="preserve">
     <value>로그인 정보가 올바르지 않습니다. 커뮤니티 계정에 다시 로그인해 주세요.</value>
-  </data>
-  <data name="Account_MissingHoyolabUidCookie" xml:space="preserve">
-    <value>Cookie에 HoYoLAB UID가 없습니다</value>
   </data>
   <data name="Account_Removed" xml:space="preserve">
     <value>커뮤니티 계정이 제거되었습니다.</value>
@@ -11892,12 +9543,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   <data name="Cache_EmptyDownloadedFile" xml:space="preserve">
     <value>다운로드가 완료되었지만 캐시 파일이 비어 있습니다.</value>
   </data>
-  <data name="Checkin_Game_hk4e_cn" xml:space="preserve">
-    <value>원신</value>
-  </data>
-  <data name="CheckinCalendar_MonthTitle_Format" xml:space="preserve">
-    <value>{0}월 출석 보상 캘린더</value>
-  </data>
   <data name="CloudCredential_AddUidCapturedTitle_Format" xml:space="preserve">
     <value>클라우드 게임 인증 정보 추가 - {0} (획득 완료)</value>
   </data>
@@ -11933,18 +9578,6 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   </data>
   <data name="Common_Warning" xml:space="preserve">
     <value>경고</value>
-  </data>
-  <data name="CommunityPage_AccountNickname_Format" xml:space="preserve">
-    <value>계정 닉네임: {0}</value>
-  </data>
-  <data name="CommunityPage_WelcomeDesc" xml:space="preserve">
-    <value>이 포럼은 CodeCubist와 Vanilla가 공동 기획하고 Astra Launcher를 플랫폼으로 삼아 공개되었습니다.
-
-QQ 채널이나 Miyoushe를 대체하기 위한 것이 아니라, 유저 간 공유와 빠른 질의응답을 돕기 위해 만들어졌습니다. 커뮤니티 규칙을 지킨다면 게임 콘텐츠, 런처 관련 질문, 일상 이야기 등 무엇이든 자유롭게 게시하고 소통할 수 있습니다.
-
-소프트웨어 업데이트 소식도 이곳에 공지되며, 개발자와 직접 소통하는 것도 가능합니다.
-
-현재 사이트는 시범 운영 중이며, 운영 성과가 좋으면 정식 개편을 거쳐 정식으로 선보일 예정입니다.</value>
   </data>
   <data name="ControlPanel_SecurityTipTitle" xml:space="preserve">
     <value>보안 안내</value>
@@ -12389,9 +10022,6 @@ UID {1}용 새 데이터 아카이브를 만드시겠습니까?</value>
   <data name="HighCpuUsage_SampleUsage_Format" xml:space="preserve">
     <value>최근 샘플링 CPU 점유율 약 {0:F1}%</value>
   </data>
-  <data name="HoyolabCheckin_Title" xml:space="preserve">
-    <value>HoYoLAB 자동 출석 체크</value>
-  </data>
   <data name="Inventory_ApiRequestFailed" xml:space="preserve">
     <value>가방 API 요청에 실패했습니다. 해당 캐릭터의 로그인 및 권한 상태를 확인해 주세요.</value>
   </data>
@@ -12406,9 +10036,6 @@ UID {1}용 새 데이터 아카이브를 만드시겠습니까?</value>
   </data>
   <data name="Inventory_LoginRequired" xml:space="preserve">
     <value>먼저 Miyoushe 계정에 로그인해 주세요</value>
-  </data>
-  <data name="Inventory_RequestingMiyoushe" xml:space="preserve">
-    <value>Miyoushe에 요청 중...</value>
   </data>
   <data name="Inventory_SyncFailed_Format" xml:space="preserve">
     <value>동기화 실패: {0}</value>
@@ -12527,12 +10154,6 @@ UID {1}용 새 데이터 아카이브를 만드시겠습니까?</value>
   <data name="LoginQR_ScanRejected" xml:space="preserve">
     <value>스캔 요청이 거부되었습니다</value>
   </data>
-  <data name="LoginQR_ScanWithMiyoushe" xml:space="preserve">
-    <value>Miyoushe 앱으로 QR 코드를 스캔해 주세요</value>
-  </data>
-  <data name="LoginQR_ScanWithMiyousheOrGame" xml:space="preserve">
-    <value>Miyoushe 또는 해당 게임 내에서 QR 코드를 스캔해 주세요</value>
-  </data>
   <data name="LoginQR_SendCaptchaException_Format" xml:space="preserve">
     <value>전송 오류: {0}</value>
   </data>
@@ -12559,63 +10180,6 @@ UID {1}용 새 데이터 아카이브를 만드시겠습니까?</value>
   </data>
   <data name="MapPage_TopMostOn" xml:space="preserve">
     <value>창 항상 위 (켜짐)</value>
-  </data>
-  <data name="Miyoushe_CommentLengthLimit" xml:space="preserve">
-    <value>댓글은 1자에서 1000자 사이여야 합니다</value>
-  </data>
-  <data name="Miyoushe_DeviceIdentityIncomplete" xml:space="preserve">
-    <value>Miyoushe 계정의 기기 식별 정보가 불완전합니다</value>
-  </data>
-  <data name="Miyoushe_InteractiveFallback" xml:space="preserve">
-    <value>[상호작용 콘텐츠: 원본 게시글에서 확인하세요]</value>
-  </data>
-  <data name="Miyoushe_InvalidId" xml:space="preserve">
-    <value>유효하지 않은 Miyoushe ID</value>
-  </data>
-  <data name="Miyoushe_LibraryLoadFailedIO" xml:space="preserve">
-    <value>로컬 즐겨찾기 파일을 읽지 못해 원본 파일을 유지했습니다. 파일을 복구한 뒤 창을 다시 열어 주세요</value>
-  </data>
-  <data name="Miyoushe_LoginCnAccountFirst" xml:space="preserve">
-    <value>먼저 런처 계정 관리에서 Miyoushe 중국 서버 계정에 로그인한 뒤 해당 계정을 선택해 주세요</value>
-  </data>
-  <data name="Miyoushe_NoPendingVerify" xml:space="preserve">
-    <value>대기 중인 인증이 없습니다</value>
-  </data>
-  <data name="Miyoushe_PostUnavailable" xml:space="preserve">
-    <value>게시글 내용을 사용할 수 없습니다</value>
-  </data>
-  <data name="Miyoushe_RateLimitedManual" xml:space="preserve">
-    <value>요청 횟수 제한에 도달했습니다. 잠시 후 수동으로 다시 시도해 주세요</value>
-  </data>
-  <data name="Miyoushe_RateLimitedWait_Format" xml:space="preserve">
-    <value>요청 횟수 제한에 도달했습니다. {0}초 후에 다시 시도해 주세요</value>
-  </data>
-  <data name="Miyoushe_ReloginRequired" xml:space="preserve">
-    <value>Miyoushe 계정에 다시 로그인해 주세요</value>
-  </data>
-  <data name="Miyoushe_ResponseTooLarge" xml:space="preserve">
-    <value>응답 데이터가 너무 큽니다</value>
-  </data>
-  <data name="Miyoushe_SecurityVerifyRequired" xml:space="preserve">
-    <value>Miyoushe에서 보안 인증을 요구합니다</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertainIO" xml:space="preserve">
-    <value>댓글 등록 결과를 확인할 수 없습니다. 중복 게시를 방지하려면 먼저 원본 게시글을 확인해 주세요</value>
-  </data>
-  <data name="Miyoushe_UnrecognizedResponse" xml:space="preserve">
-    <value>Miyoushe에서 인식할 수 없는 응답을 반환했습니다</value>
-  </data>
-  <data name="Miyoushe_VerifyFailedRetry" xml:space="preserve">
-    <value>인증에 실패했습니다. 다시 시도해 주세요</value>
-  </data>
-  <data name="Miyoushe_VerifyNoCaptchaProvided" xml:space="preserve">
-    <value>서비스에서 사용 가능한 인증 문자를 제공하지 않았습니다. Miyoushe 공식 페이지에서 인증을 완료해 주세요</value>
-  </data>
-  <data name="Miyoushe_VerifyParamsIncomplete" xml:space="preserve">
-    <value>인증 매개변수가 불완전합니다. Miyoushe 공식 페이지에서 인증을 완료해 주세요</value>
-  </data>
-  <data name="Miyoushe_VoteInteractiveFallback" xml:space="preserve">
-    <value>[투표: 원본 게시글에서 참여하세요]</value>
   </data>
   <data name="ModTrust_AdminRequiredInstall" xml:space="preserve">
     <value>인증서를 설치하려면 관리자 권한이 필요합니다</value>
@@ -12757,9 +10321,6 @@ UID {1}용 새 데이터 아카이브를 만드시겠습니까?</value>
   </data>
   <data name="ModTrust_Policy_AnyEku" xml:space="preserve">
     <value>인증서에 포괄적 용도 OID(anyExtendedKeyUsage)가 포함되어 있습니다</value>
-  </data>
-  <data name="ModTrust_Policy_CabForumOid_Format" xml:space="preserve">
-    <value>인증서에 CA/Browser Forum 정책 OID({0}, EV 정책 포함)가 포함되어 있습니다</value>
   </data>
   <data name="ModTrust_Policy_IsCa" xml:space="preserve">
     <value>서명 인증서가 CA 인증서입니다</value>
@@ -12946,9 +10507,6 @@ UID {1}용 새 데이터 아카이브를 만드시겠습니까?</value>
   </data>
   <data name="ServiceOverview_Title" xml:space="preserve">
     <value>서비스 상태 개요</value>
-  </data>
-  <data name="Settings_CloudCheckinNoteDesc" xml:space="preserve">
-    <value>클라우드 게임 출석 체크를 사용하려면 해당 계정의 클라우드 게임 로그인 인증 정보를 추가해야 하며, 미추가 시 클라우드 게임 출석 체크는 건너뜁니다</value>
   </data>
   <data name="Settings_CpuWarningDisabledDesc" xml:space="preserve">
     <value>끄면 런처의 CPU 점유율이 장시간 높아도 더 이상 알림을 표시하지 않습니다. 끊김, 발열 또는 과도한 배터리 소모가 발생하면 직접 확인 후 제보해 주세요.</value>

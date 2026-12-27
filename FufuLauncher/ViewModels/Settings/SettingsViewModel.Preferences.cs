@@ -81,8 +81,6 @@ public partial class SettingsViewModel
         var showWidgetVideoJson = await _localSettingsService.ReadSettingAsync("ShowWidgetVideo");
         ShowWidgetVideo = showWidgetVideoJson == null || Convert.ToBoolean(showWidgetVideoJson);
 
-        var showWidgetBBSJson = await _localSettingsService.ReadSettingAsync("ShowWidgetBBS");
-        ShowWidgetBBS = showWidgetBBSJson == null || Convert.ToBoolean(showWidgetBBSJson);
     }
 
     private async Task LoadNotesSectionAsync()
@@ -151,11 +149,6 @@ public partial class SettingsViewModel
         var serverJson = await _localSettingsService.ReadSettingAsync(LocalSettingsService.BackgroundServerKey);
         SelectedServer = (ServerType)(serverJson != null ? Convert.ToInt32(serverJson) : 0);
 
-        var customBackgroundApiJson = await _localSettingsService.ReadSettingAsync("CustomBackgroundApiUrl");
-        CustomBackgroundApiUrl = customBackgroundApiJson?.ToString() ?? string.Empty;
-        CurrentBackgroundApiUrl = string.IsNullOrWhiteSpace(CustomBackgroundApiUrl)
-            ? GetDefaultBackgroundApiUrl(SelectedServer)
-            : CustomBackgroundApiUrl;
 
         var enabledJson = await _localSettingsService.ReadSettingAsync(LocalSettingsService.IsBackgroundEnabledKey);
         IsBackgroundEnabled = enabledJson == null || Convert.ToBoolean(enabledJson);
@@ -304,7 +297,6 @@ public partial class SettingsViewModel
 
     private async Task LoadAdvancedOptionsSectionAsync()
     {
-        UpdateWebView2CacheSizeAsync();
 
         IsTelemetryEnabled = await TelemetryOptIn.ResolveEnabledAsync(_localSettingsService);
 

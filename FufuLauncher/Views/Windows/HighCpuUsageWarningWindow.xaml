@@ -51,8 +51,7 @@
                 </Grid.ColumnDefinitions>
 
                 <Button Content="{helpers:Loc Key=HighCpuUsage_Dismiss}" MinWidth="96" Click="OnDismissClick" />
-                <Button Grid.Column="1" Content="{helpers:Loc Key=HighCpuUsage_Report}" MinWidth="104"
-                        Style="{StaticResource AccentButtonStyle}" Click="OnFeedbackClick" />
+
                 <Button Grid.Column="2" Content="{helpers:Loc Key=HighCpuUsage_ExitLauncher}" MinWidth="104"
                         Click="OnExitClick" />
             </Grid>

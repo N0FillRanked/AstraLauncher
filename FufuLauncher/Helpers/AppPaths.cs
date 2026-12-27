@@ -172,8 +172,6 @@ public static class AppPaths
 
         WritePathsConfig(newDataDir, newCacheDir);
 
-        Environment.SetEnvironmentVariable("WEBVIEW2_USER_DATA_FOLDER",
-            Path.Combine(newCacheDir, "WebView2Data"));
 
         if (dataMovedOk && !string.Equals(oldDataDir, newDataDir, StringComparison.OrdinalIgnoreCase))
         {

@@ -3,15 +3,41 @@ using FufuLauncher.Helpers;
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
 
+using Microsoft.UI.Xaml.Input;
+using Microsoft.UI.Xaml.Media.Animation;
+
 namespace FufuLauncher.Controls;
 
 public sealed partial class HomeClock : UserControl
 {
     private readonly DispatcherTimer _timer = new();
 
+    private int _pressCount;
+    private long _firstPress;
+    private Storyboard Starlight => (Storyboard)Root.Resources["Starlight"];
+
+    private void OnClockPressed(object sender, PointerRoutedEventArgs args)
+    {
+        if (!args.GetCurrentPoint(ClockFace).Properties.IsLeftButtonPressed ||
+            Starlight.GetCurrentState() != ClockState.Stopped) return;
+
+        var now = Environment.TickCount64;
+        if (_pressCount == 0 || now - _firstPress > 2500)
+        {
+            _firstPress = now;
+            _pressCount = 0;
+        }
+        if (++_pressCount < 5) return;
+        _pressCount = 0;
+        Starlight.Begin();
+    }
+
+    private void OnStarlightEnded(object? sender, object args) => Starlight.Stop();
+
     public HomeClock()
     {
         InitializeComponent();
+        Starlight.Completed += OnStarlightEnded;
         _timer.Tick += (_, _) => Refresh();
     }
 
@@ -24,6 +50,8 @@ public sealed partial class HomeClock : UserControl
     private void OnUnloaded(object sender, RoutedEventArgs args)
     {
         App.MainWindow.Activated -= OnActivated;
+        _pressCount = 0;
+        Starlight.Stop();
         _timer.Stop();
     }
 

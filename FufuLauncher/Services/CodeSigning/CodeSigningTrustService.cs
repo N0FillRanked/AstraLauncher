@@ -110,11 +110,7 @@ public sealed class TrustServiceStatus
         init;
     }
 
-    public string? SyncEndpoint
-    {
-        get;
-        init;
-    }
+
 }
 
 public sealed class TrustOperationResult
@@ -161,7 +157,6 @@ internal sealed class TrustInstallState
 
 public sealed class CodeSigningTrustService
 {
-    public const string DefaultSyncEndpoint = ApiEndpoints.CertificateSyncUrl;
     public const string RootCerFileName = TrustPackageLoader.RootCerFileName;
     public const string PinnedRootFileName = "ModsRootCA.cer";
 
@@ -183,14 +178,9 @@ public sealed class CodeSigningTrustService
 
     public CodeSigningTrustService()
     {
-        SyncEndpoint = DefaultSyncEndpoint;
     }
 
-    public string SyncEndpoint
-    {
-        get;
-        set;
-    }
+
 
     public static string? PinnedRootCertificatePath
     {
@@ -286,7 +276,6 @@ public sealed class CodeSigningTrustService
                 MatchesPinnedRoot = false,
                 PackageDirectory = anyPackageDir,
                 PinnedRootThumbprintSha256 = pin,
-                SyncEndpoint = SyncEndpoint,
                 PackageError = pin == null
                     ? "ModTrust_NoPinnedRoot".GetLocalized()
                     : LastLoadError ?? "ModTrust_NoVerifiedPkg".GetLocalized()
@@ -353,7 +342,6 @@ public sealed class CodeSigningTrustService
             UserScopeManaged = userManaged,
             MachineScopeManaged = machineManaged,
             MachineProvidesTrust = machinePresent,
-            SyncEndpoint = SyncEndpoint
         };
     }
 
@@ -679,114 +667,7 @@ public sealed class CodeSigningTrustService
 
     #region 从同步端点更新信任包
 
-    public async Task<TrustOperationResult> SyncFromEndpointAsync(
-        string? endpoint = null, CancellationToken cancellationToken = default)
-    {
-        var url = (string.IsNullOrWhiteSpace(endpoint) ? SyncEndpoint : endpoint!).TrimEnd('/');
-        var pin = GetPinnedRootThumbprint();
-        if (pin == null)
-        {
-            return new TrustOperationResult
-            {
-                Ok = false,
-                Message = "ModTrust_SyncNoPinnedRoot".GetLocalized()
-            };
-        }
 
-        var temporary = Path.Combine(Path.GetTempPath(), "FufuLauncher-TrustSync-" + Guid.NewGuid().ToString("N")[..8]);
-
-        try
-        {
-            Directory.CreateDirectory(temporary);
-
-            using var client = new HttpClient { Timeout = TimeSpan.FromSeconds(45) };
-            client.DefaultRequestHeaders.UserAgent.ParseAdd("FufuLauncher-TrustSync/1.0");
-
-            var indexJson = await client.GetStringAsync(ApiEndpoints.GetCertificateSyncIndexUrl(url), cancellationToken)
-                .ConfigureAwait(false);
-            var index = JsonSerializer.Deserialize<TrustIndex>(indexJson,
-                new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
-            if (index?.Ok != true || index.Files.Count == 0)
-            {
-                return new TrustOperationResult { Ok = false, Message = "ModTrust_SyncInvalidIndex".GetLocalized() };
-            }
-
-            foreach (var file in index.Files)
-            {
-                if (string.IsNullOrWhiteSpace(file.Name) || file.Name.Contains("..", StringComparison.Ordinal))
-                {
-                    return new TrustOperationResult { Ok = false, Message = "ModTrust_SyncIllegalFilename".GetLocalized() };
-                }
-
-                var bytes = await client.GetByteArrayAsync(ApiEndpoints.GetCertificateSyncFileUrl(url, file.Name),
-                        cancellationToken)
-                    .ConfigureAwait(false);
-
-                var actualHash = Convert.ToHexString(SHA256.HashData(bytes));
-                if (!string.Equals(actualHash, file.Sha256, StringComparison.OrdinalIgnoreCase))
-                {
-                    return new TrustOperationResult
-                    {
-                        Ok = false,
-                        Message = string.Format("ModTrust_SyncHashMismatch_Format".GetLocalized(), file.Name, file.Sha256, actualHash)
-                    };
-                }
-
-                await File.WriteAllBytesAsync(Path.Combine(temporary, file.Name), bytes, cancellationToken)
-                    .ConfigureAwait(false);
-            }
-
-            using var verified = TrustPackageLoader.Load(temporary, pin);
-            if (!verified.MatchesPinnedRoot)
-            {
-                return new TrustOperationResult
-                {
-                    Ok = false,
-                    Message = "ModTrust_SyncRootMismatch".GetLocalized()
-                };
-            }
-
-            var targetDirectory = Path.Combine(AppPaths.RootDir, "Trust");
-            var staging = targetDirectory + ".new";
-            if (Directory.Exists(staging)) Directory.Delete(staging, true);
-            Directory.CreateDirectory(staging);
-
-            foreach (var file in Directory.GetFiles(temporary))
-            {
-                File.Copy(file, Path.Combine(staging, Path.GetFileName(file)), true);
-            }
-
-            if (Directory.Exists(targetDirectory)) Directory.Delete(targetDirectory, true);
-            Directory.Move(staging, targetDirectory);
-
-            GetPackage(forceReload: true);
-            DebugLog.Info("CodeSigningTrustService",
-                $"[TrustService] Trust package updated from {url} to {targetDirectory}");
-
-            return new TrustOperationResult
-            {
-                Ok = true,
-                Message = string.Format("ModTrust_SyncUpdated_Format".GetLocalized(), index.ReleaseId, verified.Manifest.RevokedSerialNumbers.Count)
-            };
-        }
-        catch (Exception ex)
-        {
-            DebugLog.Info("CodeSigningTrustService", $"[TrustService] Trust package sync failed: {ex}");
-            return new TrustOperationResult { Ok = false, Message = string.Format("ModTrust_SyncFailed_Format".GetLocalized(), ex.Message) };
-        }
-        finally
-        {
-            try
-            {
-                if (Directory.Exists(temporary)) Directory.Delete(temporary, true);
-            }
-            catch (Exception ex)
-            {
-                DebugLog.Info("CodeSigningTrustService",
-                    $"[TrustService] Failed to clean temporary directory: {ex.Message}");
-            }
-        }
-    }
 
     private sealed class TrustIndex
     {

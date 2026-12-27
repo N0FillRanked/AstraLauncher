@@ -24,11 +24,6 @@ public sealed partial class MainWindow
 {
     #region Background Management
 
-    private BackgroundRenderResult? _randomBackgroundResult;
-    private bool _randomBackgroundFetchStarted;
-    private RandomBackgroundType? _randomBackgroundLoadType;
-    private BackgroundImageQuality? _randomBackgroundQuality;
-    private int _randomBackgroundReloadVersion;
 
     public event Action<BackgroundRenderResult>? GlobalBackgroundApplied;
     public event Action<ImageSource>? GlobalBackgroundImageAvailable;
@@ -135,7 +130,6 @@ public sealed partial class MainWindow
         }
     }
 
-    private bool _isFirstBackgroundLoad = true;
 
     private async Task ApplyAutoThemeColorAsync(ImageSource? backgroundImage)
     {
@@ -152,12 +146,9 @@ public sealed partial class MainWindow
     private async Task LoadGlobalBackgroundAsync()
     {
         var version = Interlocked.Increment(ref _backgroundLoadVersion);
-        var isInitialBackgroundLoad = _isFirstBackgroundLoad;
-        _isFirstBackgroundLoad = false;
         StopSlideshow();
         try
         {
-            ResetRandomBackgroundState();
 
             if (GlobalBackgroundImage.Source == null && !_isVideoBackground)
                 await ApplyGlobalBackgroundAsync(await _backgroundRenderer.GetFallbackBackgroundAsync(), version);
@@ -212,125 +203,21 @@ public sealed partial class MainWindow
         }
     }
 
-    private void ResetRandomBackgroundState()
-    {
-        _randomBackgroundResult = null;
-        _randomBackgroundFetchStarted = false;
-        _randomBackgroundLoadType = null;
-        _randomBackgroundQuality = null;
-        _randomBackgroundReloadVersion++;
-        RandomBackgroundService.ClearCache();
-    }
 
-    private async Task LoadBingBackgroundAsync(int version, bool isInitialBackgroundLoad)
-    {
-        try
-        {
-            var savedUrl = (await _localSettingsService.ReadSettingAsync("BingWallpaperUrl"))?.ToString();
-            var changeOnStartup = true;
-            var changeSetting = await _localSettingsService.ReadSettingAsync("IsBingBackgroundChangeOnStartupEnabled");
-            if (changeSetting != null)
-                changeOnStartup = Convert.ToBoolean(changeSetting);
 
-            var yearSetting = await _localSettingsService.ReadSettingAsync("BingWallpaperYear");
-            var bingYear = 0;
-            if (yearSetting != null)
-                int.TryParse(yearSetting.ToString(), out bingYear);
-            var officialSetting = await _localSettingsService.ReadSettingAsync("IsBingWallpaperOfficial");
-            var bingOfficial = officialSetting != null && Convert.ToBoolean(officialSetting);
 
-            var shouldChange = isInitialBackgroundLoad && changeOnStartup;
-            var appliedCached = false;
-            var fetchAttempted = false;
 
-            if (shouldChange)
-            {
-                var cached = await _bingWallpaperService.LoadCachedAsync();
-                if (version != _backgroundLoadVersion || _isExit) return;
 
-                if (cached != null)
-                {
-                    await SaveBingWallpaperSettingsAsync(cached.Wallpaper);
-                    await ApplyGlobalBackgroundAsync(cached.Result, version);
-                    appliedCached = true;
-                }
-
-                var fetched = await _bingWallpaperService.FetchAndCacheAsync(savedUrl, bingYear, bingOfficial);
-                fetchAttempted = true;
-                if (version != _backgroundLoadVersion || _isExit) return;
-
-                if (fetched != null)
-                {
-                    await SaveBingWallpaperSettingsAsync(fetched.Wallpaper);
-                    await ApplyGlobalBackgroundAsync(fetched.Result, version);
-                    return;
-                }
-
-                if (appliedCached) return;
-            }
-
-            if (!string.IsNullOrWhiteSpace(savedUrl))
-            {
-                var savedResult = await _backgroundRenderer.GetSpecificOnlineBackgroundAsync(savedUrl, false);
-                if (version != _backgroundLoadVersion || _isExit) return;
-                savedResult ??= await _backgroundRenderer.GetFallbackBackgroundAsync();
-                await ApplyGlobalBackgroundAsync(savedResult, version);
-                return;
-            }
-
-            if (!fetchAttempted)
-            {
-                var fetched = await _bingWallpaperService.FetchAndCacheAsync(null, bingYear, bingOfficial);
-                if (version != _backgroundLoadVersion || _isExit) return;
-                if (fetched != null)
-                {
-                    await SaveBingWallpaperSettingsAsync(fetched.Wallpaper);
-                    await ApplyGlobalBackgroundAsync(fetched.Result, version);
-                    return;
-                }
-            }
-
-            await ApplyGlobalBackgroundAsync(await _backgroundRenderer.GetFallbackBackgroundAsync(), version);
-        }
-        catch (Exception ex)
-        {
-            DebugLog.Info("MainWindow.Background", $"[BingWallpaper] Failed to load background: {ex.Message}");
-            if (version == _backgroundLoadVersion && !_isExit)
-                await ApplyGlobalBackgroundAsync(await _backgroundRenderer.GetFallbackBackgroundAsync(), version);
-        }
-    }
-
-    private async Task SaveBingWallpaperSettingsAsync(BingWallpaperItem wallpaper)
-    {
-        await _localSettingsService.SaveSettingAsync("BingWallpaperUrl", wallpaper.Url);
-        await _localSettingsService.SaveSettingAsync("BingWallpaperCopyright", wallpaper.Copyright);
-    }
 
     public void CancelPendingBackgroundLoad()
     {
         Interlocked.Increment(ref _backgroundLoadVersion);
-        CancelRandomBackgroundLoad();
         StopSlideshow();
     }
 
-    private void CancelRandomBackgroundLoad()
-    {
-        _randomBackgroundResult = null;
-        _randomBackgroundFetchStarted = false;
-        _randomBackgroundLoadType = null;
-        _randomBackgroundQuality = null;
-        _randomBackgroundReloadVersion++;
-    }
 
-    public async Task ReloadRandomBackgroundAsync(bool forceNewImage)
-    {
-        if (_isExit) return;
 
-        if (forceNewImage)
-            ResetRandomBackgroundState();
 
-        await LoadGlobalBackgroundAsync();
-    }
 
     public async Task<bool> StepSlideshowAsync(int direction)
     {
@@ -348,103 +235,9 @@ public sealed partial class MainWindow
         _currentSlideshowIndex = 0;
     }
 
-    private async Task LoadRandomBackgroundAsync(RandomBackgroundType type)
-    {
-        if (_randomBackgroundLoadType != type)
-        {
-            _randomBackgroundLoadType = type;
-            _randomBackgroundResult = null;
-            _randomBackgroundFetchStarted = false;
-            _randomBackgroundQuality = null;
-            _randomBackgroundReloadVersion++;
-        }
 
-        var loadId = _randomBackgroundReloadVersion;
-        var quality = await BackgroundImageQualitySettings.GetEffectiveQualityAsync();
-        if (!IsRandomBackgroundLoadCurrent(loadId, type)) return;
 
-        var qualityChanged = _randomBackgroundQuality.HasValue && _randomBackgroundQuality.Value != quality;
-        if (qualityChanged)
-        {
-            _randomBackgroundResult = null;
-            _randomBackgroundFetchStarted = false;
-            _randomBackgroundQuality = quality;
-            _randomBackgroundReloadVersion++;
-            loadId = _randomBackgroundReloadVersion;
-        }
-        else
-        {
-            _randomBackgroundQuality = quality;
-        }
 
-        var pinnedJson = await _localSettingsService.ReadSettingAsync(RandomBackgroundService.PinnedSettingKey);
-        var isPinned = pinnedJson != null && Convert.ToBoolean(pinnedJson);
-        if (isPinned)
-        {
-            var pinned = await RandomBackgroundService.LoadPinnedAsync();
-            if (!IsRandomBackgroundLoadCurrent(loadId, type)) return;
-
-            if (pinned != null)
-            {
-                _randomBackgroundResult = pinned;
-                if (!ReferenceEquals(GlobalBackgroundImage.Source, pinned.ImageSource))
-                    await ApplyGlobalBackgroundAsync(pinned, _backgroundLoadVersion);
-            }
-            else if (GlobalBackgroundImage.Source == null && !_isVideoBackground)
-            {
-                var fallback = await _backgroundRenderer.GetFallbackBackgroundAsync();
-                if (fallback != null && IsRandomBackgroundLoadCurrent(loadId, type))
-                    await ApplyGlobalBackgroundAsync(fallback, _backgroundLoadVersion);
-            }
-
-            return;
-        }
-
-        if (_randomBackgroundResult != null)
-        {
-            if (IsRandomBackgroundLoadCurrent(loadId, type) &&
-                !ReferenceEquals(GlobalBackgroundImage.Source, _randomBackgroundResult.ImageSource))
-                await ApplyGlobalBackgroundAsync(_randomBackgroundResult, _backgroundLoadVersion);
-            return;
-        }
-
-        if (_randomBackgroundFetchStarted) return;
-        _randomBackgroundFetchStarted = true;
-
-        var cached = await RandomBackgroundService.LoadCachedAsync(type);
-        if (!IsRandomBackgroundLoadCurrent(loadId, type)) return;
-        if (cached != null)
-        {
-            _randomBackgroundResult = cached;
-            await ApplyGlobalBackgroundAsync(cached, _backgroundLoadVersion);
-            if (qualityChanged) return;
-        }
-        else if (GlobalBackgroundImage.Source == null && !_isVideoBackground)
-        {
-            var fallback = await _backgroundRenderer.GetFallbackBackgroundAsync();
-            if (fallback != null && IsRandomBackgroundLoadCurrent(loadId, type))
-                await ApplyGlobalBackgroundAsync(fallback, _backgroundLoadVersion);
-        }
-
-        if (!IsRandomBackgroundLoadCurrent(loadId, type)) return;
-
-        var fetched = await RandomBackgroundService.FetchAndCacheAsync(type);
-        if (fetched == null || !IsRandomBackgroundLoadCurrent(loadId, type)) return;
-
-        var enabledJson = await _localSettingsService.ReadSettingAsync("IsRandomBackgroundEnabled");
-        if (enabledJson == null || !Convert.ToBoolean(enabledJson)) return;
-
-        var typeJson = await _localSettingsService.ReadSettingAsync("RandomBackgroundType");
-        if (RandomBackgroundService.ParseType(typeJson?.ToString()) != type) return;
-
-        if (!IsRandomBackgroundLoadCurrent(loadId, type)) return;
-
-        _randomBackgroundResult = fetched;
-        await ApplyGlobalBackgroundAsync(fetched, _backgroundLoadVersion);
-    }
-
-    private bool IsRandomBackgroundLoadCurrent(int loadId, RandomBackgroundType type) =>
-        loadId == _randomBackgroundReloadVersion && _randomBackgroundLoadType == type && !_isExit;
 
     private void StopSlideshow()
     {

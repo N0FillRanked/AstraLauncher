@@ -13,43 +13,12 @@ namespace FufuLauncher.Services.Yae;
 
 public static class YaeMetadataService
 {
-    private static readonly string[] Mirrors =
-    [
-        ApiEndpoints.YaeMetadataPrimaryUrl,
-        ApiEndpoints.YaeMetadataMirrorUrl,
-        ApiEndpoints.YaeMetadataFallbackUrl,
-    ];
-
-    private static readonly HttpClient HttpClient = new()
-    {
-        Timeout = TimeSpan.FromSeconds(30),
-    };
-
-
     public static async Task<AchievementInfo> GetMetadataAsync(CancellationToken cancellationToken = default)
     {
         var cacheDir = Path.Combine(AppPaths.CacheDir, "Yae");
         Directory.CreateDirectory(cacheDir);
         var binPath = Path.Combine(cacheDir, "metadata.bin");
-        var etagPath = Path.Combine(cacheDir, "metadata.etag");
-
-        string? lastError = null;
-        foreach (var mirror in Mirrors)
-        {
-            try
-            {
-                var raw = await FetchWithEtagAsync(mirror, binPath, etagPath, cancellationToken).ConfigureAwait(false);
-                var data = DecryptIfNeeded(raw);
-                return AchievementInfo.Parser.ParseFrom(data);
-            }
-            catch (Exception ex) when (ex is HttpRequestException or TaskCanceledException or IOException
-                                           or SocketException or InvalidDataException)
-            {
-                lastError = ex.Message;
-            }
-        }
-
-
+        cancellationToken.ThrowIfCancellationRequested();
         if (File.Exists(binPath))
         {
             try
@@ -63,7 +32,7 @@ public static class YaeMetadataService
             }
         }
 
-        throw new ApplicationException(lastError ?? "Yae_ErrFetchMetadataFailed".GetLocalized());
+        throw new ApplicationException("Yae_ErrFetchMetadataFailed".GetLocalized());
     }
 
 
@@ -107,36 +76,7 @@ public static class YaeMetadataService
         };
     }
 
-    private static async Task<byte[]> FetchWithEtagAsync(string url, string binPath, string etagPath,
-        CancellationToken cancellationToken)
-    {
-        byte[] cached = File.Exists(binPath)
-            ? await File.ReadAllBytesAsync(binPath, cancellationToken).ConfigureAwait(false)
-            : [];
 
-        using var request = new HttpRequestMessage(HttpMethod.Get, url);
-        if (File.Exists(etagPath))
-        {
-            request.Headers.TryAddWithoutValidation("If-None-Match",
-                await File.ReadAllTextAsync(etagPath, cancellationToken).ConfigureAwait(false));
-        }
-
-        using var response = await HttpClient.SendAsync(request, cancellationToken).ConfigureAwait(false);
-        if (response.StatusCode == HttpStatusCode.NotModified && cached.Length > 0)
-        {
-            return cached;
-        }
-
-        response.EnsureSuccessStatusCode();
-        var bytes = await response.Content.ReadAsByteArrayAsync(cancellationToken).ConfigureAwait(false);
-        if (response.Headers.ETag?.Tag is { } etag)
-        {
-            await File.WriteAllTextAsync(etagPath, etag, cancellationToken).ConfigureAwait(false);
-        }
-
-        await File.WriteAllBytesAsync(binPath, bytes, cancellationToken).ConfigureAwait(false);
-        return bytes;
-    }
 
 
     private static byte[] DecryptIfNeeded(byte[] data)

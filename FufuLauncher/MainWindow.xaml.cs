@@ -31,9 +31,7 @@ public sealed partial class MainWindow : WindowEx
     private readonly IBackgroundRenderer _backgroundRenderer;
     private readonly IDevBuildDetectionService _devBuildDetectionService;
     private readonly ILocalSettingsService _localSettingsService;
-    private readonly BingWallpaperService _bingWallpaperService;
     private readonly IAutoThemeColorService _autoThemeColorService;
-    private readonly AccountManager _accountManager;
     private MediaPlayer? _globalBackgroundPlayer;
     private IMediaPlaybackSource? _suspendedVideoSource;
     private TypedEventHandler<MediaPlayer, MediaPlayerFailedEventArgs>? _bgVideoFailedHandler;
@@ -58,7 +56,6 @@ public sealed partial class MainWindow : WindowEx
     private bool _isVideoBackground;
 
     private DispatcherTimer _messageDismissTimer;
-    private readonly NetworkMonitorService _networkMonitorService;
     private bool _isSystemMessageVisible;
 
     private bool _isMainUiLoaded;
@@ -158,7 +155,11 @@ public sealed partial class MainWindow : WindowEx
             {
                 if (ContentFrame.Content is Views.MainPage { IsLoaded: true } home)
                     home.PlayEntrance();
-            }, () => _intro = null);
+            }, () =>
+            {
+                _intro = null;
+                CheckNewYear();
+            });
             _intro.Show();
         }
         catch (Exception ex)
@@ -235,17 +236,11 @@ public sealed partial class MainWindow : WindowEx
         _backgroundRenderer = App.GetService<IBackgroundRenderer>();
         _devBuildDetectionService = App.GetService<IDevBuildDetectionService>();
         _localSettingsService = App.GetService<ILocalSettingsService>();
-        _bingWallpaperService = App.GetService<BingWallpaperService>();
+        _newYearSchedule = new NewYearSchedule(_localSettingsService);
+        _newYearTimer.Tick += (_, _) => CheckNewYear();
+        Activated += OnNewYearActivation;
+        RootGrid.Loaded += (_, _) => CheckNewYear();
         _autoThemeColorService = App.GetService<IAutoThemeColorService>();
-        _accountManager = App.GetService<AccountManager>();
-        AccountFlyout.Closed += (_, _) =>
-        {
-            var action = _accountFlyoutClosedAction;
-            _accountFlyoutClosedAction = null;
-            if (action != null)
-                dispatcherQueue.TryEnqueue(() => action());
-        };
-
         WeakReferenceMessenger.Default.Register<AgreementAcceptedMessage>(this, (_, _) =>
         {
             dispatcherQueue.TryEnqueue(async () =>
@@ -421,8 +416,6 @@ public sealed partial class MainWindow : WindowEx
 
         _messageDismissTimer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(4) };
         _messageDismissTimer.Tick += (_, _) => HideSystemMessage();
-        _networkMonitorService = new NetworkMonitorService();
-        _networkMonitorService.NetworkStatusChanged += OnNetworkStatusChanged;
 
         _constraintService = App.GetService<ConstraintService>();
         _constraintCheckTimer = new DispatcherTimer { Interval = TimeSpan.FromMinutes(1) };

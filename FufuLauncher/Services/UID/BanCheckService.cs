@@ -62,7 +62,6 @@ public sealed class BanCheckService
 
     private const uint MinimumUid = 10000000;
 
-    private static readonly HttpClient Http = new() { Timeout = TimeSpan.FromSeconds(RequestTimeoutSeconds) };
 
     private readonly IUidLookupService _uidLookup;
 
@@ -160,18 +159,8 @@ public sealed class BanCheckService
 
     private static async Task<BanStatusPayload?> FetchAsync(CancellationToken cancellationToken)
     {
-        using var request = new HttpRequestMessage(HttpMethod.Get, ApiEndpoints.BanCheckUrl);
-        request.Headers.TryAddWithoutValidation("User-Agent", UserAgent);
-
-        using var response = await Http.SendAsync(request, cancellationToken).ConfigureAwait(false);
-        if (!response.IsSuccessStatusCode)
-        {
-            DebugLog.Info("BanCheckService", $"[BanCheck] HTTP {(int)response.StatusCode}");
-            return null;
-        }
-
-        var json = await response.Content.ReadAsStringAsync(cancellationToken).ConfigureAwait(false);
-        return Parse(json);
+        cancellationToken.ThrowIfCancellationRequested();
+        throw new HttpRequestException("此版本仅使用本地数据。");
     }
 
     private static BanStatusPayload? Parse(string json)

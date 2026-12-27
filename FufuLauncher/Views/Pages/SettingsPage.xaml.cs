@@ -15,7 +15,6 @@ public sealed partial class SettingsPage : Page
 {
     #region 字段
 
-    private Window _easterEggWindow;
 
     private bool _cpuUsageWarningToggleLoaded;
 
@@ -95,15 +94,10 @@ public sealed partial class SettingsPage : Page
             switch (sectionId)
             {
                 case SettingsSectionIds.AdvancedOptions:
-                    await UpdateDeviceInfoRowVisibilityAsync();
                     break;
 
                 case SettingsSectionIds.QuickFps:
                     RefreshQuickFpsSettingsUi();
-                    break;
-
-                case SettingsSectionIds.Updates:
-                    await UpdatePredownloadDevVisibilityAsync();
                     break;
 
                 case SettingsSectionIds.SecurityAuth:

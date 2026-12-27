@@ -10,7 +10,6 @@ using FufuLauncher.Helpers;
 using FufuLauncher.Models;
 using FufuLauncher.Services;
 using FufuLauncher.Services.Background;
-using FufuLauncher.Services.GameAnnouncement;
 using FufuLauncher.ViewModels;
 using FufuLauncher.Views;
 using Microsoft.Extensions.Configuration;
@@ -48,10 +47,7 @@ public partial class App
                 services.AddSingleton<IThemeSelectorService, ThemeSelectorService>();
                 services.AddSingleton<IAutoThemeColorService, AutoThemeColorService>();
 
-                services.AddSingleton<IHoyoverseBackgroundService, HoyoverseBackgroundService>();
-                services.AddSingleton<IHoyoverseContentService, HoyoverseContentService>();
                 services.AddSingleton<IBackgroundRenderer, BackgroundRenderer>();
-                services.AddSingleton<BingWallpaperService>();
 
                 services.AddSingleton<IActivationService, ActivationService>();
                 services.AddSingleton<INavigationService, NavigationService>();
@@ -62,39 +58,23 @@ public partial class App
 
 
 
-                services.AddSingleton<CycleChallengeRepository>();
-                services.AddSingleton<Services.CycleChallenge.GameRecordApiClient>();
-                services.AddSingleton<Services.CycleChallenge.CycleChallengeService>();
-                services.AddTransient<CycleChallengeViewModel>();
-                services.AddTransient<Views.CycleChallengePage>();
 
                 services.AddSingleton<LaunchConfigurationViewModel>();
                 services.AddSingleton<QuickFpsConfigurationViewModel>();
                 services.AddTransient<SettingsViewModel>();
                 services.AddTransient<SettingsPage>();
-                services.AddTransient<ImageSourceViewModel>();
 
                 services.AddTransient<NullToVisibilityConverter>();
                 services.AddTransient<BoolToVisibilityConverter>();
                 services.AddTransient<BoolToGlyphConverter>();
                 services.AddTransient<IntToVisibilityConverter>();
 
-                services.AddTransient<AccountViewModel>();
 
                 services.AddSingleton<IGameLauncherService, GameLauncherService>();
                 services.AddSingleton<IGameConfigService, GameConfigService>();
-                services.AddSingleton<Services.AuthTicket.IAuthTicketService, Services.AuthTicket.AuthTicketService>();
 
-                services.AddSingleton<IHoyoverseCheckinService, HoyoverseCheckinService>();
-                services.AddSingleton<MiyousheGameCheckinService>();
-                services.AddSingleton<ICommunityCheckinService, CommunityCheckinService>();
-                services.AddSingleton<ICloudGameCheckinService, CloudGameCheckinService>();
-                services.AddSingleton<IHoyolabRoleResolverService, HoyolabRoleResolverService>();
-                services.AddSingleton<IUnifiedCheckinService, UnifiedCheckinService>();
-                services.AddSingleton<Services.MiHoYo.DailyNote.DailyNoteCardService>();
                 services.AddSingleton<GameSettingsViewModel>();
                 services.AddSingleton<ILauncherService, LauncherService>();
-                services.AddTransient<OtherViewModel>();
                 services.AddSingleton<IAutoClickerService, AutoClickerService>();
                 services.AddSingleton<IScreenshotService, ScreenshotService>();
                 services.AddSingleton<QuickFpsHotkeyService>();
@@ -105,26 +85,13 @@ public partial class App
                 services.AddSingleton<IDevBuildDetectionService, DevBuildDetectionService>();
                 services.AddSingleton<GamePlayTimeStore>();
                 services.AddSingleton<ControlPanelViewModel>();
-                services.AddSingleton<IUserInfoService, UserInfoService>();
                 services.AddSingleton<IUidLookupService, Services.UID.UidLookupService>();
                 services.AddSingleton<Services.UID.BanCheckService>();
 
                 services.AddSingleton<AccountManager>();
-                services.AddSingleton<GameRoleService>();
                 services.AddSingleton<Services.Device.MobileDeviceService>();
                 services.AddSingleton<Services.MiHoYo.MiHoYoDeviceStore>();
-                services.AddSingleton<Services.MiHoYo.Fingerprint.DeviceFpService>();
-                services.AddSingleton<Services.MiHoYo.AccountIdentityService>();
-                services.AddSingleton<Services.MiHoYo.Record.GameRecordWarmUpService>();
-                services.AddSingleton<Services.Miyoushe.MiyousheShopClient>();
-                services.AddSingleton<Services.Miyoushe.MiyousheShopPlans>();
-                services.AddSingleton<Services.Miyoushe.MiyousheShopExecution>();
-                services.AddSingleton<IBbsRequestBuilder, Services.MiHoYo.Transport.BbsRequestBuilder>();
 
-                services.AddSingleton<GeetestService>();
-                services.AddSingleton<Services.MiHoYo.Passport.PassportClient>();
-                services.AddSingleton<Services.MiHoYo.Passport.OverseaPassportClient>();
-                services.AddSingleton<Services.MiHoYo.Passport.OverseaRiskVerificationService>();
 
                 services.AddLogging(builder =>
                 {
@@ -133,20 +100,11 @@ public partial class App
                     builder.AddDebug();
                     builder.SetMinimumLevel(LogLevel.Information);
                 });
-                services.AddSingleton<GenshinApiClient>();
-                services.AddSingleton<IGenshinService, GenshinService>();
-                services.AddTransient<GenshinViewModel>();
-                services.AddTransient<GenshinDataWindow>();
                 services.AddSingleton<IFilePickerService, FilePickerService>();
                 services.AddSingleton<INotificationService, NotificationService>();
                 services.AddTransient<PluginViewModel>();
                 services.AddTransient<PluginPage>();
-                services.AddSingleton<IAnnouncementService, AnnouncementService>();
-                services.AddSingleton<IGameAnnouncementService, GameAnnouncementService>();
-                services.AddSingleton<IGameAnnouncementImageService, GameAnnouncementImageService>();
-                services.AddTransient<GameAnnouncementViewModel>();
                 services.AddTransient<IPluginUpdateService, PluginUpdateService>();
-                services.AddTransient<GachaAnalysisViewModel>();
                 services.AddSingleton<PluginStoreService>();
                 services.AddSingleton<LightweightPluginService>();
                 services.AddSingleton<PluginGameVersionGuard>();
@@ -160,20 +118,12 @@ public partial class App
                 services.AddSingleton<Services.PluginMirror.PluginMirrorDownloadService>();
                 services.AddSingleton<PluginStoreViewModel>();
 
-                services.AddSingleton<Services.GameServer.GameServerHttpClientProvider>();
-                services.AddSingleton<Services.GameServer.ChunkDownloader>();
-                services.AddSingleton<Services.GameServer.SophonBuildClient>();
                 services.AddSingleton<Services.GameServer.GameServerConfigurationService>();
-                services.AddSingleton<Services.GameServer.GameChannelSdkService>();
-                services.AddTransient<Services.GameServer.GameServerConverter>();
 
-                services.AddSingleton<Services.GameServer.GameUpdateService>();
 
                 services.AddSingleton<DeveloperAuthorizationService>();
                 services.AddSingleton<Services.CodeSigning.CodeSigningTrustService>();
                 services.AddSingleton<Services.CodeSigning.ModTrustGate>();
-                services.AddSingleton<ICloudSyncService, CloudSyncService>();
-                services.AddSingleton<IHutaoCloudService, HutaoCloudService>();
 
                 services.Configure<LocalSettingsOptions>(
                     context.Configuration.GetSection(nameof(LocalSettingsOptions)));

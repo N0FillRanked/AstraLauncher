@@ -265,9 +265,6 @@ Jika tetap melanjutkan, peringatan ini akan diabaikan dan Hash preset akan diper
   <data name="SectionStartupSound" xml:space="preserve">
     <value>Suara Startup</value>
   </data>
-  <data name="SectionCheckinSettings" xml:space="preserve">
-    <value>Konfigurasi Check-in</value>
-  </data>
   <data name="SectionAdvancedOptions" xml:space="preserve">
     <value>Opsi Lanjutan</value>
   </data>
@@ -361,9 +358,6 @@ Jika tetap melanjutkan, peringatan ini akan diabaikan dan Hash preset akan diper
   <data name="HideGameNewsCard" xml:space="preserve">
     <value>Sembunyikan Kartu Berita Game</value>
   </data>
-  <data name="HideCheckinCard" xml:space="preserve">
-    <value>Sembunyikan Kartu Check-in</value>
-  </data>
   <data name="ShowPresetCard" xml:space="preserve">
     <value>Tampilkan Kartu Preset Cepat</value>
   </data>
@@ -393,9 +387,6 @@ Jika tetap melanjutkan, peringatan ini akan diabaikan dan Hash preset akan diper
   </data>
   <data name="WidgetVideo" xml:space="preserve">
     <value>Tampilkan Perpustakaan Video</value>
-  </data>
-  <data name="WidgetBBS" xml:space="preserve">
-    <value>Tampilkan Battle Chronicle</value>
   </data>
   <data name="LaunchButtonBgColorTitle" xml:space="preserve">
     <value>Warna Latar Tombol Luncurkan</value>
@@ -480,9 +471,6 @@ Jika tetap melanjutkan, peringatan ini akan diabaikan dan Hash preset akan diper
   </data>
   <data name="LaunchBtnTextColorTitle" xml:space="preserve">
     <value>Warna Teks &amp; Opasitas Tombol Luncurkan</value>
-  </data>
-  <data name="CheckinTextColorTitle" xml:space="preserve">
-    <value>Warna Teks &amp; Opasitas Check-in Game</value>
   </data>
   <data name="AppLangTitle" xml:space="preserve">
     <value>Bahasa Tampilan Aplikasi</value>
@@ -754,18 +742,6 @@ Jika tetap melanjutkan, peringatan ini akan diabaikan dan Hash preset akan diper
   <data name="ClearAudioFile" xml:space="preserve">
     <value>Hapus File Audio</value>
   </data>
-  <data name="GameCheckin" xml:space="preserve">
-    <value>Check-in Game</value>
-  </data>
-  <data name="GameCheckinCaption" xml:space="preserve">
-    <value>Klaim hadiah check-in harian Miyoushe (Primogem, Mora, dll.). Pilih game lain di bawah untuk check-in bersamaan.</value>
-  </data>
-  <data name="CommunityCheckin" xml:space="preserve">
-    <value>Check-in Komunitas</value>
-  </data>
-  <data name="CommunityCheckinCaption" xml:space="preserve">
-    <value>Check-in di bagian Genshin Impact di Miyoushe untuk mendapatkan Koin MiYou</value>
-  </data>
   <data name="Like" xml:space="preserve">
     <value>Suka</value>
   </data>
@@ -774,24 +750,6 @@ Jika tetap melanjutkan, peringatan ini akan diabaikan dan Hash preset akan diper
   </data>
   <data name="Share" xml:space="preserve">
     <value>Bagikan</value>
-  </data>
-  <data name="CloudGameCheckin" xml:space="preserve">
-    <value>Check-in Cloud Game</value>
-  </data>
-  <data name="CloudGameCheckinCaption" xml:space="preserve">
-    <value>Klaim hadiah check-in cloud gaming. Memerlukan penambahan kredensial cloud gaming di daftar akun.</value>
-  </data>
-  <data name="AutoCheckinOnLaunch" xml:space="preserve">
-    <value>Check-in Otomatis Saat Peluncuran</value>
-  </data>
-  <data name="AutoCheckinCaption" xml:space="preserve">
-    <value>Otomatis check-in saat peluncuran jika Anda belum melakukannya hari ini</value>
-  </data>
-  <data name="BatchCheckin" xml:space="preserve">
-    <value>Check-in Massal</value>
-  </data>
-  <data name="BatchCheckinCaption" xml:space="preserve">
-    <value>Jalankan tugas check-in untuk semua akun yang dicentang; jika tidak, hanya akun saat ini yang digunakan</value>
   </data>
   <data name="AccountListTitle" xml:space="preserve">
     <value>Daftar Akun</value>
@@ -1243,14 +1201,8 @@ Jika tetap melanjutkan, peringatan ini akan diabaikan dan Hash preset akan diper
   <data name="LatestVersionLabel" xml:space="preserve">
     <value>Versi Terbaru</value>
   </data>
-  <data name="CheckingEllipsis" xml:space="preserve">
-    <value>Memeriksa...</value>
-  </data>
   <data name="PreDownloadLabel" xml:space="preserve">
     <value>Sumber Daya Pra-Unduh</value>
-  </data>
-  <data name="LatestRedeemCodesTitle" xml:space="preserve">
-    <value>Kode Redeem Terbaru</value>
   </data>
   <data name="CopyBtn" xml:space="preserve">
     <value>Salin</value>
@@ -1384,9 +1336,6 @@ Atau salin perintah peluncuran untuk digunakan dengan Steam atau skrip?</value>
   </data>
   <data name="Err_FpsMonitorNeedsAdmin" xml:space="preserve">
     <value>Gagal mengaktifkan pemantauan FPS: fitur ini memerlukan menjalankan launcher sebagai administrator.</value>
-  </data>
-  <data name="Msg_NoNewRedeemCodes" xml:space="preserve">
-    <value>Tidak ada kode redeem baru saat ini</value>
   </data>
   <data name="Err_FetchFailedCheckNetwork" xml:space="preserve">
     <value>Gagal mengambil data. Periksa koneksi jaringan Anda.</value>
@@ -1596,9 +1545,6 @@ Anda harus memulai ulang game agar perubahan berlaku!</value>
   <data name="NavSettings" xml:space="preserve">
     <value>Pengaturan</value>
   </data>
-  <data name="NavCommunity" xml:space="preserve">
-    <value>Komunitas</value>
-  </data>
   <data name="TrayRestartAsAdministrator" xml:space="preserve">
     <value>Mulai ulang sebagai administrator</value>
   </data>
@@ -1607,9 +1553,6 @@ Anda harus memulai ulang game agar perubahan berlaku!</value>
   </data>
   <data name="TrayExit" xml:space="preserve">
     <value>Keluar</value>
-  </data>
-  <data name="SysStatusChecking" xml:space="preserve">
-    <value>Memeriksa status jaringan...</value>
   </data>
   <data name="NotificationCenter" xml:space="preserve">
     <value>Notifikasi</value>
@@ -1661,18 +1604,6 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   <data name="HiddenFeatureMessage" xml:space="preserve">
     <value>Fitur ini disembunyikan. Aktifkan kembali di Pengaturan.</value>
   </data>
-  <data name="RedeemCodeExpired" xml:space="preserve">
-    <value>Pengingat Kode Redeem Kedaluwarsa</value>
-  </data>
-  <data name="RedeemCodeToday" xml:space="preserve">
-    <value>Pengingat Kode Redeem Hari Ini</value>
-  </data>
-  <data name="RedeemCodeNew" xml:space="preserve">
-    <value>Kode Redeem Baru Diterbitkan</value>
-  </data>
-  <data name="RedeemCodeExpiring" xml:space="preserve">
-    <value>Kode Redeem Segera Kedaluwarsa</value>
-  </data>
   <data name="HomeTab_Events" xml:space="preserve">
     <value>Event</value>
   </data>
@@ -1682,14 +1613,8 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   <data name="HomeTab_News" xml:space="preserve">
     <value>Berita</value>
   </data>
-  <data name="Home_CheckinCard" xml:space="preserve">
-    <value>Absen Harian</value>
-  </data>
   <data name="Home_RefreshCookie" xml:space="preserve">
     <value>Segarkan Token</value>
-  </data>
-  <data name="Home_GoToCheckinConfig" xml:space="preserve">
-    <value>Buka Konfigurasi Check-in</value>
   </data>
   <data name="Home_RewardsCalendar" xml:space="preserve">
     <value>Kalender Hadiah</value>
@@ -1745,9 +1670,6 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   <data name="Home_WidgetVideo" xml:space="preserve">
     <value>Perpustakaan Video</value>
   </data>
-  <data name="Home_WidgetBBS" xml:space="preserve">
-    <value>Battle Chronicle</value>
-  </data>
   <data name="Home_CalculatorTooltip" xml:space="preserve">
     <value>Kalkulator: Hitung materi yang dibutuhkan untuk mengembangkan karakter dan senjata</value>
   </data>
@@ -1796,15 +1718,6 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   <data name="Home_CannotLoadCredentials" xml:space="preserve">
     <value>Tidak dapat memuat kredensial akun</value>
   </data>
-  <data name="Home_BBSSecurityTitle" xml:space="preserve">
-    <value>Pemberitahuan Keamanan</value>
-  </data>
-  <data name="Home_BBSSecurityMessage" xml:space="preserve">
-    <value>Mengakses halaman Battle Chronicle dapat menandai akun Anda sebagai akun berisiko, yang dapat mencegah beberapa fitur berfungsi dengan baik. Tetap lanjutkan?</value>
-  </data>
-  <data name="Home_BBSConfirm" xml:space="preserve">
-    <value>Konfirmasi</value>
-  </data>
   <data name="Home_ErrNoGamePath" xml:space="preserve">
     <value>Tidak ada path game valid yang ditemukan. Silakan atur lokasi game di Pengaturan terlebih dahulu.</value>
   </data>
@@ -1849,9 +1762,6 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   </data>
   <data name="Home_VideoTooltip" xml:space="preserve">
     <value>Perpustakaan Video: Jelajahi demo karakter dan cutscene dalam game</value>
-  </data>
-  <data name="Home_BBSTooltip" xml:space="preserve">
-    <value>Battle Chronicle: Lihat catatan pertempuran detail seperti Spiral Abyss dan Imaginarium Theater</value>
   </data>
   <data name="OtherPage_Title" xml:space="preserve">
     <value>Pengaturan Lainnya</value>
@@ -1964,9 +1874,6 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   <data name="Account_Login" xml:space="preserve">
     <value>Masuk</value>
   </data>
-  <data name="Account_DailyCheckin" xml:space="preserve">
-    <value>Check-in Harian</value>
-  </data>
   <data name="Account_SyncAvatarPendant" xml:space="preserve">
     <value>Sinkronkan bingkai avatar Miyoushe</value>
   </data>
@@ -1996,9 +1903,6 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   </data>
   <data name="Account_Logout" xml:space="preserve">
     <value>Keluar</value>
-  </data>
-  <data name="Account_CommunityFeed" xml:space="preserve">
-    <value>Feed Komunitas</value>
   </data>
   <data name="Account_Likes" xml:space="preserve">
     <value>Suka</value>
@@ -2048,18 +1952,6 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   <data name="Account_DeleteBtn" xml:space="preserve">
     <value>Hapus</value>
   </data>
-  <data name="Account_CheckingIn" xml:space="preserve">
-    <value>Sedang check-in...</value>
-  </data>
-  <data name="Account_CheckinComplete" xml:space="preserve">
-    <value>Check-in selesai</value>
-  </data>
-  <data name="Account_CheckinFailed" xml:space="preserve">
-    <value>Check-in gagal</value>
-  </data>
-  <data name="Account_CheckinException" xml:space="preserve">
-    <value>Kesalahan check-in</value>
-  </data>
   <data name="Account_LoginFailed" xml:space="preserve">
     <value>Login gagal</value>
   </data>
@@ -2084,14 +1976,8 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   <data name="LoginQR_Title" xml:space="preserve">
     <value>Login QR Code</value>
   </data>
-  <data name="LoginQR_MiyousheQR" xml:space="preserve">
-    <value>Masuk QR Aplikasi Miyoushe</value>
-  </data>
   <data name="LoginQR_WebPassport" xml:space="preserve">
     <value>Login Web Passport</value>
-  </data>
-  <data name="LoginQR_HoYoLABWeb" xml:space="preserve">
-    <value>Login Web HoYoLAB</value>
   </data>
   <data name="LoginQR_GameAppId" xml:space="preserve">
     <value>ID Aplikasi Game:</value>
@@ -2141,15 +2027,6 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   <data name="Panel_Resources" xml:space="preserve">
     <value>Pengelolaan Sumber Daya</value>
   </data>
-  <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>Forum pemain, berbagi, dan masukan</value>
-  </data>
-  <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>Gabung ke forum pemain untuk berbagi tips dan mendapatkan bantuan</value>
-  </data>
-  <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
-  </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>Media dan perpustakaan sumber daya</value>
   </data>
@@ -2167,12 +2044,6 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   </data>
   <data name="LaunchBtn_Terminating" xml:space="preserve">
     <value>Mengakhiri game...</value>
-  </data>
-  <data name="Checkin_Signed" xml:space="preserve">
-    <value>Sudah check-in hari ini</value>
-  </data>
-  <data name="Checkin_Unsigned" xml:space="preserve">
-    <value>Belum check-in</value>
   </data>
   <data name="LaunchErr_NoGamePath" xml:space="preserve">
     <value>Path game belum diatur</value>
@@ -2197,15 +2068,6 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   </data>
   <data name="Announcement_OpenInEdge" xml:space="preserve">
     <value>Buka di Edge</value>
-  </data>
-  <data name="CommunityPage_Back" xml:space="preserve">
-    <value>Kembali</value>
-  </data>
-  <data name="CommunityPage_Forward" xml:space="preserve">
-    <value>Maju</value>
-  </data>
-  <data name="CommunityPage_Refresh" xml:space="preserve">
-    <value>Segarkan</value>
   </data>
   <data name="HelpPage_SearchPlaceholder" xml:space="preserve">
     <value>Cari judul, nama file, atau konten...</value>
@@ -2281,9 +2143,6 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   </data>
   <data name="BackgroundInit_PleaseWait" xml:space="preserve">
     <value>Caching mungkin memerlukan waktu, harap tunggu...</value>
-  </data>
-  <data name="CheckinCalendar_Title" xml:space="preserve">
-    <value>Kalender Hadiah Check-in</value>
   </data>
   <data name="CloudCredential_Title" xml:space="preserve">
     <value>Kredensial Cloud Game</value>
@@ -2380,24 +2239,6 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   </data>
   <data name="DownloadWindow_Cancel" xml:space="preserve">
     <value>Batal</value>
-  </data>
-  <data name="BBSWindow_Title" xml:space="preserve">
-    <value>Catatan Pertempuran</value>
-  </data>
-  <data name="BBSWindow_SwitchIdentity" xml:space="preserve">
-    <value>Ganti Identitas</value>
-  </data>
-  <data name="BBSWindow_EnterUrl" xml:space="preserve">
-    <value>Masukkan URL...</value>
-  </data>
-  <data name="BBSWindow_Go" xml:space="preserve">
-    <value>Buka</value>
-  </data>
-  <data name="BBSWindow_Save" xml:space="preserve">
-    <value>Simpan</value>
-  </data>
-  <data name="BBSWindow_Copy" xml:space="preserve">
-    <value>Salin</value>
   </data>
   <data name="BrowserWindow_Title" xml:space="preserve">
     <value>Peramban</value>
@@ -3189,9 +3030,6 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   <data name="GachaAnalysis_GetRecords" xml:space="preserve">
     <value>Dapatkan Catatan Gacha</value>
   </data>
-  <data name="GachaAnalysis_GetViaMiyoushe" xml:space="preserve">
-    <value>Ambil via Akun Miyoushe</value>
-  </data>
   <data name="GachaAnalysis_GetViaUrl" xml:space="preserve">
     <value>Dapatkan via URL</value>
   </data>
@@ -3227,10 +3065,6 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
   </data>
   <data name="GachaAnalysis_ImportHint" xml:space="preserve">
     <value>Pilih metode untuk mengimpor catatan wish Anda dan mulai menganalisis data gacha Anda</value>
-  </data>
-  <data name="GachaAnalysis_MiyousheDesc" xml:space="preserve">
-    <value>Ambil catatan langsung melalui
-akun Miyoushe yang masuk</value>
   </data>
   <data name="GachaAnalysis_Recommended" xml:space="preserve">
     <value>Direkomendasikan</value>
@@ -3364,12 +3198,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Settings_ContinueVisit" xml:space="preserve">
     <value>Lanjutkan</value>
   </data>
-  <data name="Settings_CommunityCheckinNote" xml:space="preserve">
-    <value>Info Check-in Komunitas</value>
-  </data>
-  <data name="Settings_CloudCheckinNote" xml:space="preserve">
-    <value>Info Check-in Cloud Game</value>
-  </data>
   <data name="Settings_Notice" xml:space="preserve">
     <value>Pemberitahuan</value>
   </data>
@@ -3402,27 +3230,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="DownloadWindow_InitTask" xml:space="preserve">
     <value>Menginisialisasi tugas...</value>
-  </data>
-  <data name="CommunityPage_WelcomeTitle" xml:space="preserve">
-    <value>Selamat datang di VanillaBBS, harap baca berikut ini</value>
-  </data>
-  <data name="CommunityPage_AuthTitle" xml:space="preserve">
-    <value>Permintaan Otorisasi</value>
-  </data>
-  <data name="CommunityPage_Agree" xml:space="preserve">
-    <value>Setuju</value>
-  </data>
-  <data name="CommunityPage_Deny" xml:space="preserve">
-    <value>Tolak</value>
-  </data>
-  <data name="CommunityPage_Unknown" xml:space="preserve">
-    <value>Tidak Dikenal</value>
-  </data>
-  <data name="CommunityPage_DataRequest" xml:space="preserve">
-    <value>Halaman ini meminta akses ke data Anda berikut:</value>
-  </data>
-  <data name="CommunityPage_ConsentPrompt" xml:space="preserve">
-    <value>Apakah Anda setuju untuk memberikannya?</value>
   </data>
   <data name="AboutPage_FetchFailed" xml:space="preserve">
     <value>Gagal Mengambil</value>
@@ -3666,273 +3473,6 @@ File yang dicari:
   <data name="Status_UnknownError" xml:space="preserve">
     <value>Kesalahan tidak dikenal</value>
   </data>
-  <data name="CheckinCloud_Title" xml:space="preserve">
-    <value>Check-in Cloud Genshin</value>
-  </data>
-  <data name="CheckinCloud_MissingCredential" xml:space="preserve">
-    <value>Kredensial cloud game tidak ada (x-rpc-combo_token)</value>
-  </data>
-  <data name="CheckinCloud_TokenExpired" xml:space="preserve">
-    <value>Token kedaluwarsa atau akun dibatasi</value>
-  </data>
-  <data name="CheckinCloud_GainedTime" xml:space="preserve">
-    <value>Mendapatkan {0} menit waktu gratis</value>
-  </data>
-  <data name="CheckinCloud_CurrentFreeTime" xml:space="preserve">
-    <value>Waktu gratis saat ini: {0}</value>
-  </data>
-  <data name="CheckinCloud_AlreadyCheckedIn" xml:space="preserve">
-    <value>Sudah check-in hari ini atau batas tercapai</value>
-  </data>
-  <data name="CheckinCloud_PlayCardStatus" xml:space="preserve">
-    <value>Status kartu main: {0}, Koin Miyou: {1}</value>
-  </data>
-  <data name="CheckinCloud_Exception" xml:space="preserve">
-    <value>Pengecualian: {0}</value>
-  </data>
-  <data name="CheckinCloud_HoursMinutes" xml:space="preserve">
-    <value>{0}j{1}m</value>
-  </data>
-  <data name="CheckinCloud_HoursOnly" xml:space="preserve">
-    <value>{0}j</value>
-  </data>
-  <data name="CheckinCloud_MinutesOnly" xml:space="preserve">
-    <value>{0} menit</value>
-  </data>
-  <data name="CheckinCommunity_Title" xml:space="preserve">
-    <value>Check-in Komunitas</value>
-  </data>
-  <data name="CheckinCommunity_GetTaskFailed" xml:space="preserve">
-    <value>Gagal mendapatkan status tugas. Harap periksa cookie Anda.</value>
-  </data>
-  <data name="CheckinCommunity_TodayDone" xml:space="preserve">
-    <value>Selesai hari ini ({0} Koin Miyou)</value>
-  </data>
-  <data name="CheckinCommunity_SignDoneSkipped" xml:space="preserve">
-    <value>Check-in komunitas sudah selesai, dilewati</value>
-  </data>
-  <data name="CheckinCommunity_GetPostsFailed" xml:space="preserve">
-    <value>Gagal mendapatkan daftar postingan. Tidak dapat melakukan baca/suka/bagikan.</value>
-  </data>
-  <data name="CheckinCommunity_ReadDoneSkipped" xml:space="preserve">
-    <value>Baca sudah selesai, dilewati</value>
-  </data>
-  <data name="CheckinCommunity_LikeDoneSkipped" xml:space="preserve">
-    <value>Suka sudah selesai, dilewati</value>
-  </data>
-  <data name="CheckinCommunity_ShareDoneSkipped" xml:space="preserve">
-    <value>Bagikan sudah selesai, dilewati</value>
-  </data>
-  <data name="CheckinCommunity_GainedCoins" xml:space="preserve">
-    <value>Mendapatkan {0} Koin Miyou (saat ini {1})</value>
-  </data>
-  <data name="CheckinCommunity_CurrentCoins" xml:space="preserve">
-    <value>{0} Koin Miyou</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignRequestFailed" xml:space="preserve">
-    <value>Check-in Komunitas Genshin: permintaan gagal</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignSuccess" xml:space="preserve">
-    <value>Check-in Komunitas Genshin berhasil</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignCaptcha" xml:space="preserve">
-    <value>Check-in Komunitas Genshin: CAPTCHA terpicu, dilewati</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignFailed" xml:space="preserve">
-    <value>Check-in Komunitas Genshin gagal: {0}</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignException" xml:space="preserve">
-    <value>Pengecualian Check-in Komunitas Genshin: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadSuccess" xml:space="preserve">
-    <value>Baca berhasil: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadFailed" xml:space="preserve">
-    <value>Baca gagal: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadException" xml:space="preserve">
-    <value>Pengecualian baca: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_LikeSuccess" xml:space="preserve">
-    <value>Suka berhasil: {0}</value>
-  </data>
-  <data name="CheckinCommunity_LikeFailed" xml:space="preserve">
-    <value>Suka gagal: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_LikeException" xml:space="preserve">
-    <value>Pengecualian suka: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_ShareSuccess" xml:space="preserve">
-    <value>Bagikan berhasil: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ShareFailed" xml:space="preserve">
-    <value>Bagikan gagal: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_ShareException" xml:space="preserve">
-    <value>Pengecualian bagikan: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_Exception" xml:space="preserve">
-    <value>Pengecualian: {0}</value>
-  </data>
-  <data name="Checkin_NoBoundAccount" xml:space="preserve">
-    <value>Tidak ada akun terikat terdeteksi</value>
-  </data>
-  <data name="Checkin_Reason" xml:space="preserve">
-    <value>, alasan: {0}</value>
-  </data>
-  <data name="Checkin_Detail" xml:space="preserve">
-    <value>, rincian: {0}</value>
-  </data>
-  <data name="Checkin_GetInfoFailed" xml:space="preserve">
-    <value>Gagal mendapatkan info check-in</value>
-  </data>
-  <data name="Checkin_FirstBindWarning" xml:space="preserve">
-    <value>Ini pertama kalinya akun ditautkan. Harap lakukan check-in manual satu kali terlebih dahulu.</value>
-  </data>
-  <data name="Checkin_AlreadySignedToday" xml:space="preserve">
-    <value>Sudah check-in hari ini</value>
-  </data>
-  <data name="Checkin_TodayReward" xml:space="preserve">
-    <value>Hadiah hari ini adalah {0}</value>
-  </data>
-  <data name="Checkin_SignRequestFailed" xml:space="preserve">
-    <value>Permintaan check-in ini gagal</value>
-  </data>
-  <data name="Checkin_SignRateLimited" xml:space="preserve">
-    <value>Check-in gagal, HTTP 429 rate limited</value>
-  </data>
-  <data name="Checkin_ParseResultFailed" xml:space="preserve">
-    <value>Gagal mengurai hasil check-in</value>
-  </data>
-  <data name="Checkin_SignSuccess" xml:space="preserve">
-    <value>Check-in berhasil</value>
-  </data>
-  <data name="Checkin_SignFailedApi" xml:space="preserve">
-    <value>Check-in gagal, API mengatakan: {0}</value>
-  </data>
-  <data name="Checkin_SignedDays" xml:space="preserve">
-    <value>Sudah check-in selama {0} hari</value>
-  </data>
-  <data name="Checkin_RewardIs" xml:space="preserve">
-    <value>Hadiah adalah {0}</value>
-  </data>
-  <data name="Checkin_NoAccountToSign" xml:space="preserve">
-    <value>Tidak ada akun tersedia untuk check-in</value>
-  </data>
-  <data name="Checkin_ParseAccountListFailed" xml:space="preserve">
-    <value>Gagal mengurai daftar akun</value>
-  </data>
-  <data name="Checkin_GetAccountListException" xml:space="preserve">
-    <value>Pengecualian saat mengambil daftar akun: {0}</value>
-  </data>
-  <data name="Checkin_ParseSignStatusFailed" xml:space="preserve">
-    <value>Gagal mengurai status check-in</value>
-  </data>
-  <data name="Checkin_RequestSignStatusException" xml:space="preserve">
-    <value>Pengecualian saat meminta status check-in: {0}</value>
-  </data>
-  <data name="Checkin_ParseResponseDataFailed" xml:space="preserve">
-    <value>Gagal mengurai data respons daftar akun</value>
-  </data>
-  <data name="Checkin_NetworkRequestException" xml:space="preserve">
-    <value>Pengecualian permintaan jaringan: {0}</value>
-  </data>
-  <data name="Checkin_GetCalendarException" xml:space="preserve">
-    <value>Pengecualian saat mengambil kalender hadiah: {0}</value>
-  </data>
-  <data name="Checkin_AllAccountsSuccess" xml:space="preserve">
-    <value>Check-in selesai. Semua {0} akun berhasil.</value>
-  </data>
-  <data name="Checkin_PartialSuccess" xml:space="preserve">
-    <value>Check-in selesai. {0} berhasil, {1} gagal.</value>
-  </data>
-  <data name="Checkin_AllFailed" xml:space="preserve">
-    <value>Check-in gagal. {0} akun mengalami kesalahan.</value>
-  </data>
-  <data name="Checkin_AllDisabled" xml:space="preserve">
-    <value>Semua akun dinonaktifkan</value>
-  </data>
-  <data name="Checkin_AccountNotFound" xml:space="preserve">
-    <value>Akun saat ini tidak ditemukan</value>
-  </data>
-  <data name="Checkin_AllDone" xml:space="preserve">
-    <value>Semua selesai</value>
-  </data>
-  <data name="Checkin_CountFailed" xml:space="preserve">
-    <value>{0} gagal</value>
-  </data>
-  <data name="Checkin_AccountsSuccess" xml:space="preserve">
-    <value>{0} akun berhasil</value>
-  </data>
-  <data name="Checkin_AccountsFailed" xml:space="preserve">
-    <value>{0} gagal</value>
-  </data>
-  <data name="Checkin_GameCheckin" xml:space="preserve">
-    <value>Check-in Game</value>
-  </data>
-  <data name="Checkin_CloudGameCheckin" xml:space="preserve">
-    <value>Check-in Cloud Game</value>
-  </data>
-  <data name="Checkin_CommunityCheckin" xml:space="preserve">
-    <value>Check-in Komunitas</value>
-  </data>
-  <data name="Checkin_OSAccountSkipped" xml:space="preserve">
-    <value>Akun OS dilewati</value>
-  </data>
-  <data name="Checkin_NoCloudCredential" xml:space="preserve">
-    <value>Tidak ada kredensial cloud game yang dikonfigurasi</value>
-  </data>
-  <data name="Checkin_NotConfiguredCredential" xml:space="preserve">
-    <value>Kredensial tidak dikonfigurasi</value>
-  </data>
-  <data name="Checkin_ConsecutiveDays" xml:space="preserve">
-    <value>{0} hari berturut-turut | Hadiah: {1}</value>
-  </data>
-  <data name="Checkin_SuccessFailCount" xml:space="preserve">
-    <value>{0} berhasil, {1} gagal</value>
-  </data>
-  <data name="Checkin_GetStatusFailed" xml:space="preserve">
-    <value>Gagal mendapatkan status</value>
-  </data>
-  <data name="Checkin_SignedToday" xml:space="preserve">
-    <value>Sudah check-in hari ini</value>
-  </data>
-  <data name="Checkin_UnsignedToday" xml:space="preserve">
-    <value>Belum check-in hari ini</value>
-  </data>
-  <data name="Checkin_NotEnabled" xml:space="preserve">
-    <value>Fitur check-in tidak diaktifkan</value>
-  </data>
-  <data name="Checkin_NotDetected" xml:space="preserve">
-    <value>Tidak ada ikatan terdeteksi</value>
-  </data>
-  <data name="Checkin_NotDetectedAccount" xml:space="preserve">
-    <value>Tidak ada akun terdeteksi</value>
-  </data>
-  <data name="Checkin_FeatureNotEnabled" xml:space="preserve">
-    <value>Fitur tidak diaktifkan</value>
-  </data>
-  <data name="Checkin_EnableInConfig" xml:space="preserve">
-    <value>Atur Enable=true di config.json</value>
-  </data>
-  <data name="Checkin_DefaultUser" xml:space="preserve">
-    <value>Pengguna{0}</value>
-  </data>
-  <data name="Checkin_GameCheckinProgress" xml:space="preserve">
-    <value>Sedang check-in game...</value>
-  </data>
-  <data name="Checkin_OSAccountSkippedCommunity" xml:space="preserve">
-    <value>Akun OS melewati check-in komunitas</value>
-  </data>
-  <data name="Checkin_CommunityCheckinProgress" xml:space="preserve">
-    <value>Sedang check-in komunitas...</value>
-  </data>
-  <data name="Checkin_CloudGameCheckinProgress" xml:space="preserve">
-    <value>Sedang check-in cloud game...</value>
-  </data>
-  <data name="CheckinGame_Exception" xml:space="preserve">
-    <value>Pengecualian: {0}</value>
-  </data>
   <data name="Token_InvalidCookie" xml:space="preserve">
     <value>Tidak ada cookie valid yang diberikan</value>
   </data>
@@ -3971,33 +3511,6 @@ File yang dicari:
   </data>
   <data name="Token_RefreshException" xml:space="preserve">
     <value>Terjadi exception saat penyegaran cookie: {0}</value>
-  </data>
-  <data name="RedeemCode_Expired" xml:space="preserve">
-    <value>Kedaluwarsa</value>
-  </data>
-  <data name="RedeemCode_ExpiringToday" xml:space="preserve">
-    <value>Kedaluwarsa hari ini</value>
-  </data>
-  <data name="RedeemCode_HoursLeft" xml:space="preserve">
-    <value>{0} jam tersisa</value>
-  </data>
-  <data name="RedeemCode_DaysLeft" xml:space="preserve">
-    <value>{0} hari tersisa</value>
-  </data>
-  <data name="RedeemCode_MoreEvents" xml:space="preserve">
-    <value>...dan {0} event lainnya</value>
-  </data>
-  <data name="RedeemCode_NewPublished" xml:space="preserve">
-    <value>Kode Redeem Baru Diterbitkan</value>
-  </data>
-  <data name="RedeemCode_NewContent" xml:space="preserve">
-    <value>Event kode redeem baru ditemukan:\n{0}\nHarap redeem dalam game segera!</value>
-  </data>
-  <data name="RedeemCode_ExpiringTitle" xml:space="preserve">
-    <value>Kode Redeem Segera Kedaluwarsa</value>
-  </data>
-  <data name="RedeemCode_ExpiringContent" xml:space="preserve">
-    <value>Event {0} memiliki kode tersedia:\n{1}\nHarap gunakan dalam game sesegera mungkin. Kode akan kedaluwarsa setelah hari ini!</value>
   </data>
   <data name="HashCheck_Failed" xml:space="preserve">
     <value>Verifikasi Gagal</value>
@@ -4331,18 +3844,6 @@ File yang dicari:
   </data>
   <data name="UserInfo_FeatureRemoved" xml:space="preserve">
     <value>Fitur dihapus</value>
-  </data>
-  <data name="Hoyolab_AsiaServer" xml:space="preserve">
-    <value>Server Asia</value>
-  </data>
-  <data name="Hoyolab_USAServer" xml:space="preserve">
-    <value>Server Amerika</value>
-  </data>
-  <data name="Hoyolab_EuroServer" xml:space="preserve">
-    <value>Server Eropa</value>
-  </data>
-  <data name="Hoyolab_CHTServer" xml:space="preserve">
-    <value>Server TW/HK/MO</value>
   </data>
   <data name="FilePicker_MainWindowNull" xml:space="preserve">
     <value>Jendela utama tidak ada, tidak dapat membuka pemilih file</value>
@@ -4994,45 +4495,6 @@ Detail: {0}</value>
   <data name="Backpack_ErrDllMissing" xml:space="preserve">
     <value>Modul sinkronisasi Backpack (modules/backpack.dll) tidak ditemukan.</value>
   </data>
-  <data name="Checkin_SignNow" xml:space="preserve">
-    <value>Check-in Sekarang</value>
-  </data>
-  <data name="Checkin_LoadingStatus" xml:space="preserve">
-    <value>Memuat status...</value>
-  </data>
-  <data name="Checkin_NotLoggedIn" xml:space="preserve">
-    <value>Belum masuk</value>
-  </data>
-  <data name="Checkin_PleaseLogin" xml:space="preserve">
-    <value>Silakan masuk terlebih dahulu</value>
-  </data>
-  <data name="Checkin_CredentialFailed" xml:space="preserve">
-    <value>Gagal memuat kredensial</value>
-  </data>
-  <data name="Checkin_CredentialUnavailable" xml:space="preserve">
-    <value>Tidak dapat mengambil kredensial</value>
-  </data>
-  <data name="Checkin_CheckingIn" xml:space="preserve">
-    <value>Sedang check-in...</value>
-  </data>
-  <data name="Checkin_Executing" xml:space="preserve">
-    <value>Menjalankan check-in...</value>
-  </data>
-  <data name="Checkin_Complete" xml:space="preserve">
-    <value>Check-in selesai</value>
-  </data>
-  <data name="Checkin_PartialFailed" xml:space="preserve">
-    <value>Check-in sebagian gagal</value>
-  </data>
-  <data name="Checkin_LoadFailed" xml:space="preserve">
-    <value>Gagal memuat</value>
-  </data>
-  <data name="Checkin_ExecuteFailed" xml:space="preserve">
-    <value>Eksekusi gagal</value>
-  </data>
-  <data name="Checkin_AccountLabel" xml:space="preserve">
-    <value>Akun: {0}</value>
-  </data>
   <data name="NotificationPositionTitle" xml:space="preserve">
     <value>Posisi Jendela Notifikasi</value>
   </data>
@@ -5050,57 +4512,6 @@ Detail: {0}</value>
   </data>
   <data name="PositionBottomLeft" xml:space="preserve">
     <value>Kiri Bawah</value>
-  </data>
-  <data name="UsingHoyolabAccountTitle" xml:space="preserve">
-    <value>Masuk game dengan akun Miyoushe/HoYoLAB</value>
-  </data>
-  <data name="UsingHoyolabAccountCaption" xml:space="preserve">
-    <value>Masuk game langsung menggunakan akun Miyoushe atau HoYoLAB yang dipilih saat peluncuran, tanpa perlu memasukkan ulang akun dan kata sandi di dalam game.</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Title" xml:space="preserve">
-    <value>Tidak Dapat Diaktifkan</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Message" xml:space="preserve">
-    <value>Silakan masuk ke akun Miyoushe atau HoYoLAB terlebih dahulu di pengaturan Akun.</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Title" xml:space="preserve">
-    <value>Sesi Login Akun Telah Kedaluwarsa</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Message" xml:space="preserve">
-    <value>Akun saat ini perlu login ulang sebelum dapat menggunakan fitur ini.</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Title" xml:space="preserve">
-    <value>Belum Ada Game yang Dipilih</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Message" xml:space="preserve">
-    <value>Silakan pilih direktori instalasi game terlebih dahulu di halaman utama.</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Title" xml:space="preserve">
-    <value>Telah Diaktifkan</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Message" xml:space="preserve">
-    <value>Pada peluncuran game berikutnya, Anda akan langsung masuk menggunakan akun Miyoushe/HoYoLAB tanpa perlu memasukkan kredensial lagi.</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Title" xml:space="preserve">
-    <value>Tidak Dapat Diaktifkan</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Message" xml:space="preserve">
-    <value>Fitur ini untuk sementara tidak dapat digunakan pada akun saat ini. Silakan periksa status login akun lalu coba lagi.</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Title" xml:space="preserve">
-    <value>Untuk Sementara Tidak Tersedia</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Message" xml:space="preserve">
-    <value>Jaringan atau layanan sedang bermasalah, silakan coba lagi nanti.</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_Title" xml:space="preserve">
-    <value>Akun Tidak Cocok dengan Server</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_OverseaMsg" xml:space="preserve">
-    <value>Akun HoYoLAB Server Global yang dipilih saat ini tidak dapat digunakan untuk meluncurkan game versi Tiongkok Daratan. Silakan beralih ke akun yang sesuai dengan server saat ini.</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_CnMsg" xml:space="preserve">
-    <value>Akun Miyoushe Server CN yang dipilih saat ini tidak dapat digunakan untuk meluncurkan game versi Global. Silakan beralih ke akun yang sesuai dengan server saat ini.</value>
   </data>
   <data name="HelpPage_TranslateBtn" xml:space="preserve">
     <value>Terjemahkan</value>
@@ -5900,9 +5311,6 @@ Klik tombol di bawah untuk membuka browser dan mengunduh secara manual.</value>
   <data name="PluginSignature_DialogTitle" xml:space="preserve">
     <value>Hasil Tanda Tangan Plugin</value>
   </data>
-  <data name="PluginSignature_Checking" xml:space="preserve">
-    <value>Memverifikasi tanda tangan plugin...</value>
-  </data>
   <data name="PluginSignature_NoPlugins" xml:space="preserve">
     <value>Tidak ada DLL plugin yang ditemukan di folder Plugins.</value>
   </data>
@@ -6431,15 +5839,6 @@ Klik tombol di bawah untuk membuka browser dan mengunduh secara manual.</value>
   <data name="LangHi" xml:space="preserve">
     <value>हिन्दी</value>
   </data>
-  <data name="Checkin_ConfiguringAccount" xml:space="preserve">
-    <value>Mengonfigurasi: {0} ({1})</value>
-  </data>
-  <data name="Checkin_SelectAccount" xml:space="preserve">
-    <value>Pilih akun di bawah untuk mengonfigurasi opsi check-in</value>
-  </data>
-  <data name="Checkin_AccountListCaption" xml:space="preserve">
-    <value>Centang akun untuk disertakan dalam check-in massal, pilih akun untuk mengedit opsinya</value>
-  </data>
   <data name="Label_ShortcutName" xml:space="preserve">
     <value>Nama pintasan</value>
   </data>
@@ -6523,42 +5922,6 @@ Klik tombol di bawah untuk membuka browser dan mengunduh secara manual.</value>
   </data>
   <data name="LoginQR_UnknownEmail" xml:space="preserve">
     <value>Email tidak dikenal</value>
-  </data>
-  <data name="Checkin_ResignTitle" xml:space="preserve">
-    <value>Check-in Susulan</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormat" xml:space="preserve">
-    <value>Tersisa {0} kali check-in susulan bulan ini, tersisa {1} kartu check-in susulan. Lakukan check-in susulan sekarang?</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormatCn" xml:space="preserve">
-    <value>Tersisa {0} kali check-in susulan bulan ini, membutuhkan {1} Koin Miyou. Lakukan check-in susulan sekarang?</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoinCn" xml:space="preserve">
-    <value>Koin Miyou tidak cukup</value>
-  </data>
-  <data name="Checkin_ResignSuccess" xml:space="preserve">
-    <value>Check-in susulan berhasil</value>
-  </data>
-  <data name="Checkin_ResignFailed" xml:space="preserve">
-    <value>Check-in susulan gagal [{0}] {1}</value>
-  </data>
-  <data name="Checkin_ResignLimitExceeded" xml:space="preserve">
-    <value>Kuota check-in susulan telah habis</value>
-  </data>
-  <data name="Checkin_ResignNotSigned" xml:space="preserve">
-    <value>Harap lakukan check-in hari ini terlebih dahulu</value>
-  </data>
-  <data name="Checkin_ResignNoDate" xml:space="preserve">
-    <value>Tidak ada tanggal yang tersedia untuk check-in susulan</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoin" xml:space="preserve">
-    <value>Kartu check-in susulan tidak cukup</value>
-  </data>
-  <data name="Checkin_ResignQueryFailed" xml:space="preserve">
-    <value>Gagal memeriksa kelayakan check-in susulan: {0}</value>
-  </data>
-  <data name="Checkin_ResignUnsupported" xml:space="preserve">
-    <value>Check-in susulan tidak didukung pada server ini</value>
   </data>
   <data name="LaunchBtn_Launching" xml:space="preserve">
     <value>Batalkan Peluncuran</value>
@@ -6784,18 +6147,6 @@ Server Resmi CN, Bilibili, dan Global didukung tanpa perlu masuk ke Miyoushe. Pa
   </data>
   <data name="GachaAnalysis_CacheReadFailed" xml:space="preserve">
     <value>Tidak dapat membaca tautan riwayat permohonan dari game. Buka kembali Riwayat Permohonan lalu coba lagi.</value>
-  </data>
-  <data name="Checkin_UnsupportedGame" xml:space="preserve">
-    <value>Check-in hadiah harian belum dikonfigurasi untuk game ini</value>
-  </data>
-  <data name="Checkin_LoginExpired" xml:space="preserve">
-    <value>Kredensial login kedaluwarsa dan gagal diperbarui. Harap login kembali ke Miyoushe.</value>
-  </data>
-  <data name="Checkin_GameCaptcha" xml:space="preserve">
-    <value>Verifikasi keamanan diperlukan. Harap selesaikan di halaman resmi Miyoushe.</value>
-  </data>
-  <data name="Checkin_SignNotConfirmed" xml:space="preserve">
-    <value>Status check-in belum dapat dikonfirmasi. Silakan coba lagi nanti.</value>
   </data>
   <data name="Settings_ConfigSaveFailedPathHint" xml:space="preserve">
     <value>Jalur database: {0}. Harap periksa apakah direktori dapat ditulis dan ruang disk tersedia.</value>
@@ -7074,228 +6425,6 @@ Kesalahan: {0}</value>
   <data name="DeviceInfo_SeedTimeInvalid" xml:space="preserve">
     <value>seed_time harus berupa timestamp milidetik Unix yang valid</value>
   </data>
-  <data name="Miyoushe_Title" xml:space="preserve">
-    <value>Miyoushe</value>
-  </data>
-  <data name="Miyoushe_CardHint" xml:space="preserve">
-    <value>Jelajahi berita resmi, postingan komunitas, dan kreator yang diikuti</value>
-  </data>
-  <data name="Miyoushe_Explore" xml:space="preserve">
-    <value>Jelajahi</value>
-  </data>
-  <data name="Miyoushe_Forum" xml:space="preserve">
-    <value>Komunitas</value>
-  </data>
-  <data name="Miyoushe_News" xml:space="preserve">
-    <value>Berita resmi</value>
-  </data>
-  <data name="Miyoushe_Following" xml:space="preserve">
-    <value>Mengikuti</value>
-  </data>
-  <data name="Miyoushe_Favorites" xml:space="preserve">
-    <value>Favorit Miyoushe</value>
-  </data>
-  <data name="Miyoushe_Library" xml:space="preserve">
-    <value>Koleksi saya</value>
-  </data>
-  <data name="Miyoushe_Bookmarks" xml:space="preserve">
-    <value>Markah lokal</value>
-  </data>
-  <data name="Miyoushe_History" xml:space="preserve">
-    <value>Riwayat</value>
-  </data>
-  <data name="Miyoushe_MyProfile" xml:space="preserve">
-    <value>Profil saya</value>
-  </data>
-  <data name="Miyoushe_User" xml:space="preserve">
-    <value>Profil penulis</value>
-  </data>
-  <data name="Miyoushe_Topic" xml:space="preserve">
-    <value>Topik</value>
-  </data>
-  <data name="Miyoushe_Collection" xml:space="preserve">
-    <value>Koleksi</value>
-  </data>
-  <data name="Miyoushe_Search" xml:space="preserve">
-    <value>Hasil pencarian</value>
-  </data>
-  <data name="Miyoushe_SearchHint" xml:space="preserve">
-    <value>Cari postingan, atau tempel ID postingan / tautan Miyoushe</value>
-  </data>
-  <data name="Miyoushe_Guest" xml:space="preserve">
-    <value>Tamu</value>
-  </data>
-  <data name="Miyoushe_GuestHint" xml:space="preserve">
-    <value>Postingan publik dapat diakses sebagai tamu. Pilih akun Server CN untuk feed dan favorit Anda.</value>
-  </data>
-  <data name="Miyoushe_AccountHint" xml:space="preserve">
-    <value>Pengalihan hanya berlaku untuk jendela ini</value>
-  </data>
-  <data name="Miyoushe_LoginHint" xml:space="preserve">
-    <value>Masuk ke akun Server CN di pengelola akun launcher, lalu pilih di sini. Masuk kembali jika sesi telah kedaluwarsa.</value>
-  </data>
-  <data name="Miyoushe_IdentityError" xml:space="preserve">
-    <value>Identitas perangkat akun tidak tersedia. Dialihkan ke mode tamu. Masuk kembali di manajemen akun lalu coba lagi.</value>
-  </data>
-  <data name="Miyoushe_Refresh" xml:space="preserve">
-    <value>Segarkan</value>
-  </data>
-  <data name="Miyoushe_RefreshHint" xml:space="preserve">
-    <value>Segarkan halaman saat ini (F5)</value>
-  </data>
-  <data name="Miyoushe_Refreshed" xml:space="preserve">
-    <value>Disegarkan ({0})</value>
-  </data>
-  <data name="Miyoushe_Empty" xml:space="preserve">
-    <value>Tidak ada postingan untuk ditampilkan</value>
-  </data>
-  <data name="Miyoushe_More" xml:space="preserve">
-    <value>Muat lebih banyak</value>
-  </data>
-  <data name="Miyoushe_SelectPost" xml:space="preserve">
-    <value>Pilih postingan untuk mulai membaca</value>
-  </data>
-  <data name="Miyoushe_Save" xml:space="preserve">
-    <value>Simpan secara lokal</value>
-  </data>
-  <data name="Miyoushe_CopyLink" xml:space="preserve">
-    <value>Salin tautan</value>
-  </data>
-  <data name="Miyoushe_Original" xml:space="preserve">
-    <value>Buka postingan asli</value>
-  </data>
-  <data name="Miyoushe_Article" xml:space="preserve">
-    <value>Artikel</value>
-  </data>
-  <data name="Miyoushe_Comments" xml:space="preserve">
-    <value>Komentar</value>
-  </data>
-  <data name="Miyoushe_HotReplies" xml:space="preserve">
-    <value>Komentar terpopuler</value>
-  </data>
-  <data name="Miyoushe_LatestReplies" xml:space="preserve">
-    <value>Komentar terbaru</value>
-  </data>
-  <data name="Miyoushe_OldestReplies" xml:space="preserve">
-    <value>Komentar terlama</value>
-  </data>
-  <data name="Miyoushe_OnlyAuthor" xml:space="preserve">
-    <value>Hanya penulis</value>
-  </data>
-  <data name="Miyoushe_Hot" xml:space="preserve">
-    <value>Populer</value>
-  </data>
-  <data name="Miyoushe_Latest" xml:space="preserve">
-    <value>Postingan terbaru</value>
-  </data>
-  <data name="Miyoushe_Featured" xml:space="preserve">
-    <value>Unggulan</value>
-  </data>
-  <data name="Miyoushe_Notices" xml:space="preserve">
-    <value>Pengumuman</value>
-  </data>
-  <data name="Miyoushe_Events" xml:space="preserve">
-    <value>Event</value>
-  </data>
-  <data name="Miyoushe_NoComments" xml:space="preserve">
-    <value>Belum ada komentar</value>
-  </data>
-  <data name="Miyoushe_SubReplies" xml:space="preserve">
-    <value>Lihat {0} balasan</value>
-  </data>
-  <data name="Miyoushe_Close" xml:space="preserve">
-    <value>Tutup</value>
-  </data>
-  <data name="Miyoushe_Image" xml:space="preserve">
-    <value>Gambar</value>
-  </data>
-  <data name="Miyoushe_OpenImage" xml:space="preserve">
-    <value>Buka gambar asli</value>
-  </data>
-  <data name="Miyoushe_LinkCopied" xml:space="preserve">
-    <value>Tautan postingan disalin</value>
-  </data>
-  <data name="Miyoushe_SearchTooLong" xml:space="preserve">
-    <value>Teks pencarian maksimal 200 karakter</value>
-  </data>
-  <data name="Miyoushe_Retry" xml:space="preserve">
-    <value>Coba lagi</value>
-  </data>
-  <data name="Miyoushe_Timeout" xml:space="preserve">
-    <value>Waktu permintaan habis. Silakan coba lagi.</value>
-  </data>
-  <data name="Miyoushe_Verify" xml:space="preserve">
-    <value>Selesaikan verifikasi</value>
-  </data>
-  <data name="Miyoushe_RiskHint" xml:space="preserve">
-    <value>Miyoushe memerlukan verifikasi. Permintaan dijeda. Selesaikan captcha resmi untuk mengulangi operasi sebelumnya.</value>
-  </data>
-  <data name="Miyoushe_VerifyHint" xml:space="preserve">
-    <value>Selesaikan captcha resmi Miyoushe. Tutup jendela ini untuk membatalkan.</value>
-  </data>
-  <data name="Miyoushe_VerifyLoadError" xml:space="preserve">
-    <value>Captcha gagal dimuat. Periksa koneksi Anda lalu coba lagi, atau verifikasi di situs web resmi Miyoushe.</value>
-  </data>
-  <data name="Miyoushe_VerifyCancelled" xml:space="preserve">
-    <value>Verifikasi dibatalkan. Permintaan tetap dijeda. Coba lagi untuk memverifikasi ulang.</value>
-  </data>
-  <data name="Miyoushe_LibraryError" xml:space="preserve">
-    <value>Tidak dapat membaca markah lokal atau riwayat. File yang ada telah dipertahankan.</value>
-  </data>
-  <data name="Miyoushe_Back" xml:space="preserve">
-    <value>Kembali</value>
-  </data>
-  <data name="Miyoushe_RightComments" xml:space="preserve">
-    <value>Komentar samping</value>
-  </data>
-  <data name="Miyoushe_CommentsLayoutHint" xml:space="preserve">
-    <value>Tampilkan komentar di bilah sisi kanan; matikan untuk menampilkannya di bawah postingan</value>
-  </data>
-  <data name="Miyoushe_LoadingComments" xml:space="preserve">
-    <value>Memuat komentar…</value>
-  </data>
-  <data name="Miyoushe_CommentsUnavailable" xml:space="preserve">
-    <value>Komentar tidak tersedia. Gunakan pesan di atas untuk mencoba lagi.</value>
-  </data>
-  <data name="Miyoushe_Like" xml:space="preserve">
-    <value>Suka</value>
-  </data>
-  <data name="Miyoushe_Liked" xml:space="preserve">
-    <value>Disukai</value>
-  </data>
-  <data name="Miyoushe_PublishComment" xml:space="preserve">
-    <value>Komentar</value>
-  </data>
-  <data name="Miyoushe_Reply" xml:space="preserve">
-    <value>Balas</value>
-  </data>
-  <data name="Miyoushe_ReplyTo" xml:space="preserve">
-    <value>Balas @{0}</value>
-  </data>
-  <data name="Miyoushe_CommentHint" xml:space="preserve">
-    <value>Tulis komentar (hingga 1000 karakter)</value>
-  </data>
-  <data name="Miyoushe_SendComment" xml:space="preserve">
-    <value>Publikasikan ke Miyoushe</value>
-  </data>
-  <data name="Miyoushe_Cancel" xml:space="preserve">
-    <value>Batal</value>
-  </data>
-  <data name="Miyoushe_VerifyAndSend" xml:space="preserve">
-    <value>Verifikasi dan publikasikan</value>
-  </data>
-  <data name="Miyoushe_Resubmit" xml:space="preserve">
-    <value>Publikasikan lagi</value>
-  </data>
-  <data name="Miyoushe_CommentSent" xml:space="preserve">
-    <value>Komentar terkirim; menampilkan komentar terbaru</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertain" xml:space="preserve">
-    <value>Pengiriman tidak dapat dikonfirmasi. Draf Anda tetap disimpan. Periksa postingan asli sebelum mempublikasikan ulang.</value>
-  </data>
-  <data name="Miyoushe_CommentRiskHint" xml:space="preserve">
-    <value>Miyoushe memerlukan verifikasi. Pilih Verifikasi dan publikasikan untuk menyelesaikan captcha resmi lalu kirim komentar ini.</value>
-  </data>
   <data name="ModTrust_Title" xml:space="preserve">
     <value>Kepercayaan tanda tangan kode (FufuLauncher CA)</value>
   </data>
@@ -7401,7 +6530,7 @@ Lihat detailnya di Pengaturan -&gt; Autentikasi Lisensi Developer -&gt; Kepercay
     <value>Akses Ditolak</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>Perangkat ini diblokir dari penggunaan Astra Launcher.{0}{0}UID: {1}{0}Alasan: {2}{0}{0}Jika Anda merasa ini adalah kesalahan, Anda dapat mengajukan banding di sini (jika UID ditampilkan sebagai "-", kosongkan dalam formulir):{0}{3}{0}{0}Buka halaman banding sekarang? Memilih "Tidak" akan langsung menutup launcher.</value>
+    <value>Perangkat ini diblokir dari penggunaan Astra Launcher.{0}{0}UID: {1}{0}Alasan: {2}{0}{0}Jika Anda merasa ini adalah kesalahan, Anda dapat mengajukan banding di sini (jika UID ditampilkan sebagai "-", kosongkan dalam formulir):{0}{3}</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>akses dicabut oleh server</value>
@@ -7450,153 +6579,6 @@ Lihat detailnya di Pengaturan -&gt; Autentikasi Lisensi Developer -&gt; Kepercay
   </data>
   <data name="GameRole_WorldTree" xml:space="preserve">
     <value>Irminsul</value>
-  </data>
-  <data name="MiyousheQr_Title" xml:space="preserve">
-    <value>Pemindai QR Layar</value>
-  </data>
-  <data name="MiyousheQr_Instructions" xml:space="preserve">
-    <value>Pindai sekali membaca area terpilih satu kali. Pindai berkelanjutan memantau kode QR baru di area terpilih. Konfirmasi masuk menggunakan akun Miyoushe saat ini. Tekan Esc atau klik kanan untuk membatalkan pilihan.</value>
-  </data>
-  <data name="MiyousheQr_CurrentAccount" xml:space="preserve">
-    <value>Akun Miyoushe saat ini</value>
-  </data>
-  <data name="MiyousheQr_Target" xml:space="preserve">
-    <value>Target login</value>
-  </data>
-  <data name="MiyousheQr_ConfirmHint" xml:space="preserve">
-    <value>Mengonfirmasi akan memasukkan perangkat yang menampilkan kode ini ke akun di atas.</value>
-  </data>
-  <data name="MiyousheQr_Capture" xml:space="preserve">
-    <value>Pindai sekali</value>
-  </data>
-  <data name="MiyousheQr_Confirm" xml:space="preserve">
-    <value>Konfirmasi login</value>
-  </data>
-  <data name="MiyousheQr_SelectionHint" xml:space="preserve">
-    <value>Seret untuk memilih kode QR · Esc atau klik kanan untuk membatalkan</value>
-  </data>
-  <data name="MiyousheQr_Genshin" xml:space="preserve">
-    <value>Genshin Impact</value>
-  </data>
-  <data name="MiyousheQr_StarRail" xml:space="preserve">
-    <value>Honkai: Star Rail</value>
-  </data>
-  <data name="MiyousheQr_Zzz" xml:space="preserve">
-    <value>Zenless Zone Zero</value>
-  </data>
-  <data name="MiyousheQr_Honkai3" xml:space="preserve">
-    <value>Honkai Impact 3rd</value>
-  </data>
-  <data name="MiyousheQr_PetitPlanet" xml:space="preserve">
-    <value>Petit Planet</value>
-  </data>
-  <data name="MiyousheQr_Passport" xml:space="preserve">
-    <value>Akun miHoYo</value>
-  </data>
-  <data name="MiyousheQr_NoAccount" xml:space="preserve">
-    <value>Harap masuk ke Miyoushe di launcher terlebih dahulu.</value>
-  </data>
-  <data name="MiyousheQr_CnOnly" xml:space="preserve">
-    <value>Harap beralih ke akun Miyoushe Tiongkok Daratan sebelum memindai.</value>
-  </data>
-  <data name="MiyousheQr_CredentialsMissing" xml:space="preserve">
-    <value>Akun ini tidak memiliki kredensial yang diperlukan untuk memindai. Masuk kembali ke launcher menggunakan aplikasi Miyoushe.</value>
-  </data>
-  <data name="MiyousheQr_AccountChanged" xml:space="preserve">
-    <value>Akun Miyoushe saat ini telah berubah. Pilih kembali kode QR.</value>
-  </data>
-  <data name="MiyousheQr_Expired" xml:space="preserve">
-    <value>Kode QR telah kedaluwarsa. Segarkan di perangkat target lalu pilih kembali.</value>
-  </data>
-  <data name="MiyousheQr_Unsupported" xml:space="preserve">
-    <value>Kode QR masuk tidak didukung. Mendukung kode QR masuk akun miHoYo Server CN, Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd, dan Petit Planet.</value>
-  </data>
-  <data name="MiyousheQr_NotFound" xml:space="preserve">
-    <value>Tidak ada kode QR yang ditemukan. Pilih seluruh kode dengan sedikit ruang kosong di sekitarnya.</value>
-  </data>
-  <data name="MiyousheQr_Multiple" xml:space="preserve">
-    <value>Ditemukan beberapa kode QR. Klik area hijau untuk memilih salah satu. Tekan Esc atau klik kanan untuk membatalkan.</value>
-  </data>
-  <data name="MiyousheQr_Cancelled" xml:space="preserve">
-    <value>Pemilihan dibatalkan.</value>
-  </data>
-  <data name="MiyousheQr_Recognizing" xml:space="preserve">
-    <value>Membaca kode QR…</value>
-  </data>
-  <data name="MiyousheQr_Ready" xml:space="preserve">
-    <value>Kode QR dikenali. Periksa akun dan target, lalu konfirmasi.</value>
-  </data>
-  <data name="MiyousheQr_Confirming" xml:space="preserve">
-    <value>Mengonfirmasi login…</value>
-  </data>
-  <data name="MiyousheQr_Success" xml:space="preserve">
-    <value>Login dikonfirmasi. Periksa perangkat target.</value>
-  </data>
-  <data name="MiyousheQr_ResultUnknown" xml:space="preserve">
-    <value>Hasil login tidak pasti. Periksa perangkat target terlebih dahulu. Jika belum masuk, segarkan kode QR dan pilih kembali.</value>
-  </data>
-  <data name="MiyousheQr_CaptureFailed" xml:space="preserve">
-    <value>Pemilihan area layar atau pembacaan kode QR gagal. Coba lagi.</value>
-  </data>
-  <data name="MiyousheQr_HttpError" xml:space="preserve">
-    <value>Layanan pemindaian tidak dapat dijangkau. Segarkan kode QR lalu coba lagi.</value>
-  </data>
-  <data name="MiyousheQr_ResponseError" xml:space="preserve">
-    <value>Layanan pemindaian mengembalikan respons yang tidak terduga. Segarkan kode QR lalu coba lagi.</value>
-  </data>
-  <data name="MiyousheQr_Rejected" xml:space="preserve">
-    <value>Permintaan pemindaian ditolak; kode QR mungkin kedaluwarsa atau kredensial tidak valid. Muat ulang kode QR, atau masuk kembali ke Miyoushe jika masih gagal.</value>
-  </data>
-  <data name="MiyousheQr_Continuous" xml:space="preserve">
-    <value>Pindai berkelanjutan</value>
-  </data>
-  <data name="MiyousheQr_Stop" xml:space="preserve">
-    <value>Hentikan pemindaian</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirm" xml:space="preserve">
-    <value>Konfirmasi login otomatis</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirmHint" xml:space="preserve">
-    <value>Pilih sebelum memindai untuk langsung mengonfirmasi kode QR baru yang didukung menggunakan akun Miyoushe saat ini.</value>
-  </data>
-  <data name="MiyousheQr_Scanning" xml:space="preserve">
-    <value>Menunggu kode QR baru di area yang dipilih. {0} login telah dikonfirmasi. Klik Hentikan pemindaian untuk selesai.</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLogin" xml:space="preserve">
-    <value>Hentikan pemindaian setelah login</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLoginHint" xml:space="preserve">
-    <value>Hentikan pemindaian berkelanjutan dan hapus garis batasnya setelah login berhasil. Hapus centang untuk terus memindai kode QR berikutnya.</value>
-  </data>
-  <data name="MiyousheQr_Stopped" xml:space="preserve">
-    <value>Pemindaian dihentikan.</value>
-  </data>
-  <data name="MiyousheQr_RegionUnavailable" xml:space="preserve">
-    <value>Area yang dipilih tidak tersedia. Pilih kembali area kode QR.</value>
-  </data>
-  <data name="MiyousheQr_SessionLimit" xml:space="preserve">
-    <value>Sesi pemindaian berkelanjutan telah mencapai batasnya. Mulai sesi baru.</value>
-  </data>
-  <data name="Checkin_Game_hkrpg_cn" xml:space="preserve">
-    <value>Honkai: Star Rail</value>
-  </data>
-  <data name="Checkin_Game_nap_cn" xml:space="preserve">
-    <value>Zenless Zone Zero</value>
-  </data>
-  <data name="Checkin_Game_bh3_cn" xml:space="preserve">
-    <value>Honkai Impact 3rd</value>
-  </data>
-  <data name="Checkin_Game_bh2_cn" xml:space="preserve">
-    <value>Houkai Gakuen 2</value>
-  </data>
-  <data name="Checkin_Game_nxx_cn" xml:space="preserve">
-    <value>Tears of Themis</value>
-  </data>
-  <data name="Checkin_Game_hyg_cn" xml:space="preserve">
-    <value>Petit Planet</value>
-  </data>
-  <data name="Checkin_RequestTooFrequent" xml:space="preserve">
-    <value>Permintaan terlalu sering. Silakan coba lagi nanti.</value>
   </data>
   <data name="Plugin_ResinRewardDisable_Title" xml:space="preserve">
     <value>Nonaktifkan metode klaim hadiah</value>
@@ -7694,9 +6676,6 @@ Lihat detailnya di Pengaturan -&gt; Autentikasi Lisensi Developer -&gt; Kepercay
   </data>
   <data name="Account_Server_Global" xml:space="preserve">
     <value>Server Global</value>
-  </data>
-  <data name="Account_LoginMiyoushe" xml:space="preserve">
-    <value>Masuk (Miyoushe / HoYoLAB)</value>
   </data>
   <data name="PluginSettings_ParsePresetFailedDetail_Format" xml:space="preserve">
     <value>Tidak dapat menguraikan file preset
@@ -7942,9 +6921,6 @@ Detail: {0}</value>
   <data name="Gacha_UnknownFourStar" xml:space="preserve">
     <value>Bintang 4 Tidak Diketahui</value>
   </data>
-  <data name="Main_GenshinCheckinDone" xml:space="preserve">
-    <value>Absen harian Genshin Impact selesai</value>
-  </data>
   <data name="PluginStore_LuaTestFailed_Format" xml:space="preserve">
     <value>Uji skrip Lua gagal: {0}</value>
   </data>
@@ -8107,9 +7083,6 @@ Detail: {0}</value>
   </data>
   <data name="Genshin_RoleMismatch" xml:space="preserve">
     <value>Karakter yang diperoleh tidak cocok dengan yang dipilih, menghentikan tampilan.</value>
-  </data>
-  <data name="Main_GenshinCheckinTitle" xml:space="preserve">
-    <value>Absen Genshin</value>
   </data>
   <data name="PluginSettings_PresetSwitchedTitle" xml:space="preserve">
     <value>Preset Berhasil Dialihkan</value>
@@ -8462,9 +7435,6 @@ Detail: {0}</value>
   <data name="Gacha_ImportCancelledExistingUnchanged" xml:space="preserve">
     <value>Impor dibatalkan, data yang ada tidak berubah.</value>
   </data>
-  <data name="Gacha_FetchDoneCheckingImages_Format" xml:space="preserve">
-    <value>Pengambilan selesai, UID {0}, total {1} catatan, memeriksa sumber gambar...</value>
-  </data>
   <data name="Gacha_AuthCode1002" xml:space="preserve">
     <value>HoYoLAB menolak parameter (kode 1002). Coba 'Dari Game'.</value>
   </data>
@@ -8561,9 +7531,6 @@ Detail: {0}</value>
   <data name="Plugin_RenameSuccess" xml:space="preserve">
     <value>Berhasil mengganti nama</value>
   </data>
-  <data name="Main_CheckinStateLoading" xml:space="preserve">
-    <value>Memuat status check-in game</value>
-  </data>
   <data name="Main_PresetSwitchFailed" xml:space="preserve">
     <value>Gagal beralih preset</value>
   </data>
@@ -8619,9 +7586,6 @@ Detail: {0}</value>
   <data name="GenshinData_WaitingForData" xml:space="preserve">
     <value>Menunggu memuat data...</value>
   </data>
-  <data name="GenshinData_ConnectingMiyoushe" xml:space="preserve">
-    <value>Menghubungkan ke Miyoushe...</value>
-  </data>
   <data name="GenshinData_LoginRequired" xml:space="preserve">
     <value>Perlu masuk ke akun terlebih dahulu</value>
   </data>
@@ -8669,9 +7633,6 @@ Detail: {0}</value>
   </data>
   <data name="Account_MenuTitle" xml:space="preserve">
     <value>Akun</value>
-  </data>
-  <data name="Account_Flyout_CommunityUid" xml:space="preserve">
-    <value>UID Komunitas</value>
   </data>
   <data name="Account_Flyout_GameUid" xml:space="preserve">
     <value>UID Game</value>
@@ -8814,9 +7775,6 @@ Detail: {0}</value>
   <data name="PluginGameVersion_CardMalformed" xml:space="preserve">
     <value>Persyaratan versi tidak valid</value>
   </data>
-  <data name="TrayCheckin" xml:space="preserve">
-    <value>Absen</value>
-  </data>
   <data name="TranslatePluginContentTitle" xml:space="preserve">
     <value>Terjemahkan konten plugin</value>
   </data>
@@ -8855,963 +7813,6 @@ Detail: {0}</value>
   </data>
   <data name="Settings_Telemetry_Caption" xml:space="preserve">
     <value>Kirim informasi penggunaan untuk statistik dan pemecahan masalah</value>
-  </data>
-  <data name="CloudSync_AccountBtn" xml:space="preserve">
-    <value>Arsip Cloud</value>
-  </data>
-  <data name="CloudSync_AccountFullBtn" xml:space="preserve">
-    <value>Arsip Cloud Astra Launcher</value>
-  </data>
-  <data name="CloudSync_AccountSectionSubtitle" xml:space="preserve">
-    <value>Lihat email tertaut, status perlindungan, dan opsi keamanan</value>
-  </data>
-  <data name="CloudSync_AccountSectionTitle" xml:space="preserve">
-    <value>Informasi Akun</value>
-  </data>
-  <data name="CloudSync_AchievementBtn" xml:space="preserve">
-    <value>Arsip Cloud</value>
-  </data>
-  <data name="CloudSync_AchievementConfirmOverwriteMsg" xml:space="preserve">
-    <value>Timpa arsip cloud "{0}" dengan progres saat ini?</value>
-  </data>
-  <data name="CloudSync_AchievementCurrentProfile" xml:space="preserve">
-    <value>Profil lokal saat ini: {0} (mendukung beberapa arsip per akun atau lintas akun)</value>
-  </data>
-  <data name="CloudSync_AchievementEmptyCloud" xml:space="preserve">
-    <value>Belum ada arsip pencapaian di cloud.</value>
-  </data>
-  <data name="CloudSync_AchievementImportBtn" xml:space="preserve">
-    <value>Impor</value>
-  </data>
-  <data name="CloudSync_AchievementImportedMsg" xml:space="preserve">
-    <value>Mengimpor "{0}" dan memperbarui {1} pencapaian.</value>
-  </data>
-  <data name="CloudSync_AchievementImportFailedTitle" xml:space="preserve">
-    <value>Impor Gagal</value>
-  </data>
-  <data name="CloudSync_AchievementImportSuccessTitle" xml:space="preserve">
-    <value>Berhasil Diimpor</value>
-  </data>
-  <data name="CloudSync_AchievementInvalidFormatMsg" xml:space="preserve">
-    <value>Format arsip cloud tidak valid.</value>
-  </data>
-  <data name="CloudSync_AchievementListSummary" xml:space="preserve">
-    <value>{0} pencapaian · {1}/{2} total · {3}/{4}</value>
-  </data>
-  <data name="CloudSync_AchievementNotSignedInMsg" xml:space="preserve">
-    <value>Masuk ke Astra Launcher Cloud Archive terlebih dahulu.</value>
-  </data>
-  <data name="CloudSync_AchievementStatusSyncedFormat" xml:space="preserve">
-    <value>Disinkronkan {1} pencapaian dari "{0}"</value>
-  </data>
-  <data name="CloudSync_AchievementTitle" xml:space="preserve">
-    <value>Pencapaian · Arsip Cloud Astra Launcher</value>
-  </data>
-  <data name="CloudSync_AchievementTooltip" xml:space="preserve">
-    <value>Kelola arsip pencapaian cloud Astra Launcher (Unggah / Impor / Timpa / Hapus)</value>
-  </data>
-  <data name="CloudSync_AchievementUploadBtn" xml:space="preserve">
-    <value>Unggah Pencapaian Saat Ini</value>
-  </data>
-  <data name="CloudSync_ActionSuccessTitleFormat" xml:space="preserve">
-    <value>{0} Berhasil</value>
-  </data>
-  <data name="CloudSync_ActivateBtn" xml:space="preserve">
-    <value>Tukarkan</value>
-  </data>
-  <data name="CloudSync_ActivateFailedTitle" xml:space="preserve">
-    <value>Penukaran Gagal</value>
-  </data>
-  <data name="CloudSync_ActivatePromptEmpty" xml:space="preserve">
-    <value>Masukkan kode aktivasi.</value>
-  </data>
-  <data name="CloudSync_ActivationPlaceholder" xml:space="preserve">
-    <value>Masukkan kode aktivasi</value>
-  </data>
-  <data name="CloudSync_ArchiveNameHeader" xml:space="preserve">
-    <value>Nama arsip</value>
-  </data>
-  <data name="CloudSync_ArchiveNamePlaceholder" xml:space="preserve">
-    <value>Huruf, angka, _, -, . saja</value>
-  </data>
-  <data name="CloudSync_ArchivesDefaultSubtitle" xml:space="preserve">
-    <value>Masuk untuk mengelola arsip cloud Anda</value>
-  </data>
-  <data name="CloudSync_ArchivesEmpty" xml:space="preserve">
-    <value>Tidak ada arsip cloud.</value>
-  </data>
-  <data name="CloudSync_ArchivesFilteredEmpty" xml:space="preserve">
-    <value>Tidak ada arsip cloud yang sesuai dengan filter.</value>
-  </data>
-  <data name="CloudSync_ArchivesLoadFailedTitle" xml:space="preserve">
-    <value>Gagal Memuat</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedEmpty" xml:space="preserve">
-    <value>Akun terkunci. Buka kunci di tab Akun &amp; Keamanan.</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedHint" xml:space="preserve">
-    <value>Akun terkunci; akses arsip dinonaktifkan</value>
-  </data>
-  <data name="CloudSync_ArchivesSignInEmpty" xml:space="preserve">
-    <value>Masuk untuk melihat arsip cloud.</value>
-  </data>
-  <data name="CloudSync_ArchivesSubtitle" xml:space="preserve">
-    <value>Lihat, simpan, ubah nama, timpa, atau hapus arsip cloud Anda</value>
-  </data>
-  <data name="CloudSync_ArchivesSummary" xml:space="preserve">
-    <value>{0} / {1} arsip · {2} / {3} terpakai</value>
-  </data>
-  <data name="CloudSync_ArchivesTitle" xml:space="preserve">
-    <value>Daftar Arsip Cloud</value>
-  </data>
-  <data name="CloudSync_AuthSubtitle" xml:space="preserve">
-    <value>Masuk untuk mencadangkan dan menyinkronkan pencapaian serta riwayat permohonan antar perangkat.</value>
-  </data>
-  <data name="CloudSync_AuthTitle" xml:space="preserve">
-    <value>Masuk atau Daftar Akun Cloud Astra Launcher</value>
-  </data>
-  <data name="CloudSync_AutoLoginDesc" xml:space="preserve">
-    <value>Status masuk tersimpan aman di perangkat ini</value>
-  </data>
-  <data name="CloudSync_BtnDelete" xml:space="preserve">
-    <value>Hapus</value>
-  </data>
-  <data name="CloudSync_BtnExportSave" xml:space="preserve">
-    <value>Simpan</value>
-  </data>
-  <data name="CloudSync_BtnMergeToLocal" xml:space="preserve">
-    <value>Gabung</value>
-  </data>
-  <data name="CloudSync_BtnOverwrite" xml:space="preserve">
-    <value>Timpa</value>
-  </data>
-  <data name="CloudSync_BtnRename" xml:space="preserve">
-    <value>Ubah Nama</value>
-  </data>
-  <data name="CloudSync_BusyWaitMsg" xml:space="preserve">
-    <value>Operasi lain sedang berjalan. Harap tunggu.</value>
-  </data>
-  <data name="CloudSync_CancelBtn" xml:space="preserve">
-    <value>Batal</value>
-  </data>
-  <data name="CloudSync_CannotOperateTitle" xml:space="preserve">
-    <value>Tidak Tersedia</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpened" xml:space="preserve">
-    <value>Halaman verifikasi dibuka di browser. Menunggu penyelesaian...</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpenFailed" xml:space="preserve">
-    <value>Tidak dapat membuka browser sistem.</value>
-  </data>
-  <data name="CloudSync_CaptchaHint" xml:space="preserve">
-    <value>Selesaikan verifikasi di bawah. Jendela akan tertutup otomatis setelah selesai.</value>
-  </data>
-  <data name="CloudSync_CaptchaLoadError" xml:space="preserve">
-    <value>Gagal memuat halaman. Klik Buka di Browser untuk melanjutkan.</value>
-  </data>
-  <data name="CloudSync_CaptchaOpenBrowser" xml:space="preserve">
-    <value>Buka di Browser</value>
-  </data>
-  <data name="CloudSync_CaptchaSubmitting" xml:space="preserve">
-    <value>Mengonfirmasi hasil verifikasi...</value>
-  </data>
-  <data name="CloudSync_CaptchaTitle" xml:space="preserve">
-    <value>Verifikasi Keamanan</value>
-  </data>
-  <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>Verifikasi - Astra Launcher</value>
-  </data>
-  <data name="CloudSync_CloseBtn" xml:space="preserve">
-    <value>Tutup</value>
-  </data>
-  <data name="CloudSync_ConfirmBtn" xml:space="preserve">
-    <value>Konfirmasi</value>
-  </data>
-  <data name="CloudSync_ConfirmLockBtn" xml:space="preserve">
-    <value>Kunci</value>
-  </data>
-  <data name="CloudSync_ConfirmNewPasswordHeader" xml:space="preserve">
-    <value>Konfirmasi kata sandi baru</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteBtn" xml:space="preserve">
-    <value>Timpa</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteDiskMsg" xml:space="preserve">
-    <value>Timpa arsip cloud "{1}" dengan "{0}"?</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteTitle" xml:space="preserve">
-    <value>Konfirmasi Penimpaan</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordHeader" xml:space="preserve">
-    <value>Konfirmasi kata sandi</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordPlaceholder" xml:space="preserve">
-    <value>Masukkan ulang kata sandi</value>
-  </data>
-  <data name="CloudSync_ConfirmUnlockBtn" xml:space="preserve">
-    <value>Buka Kunci</value>
-  </data>
-  <data name="CloudSync_ContactTip" xml:space="preserve">
-    <value>Jika ada pertanyaan, silakan hubungi dev@fufu.skin</value>
-  </data>
-  <data name="CloudSync_CycleChallengeBtn" xml:space="preserve">
-    <value>Sinkron Cloud</value>
-  </data>
-  <data name="CloudSync_CycleChallengeConfirmOverwriteMsg" xml:space="preserve">
-    <value>Timpa arsip cloud "{0}" dengan data tantangan lokal yang dipilih?</value>
-  </data>
-  <data name="CloudSync_CycleChallengeEmptyCloud" xml:space="preserve">
-    <value>Belum ada arsip tantangan berkala di cloud. Masukkan nama di atas untuk mengunggah data lokal.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeListSummary" xml:space="preserve">
-    <value>Arsip tantangan {0} · Total {1}/{2} · Terpakai {3}/{4}</value>
-  </data>
-  <data name="CloudSync_CycleChallengeLocalSummaryFormat" xml:space="preserve">
-    <value>Lokal: {0} UID · {1} rekaman (Abyss {2} / Theater {3} / Stygian {4})</value>
-  </data>
-  <data name="CloudSync_CycleChallengeManageTooltip" xml:space="preserve">
-    <value>Kelola arsip cloud tantangan berkala (Spiral Abyss / Imaginarium Theater / Stygian Onslaught)</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeFailedTitle" xml:space="preserve">
-    <value>Gagal menggabung data tantangan</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeImportBtn" xml:space="preserve">
-    <value>Gabung &amp; Impor</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSuccessTitle" xml:space="preserve">
-    <value>Data tantangan berhasil digabung</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSummaryFormat" xml:space="preserve">
-    <value>"{0}" disinkronkan: +{1} periode baru, {2} ditingkatkan, {3} lokal dipertahankan (total {4} rekaman).</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeTip" xml:space="preserve">
-    <value>Pengunduhan menggabungkan secara bertahap: periode yang belum ada ditambahkan, data lokal tetap dipertahankan, dan periode sama hanya diperbarui jika arsip cloud memiliki skor lebih tinggi atau waktu lebih cepat.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNoLocalData" xml:space="preserve">
-    <value>Tidak ada data tantangan berkala lokal untuk cakupan yang dipilih.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNotSignedInMsg" xml:space="preserve">
-    <value>Silakan masuk ke Arsip Cloud Astra Launcher sebelum mengunggah atau menyinkronkan data tantangan berkala.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceAllUids" xml:space="preserve">
-    <value>Semua UID ({0} rekaman)</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceHeader" xml:space="preserve">
-    <value>Cakupan Data Unggahan</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceSingleUid" xml:space="preserve">
-    <value>UID {0} (Abyss {1} / Theater {2} / Stygian {3})</value>
-  </data>
-  <data name="CloudSync_CycleChallengeTitle" xml:space="preserve">
-    <value>Tantangan Berkala · Arsip Cloud Astra Launcher</value>
-  </data>
-  <data name="CloudSync_CycleChallengeUploadBtn" xml:space="preserve">
-    <value>Unggah Data Tantangan Terpilih ke Cloud</value>
-  </data>
-  <data name="CloudSync_DeleteAccountBtn" xml:space="preserve">
-    <value>Hapus Akun &amp; Data</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneDetail" xml:space="preserve">
-    <value>Akun dan seluruh arsip cloud telah dihapus permanen.</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneTitle" xml:space="preserve">
-    <value>Akun Dihapus</value>
-  </data>
-  <data name="CloudSync_DeleteAccountTitle" xml:space="preserve">
-    <value>Hapus Akun Permanen</value>
-  </data>
-  <data name="CloudSync_DeleteAccountWarning" xml:space="preserve">
-    <value>Peringatan: Menghapus akun akan menghapus permanen seluruh arsip cloud dan informasi akun Anda!</value>
-  </data>
-  <data name="CloudSync_DeleteAllBtn" xml:space="preserve">
-    <value>Hapus Semua Data Cloud</value>
-  </data>
-  <data name="CloudSync_DeleteAllConfirmBtn" xml:space="preserve">
-    <value>Hapus Semua</value>
-  </data>
-  <data name="CloudSync_DeleteAllFailedTitle" xml:space="preserve">
-    <value>Gagal Menghapus</value>
-  </data>
-  <data name="CloudSync_DeleteAllMsg" xml:space="preserve">
-    <value>Hapus semua arsip pencapaian dan permohonan di cloud? Akun Anda tetap aktif, tetapi seluruh file cloud akan dihapus secara permanen.</value>
-  </data>
-  <data name="CloudSync_DeleteAllSuccessTitle" xml:space="preserve">
-    <value>Dibersihkan</value>
-  </data>
-  <data name="CloudSync_DeleteAllTitle" xml:space="preserve">
-    <value>Hapus Semua Data Cloud</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveMsg" xml:space="preserve">
-    <value>Hapus permanen arsip "{0}" dari cloud?</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveTitle" xml:space="preserve">
-    <value>Hapus Arsip</value>
-  </data>
-  <data name="CloudSync_DeleteConfirmBtn" xml:space="preserve">
-    <value>Hapus</value>
-  </data>
-  <data name="CloudSync_DeleteFailedTitle" xml:space="preserve">
-    <value>Gagal Menghapus</value>
-  </data>
-  <data name="CloudSync_DeleteSuccessTitle" xml:space="preserve">
-    <value>Terhapus</value>
-  </data>
-  <data name="CloudSync_DownloadFailedTitle" xml:space="preserve">
-    <value>Unduhan Gagal</value>
-  </data>
-  <data name="CloudSync_DurationHoursMinsFormat" xml:space="preserve">
-    <value>{0}j {1}m</value>
-  </data>
-  <data name="CloudSync_DurationMinsSecsFormat" xml:space="preserve">
-    <value>{0}m {1}d</value>
-  </data>
-  <data name="CloudSync_DurationSecsFormat" xml:space="preserve">
-    <value>{0}d</value>
-  </data>
-  <data name="CloudSync_EmailHeader" xml:space="preserve">
-    <value>Alamat email</value>
-  </data>
-  <data name="CloudSync_EmailOtpSentDetail" xml:space="preserve">
-    <value>Kode dikirim ke {0}. Berlaku selama 10 menit.</value>
-  </data>
-  <data name="CloudSync_EmailPlaceholder" xml:space="preserve">
-    <value>Masukkan alamat email Anda</value>
-  </data>
-  <data name="CloudSync_ErrAccountNotFound" xml:space="preserve">
-    <value>Akun tidak ditemukan.</value>
-  </data>
-  <data name="CloudSync_ErrActivationDisabled" xml:space="preserve">
-    <value>Penukaran kode sedang tidak tersedia.</value>
-  </data>
-  <data name="CloudSync_ErrActivationExhausted" xml:space="preserve">
-    <value>Batas penukaran kode sudah habis.</value>
-  </data>
-  <data name="CloudSync_ErrActivationInvalid" xml:space="preserve">
-    <value>Kode aktivasi tidak valid.</value>
-  </data>
-  <data name="CloudSync_ErrActivationRedeemed" xml:space="preserve">
-    <value>Kode ini sudah pernah ditukarkan.</value>
-  </data>
-  <data name="CloudSync_ErrArchiveExists" xml:space="preserve">
-    <value>Nama arsip sudah ada. Aktifkan opsi timpa.</value>
-  </data>
-  <data name="CloudSync_ErrArchiveNotFound" xml:space="preserve">
-    <value>Arsip tidak ditemukan. Muat ulang daftar lalu coba lagi.</value>
-  </data>
-  <data name="CloudSync_ErrAuthRequired" xml:space="preserve">
-    <value>Sesi berakhir. Silakan masuk kembali.</value>
-  </data>
-  <data name="CloudSync_ErrCaptchaFailed" xml:space="preserve">
-    <value>Verifikasi gagal atau kedaluwarsa.</value>
-  </data>
-  <data name="CloudSync_ErrEmailRegistered" xml:space="preserve">
-    <value>Email ini sudah terdaftar.</value>
-  </data>
-  <data name="CloudSync_ErrEnterCodeFirst" xml:space="preserve">
-    <value>Masukkan kode verifikasi email terlebih dahulu.</value>
-  </data>
-  <data name="CloudSync_ErrFileLimit" xml:space="preserve">
-    <value>Batas jumlah arsip tercapai. Hapus atau timpa arsip yang ada.</value>
-  </data>
-  <data name="CloudSync_ErrGeneric" xml:space="preserve">
-    <value>Permintaan gagal. Periksa koneksi Anda dan coba lagi.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidCredentials" xml:space="preserve">
-    <value>Email atau kata sandi salah.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidEmail" xml:space="preserve">
-    <value>Masukkan alamat email yang valid.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidFormat" xml:space="preserve">
-    <value>Validasi format arsip gagal. Pastikan format file valid dan utuh.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidSlot" xml:space="preserve">
-    <value>Nama arsip mendukung 1-64 huruf Latin, angka, _, -, atau ., harus diawali huruf/angka, tidak boleh diakhiri titik, dan tidak boleh memuat dua titik berurutan.</value>
-  </data>
-  <data name="CloudSync_ErrLocked" xml:space="preserve">
-    <value>Akun terkunci. Verifikasi email untuk membuka kunci terlebih dahulu.</value>
-  </data>
-  <data name="CloudSync_ErrOtpAttempts" xml:space="preserve">
-    <value>Terlalu banyak percobaan salah. Minta kode baru.</value>
-  </data>
-  <data name="CloudSync_ErrOtpCooldown" xml:space="preserve">
-    <value>Terlalu banyak permintaan. Coba lagi nanti.</value>
-  </data>
-  <data name="CloudSync_ErrOtpExpired" xml:space="preserve">
-    <value>Kode verifikasi kedaluwarsa.</value>
-  </data>
-  <data name="CloudSync_ErrOtpInvalid" xml:space="preserve">
-    <value>Kode verifikasi salah.</value>
-  </data>
-  <data name="CloudSync_ErrPasswordLength" xml:space="preserve">
-    <value>Kata sandi harus 8-128 karakter.</value>
-  </data>
-  <data name="CloudSync_ErrPasswordMismatch" xml:space="preserve">
-    <value>Kata sandi tidak cocok.</value>
-  </data>
-  <data name="CloudSync_ErrPayloadTooLarge" xml:space="preserve">
-    <value>Ukuran unggahan melebihi batas.</value>
-  </data>
-  <data name="CloudSync_ErrQuotaExceeded" xml:space="preserve">
-    <value>Kuota harian tercapai. Coba lagi besok.</value>
-  </data>
-  <data name="CloudSync_ErrRateLimited" xml:space="preserve">
-    <value>Terlalu banyak permintaan. Coba lagi sebentar lagi.</value>
-  </data>
-  <data name="CloudSync_ErrServiceUnavailable" xml:space="preserve">
-    <value>Layanan cloud sedang tidak tersedia sementara. Silakan coba lagi nanti.</value>
-  </data>
-  <data name="CloudSync_ErrStorageLimit" xml:space="preserve">
-    <value>Penyimpanan cloud penuh. Hapus arsip lama atau tingkatkan kuota.</value>
-  </data>
-  <data name="CloudSync_ErrUnsupportedDataType" xml:space="preserve">
-    <value>Jenis data arsip tidak didukung.</value>
-  </data>
-  <data name="CloudSync_FileFilterJson" xml:space="preserve">
-    <value>File Arsip</value>
-  </data>
-  <data name="CloudSync_FilterAll" xml:space="preserve">
-    <value>Semua Tipe</value>
-  </data>
-  <data name="CloudSync_FilterChallenge" xml:space="preserve">
-    <value>Tantangan Berkala</value>
-  </data>
-  <data name="CloudSync_FilterPlayTime" xml:space="preserve">
-    <value>Waktu Bermain</value>
-  </data>
-  <data name="CloudSync_FilterUiaf" xml:space="preserve">
-    <value>Pencapaian</value>
-  </data>
-  <data name="CloudSync_FilterUigf" xml:space="preserve">
-    <value>Permohonan</value>
-  </data>
-  <data name="CloudSync_GachaAllUidsOption" xml:space="preserve">
-    <value>Gabungkan semua akun ({0} UID)</value>
-  </data>
-  <data name="CloudSync_GachaConfirmOverwriteMsg" xml:space="preserve">
-    <value>Timpa arsip "{0}" dengan data permohonan terpilih?</value>
-  </data>
-  <data name="CloudSync_GachaEmptyCloud" xml:space="preserve">
-    <value>Belum ada arsip permohonan di cloud.</value>
-  </data>
-  <data name="CloudSync_GachaEmptyDesc" xml:space="preserve">
-    <value>Sinkronkan arsip permohonan multi-akun dari cloud</value>
-  </data>
-  <data name="CloudSync_GachaEmptyTitle" xml:space="preserve">
-    <value>Pulihkan / Kelola Cloud</value>
-  </data>
-  <data name="CloudSync_GachaExportErrorTitle" xml:space="preserve">
-    <value>Ekspor Gagal</value>
-  </data>
-  <data name="CloudSync_GachaImportBtn" xml:space="preserve">
-    <value>Pulihkan</value>
-  </data>
-  <data name="CloudSync_GachaImportedMsg" xml:space="preserve">
-    <value>Mengimpor {1} akun ({2} data) dari "{0}".</value>
-  </data>
-  <data name="CloudSync_GachaListSummary" xml:space="preserve">
-    <value>{0} permohonan · {1}/{2} total · {3}/{4}</value>
-  </data>
-  <data name="CloudSync_GachaNoLocalDataHint" xml:space="preserve">
-    <value>Belum ada data lokal. Anda dapat memulihkan dari cloud di bawah.</value>
-  </data>
-  <data name="CloudSync_GachaNoRecordsSelected" xml:space="preserve">
-    <value>Tidak ada data permohonan valid untuk akun ini.</value>
-  </data>
-  <data name="CloudSync_GachaNotSignedInMsg" xml:space="preserve">
-    <value>Masuk ke Astra Launcher Cloud Archive terlebih dahulu.</value>
-  </data>
-  <data name="CloudSync_GachaSourceHeader" xml:space="preserve">
-    <value>Data akun lokal yang diunggah</value>
-  </data>
-  <data name="CloudSync_GachaTitle" xml:space="preserve">
-    <value>Analisis Permohonan · Arsip Cloud Astra Launcher</value>
-  </data>
-  <data name="CloudSync_GachaToolbarBtn" xml:space="preserve">
-    <value>Arsip Cloud</value>
-  </data>
-  <data name="CloudSync_GachaUidOptionFormat" xml:space="preserve">
-    <value>UID {0} ({1} data)</value>
-  </data>
-  <data name="CloudSync_GachaUploadBtn" xml:space="preserve">
-    <value>Unggah Data Terpilih</value>
-  </data>
-  <data name="CloudSync_GotoUnlockBtn" xml:space="preserve">
-    <value>Buka Kunci</value>
-  </data>
-  <data name="CloudSync_HintTitle" xml:space="preserve">
-    <value>Info</value>
-  </data>
-  <data name="CloudSync_InputCurrentPwd" xml:space="preserve">
-    <value>Masukkan kata sandi saat ini</value>
-  </data>
-  <data name="CloudSync_InputOtpRequired" xml:space="preserve">
-    <value>Masukkan kode verifikasi email.</value>
-  </data>
-  <data name="CloudSync_LabelAutoLogin" xml:space="preserve">
-    <value>Masuk otomatis</value>
-  </data>
-  <data name="CloudSync_LabelEmail" xml:space="preserve">
-    <value>Email Tertaut</value>
-  </data>
-  <data name="CloudSync_LabelLockedAt" xml:space="preserve">
-    <value>Dikunci pada</value>
-  </data>
-  <data name="CloudSync_LabelStatus" xml:space="preserve">
-    <value>Status</value>
-  </data>
-  <data name="CloudSync_LoadingArchivesText" xml:space="preserve">
-    <value>Memuat arsip cloud...</value>
-  </data>
-  <data name="CloudSync_LockAccountBtn" xml:space="preserve">
-    <value>Kunci Akun (Verifikasi Email)</value>
-  </data>
-  <data name="CloudSync_LockBlockedDelete" xml:space="preserve">
-    <value>Tidak dapat menghapus akun yang terkunci. Buka kunci terlebih dahulu.</value>
-  </data>
-  <data name="CloudSync_LockDesc" xml:space="preserve">
-    <value>Mengunci akan memblokir semua akses data cloud hingga Anda memverifikasi email untuk membuka kunci.</value>
-  </data>
-  <data name="CloudSync_LockedBannerDetail" xml:space="preserve">
-    <value>Kuota dan arsip tidak dapat diakses saat terkunci. Buka kunci di tab Akun &amp; Keamanan.</value>
-  </data>
-  <data name="CloudSync_LockedBannerTitle" xml:space="preserve">
-    <value>Akun Terkunci</value>
-  </data>
-  <data name="CloudSync_LockHint" xml:space="preserve">
-    <value>Catatan: Mengunci akun menangguhkan akses arsip dan penghapusan akun hingga dibuka manual lewat verifikasi email.</value>
-  </data>
-  <data name="CloudSync_LockTitle" xml:space="preserve">
-    <value>Kunci Akun</value>
-  </data>
-  <data name="CloudSync_LoginFailedTitle" xml:space="preserve">
-    <value>Gagal Masuk</value>
-  </data>
-  <data name="CloudSync_LogoutBtn" xml:space="preserve">
-    <value>Keluar</value>
-  </data>
-  <data name="CloudSync_LogoutConfirmText" xml:space="preserve">
-    <value>Keluar dari akun cloud Astra Launcher di perangkat ini?</value>
-  </data>
-  <data name="CloudSync_LogoutRevokeAllCheck" xml:space="preserve">
-    <value>Keluar juga dari semua perangkat lain</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessDetail" xml:space="preserve">
-    <value>Sesi lokal telah dihapus.</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessTitle" xml:space="preserve">
-    <value>Keluar</value>
-  </data>
-  <data name="CloudSync_ModeLogin" xml:space="preserve">
-    <value>Masuk</value>
-  </data>
-  <data name="CloudSync_ModeRegister" xml:space="preserve">
-    <value>Daftar</value>
-  </data>
-  <data name="CloudSync_ModeReset" xml:space="preserve">
-    <value>Atur Ulang Kata Sandi</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccess" xml:space="preserve">
-    <value>Berhasil</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccessDetail" xml:space="preserve">
-    <value>Peningkatan kuota telah aktif.</value>
-  </data>
-  <data name="CloudSync_MsgCancelled" xml:space="preserve">
-    <value>Dibatalkan</value>
-  </data>
-  <data name="CloudSync_MsgCaptchaCancelled" xml:space="preserve">
-    <value>Verifikasi dibatalkan.</value>
-  </data>
-  <data name="CloudSync_MsgDeleteAllSuccess" xml:space="preserve">
-    <value>{0} arsip cloud dihapus.</value>
-  </data>
-  <data name="CloudSync_MsgDeleteSuccess" xml:space="preserve">
-    <value>Arsip "{0}" dihapus.</value>
-  </data>
-  <data name="CloudSync_MsgLockedSuccess" xml:space="preserve">
-    <value>Akun Anda sekarang terkunci.</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedDetail" xml:space="preserve">
-    <value>Berhasil masuk, tetapi akun sedang terkunci.</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedTitle" xml:space="preserve">
-    <value>Masuk (Akun Terkunci)</value>
-  </data>
-  <data name="CloudSync_MsgLoginRequiredFirst" xml:space="preserve">
-    <value>Silakan masuk terlebih dahulu.</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccess" xml:space="preserve">
-    <value>Berhasil Masuk</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccessDetail" xml:space="preserve">
-    <value>Berhasil masuk. Sinkronisasi cloud siap.</value>
-  </data>
-  <data name="CloudSync_MsgOverwritten" xml:space="preserve">
-    <value>Arsip "{0}" berhasil diperbarui.</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccess" xml:space="preserve">
-    <value>Akun Dibuat</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccessDetail" xml:space="preserve">
-    <value>Pendaftaran berhasil dan otomatis masuk.</value>
-  </data>
-  <data name="CloudSync_MsgRenameSuccess" xml:space="preserve">
-    <value>Diubah namanya menjadi "{0}".</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccess" xml:space="preserve">
-    <value>Kata Sandi Diatur Ulang</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccessDetail" xml:space="preserve">
-    <value>Kata sandi diperbarui. Silakan masuk kembali.</value>
-  </data>
-  <data name="CloudSync_MsgUnlockedSuccess" xml:space="preserve">
-    <value>Akun telah dibuka kuncinya.</value>
-  </data>
-  <data name="CloudSync_MsgUploadedNew" xml:space="preserve">
-    <value>Arsip "{0}" berhasil diunggah.</value>
-  </data>
-  <data name="CloudSync_MsgUploadFailedTitle" xml:space="preserve">
-    <value>Unggahan Gagal</value>
-  </data>
-  <data name="CloudSync_MsgUploadSuccess" xml:space="preserve">
-    <value>Diunggah</value>
-  </data>
-  <data name="CloudSync_NavAccount" xml:space="preserve">
-    <value>Akun &amp; Keamanan</value>
-  </data>
-  <data name="CloudSync_NavArchives" xml:space="preserve">
-    <value>Arsip Cloud</value>
-  </data>
-  <data name="CloudSync_NavQuota" xml:space="preserve">
-    <value>Kuota &amp; Peningkatan</value>
-  </data>
-  <data name="CloudSync_NotLockedText" xml:space="preserve">
-    <value>Tidak terkunci</value>
-  </data>
-  <data name="CloudSync_NotLoggedInShort" xml:space="preserve">
-    <value>Belum masuk</value>
-  </data>
-  <data name="CloudSync_NotSignedInDialogTitle" xml:space="preserve">
-    <value>Belum Masuk Cloud Astra Launcher</value>
-  </data>
-  <data name="CloudSync_OpenBtn" xml:space="preserve">
-    <value>Buka</value>
-  </data>
-  <data name="CloudSync_OpenCenterBtn" xml:space="preserve">
-    <value>Buka Arsip Cloud</value>
-  </data>
-  <data name="CloudSync_OpenFileFailedTitle" xml:space="preserve">
-    <value>Gagal Membuka File</value>
-  </data>
-  <data name="CloudSync_OtpHeader" xml:space="preserve">
-    <value>Kode verifikasi email</value>
-  </data>
-  <data name="CloudSync_OtpPlaceholder" xml:space="preserve">
-    <value>Masukkan 6 digit kode verifikasi</value>
-  </data>
-  <data name="CloudSync_OtpSendingBtn" xml:space="preserve">
-    <value>Mengirim…</value>
-  </data>
-  <data name="CloudSync_OtpResendIn" xml:space="preserve">
-    <value>Kirim ulang dalam {0} dtk</value>
-  </data>
-  <data name="CloudSync_OtpSentTitle" xml:space="preserve">
-    <value>Kode Terkirim</value>
-  </data>
-  <data name="CloudSync_OverwriteExistingCheck" xml:space="preserve">
-    <value>Timpa jika nama arsip sudah ada</value>
-  </data>
-  <data name="CloudSync_OverwriteFailedTitle" xml:space="preserve">
-    <value>Gagal Menimpa</value>
-  </data>
-  <data name="CloudSync_OverwriteSuccessTitle" xml:space="preserve">
-    <value>Berhasil Ditimpa</value>
-  </data>
-  <data name="CloudSync_PasswordHeader" xml:space="preserve">
-    <value>Kata sandi</value>
-  </data>
-  <data name="CloudSync_PasswordNewHeader" xml:space="preserve">
-    <value>Kata sandi baru</value>
-  </data>
-  <data name="CloudSync_PasswordPlaceholder" xml:space="preserve">
-    <value>Masukkan kata sandi 8-128 karakter</value>
-  </data>
-  <data name="CloudSync_ShowPassword" xml:space="preserve">
-    <value>Tampilkan kata sandi</value>
-  </data>
-  <data name="CloudSync_HidePassword" xml:space="preserve">
-    <value>Sembunyikan kata sandi</value>
-  </data>
-  <data name="CloudSync_PasswordRequired" xml:space="preserve">
-    <value>Masukkan kata sandi Anda.</value>
-  </data>
-  <data name="CloudSync_PasswordSetHeader" xml:space="preserve">
-    <value>Kata sandi</value>
-  </data>
-  <data name="CloudSync_PlayTimeConfirmOverwriteMsg" xml:space="preserve">
-    <value>Timpa arsip cloud "{0}" dengan data waktu bermain lokal saat ini?</value>
-  </data>
-  <data name="CloudSync_PlayTimeEmptyCloud" xml:space="preserve">
-    <value>Belum ada arsip waktu bermain di cloud. Masukkan nama di atas lalu unggah catatan saat ini.</value>
-  </data>
-  <data name="CloudSync_PlayTimeListSummary" xml:space="preserve">
-    <value>{0} arsip waktu bermain · Total {1}/{2} · {3}/{4}</value>
-  </data>
-  <data name="CloudSync_PlayTimeLocalSummaryFormat" xml:space="preserve">
-    <value>Catatan lokal: {0} hari · Total {1} ({2} segmen)</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedAddedFormat" xml:space="preserve">
-    <value>Ditambahkan +{1} dari "{0}". Total waktu bermain: {2}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedNoGainFormat" xml:space="preserve">
-    <value>"{0}" disinkronkan: tidak ada waktu baru (rentang waktu tumpang tindih atau tidak melebihi data lokal). Total: {1}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedOverlapFormat" xml:space="preserve">
-    <value>Ditambahkan +{1} dari "{0}" ({2} waktu tumpang tindih dideduplikasi). Total: {3}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeFailedTitle" xml:space="preserve">
-    <value>Gagal Menggabungkan Waktu Bermain</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeImportBtn" xml:space="preserve">
-    <value>Gabung &amp; Impor</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeSuccessTitle" xml:space="preserve">
-    <value>Waktu Bermain Digabungkan</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeTip" xml:space="preserve">
-    <value>Pengunduhan digabungkan secara aditif dengan catatan lokal: data yang ada tidak akan berkurang dan rentang waktu yang sama akan otomatis dideduplikasi.</value>
-  </data>
-  <data name="CloudSync_PlayTimeNotSignedInMsg" xml:space="preserve">
-    <value>Silakan masuk ke Arsip Cloud Astra Launcher terlebih dahulu untuk mengunggah atau menyinkronkan catatan waktu bermain.</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncBtn" xml:space="preserve">
-    <value>Sinkronisasi Cloud</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncTooltip" xml:space="preserve">
-    <value>Unggah atau gabungkan arsip waktu bermain cloud secara aditif</value>
-  </data>
-  <data name="CloudSync_PlayTimeTitle" xml:space="preserve">
-    <value>Waktu Bermain · Arsip Cloud Astra Launcher</value>
-  </data>
-  <data name="CloudSync_PlayTimeUploadBtn" xml:space="preserve">
-    <value>Unggah Waktu Bermain Saat Ini</value>
-  </data>
-  <data name="CloudSync_QuotaDefaultSubtitle" xml:space="preserve">
-    <value>Muat ulang untuk melihat detail penggunaan</value>
-  </data>
-  <data name="CloudSync_QuotaDeletesLabel" xml:space="preserve">
-    <value>Penghapusan Harian</value>
-  </data>
-  <data name="CloudSync_QuotaFailedTitle" xml:space="preserve">
-    <value>Gagal Memuat Kuota</value>
-  </data>
-  <data name="CloudSync_QuotaFilesLabel" xml:space="preserve">
-    <value>Jumlah File</value>
-  </data>
-  <data name="CloudSync_QuotaFilesValue" xml:space="preserve">
-    <value>{0} / {1} file (sisa {2})</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadyLocked" xml:space="preserve">
-    <value>Akun terkunci. Buka kunci terlebih dahulu untuk melihat kuota.</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadySignIn" xml:space="preserve">
-    <value>Masuk ke akun cloud Astra Launcher Anda terlebih dahulu.</value>
-  </data>
-  <data name="CloudSync_QuotaOpsLabel" xml:space="preserve">
-    <value>Operasi Harian</value>
-  </data>
-  <data name="CloudSync_QuotaRefreshBtn" xml:space="preserve">
-    <value>Muat Ulang</value>
-  </data>
-  <data name="CloudSync_QuotaResetInfo" xml:space="preserve">
-    <value>Tanggal: {0} · Reset berikutnya: {1}</value>
-  </data>
-  <data name="CloudSync_QuotaStorageLabel" xml:space="preserve">
-    <value>Penyimpanan Cloud</value>
-  </data>
-  <data name="CloudSync_QuotaStorageValue" xml:space="preserve">
-    <value>{0} / {1} (sisa {2})</value>
-  </data>
-  <data name="CloudSync_QuotaTitle" xml:space="preserve">
-    <value>Penyimpanan &amp; Kuota Harian</value>
-  </data>
-  <data name="CloudSync_QuotaUploadsLabel" xml:space="preserve">
-    <value>Unggahan Harian</value>
-  </data>
-  <data name="CloudSync_QuotaUsedRemaining" xml:space="preserve">
-    <value>{0} / {1} terpakai (sisa {2})</value>
-  </data>
-  <data name="CloudSync_ReadFileFailedTitle" xml:space="preserve">
-    <value>Gagal Membaca File</value>
-  </data>
-  <data name="CloudSync_RefreshBtn" xml:space="preserve">
-    <value>Muat Ulang</value>
-  </data>
-  <data name="CloudSync_RefreshDoneTitle" xml:space="preserve">
-    <value>Diperbarui</value>
-  </data>
-  <data name="CloudSync_RefreshFailedTitle" xml:space="preserve">
-    <value>Gagal Memuat Ulang</value>
-  </data>
-  <data name="CloudSync_RefreshListBtn" xml:space="preserve">
-    <value>Muat Ulang</value>
-  </data>
-  <data name="CloudSync_RefreshStatusBtn" xml:space="preserve">
-    <value>Muat Ulang</value>
-  </data>
-  <data name="CloudSync_RefreshStatusResultFormat" xml:space="preserve">
-    <value>Status akun: {0}.</value>
-  </data>
-  <data name="CloudSync_RegisterFailedTitle" xml:space="preserve">
-    <value>Pendaftaran Gagal</value>
-  </data>
-  <data name="CloudSync_RenameConfirmBtn" xml:space="preserve">
-    <value>Ubah Nama</value>
-  </data>
-  <data name="CloudSync_RenameFailedTitle" xml:space="preserve">
-    <value>Gagal Mengubah Nama</value>
-  </data>
-  <data name="CloudSync_RenameNewHeader" xml:space="preserve">
-    <value>Nama arsip baru</value>
-  </data>
-  <data name="CloudSync_RenameOldName" xml:space="preserve">
-    <value>Nama saat ini: {0}</value>
-  </data>
-  <data name="CloudSync_RenameOverwriteCheck" xml:space="preserve">
-    <value>Timpa jika nama tujuan sudah ada</value>
-  </data>
-  <data name="CloudSync_RenameSuccessTitle" xml:space="preserve">
-    <value>Nama Diubah</value>
-  </data>
-  <data name="CloudSync_RenameTitle" xml:space="preserve">
-    <value>Ubah Nama Arsip</value>
-  </data>
-  <data name="CloudSync_ResetFailedTitle" xml:space="preserve">
-    <value>Gagal Mengatur Ulang</value>
-  </data>
-  <data name="CloudSync_SaveFileFailedTitle" xml:space="preserve">
-    <value>Gagal Menyimpan File</value>
-  </data>
-  <data name="CloudSync_SaveSuccessDetail" xml:space="preserve">
-    <value>Arsip "{0}" disimpan ke {1}.</value>
-  </data>
-  <data name="CloudSync_SaveSuccessTitle" xml:space="preserve">
-    <value>Tersimpan</value>
-  </data>
-  <data name="CloudSync_SecurityActionsTitle" xml:space="preserve">
-    <value>Keamanan &amp; Akun</value>
-  </data>
-  <data name="CloudSync_SelectedFileFormat" xml:space="preserve">
-    <value>Dipilih: {0}</value>
-  </data>
-  <data name="CloudSync_SendFailedTitle" xml:space="preserve">
-    <value>Gagal Mengirim</value>
-  </data>
-  <data name="CloudSync_SendingEmail" xml:space="preserve">
-    <value>Mengirim email verifikasi...</value>
-  </data>
-  <data name="CloudSync_SendOtpBtn" xml:space="preserve">
-    <value>Kirim Kode</value>
-  </data>
-  <data name="CloudSync_SessionExpiredTitle" xml:space="preserve">
-    <value>Sesi Kedaluwarsa</value>
-  </data>
-  <data name="CloudSync_SettingsCaption" xml:space="preserve">
-    <value>Kelola akun cloud, kuota harian &amp; penyimpanan, serta sinkronkan data pencapaian dan permohonan</value>
-  </data>
-  <data name="CloudSync_SettingsTitle" xml:space="preserve">
-    <value>Arsip Cloud Astra Launcher</value>
-  </data>
-  <data name="CloudSync_SizeSummaryFormat" xml:space="preserve">
-    <value>{0} (asli {1})</value>
-  </data>
-  <data name="CloudSync_StartUploadBtn" xml:space="preserve">
-    <value>Unggah</value>
-  </data>
-  <data name="CloudSync_StatusLocked" xml:space="preserve">
-    <value>Terkunci</value>
-  </data>
-  <data name="CloudSync_StatusNormal" xml:space="preserve">
-    <value>Normal</value>
-  </data>
-  <data name="CloudSync_StatusSuffixLocked" xml:space="preserve">
-    <value>{0} · Terkunci</value>
-  </data>
-  <data name="CloudSync_StatusSuffixNormal" xml:space="preserve">
-    <value>{0} · Normal</value>
-  </data>
-  <data name="CloudSync_SubmitLogin" xml:space="preserve">
-    <value>Masuk</value>
-  </data>
-  <data name="CloudSync_SubmitRegister" xml:space="preserve">
-    <value>Daftar &amp; Masuk</value>
-  </data>
-  <data name="CloudSync_SubmitReset" xml:space="preserve">
-    <value>Atur Ulang Kata Sandi</value>
-  </data>
-  <data name="CloudSync_TypeBadgeChallenge" xml:space="preserve">
-    <value>Tantangan Berkala</value>
-  </data>
-  <data name="CloudSync_TypeBadgePlayTime" xml:space="preserve">
-    <value>Waktu Bermain</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUiaf" xml:space="preserve">
-    <value>Pencapaian</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUigf" xml:space="preserve">
-    <value>Permohonan</value>
-  </data>
-  <data name="CloudSync_UnlockAccountBtn" xml:space="preserve">
-    <value>Buka Kunci (Verifikasi Email)</value>
-  </data>
-  <data name="CloudSync_UnlockDesc" xml:space="preserve">
-    <value>Selesaikan verifikasi email untuk memulihkan akses arsip cloud Anda.</value>
-  </data>
-  <data name="CloudSync_UnlockTitle" xml:space="preserve">
-    <value>Buka Kunci Akun</value>
-  </data>
-  <data name="CloudSync_UpgradeActiveFormat" xml:space="preserve">
-    <value>Aktif hingga: {0}{1}</value>
-  </data>
-  <data name="CloudSync_UpgradeDeltaFormat" xml:space="preserve">
-    <value> (Ruang +{0}, File +{1}, Unggah +{2}, Hapus +{3}, Ops +{4})</value>
-  </data>
-  <data name="CloudSync_UpgradeDisclaimer" xml:space="preserve">
-    <value>Kode penukaran hanya untuk keperluan debugging pengembang dan tidak diperjualbelikan.</value>
-  </data>
-  <data name="CloudSync_UpgradeInactive" xml:space="preserve">
-    <value>Belum ada paket aktif. Tukarkan kode aktivasi yang valid untuk memperbesar batas.</value>
-  </data>
-  <data name="CloudSync_UpgradeTitle" xml:space="preserve">
-    <value>Kode Peningkatan Kuota</value>
-  </data>
-  <data name="CloudSync_UploadDataTypeHeader" xml:space="preserve">
-    <value>Tipe data</value>
-  </data>
-  <data name="CloudSync_UploadFileDialogTitle" xml:space="preserve">
-    <value>Unggah Arsip Lokal</value>
-  </data>
-  <data name="CloudSync_UploadLocalBtn" xml:space="preserve">
-    <value>Unggah File Lokal</value>
-  </data>
-  <data name="CloudSync_UploadTypeChallengeOption" xml:space="preserve">
-    <value>Rekaman Tantangan</value>
-  </data>
-  <data name="CloudSync_UploadTypePlayTimeOption" xml:space="preserve">
-    <value>Catatan Waktu Bermain</value>
-  </data>
-  <data name="CloudSync_UploadTypeUiafOption" xml:space="preserve">
-    <value>Pencapaian</value>
-  </data>
-  <data name="CloudSync_UploadTypeUigfOption" xml:space="preserve">
-    <value>Riwayat Permohonan</value>
-  </data>
-  <data name="CloudSync_WindowTitle" xml:space="preserve">
-    <value>Arsip Cloud Astra Launcher</value>
-  </data>
-  <data name="CloudSync_NavHutao" xml:space="preserve">
-    <value>Hutao Cloud</value>
   </data>
   <data name="HutaoSync_SectionTitle" xml:space="preserve">
     <value>Hutao Cloud</value>
@@ -10151,96 +8152,6 @@ Detail: {0}</value>
   </data>
   <data name="HutaoSync_ErrSelectChallengeFirst" xml:space="preserve">
     <value>Pilih setidaknya satu catatan tantangan untuk diunggah</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentDefault" xml:space="preserve">
-    <value>Profil Pencapaian yang Sedang Aktif</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentNamedFormat" xml:space="preserve">
-    <value>Profil yang Sedang Aktif ({0})</value>
-  </data>
-  <data name="CloudSync_UiafTargetNamedFormat" xml:space="preserve">
-    <value>Profil Cadangan Lokal: {0}</value>
-  </data>
-  <data name="CloudSync_UiafTargetNewProfile" xml:space="preserve">
-    <value>Buat Profil Pencapaian Lokal Baru...</value>
-  </data>
-  <data name="CloudSync_UiafDefaultProfileName" xml:space="preserve">
-    <value>Profil Bawaan</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileEmptyErr" xml:space="preserve">
-    <value>Masukkan nama untuk profil pencapaian baru</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileExistsErr" xml:space="preserve">
-    <value>Profil pencapaian dengan nama ini sudah ada</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailed" xml:space="preserve">
-    <value>Gagal mengimpor arsip pencapaian. Periksa data arsip.</value>
-  </data>
-  <data name="CloudSync_UiafImportDialogTitle" xml:space="preserve">
-    <value>Impor Arsip Pencapaian ke Aplikasi</value>
-  </data>
-  <data name="CloudSync_UiafImportSummaryFormat" xml:space="preserve">
-    <value>Arsip cloud ini berisi {0} catatan pencapaian ({1} selesai). Pilih profil pencapaian lokal tujuan impor:</value>
-  </data>
-  <data name="CloudSync_UiafTargetHeader" xml:space="preserve">
-    <value>Profil Tujuan</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileHeader" xml:space="preserve">
-    <value>Nama Profil Baru</value>
-  </data>
-  <data name="CloudSync_UiafNewProfilePlaceholder" xml:space="preserve">
-    <value>Masukkan nama profil lokal baru</value>
-  </data>
-  <data name="CloudSync_UiafImportTip" xml:space="preserve">
-    <value>Penggabungan mempertahankan progres lebih tinggi dan pencapaian yang sudah selesai tanpa menimpa pencapaian yang ada.</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessTitle" xml:space="preserve">
-    <value>Pencapaian Diimpor</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessFormat" xml:space="preserve">
-    <value>Arsip cloud '{0}' berhasil diimpor ke profil lokal '{1}' dan memperbarui {2} pencapaian.</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailedTitle" xml:space="preserve">
-    <value>Impor Pencapaian Gagal</value>
-  </data>
-  <data name="CloudSync_UigfImportDialogTitle" xml:space="preserve">
-    <value>Impor Arsip Permohonan ke Aplikasi</value>
-  </data>
-  <data name="CloudSync_UigfImportSummary" xml:space="preserve">
-    <value>Pilih UID karakter untuk diimpor ke Riwayat Permohonan lokal Anda:</value>
-  </data>
-  <data name="CloudSync_UigfImportTip" xml:space="preserve">
-    <value>Catatan akan digabung rapi berdasarkan ID tanpa menghilangkan riwayat permohonan lokal Anda.</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessTitle" xml:space="preserve">
-    <value>Riwayat Permohonan Diimpor</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessFormat" xml:space="preserve">
-    <value>Menggabungkan {1} karakter ({2} catatan diproses, UID aktif {3}) dari arsip '{0}' ke Riwayat Permohonan lokal.</value>
-  </data>
-  <data name="CloudSync_UigfMergeFailedTitle" xml:space="preserve">
-    <value>Impor Riwayat Permohonan Gagal</value>
-  </data>
-  <data name="CloudSync_ImportConfirmBtn" xml:space="preserve">
-    <value>Impor</value>
-  </data>
-  <data name="CloudSync_AccountHutaoTitle" xml:space="preserve">
-    <value>Akun Hutao Cloud</value>
-  </data>
-  <data name="CloudSync_AccountHutaoDesc" xml:space="preserve">
-    <value>Masuk dan kelola akun Hutao Cloud Anda di sini. Menyimpan ke atau mengunggah dari arsip cloud tetap memerlukan masuk dan membuka kunci akun Sinkronisasi Cloud Astra Launcher.</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedOut" xml:space="preserve">
-    <value>Belum masuk ke Hutao Cloud</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedInFormat" xml:space="preserve">
-    <value>Masuk sebagai: {0}</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignInBtn" xml:space="preserve">
-    <value>Masuk</value>
-  </data>
-  <data name="CloudSync_AccountHutaoManageBtn" xml:space="preserve">
-    <value>Kelola</value>
   </data>
   <data name="HutaoSync_SubTabAccount" xml:space="preserve">
     <value>Akun Hutao</value>
@@ -11138,262 +9049,11 @@ Detail: {0}</value>
   <data name="CloudCredential_RemoveFailed" xml:space="preserve">
     <value>Kredensial gagal dihapus. Silakan coba lagi.</value>
   </data>
-  <data name="Checkin_MoveFailed" xml:space="preserve">
-    <value>Gagal menyimpan urutan check-in</value>
-  </data>
-  <data name="Checkin_MoveFailedMessage" xml:space="preserve">
-    <value>Urutan check-in baru gagal disimpan. Urutan sebelumnya telah dipulihkan.</value>
-  </data>
   <data name="PluginInstallWindowTitle" xml:space="preserve">
     <value>Pemasangan plugin</value>
   </data>
   <data name="PluginInstallWindowUninstallTitle" xml:space="preserve">
     <value>Penghapusan plugin</value>
-  </data>
-  <data name="MiyousheShop_Title" xml:space="preserve">
-    <value>Pusat Penukaran</value>
-  </data>
-  <data name="MiyousheShop_GameFilter" xml:space="preserve">
-    <value>Kategori item</value>
-  </data>
-  <data name="MiyousheShop_ResizeDetails" xml:space="preserve">
-    <value>Ubah lebar panel detail item</value>
-  </data>
-  <data name="MiyousheShop_SelectGoods" xml:space="preserve">
-    <value>Pilih item untuk melihat detailnya</value>
-  </data>
-  <data name="MiyousheShop_Notes" xml:space="preserve">
-    <value>Batas &amp; ketentuan penukaran</value>
-  </data>
-  <data name="MiyousheShop_OfficialGoods" xml:space="preserve">
-    <value>Lihat di toko resmi</value>
-  </data>
-  <data name="MiyousheShop_OfficialHistory" xml:space="preserve">
-    <value>Lihat riwayat penukaran resmi</value>
-  </data>
-  <data name="MiyousheShop_EmptyGoods" xml:space="preserve">
-    <value>Tidak ada item di kategori ini.</value>
-  </data>
-  <data name="MiyousheShop_Price" xml:space="preserve">
-    <value>{0:N0} Koin MiYou</value>
-  </data>
-  <data name="MiyousheShop_CoinUnit" xml:space="preserve">
-    <value>Koin MiYou</value>
-  </data>
-  <data name="MiyousheShop_Upcoming" xml:space="preserve">
-    <value>Segera hadir</value>
-  </data>
-  <data name="MiyousheShop_Unlimited" xml:space="preserve">
-    <value>Stok tidak terbatas</value>
-  </data>
-  <data name="MiyousheShop_Stock" xml:space="preserve">
-    <value>Tersisa {0:N0}</value>
-  </data>
-  <data name="MiyousheShop_SoldOut" xml:space="preserve">
-    <value>Habis terjual</value>
-  </data>
-  <data name="MiyousheShop_Unavailable" xml:space="preserve">
-    <value>Belum tersedia untuk ditukar</value>
-  </data>
-  <data name="MiyousheShop_BeijingTime" xml:space="preserve">
-    <value>{0:yyyy-MM-dd HH:mm:ss} Waktu Beijing</value>
-  </data>
-  <data name="MiyousheShop_CatalogOpening" xml:space="preserve">
-    <value>Dibuka {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_CatalogRestock" xml:space="preserve">
-    <value>Stok ulang {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_StartTime" xml:space="preserve">
-    <value>Mulai penukaran · Waktu Beijing</value>
-  </data>
-  <data name="MiyousheShop_NextBatchTime" xml:space="preserve">
-    <value>Batch berikutnya · Waktu Beijing</value>
-  </data>
-  <data name="MiyousheShop_EndTime" xml:space="preserve">
-    <value>Batas penukaran · Waktu Beijing</value>
-  </data>
-  <data name="MiyousheShop_NextBatchQuantity" xml:space="preserve">
-    <value>{0:N0} item di batch berikutnya</value>
-  </data>
-  <data name="MiyousheShop_Countdown" xml:space="preserve">
-    <value>Dimulai dalam {0} hr {1:00}:{2:00}:{3:00}</value>
-  </data>
-  <data name="MiyousheShop_Schedule" xml:space="preserve">
-    <value>Tukarkan otomatis saat dibuka</value>
-  </data>
-  <data name="MiyousheShop_Scheduled" xml:space="preserve">
-    <value>Rencana penukaran ditambahkan</value>
-  </data>
-  <data name="MiyousheShop_Remove" xml:space="preserve">
-    <value>Hapus</value>
-  </data>
-  <data name="MiyousheShop_Notification" xml:space="preserve">
-    <value>Rencana penukaran Koin MiYou</value>
-  </data>
-  <data name="MiyousheShop_LoadError" xml:space="preserve">
-    <value>Gagal memuat daftar item. Segarkan untuk mencoba lagi.</value>
-  </data>
-  <data name="MiyousheShop_DetailError" xml:space="preserve">
-    <value>Gagal memuat detail item. Segarkan untuk mencoba lagi.</value>
-  </data>
-  <data name="MiyousheShop_OpenError" xml:space="preserve">
-    <value>Tidak dapat membuka toko resmi. Buka Pusat Penukaran di aplikasi Miyoushe.</value>
-  </data>
-  <data name="MiyousheShop_Plans" xml:space="preserve">
-    <value>Rencana penukaran</value>
-  </data>
-  <data name="MiyousheShop_BackToGoods" xml:space="preserve">
-    <value>Kembali ke item</value>
-  </data>
-  <data name="MiyousheShop_CommunityGame" xml:space="preserve">
-    <value>Bagian komunitas</value>
-  </data>
-  <data name="MiyousheShop_AllGoods" xml:space="preserve">
-    <value>Semua item</value>
-  </data>
-  <data name="MiyousheShop_ExchangeNow" xml:space="preserve">
-    <value>Tukarkan sekarang</value>
-  </data>
-  <data name="MiyousheShop_PlanHint" xml:space="preserve">
-    <value>Rencana terjadwal akan mengirimkan permintaan untuk 1 item saat sesi dibuka. Pastikan Astra Launcher tetap berjalan atau berada di baki sistem.</value>
-  </data>
-  <data name="MiyousheShop_EmptyPlans" xml:space="preserve">
-    <value>Belum ada rencana penukaran.</value>
-  </data>
-  <data name="MiyousheShop_PlanPending" xml:space="preserve">
-    <value>Terjadwal</value>
-  </data>
-  <data name="MiyousheShop_PlanSubmitting" xml:space="preserve">
-    <value>Menyiapkan pengiriman</value>
-  </data>
-  <data name="MiyousheShop_PlanSucceeded" xml:space="preserve">
-    <value>Berhasil ditukar</value>
-  </data>
-  <data name="MiyousheShop_PlanFailed" xml:space="preserve">
-    <value>Penukaran gagal</value>
-  </data>
-  <data name="MiyousheShop_PlanVerification" xml:space="preserve">
-    <value>Perlu verifikasi manual</value>
-  </data>
-  <data name="MiyousheShop_PlanUnknown" xml:space="preserve">
-    <value>Hasil belum pasti. Periksa riwayat penukaran resmi Anda.</value>
-  </data>
-  <data name="MiyousheShop_PlanMissed" xml:space="preserve">
-    <value>Terlewat</value>
-  </data>
-  <data name="MiyousheShop_PlanReviewed" xml:space="preserve">
-    <value>Sudah diperiksa</value>
-  </data>
-  <data name="MiyousheShop_Target" xml:space="preserve">
-    <value>Tukarkan ke</value>
-  </data>
-  <data name="MiyousheShop_Confirm" xml:space="preserve">
-    <value>Konfirmasi</value>
-  </data>
-  <data name="MiyousheShop_Cancel" xml:space="preserve">
-    <value>Batal</value>
-  </data>
-  <data name="MiyousheShop_ConfirmItem" xml:space="preserve">
-    <value>Item: {0} × 1
-Biaya: {1}
-Akun: {2}</value>
-  </data>
-  <data name="MiyousheShop_ConfirmScheduled" xml:space="preserve">
-    <value>Penukaran akan dikirim otomatis pada {0:yyyy-MM-dd HH:mm:ss} Waktu Beijing.</value>
-  </data>
-  <data name="MiyousheShop_ConfirmImmediate" xml:space="preserve">
-    <value>Konfirmasi untuk mengirim penukaran ini ke Miyoushe.</value>
-  </data>
-  <data name="MiyousheShop_LoginRequired" xml:space="preserve">
-    <value>Pilih akun Miyoushe Tiongkok Daratan yang sudah masuk, atau masuk kembali.</value>
-  </data>
-  <data name="MiyousheShop_Unsupported" xml:space="preserve">
-    <value>Item ini harus ditukar di toko resmi Miyoushe.</value>
-  </data>
-  <data name="MiyousheShop_NoTarget" xml:space="preserve">
-    <value>Karakter tertaut atau alamat pengiriman yang dibutuhkan tidak ditemukan. Periksa di Miyoushe lalu coba lagi.</value>
-  </data>
-  <data name="MiyousheShop_LimitReached" xml:space="preserve">
-    <value>Akun ini telah mencapai batas penukaran item.</value>
-  </data>
-  <data name="MiyousheShop_LimitReachedLabel" xml:space="preserve">
-    <value>Batas penukaran tercapai</value>
-  </data>
-  <data name="MiyousheShop_RateLimited" xml:space="preserve">
-    <value>Frekuensi permintaan ke toko dibatasi.</value>
-  </data>
-  <data name="MiyousheShop_ManualVerification" xml:space="preserve">
-    <value>Selesaikan verifikasi manual di toko resmi.</value>
-  </data>
-  <data name="MiyousheShop_PrepareError" xml:space="preserve">
-    <value>Gagal menyiapkan penukaran. Periksa status masuk dan jaringan Anda.</value>
-  </data>
-  <data name="MiyousheShop_SaleChanged" xml:space="preserve">
-    <value>Status item atau waktu buka berubah. Segarkan untuk memastikan.</value>
-  </data>
-  <data name="MiyousheShop_Conflict" xml:space="preserve">
-    <value>Rencana sudah ada, sesi sudah lewat, atau ada penukaran yang perlu diperiksa.</value>
-  </data>
-  <data name="MiyousheShop_PlanError" xml:space="preserve">
-    <value>Gagal membaca atau menyimpan rencana penukaran.</value>
-  </data>
-  <data name="MiyousheShop_Resolve" xml:space="preserve">
-    <value>Tandai sudah diperiksa</value>
-  </data>
-  <data name="MiyousheShop_ResolveHint" xml:space="preserve">
-    <value>Periksa riwayat penukaran resmi Miyoushe dan pemotongan Koin MiYou terlebih dahulu. Konfirmasi akan membuka pembatasan pengiriman untuk item ini.</value>
-  </data>
-  <data name="MiyoushePendant_Open" xml:space="preserve">
-    <value>Ubah bingkai avatar</value>
-  </data>
-  <data name="MiyoushePendant_Hint" xml:space="preserve">
-    <value>Pilih bingkai avatar untuk pratinjau. Bingkai yang sudah dimiliki dapat langsung dipakai.</value>
-  </data>
-  <data name="MiyoushePendant_OwnedOnly" xml:space="preserve">
-    <value>Hanya yang dimiliki</value>
-  </data>
-  <data name="MiyoushePendant_Select" xml:space="preserve">
-    <value>Pilih bingkai avatar untuk pratinjau</value>
-  </data>
-  <data name="MiyoushePendant_Equip" xml:space="preserve">
-    <value>Gunakan bingkai ini</value>
-  </data>
-  <data name="MiyoushePendant_Equipped" xml:space="preserve">
-    <value>Sedang dipakai</value>
-  </data>
-  <data name="MiyoushePendant_Remove" xml:space="preserve">
-    <value>Lepas bingkai avatar</value>
-  </data>
-  <data name="MiyoushePendant_Author" xml:space="preserve">
-    <value>Pembuat: {0}</value>
-  </data>
-  <data name="MiyoushePendant_Remain" xml:space="preserve">
-    <value>Tersisa {0} hr {1} jam</value>
-  </data>
-  <data name="MiyoushePendant_Expired" xml:space="preserve">
-    <value>Kedaluwarsa</value>
-  </data>
-  <data name="MiyoushePendant_NotOwned" xml:space="preserve">
-    <value>Belum dimiliki</value>
-  </data>
-  <data name="MiyoushePendant_Updated" xml:space="preserve">
-    <value>Bingkai avatar diperbarui</value>
-  </data>
-  <data name="MiyoushePendant_Removed" xml:space="preserve">
-    <value>Bingkai avatar dilepas</value>
-  </data>
-  <data name="MiyoushePendant_LoginRequired" xml:space="preserve">
-    <value>Pilih akun Miyoushe yang sudah masuk terlebih dahulu</value>
-  </data>
-  <data name="MiyoushePendant_LoadError" xml:space="preserve">
-    <value>Gagal memuat bingkai avatar. Coba lagi nanti.</value>
-  </data>
-  <data name="MiyoushePendant_UpdateError" xml:space="preserve">
-    <value>Gagal memperbarui bingkai avatar. Coba lagi nanti.</value>
-  </data>
-  <data name="MiyoushePendant_Empty" xml:space="preserve">
-    <value>Tidak ada bingkai avatar yang tersedia.</value>
   </data>
   <data name="Settings_SslCheck_Title" xml:space="preserve">
     <value>Pemeriksaan sertifikat SSL</value>
@@ -11406,12 +9066,6 @@ Akun: {2}</value>
   </data>
   <data name="SslCheck_DialogTitle" xml:space="preserve">
     <value>Verifikasi Sertifikat SSL</value>
-  </data>
-  <data name="SslCheck_CheckingInitial" xml:space="preserve">
-    <value>Mengumpulkan dan mengelompokkan alamat HTTPS berdasarkan domain...</value>
-  </data>
-  <data name="SslCheck_CheckingProgress" xml:space="preserve">
-    <value>Mengurai dan memverifikasi domain unik ({0}/{1}): {2}</value>
   </data>
   <data name="SslCheck_NoEndpoints" xml:space="preserve">
     <value>Tidak ditemukan domain HTTPS yang valid.</value>
@@ -11609,9 +9263,6 @@ Gagal memuat bio.</value>
   </data>
   <data name="Account_InvalidLoginRelogin" xml:space="preserve">
     <value>Informasi masuk tidak valid. Silakan masuk kembali ke akun komunitas Anda.</value>
-  </data>
-  <data name="Account_MissingHoyolabUidCookie" xml:space="preserve">
-    <value>HoYoLAB UID tidak ditemukan di dalam Cookie</value>
   </data>
   <data name="Account_Removed" xml:space="preserve">
     <value>Akun komunitas telah dihapus.</value>
@@ -11890,12 +9541,6 @@ Lanjutkan?</value>
   <data name="Cache_EmptyDownloadedFile" xml:space="preserve">
     <value>File cache yang diunduh kosong.</value>
   </data>
-  <data name="Checkin_Game_hk4e_cn" xml:space="preserve">
-    <value>Genshin Impact</value>
-  </data>
-  <data name="CheckinCalendar_MonthTitle_Format" xml:space="preserve">
-    <value>Kalender Absen Bulan {0}</value>
-  </data>
   <data name="CloudCredential_AddUidCapturedTitle_Format" xml:space="preserve">
     <value>Tambah Kredensial Cloud Gaming - {0} (Terekam)</value>
   </data>
@@ -11931,18 +9576,6 @@ Lanjutkan?</value>
   </data>
   <data name="Common_Warning" xml:space="preserve">
     <value>Peringatan</value>
-  </data>
-  <data name="CommunityPage_AccountNickname_Format" xml:space="preserve">
-    <value>Nama Panggilan Akun: {0}</value>
-  </data>
-  <data name="CommunityPage_WelcomeDesc" xml:space="preserve">
-    <value>Forum ini didirikan bersama oleh CodeCubist dan Vanilla serta dihosting melalui Astra Launcher.
-
-Berbeda dengan Saluran QQ maupun Miyoushe, forum ini tidak dibuat untuk menggantikannya—tujuannya membantu pemain berbagi dengan lebih mudah dan mendapatkan jawaban lebih cepat. Silakan bagikan konten game, tanyakan apa pun tentang launcher, atau ceritakan keseharian Anda selama mematuhi aturan komunitas.
-
-Kami juga mengumumkan pembaruan perangkat lunak di sini, dan Anda dapat berbincang langsung dengan para pengembang kami.
-
-Situs ini masih dalam masa uji coba; jika hasilnya baik, kami berencana membangun ulang dan meluncurkannya secara resmi.</value>
   </data>
   <data name="ControlPanel_SecurityTipTitle" xml:space="preserve">
     <value>Pemberitahuan Keamanan</value>
@@ -12387,9 +10020,6 @@ Pengguna Global tetap dapat mengimpor riwayat permohonan melalui "Ambil via URL"
   <data name="HighCpuUsage_SampleUsage_Format" xml:space="preserve">
     <value>Penggunaan CPU sampel terbaru: {0:F1}%</value>
   </data>
-  <data name="HoyolabCheckin_Title" xml:space="preserve">
-    <value>Check-in Otomatis HoYoLAB</value>
-  </data>
   <data name="Inventory_ApiRequestFailed" xml:space="preserve">
     <value>Permintaan API inventori gagal. Periksa status masuk dan otorisasi untuk karakter ini.</value>
   </data>
@@ -12404,9 +10034,6 @@ Pengguna Global tetap dapat mengimpor riwayat permohonan melalui "Ambil via URL"
   </data>
   <data name="Inventory_LoginRequired" xml:space="preserve">
     <value>Silakan masuk ke akun Miyoushe terlebih dahulu</value>
-  </data>
-  <data name="Inventory_RequestingMiyoushe" xml:space="preserve">
-    <value>Meminta data ke Miyoushe...</value>
   </data>
   <data name="Inventory_SyncFailed_Format" xml:space="preserve">
     <value>Sinkronisasi gagal: {0}</value>
@@ -12525,12 +10152,6 @@ Pengguna Global tetap dapat mengimpor riwayat permohonan melalui "Ambil via URL"
   <data name="LoginQR_ScanRejected" xml:space="preserve">
     <value>Permintaan pemindaian ditolak</value>
   </data>
-  <data name="LoginQR_ScanWithMiyoushe" xml:space="preserve">
-    <value>Pindai kode QR dengan aplikasi Miyoushe</value>
-  </data>
-  <data name="LoginQR_ScanWithMiyousheOrGame" xml:space="preserve">
-    <value>Pindai kode QR dengan Miyoushe atau di dalam game</value>
-  </data>
   <data name="LoginQR_SendCaptchaException_Format" xml:space="preserve">
     <value>Kesalahan pengiriman: {0}</value>
   </data>
@@ -12557,63 +10178,6 @@ Pengguna Global tetap dapat mengimpor riwayat permohonan melalui "Ambil via URL"
   </data>
   <data name="MapPage_TopMostOn" xml:space="preserve">
     <value>Selalu di Atas (Aktif)</value>
-  </data>
-  <data name="Miyoushe_CommentLengthLimit" xml:space="preserve">
-    <value>Komentar harus terdiri dari 1 hingga 1000 karakter</value>
-  </data>
-  <data name="Miyoushe_DeviceIdentityIncomplete" xml:space="preserve">
-    <value>Identitas perangkat akun Miyoushe tidak lengkap</value>
-  </data>
-  <data name="Miyoushe_InteractiveFallback" xml:space="preserve">
-    <value>[Konten interaktif: lihat di postingan asli]</value>
-  </data>
-  <data name="Miyoushe_InvalidId" xml:space="preserve">
-    <value>ID Miyoushe tidak valid</value>
-  </data>
-  <data name="Miyoushe_LibraryLoadFailedIO" xml:space="preserve">
-    <value>Gagal membaca file favorit lokal (file asli dipertahankan). Perbaiki lalu buka ulang jendela.</value>
-  </data>
-  <data name="Miyoushe_LoginCnAccountFirst" xml:space="preserve">
-    <value>Masuk ke akun Miyoushe Tiongkok Daratan di pengaturan Akun terlebih dahulu, lalu pilih akun tersebut</value>
-  </data>
-  <data name="Miyoushe_NoPendingVerify" xml:space="preserve">
-    <value>Tidak ada verifikasi yang tertunda</value>
-  </data>
-  <data name="Miyoushe_PostUnavailable" xml:space="preserve">
-    <value>Konten postingan tidak tersedia</value>
-  </data>
-  <data name="Miyoushe_RateLimitedManual" xml:space="preserve">
-    <value>Batas permintaan tercapai. Coba lagi secara manual nanti.</value>
-  </data>
-  <data name="Miyoushe_RateLimitedWait_Format" xml:space="preserve">
-    <value>Batas permintaan tercapai. Tunggu {0} detik sebelum mencoba lagi.</value>
-  </data>
-  <data name="Miyoushe_ReloginRequired" xml:space="preserve">
-    <value>Silakan masuk kembali ke akun Miyoushe Anda</value>
-  </data>
-  <data name="Miyoushe_ResponseTooLarge" xml:space="preserve">
-    <value>Muatan respons terlalu besar</value>
-  </data>
-  <data name="Miyoushe_SecurityVerifyRequired" xml:space="preserve">
-    <value>Miyoushe memerlukan verifikasi keamanan</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertainIO" xml:space="preserve">
-    <value>Hasil pengiriman komentar belum pasti. Periksa postingan asli terlebih dahulu agar tidak terkirim ganda.</value>
-  </data>
-  <data name="Miyoushe_UnrecognizedResponse" xml:space="preserve">
-    <value>Miyoushe mengembalikan respons yang tidak dikenali</value>
-  </data>
-  <data name="Miyoushe_VerifyFailedRetry" xml:space="preserve">
-    <value>Verifikasi gagal. Silakan coba lagi.</value>
-  </data>
-  <data name="Miyoushe_VerifyNoCaptchaProvided" xml:space="preserve">
-    <value>Layanan tidak menyediakan CAPTCHA yang valid. Selesaikan verifikasi di halaman resmi Miyoushe.</value>
-  </data>
-  <data name="Miyoushe_VerifyParamsIncomplete" xml:space="preserve">
-    <value>Parameter verifikasi tidak lengkap. Selesaikan verifikasi di halaman resmi Miyoushe.</value>
-  </data>
-  <data name="Miyoushe_VoteInteractiveFallback" xml:space="preserve">
-    <value>[Jajak pendapat: ikuti di postingan asli]</value>
   </data>
   <data name="ModTrust_AdminRequiredInstall" xml:space="preserve">
     <value>Hak administrator diperlukan untuk memasang sertifikat</value>
@@ -12755,9 +10319,6 @@ Pengguna Global tetap dapat mengimpor riwayat permohonan melalui "Ambil via URL"
   </data>
   <data name="ModTrust_Policy_AnyEku" xml:space="preserve">
     <value>Sertifikat mengandung OID anyExtendedKeyUsage</value>
-  </data>
-  <data name="ModTrust_Policy_CabForumOid_Format" xml:space="preserve">
-    <value>Sertifikat mengandung OID kebijakan CA/Browser Forum ({0}, mencakup kebijakan EV)</value>
   </data>
   <data name="ModTrust_Policy_IsCa" xml:space="preserve">
     <value>Sertifikat penanda tangan adalah sertifikat CA</value>
@@ -12944,9 +10505,6 @@ Pengguna Global tetap dapat mengimpor riwayat permohonan melalui "Ambil via URL"
   </data>
   <data name="ServiceOverview_Title" xml:space="preserve">
     <value>Ikhtisar Status Layanan</value>
-  </data>
-  <data name="Settings_CloudCheckinNoteDesc" xml:space="preserve">
-    <value>Check-in cloud gaming memerlukan kredensial cloud gaming untuk akun terkait; jika tidak ada, check-in akan dilewati.</value>
   </data>
   <data name="Settings_CpuWarningDisabledDesc" xml:space="preserve">
     <value>Saat dinonaktifkan, launcher tidak akan lagi memberi peringatan selama penggunaan CPU tinggi berkepanjangan. Jika mengalami tersendat, panas berlebih, atau boros baterai, pantau dan laporkan masalahnya.</value>

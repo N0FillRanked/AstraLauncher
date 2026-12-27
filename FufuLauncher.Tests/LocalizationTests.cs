@@ -3,7 +3,6 @@ using System.Text.Json;
 using System.Text.RegularExpressions;
 using System.Xml.Linq;
 using FufuLauncher.Helpers;
-using FufuLauncher.Services.MiHoYo.Networking;
 using FufuLauncher.ViewModels;
 using Xunit;
 
@@ -45,18 +44,7 @@ public sealed class LocalizationTests
         Assert.Equal(expected, LanguagePreferenceResolver.Resolve(AppLanguage.Default, [systemPreference]));
     }
 
-    [Theory]
-    [InlineData("vi-VN", "vi-vn", "vi-vn,en-US;q=0.8,en;q=0.7")]
-    [InlineData("vi", "vi-vn", "vi-vn,en-US;q=0.8,en;q=0.7")]
-    [InlineData("en-US", "zh-cn", "zh-CN,en-US;q=0.8")]
-    [InlineData("zh-CN", "zh-cn", "zh-CN,en-US;q=0.8")]
-    [InlineData("ja-JP", "zh-cn", "zh-CN,en-US;q=0.8")]
-    [InlineData(null, "zh-cn", "zh-CN,en-US;q=0.8")]
-    public void HoyolabLanguageHelperUsesVietnameseOnlyForVietnamese(string? culture, string expectedLang, string expectedAccept)
-    {
-        Assert.Equal(expectedLang, HoyolabLanguageHelper.GetLanguageCode(culture));
-        Assert.Equal(expectedAccept, HoyolabLanguageHelper.GetAcceptLanguage(culture));
-    }
+
 
     [Fact]
     public void OnlyVietnameseChangesAnnouncementFontAndResourceFallbacks()
@@ -71,33 +59,7 @@ public sealed class LocalizationTests
         }
     }
 
-    [Fact]
-    public void OnlyLocalizedHoyolabRequestsOptIntoVietnamese()
-    {
-        try
-        {
-            foreach (var language in Enum.GetValues<AppLanguage>())
-            {
-                ResourceExtensions.CurrentCulture = LanguagePreferenceResolver.Resolve(language, []);
-                bool vi = language == AppLanguage.vi;
-                using var request = new HttpRequestMessage();
-                MiHoYoHeaderFactory.ApplyHoyolabWebHeaders(request, "", "device", includeDs: false,
-                    language: HoyolabLanguageHelper.GetLanguageCode());
-                Assert.Equal(vi ? "vi-vn" : "zh-cn", Assert.Single(request.Headers.GetValues("x-rpc-language")));
-                Assert.Equal(vi ? "vi-vn,en-US;q=0.8,en;q=0.7" : "zh-CN,en-US;q=0.8",
-                    HoyolabLanguageHelper.GetAcceptLanguage());
 
-                using var unlocalized = new HttpRequestMessage();
-                MiHoYoHeaderFactory.ApplyHoyolabWebHeaders(unlocalized, "", "device", includeDs: false);
-                Assert.Equal("zh-cn", Assert.Single(unlocalized.Headers.GetValues("x-rpc-language")));
-                Assert.False(unlocalized.Headers.Contains("Accept-Language"));
-            }
-        }
-        finally
-        {
-            ResourceExtensions.CurrentCulture = null;
-        }
-    }
 
     [Fact]
     public void LauncherVietnameseReswMatchesEnUsKeysPlaceholdersAndNfc()
@@ -120,26 +82,7 @@ public sealed class LocalizationTests
         }
     }
 
-    [Fact]
-    public void UpdaterVietnameseReswMatchesEnUsAndZhCnKeysAndPlaceholders()
-    {
-        var en = LoadResw(Path.Combine(RepoRoot, "UpdateFufuLauncher", "Strings", "en-US", "Resources.resw"));
-        var zh = LoadResw(Path.Combine(RepoRoot, "UpdateFufuLauncher", "Strings", "zh-CN", "Resources.resw"));
-        var vi = LoadResw(Path.Combine(RepoRoot, "UpdateFufuLauncher", "Strings", "vi-VN", "Resources.resw"));
 
-        Assert.Equal(en.Count, zh.Count);
-        Assert.Equal(en.Count, vi.Count);
-
-        foreach (var (key, enVal) in en)
-        {
-            Assert.True(vi.TryGetValue(key, out var viVal), $"Missing updater vi-VN key: {key}");
-            Assert.True(viVal.IsNormalized(NormalizationForm.FormC), $"Non-NFC string in updater vi-VN key: {key}");
-
-            var enPh = PlaceholderRegex.Matches(enVal).Select(m => m.Value).OrderBy(x => x, StringComparer.Ordinal).ToArray();
-            var viPh = PlaceholderRegex.Matches(viVal).Select(m => m.Value).OrderBy(x => x, StringComparer.Ordinal).ToArray();
-            Assert.Equal(enPh, viPh);
-        }
-    }
 
     [Fact]
     public void VietnameseAchievementsCoverEveryBundledCategoryAndStage()

@@ -20,29 +20,7 @@ public sealed partial class MainWindow
 {
     #region Network & System Messages
 
-    private void OnNetworkStatusChanged(object? sender, NetworkStatusChangedEventArgs e)
-    {
-        if (!_isMainUiLoaded) return;
 
-        var msg = "";
-        var icon = "";
-        var color = Colors.White;
-
-        if (e.IsNetworkLost)
-        {
-            msg = "NetDisconnected".GetLocalized();
-            icon = "\uEB55";
-            color = Colors.OrangeRed;
-        }
-        else if (e.IsProxyNewlyEnabled)
-        {
-            msg = "NetProxyWarning".GetLocalized();
-            icon = "\uE12B";
-            color = Colors.DodgerBlue;
-        }
-
-        ShowAutoDismissMessage(msg, icon, color);
-    }
 
     private void ShowAutoDismissMessage(string message, string iconGlyph, Color iconColor)
     {
@@ -142,23 +120,14 @@ public sealed partial class MainWindow
                         XamlRoot = rootElement.XamlRoot,
                         Title = "VcRuntimeMissingTitle".GetLocalized(),
                         Content = "VcRuntimeMissingContent".GetLocalized(),
-                        PrimaryButtonText = "GoToDownload".GetLocalized(),
                         SecondaryButtonText = "DontRemindAgain".GetLocalized(),
                         CloseButtonText = "IgnoreWarning".GetLocalized(),
-                        DefaultButton = ContentDialogButton.Primary
+                        DefaultButton = ContentDialogButton.Close
                     };
 
                     var result = await dialog.ShowAsync();
 
-                    if (result == ContentDialogResult.Primary)
-                    {
-                        Process.Start(new ProcessStartInfo
-                        {
-                            FileName = ApiEndpoints.VcRedistDownloadUrl,
-                            UseShellExecute = true
-                        });
-                    }
-                    else if (result == ContentDialogResult.Secondary)
+                    if (result == ContentDialogResult.Secondary)
                     {
                         File.Create(ignoreFilePath).Dispose();
                     }

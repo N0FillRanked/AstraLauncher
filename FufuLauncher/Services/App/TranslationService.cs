@@ -16,7 +16,6 @@ public sealed class TranslationService
     private static readonly Lazy<TranslationService> _instance = new(() => new TranslationService());
     public static TranslationService Instance => _instance.Value;
 
-    private readonly HttpClient _httpClient = new();
     private const int MaxCharsPerRequest = 500;
 
     private readonly ConcurrentDictionary<string, string> _cache = new();
@@ -203,73 +202,11 @@ public sealed class TranslationService
         return translated;
     }
 
-    public async Task<(string Text, bool Succeeded)> TryTranslateTextAsync(
+    public Task<(string Text, bool Succeeded)> TryTranslateTextAsync(
         string text, string langPair, CancellationToken ct = default)
     {
-        if (string.IsNullOrWhiteSpace(text))
-            return (text, true);
-
-        var cacheKey = $"{langPair}:{text.GetHashCode():X8}:{text.Length}";
-        if (_cache.TryGetValue(cacheKey, out var cached))
-            return (cached, true);
-
-        try
-        {
-            var encodedText = Uri.EscapeDataString(text);
-            var url = ApiEndpoints.GetMyMemoryTranslateRequestUrl(encodedText, langPair);
-
-            var response = await _httpClient.GetAsync(url, ct);
-            if (!response.IsSuccessStatusCode)
-            {
-                DebugLog.Info("TranslationService", $"[Translation] API returned {response.StatusCode}");
-                return (text, false);
-            }
-
-            var json = await response.Content.ReadAsStringAsync(ct);
-            using var doc = JsonDocument.Parse(json);
-            var root = doc.RootElement;
-
-            if (!HasUsableResponseStatus(root))
-            {
-                DebugLog.Info("TranslationService", "[Translation] API returned a non-200 responseStatus");
-                return (text, false);
-            }
-
-            if (root.TryGetProperty("responseData", out var responseData) &&
-                responseData.TryGetProperty("translatedText", out var translatedText))
-            {
-                var result = translatedText.GetString();
-                if (!string.IsNullOrWhiteSpace(result))
-                {
-                    _cache[cacheKey] = result;
-                    return (result, true);
-                }
-            }
-
-            return (text, false);
-        }
-        catch (OperationCanceledException)
-        {
-            throw;
-        }
-        catch (Exception ex)
-        {
-            DebugLog.Info("TranslationService", $"[Translation] Error: {ex.Message}");
-            return (text, false);
-        }
-    }
-
-    private static bool HasUsableResponseStatus(JsonElement root)
-    {
-        if (!root.TryGetProperty("responseStatus", out var status))
-            return true;
-
-        return status.ValueKind switch
-        {
-            JsonValueKind.Number => status.TryGetInt32(out var code) && code == 200,
-            JsonValueKind.String => int.TryParse(status.GetString(), out var code) && code == 200,
-            _ => false
-        };
+        ct.ThrowIfCancellationRequested();
+        return Task.FromResult((text, string.IsNullOrWhiteSpace(text)));
     }
 
     public async Task<string> TranslateParagraphAsync(string paragraph, string langPair, CancellationToken ct = default)

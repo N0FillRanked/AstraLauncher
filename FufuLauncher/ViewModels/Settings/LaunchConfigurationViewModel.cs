@@ -13,8 +13,6 @@ public partial class LaunchConfigurationViewModel : ObservableObject
 {
     private readonly ILocalSettingsService _localSettingsService;
     private readonly IGameLauncherService _gameLauncherService;
-    private readonly AccountManager _accountManager;
-    private readonly Services.AuthTicket.IAuthTicketService _authTicketService;
     private readonly DispatcherQueue _dispatcherQueue;
     private bool _isInitializing = true;
     private bool _isLoadingLaunchParams;
@@ -40,7 +38,6 @@ public partial class LaunchConfigurationViewModel : ObservableObject
     [ObservableProperty] private InjectionModuleItem? _selectedInjectionModule;
     [ObservableProperty] private bool _isPluginConflictCheckEnabled = true;
     [ObservableProperty] private bool _isPluginConflictMainDllOnly = true;
-    [ObservableProperty] private bool _isUsingHoyolabAccount;
     [ObservableProperty] private bool _isRedeemCodeNotificationEnabled = true;
     [ObservableProperty] private bool _isReady;
 
@@ -74,13 +71,10 @@ public partial class LaunchConfigurationViewModel : ObservableObject
     }
 
     public LaunchConfigurationViewModel(ILocalSettingsService localSettingsService,
-        IGameLauncherService gameLauncherService, AccountManager accountManager,
-        Services.AuthTicket.IAuthTicketService authTicketService)
+        IGameLauncherService gameLauncherService)
     {
         _localSettingsService = localSettingsService;
         _gameLauncherService = gameLauncherService;
-        _accountManager = accountManager;
-        _authTicketService = authTicketService;
         _dispatcherQueue = App.MainWindow.DispatcherQueue;
         ResetGameExeNameCommand = new AsyncRelayCommand(ResetGameExeNameAsync);
         SetResolutionPresetCommand = new RelayCommand<string>(value =>
@@ -129,8 +123,6 @@ public partial class LaunchConfigurationViewModel : ObservableObject
             SelectedInjectionModule = InjectionModules.FirstOrDefault(item => item.Id == module?.ToString())
                                       ?? InjectionModules[0];
 
-            var hoyolab = await _localSettingsService.ReadSettingAsync("UsingHoyolabAccount");
-            IsUsingHoyolabAccount = hoyolab != null && Convert.ToBoolean(hoyolab);
             var redeem = await _localSettingsService.ReadSettingAsync("IsRedeemCodeNotificationEnabled");
             IsRedeemCodeNotificationEnabled = redeem == null || Convert.ToBoolean(redeem);
             var conflict = await _localSettingsService.ReadSettingAsync(PluginConflictSettings.CheckEnabledKey);

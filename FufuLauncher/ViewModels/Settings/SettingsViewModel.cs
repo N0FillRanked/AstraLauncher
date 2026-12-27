@@ -72,8 +72,6 @@ public partial class SettingsViewModel : ObservableRecipient
     public bool IsPreviewBuild => AppVersionHelper.IsPreviewBuild;
     [ObservableProperty] private ServerType _selectedServer;
     [ObservableProperty] private bool _isBackgroundEnabled = true;
-    [ObservableProperty] private bool _isRandomBackgroundEnabled;
-    [ObservableProperty] private RandomBackgroundType _randomBackgroundType = RandomBackgroundType.All;
     [ObservableProperty] private AppLanguage _selectedLanguage;
     [ObservableProperty] private bool _minimizeToTray;
     [ObservableProperty] private bool _isStartupEnabled;
@@ -163,7 +161,6 @@ public partial class SettingsViewModel : ObservableRecipient
     [ObservableProperty] private double _gameCheckinTextOpacity = 1.0;
 
     [ObservableProperty] private WindowBackdropType _currentWindowBackdrop;
-    [ObservableProperty] private string _webView2CacheSize;
     [ObservableProperty] private bool _isAutoCheckinEnabled;
 
     [ObservableProperty] private bool _isShowPresetCardEnabled;
@@ -174,12 +171,9 @@ public partial class SettingsViewModel : ObservableRecipient
     [ObservableProperty] private bool _showWidgetPlayerRole = true;
     [ObservableProperty] private bool _showWidgetDailyNoteWindow = true;
     [ObservableProperty] private bool _showWidgetVideo = true;
-    [ObservableProperty] private bool _showWidgetBBS = true;
 
     [ObservableProperty] private AppProcessPriority _appProcessPriority;
 
-    [ObservableProperty] private string _customBackgroundApiUrl = "";
-    [ObservableProperty] private string _currentBackgroundApiUrl = "";
 
     [ObservableProperty] private string _launchButtonOverlayColor = "#0078D7";
     [ObservableProperty] private bool _isCpuUsageWarningEnabled = true;
@@ -223,29 +217,7 @@ public partial class SettingsViewModel : ObservableRecipient
         get;
     } = new();
 
-    [ObservableProperty] private bool _isGameCheckinEnabled = true;
-    [ObservableProperty] private ObservableCollection<CheckinGameItem> _checkinGames = new();
 
-    [ObservableProperty]
-    [NotifyPropertyChangedFor(nameof(CheckinOptionsCaption), nameof(CanEditCheckinOptions),
-        nameof(CanEditCheckinGames))]
-    private bool _isBatchCheckinEnabled;
-
-    [ObservableProperty] private bool _isCommunityCheckinEnabled = true;
-    [ObservableProperty] private bool _isCloudGameCheckinEnabled;
-    [ObservableProperty] private ObservableCollection<CheckinAccountItem> _checkinAccounts = new();
-
-    [ObservableProperty]
-    [NotifyPropertyChangedFor(nameof(CheckinOptionsCaption), nameof(CanEditCheckinOptions),
-        nameof(CanEditCheckinGames))]
-    private CheckinAccountItem? _selectedCheckinAccount;
-
-    [ObservableProperty] private bool _isLoadingCheckinAccounts;
-
-    public IAsyncRelayCommand ClearWebView2CacheCommand
-    {
-        get;
-    }
 
     public ICommand SwitchThemeCommand
     {
@@ -293,11 +265,6 @@ public partial class SettingsViewModel : ObservableRecipient
         get;
     }
 
-    public IAsyncRelayCommand ResetBackgroundApiCommand
-    {
-        get;
-    }
-
     public IAsyncRelayCommand ResetLaunchButtonOverlayColorCommand
     {
         get;
@@ -313,7 +280,6 @@ public partial class SettingsViewModel : ObservableRecipient
         get;
     }
 
-    private static string? _cachedWebView2CacheSize;
 
     private bool _isUpdatingDailyNote;
 
@@ -358,10 +324,7 @@ public partial class SettingsViewModel : ObservableRecipient
         ClearStartupSoundCommand = new AsyncRelayCommand(ClearStartupSound);
         ElementTheme = _themeSelectorService.Theme;
         _versionDescription = GetVersionDescription();
-        ClearWebView2CacheCommand = new AsyncRelayCommand(ClearWebView2CacheAsync);
-        UpdateWebView2CacheSizeAsync();
         ClearCustomBackgroundCommand = new AsyncRelayCommand(ClearCustomBackgroundAsync);
-        ResetBackgroundApiCommand = new AsyncRelayCommand(ResetBackgroundApiAsync);
         ResetCpuUsageWarningSettingsCommand = new AsyncRelayCommand(ResetCpuUsageWarningSettingsAsync);
 
         ResetLaunchButtonOverlayColorCommand = new AsyncRelayCommand(ResetLaunchButtonOverlayColorAsync);
@@ -370,11 +333,6 @@ public partial class SettingsViewModel : ObservableRecipient
         WeakReferenceMessenger.Default.Register<TextStyleChangedMessage>(this, (r, m) =>
         {
             _dispatcherQueue.TryEnqueue(ApplyAutoThemeColorPreview);
-        });
-
-        WeakReferenceMessenger.Default.Register<CloudCredentialUpdatedMessage>(this, (r, m) =>
-        {
-            _dispatcherQueue.TryEnqueue(() => ApplyCloudCredentialState(m));
         });
 
         SwitchThemeCommand = new RelayCommand<ElementTheme>(async (param) =>

@@ -4,7 +4,6 @@ Licensed under the MIT License.
 */
 
 using System.Diagnostics;
-using System.Net.Http.Headers;
 using System.Text.Json;
 using CommunityToolkit.Mvvm.Messaging;
 using FufuLauncher.Constants;
@@ -23,7 +22,6 @@ namespace FufuLauncher.Services
 
         private const int RequestTimeoutSeconds = 15;
 
-        private static readonly HttpClient Http = new() { Timeout = TimeSpan.FromSeconds(RequestTimeoutSeconds) };
 
         private readonly ILocalSettingsService _localSettings;
         private readonly LightweightPluginService _lightweightPlugin;
@@ -372,35 +370,17 @@ namespace FufuLauncher.Services
 
         private static async Task<bool?> FetchStatusAsync()
         {
-            var json = await FetchJsonAsync(ApiEndpoints.ConstraintStatusUrl);
+            var json = await ReadLocalConstraintAsync();
             return string.IsNullOrEmpty(json) ? null : ParseStatus(json);
         }
 
         private static async Task<string> FetchDialogTextAsync()
         {
-            var json = await FetchJsonAsync(ApiEndpoints.ConstraintDialogUrl);
+            var json = await ReadLocalConstraintAsync();
             return string.IsNullOrEmpty(json) ? string.Empty : ParseDialogText(json);
         }
 
-        private static async Task<string> FetchJsonAsync(string url)
-        {
-            try
-            {
-                using var request = new HttpRequestMessage(HttpMethod.Get, url);
-                request.Headers.UserAgent.ParseAdd("FufuLauncher");
-                request.Headers.CacheControl = new CacheControlHeaderValue { NoCache = true };
-
-                using var response = await Http.SendAsync(request);
-                if (!response.IsSuccessStatusCode) return string.Empty;
-
-                return await response.Content.ReadAsStringAsync();
-            }
-            catch (Exception ex)
-            {
-                DebugLog.Info("ConstraintService", $"[PolicyConstraint] Request failed {url}: {ex.Message}");
-                return string.Empty;
-            }
-        }
+        private static Task<string> ReadLocalConstraintAsync() => Task.FromResult(string.Empty);
 
         private static bool? ParseStatus(string json)
         {

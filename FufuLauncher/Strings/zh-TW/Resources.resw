@@ -265,9 +265,6 @@
   <data name="SectionStartupSound" xml:space="preserve">
     <value>啟動音效</value>
   </data>
-  <data name="SectionCheckinSettings" xml:space="preserve">
-    <value>簽到設定</value>
-  </data>
   <data name="SectionAdvancedOptions" xml:space="preserve">
     <value>進階選項</value>
   </data>
@@ -361,9 +358,6 @@
   <data name="HideGameNewsCard" xml:space="preserve">
     <value>隱藏遊戲資訊卡片</value>
   </data>
-  <data name="HideCheckinCard" xml:space="preserve">
-    <value>隱藏簽到卡片</value>
-  </data>
   <data name="ShowPresetCard" xml:space="preserve">
     <value>顯示快速預設卡片</value>
   </data>
@@ -393,9 +387,6 @@
   </data>
   <data name="WidgetVideo" xml:space="preserve">
     <value>顯示影片資源庫</value>
-  </data>
-  <data name="WidgetBBS" xml:space="preserve">
-    <value>顯示戰績資訊</value>
   </data>
   <data name="LaunchButtonBgColorTitle" xml:space="preserve">
     <value>啟動按鈕背景色彩</value>
@@ -480,9 +471,6 @@
   </data>
   <data name="LaunchBtnTextColorTitle" xml:space="preserve">
     <value>啟動按鈕文字色彩與不透明度</value>
-  </data>
-  <data name="CheckinTextColorTitle" xml:space="preserve">
-    <value>遊戲簽到文字色彩與不透明度</value>
   </data>
   <data name="AppLangTitle" xml:space="preserve">
     <value>應用程式顯示語言</value>
@@ -754,18 +742,6 @@
   <data name="ClearAudioFile" xml:space="preserve">
     <value>清除音訊檔案</value>
   </data>
-  <data name="GameCheckin" xml:space="preserve">
-    <value>遊戲簽到</value>
-  </data>
-  <data name="GameCheckinCaption" xml:space="preserve">
-    <value>領取米遊社每日簽到獎勵（原石、摩拉等）。可在下方選擇同時簽到的其他遊戲</value>
-  </data>
-  <data name="CommunityCheckin" xml:space="preserve">
-    <value>社群簽到</value>
-  </data>
-  <data name="CommunityCheckinCaption" xml:space="preserve">
-    <value>在米遊社原神版區打卡，獲取米遊幣</value>
-  </data>
   <data name="Like" xml:space="preserve">
     <value>按讚</value>
   </data>
@@ -774,24 +750,6 @@
   </data>
   <data name="Share" xml:space="preserve">
     <value>分享</value>
-  </data>
-  <data name="CloudGameCheckin" xml:space="preserve">
-    <value>雲端遊戲簽到</value>
-  </data>
-  <data name="CloudGameCheckinCaption" xml:space="preserve">
-    <value>領取雲端遊戲簽到獎勵，需在下方帳號清單右側加入雲端遊戲登入憑證</value>
-  </data>
-  <data name="AutoCheckinOnLaunch" xml:space="preserve">
-    <value>啟動時自動簽到</value>
-  </data>
-  <data name="AutoCheckinCaption" xml:space="preserve">
-    <value>開啟後，將在應用程式啟動時自動偵測並在未簽到時執行簽到</value>
-  </data>
-  <data name="BatchCheckin" xml:space="preserve">
-    <value>批次簽到</value>
-  </data>
-  <data name="BatchCheckinCaption" xml:space="preserve">
-    <value>依清單順序為勾選的帳號執行各自的簽到任務。點擊帳號可單獨設定上方選項，關閉後僅為目前帳號執行</value>
   </data>
   <data name="AccountListTitle" xml:space="preserve">
     <value>帳號清單</value>
@@ -1243,14 +1201,8 @@
   <data name="LatestVersionLabel" xml:space="preserve">
     <value>最新版本</value>
   </data>
-  <data name="CheckingEllipsis" xml:space="preserve">
-    <value>檢查中...</value>
-  </data>
   <data name="PreDownloadLabel" xml:space="preserve">
     <value>預先下載資源</value>
-  </data>
-  <data name="LatestRedeemCodesTitle" xml:space="preserve">
-    <value>最新兌換碼</value>
   </data>
   <data name="CopyBtn" xml:space="preserve">
     <value>複製</value>
@@ -1384,9 +1336,6 @@
   </data>
   <data name="Err_FpsMonitorNeedsAdmin" xml:space="preserve">
     <value>開啟幀率監控失敗：該功能需要以系統管理員身分執行啟動器。</value>
-  </data>
-  <data name="Msg_NoNewRedeemCodes" xml:space="preserve">
-    <value>目前沒有新的兌換碼</value>
   </data>
   <data name="Err_FetchFailedCheckNetwork" xml:space="preserve">
     <value>取得失敗，請檢查網路</value>
@@ -1596,9 +1545,6 @@
   <data name="NavSettings" xml:space="preserve">
     <value>設定中心</value>
   </data>
-  <data name="NavCommunity" xml:space="preserve">
-    <value>社群</value>
-  </data>
   <data name="TrayRestartAsAdministrator" xml:space="preserve">
     <value>結束並以系統管理員身分重新啟動</value>
   </data>
@@ -1607,9 +1553,6 @@
   </data>
   <data name="TrayExit" xml:space="preserve">
     <value>離開</value>
-  </data>
-  <data name="SysStatusChecking" xml:space="preserve">
-    <value>網路狀態檢測中...</value>
   </data>
   <data name="NotificationCenter" xml:space="preserve">
     <value>通知中心</value>
@@ -1661,18 +1604,6 @@
   <data name="HiddenFeatureMessage" xml:space="preserve">
     <value>該功能已被隱藏，請在設定中重新開啟</value>
   </data>
-  <data name="RedeemCodeExpired" xml:space="preserve">
-    <value>兌換碼失效提醒</value>
-  </data>
-  <data name="RedeemCodeToday" xml:space="preserve">
-    <value>今日兌換碼提醒</value>
-  </data>
-  <data name="RedeemCodeNew" xml:space="preserve">
-    <value>新兌換碼已發布</value>
-  </data>
-  <data name="RedeemCodeExpiring" xml:space="preserve">
-    <value>兌換碼即將失效</value>
-  </data>
   <data name="HomeTab_Events" xml:space="preserve">
     <value>活動</value>
   </data>
@@ -1682,14 +1613,8 @@
   <data name="HomeTab_News" xml:space="preserve">
     <value>資訊</value>
   </data>
-  <data name="Home_CheckinCard" xml:space="preserve">
-    <value>簽到</value>
-  </data>
   <data name="Home_RefreshCookie" xml:space="preserve">
     <value>重新整理 Token</value>
-  </data>
-  <data name="Home_GoToCheckinConfig" xml:space="preserve">
-    <value>進入簽到設定</value>
   </data>
   <data name="Home_RewardsCalendar" xml:space="preserve">
     <value>獎勵日曆</value>
@@ -1745,9 +1670,6 @@
   <data name="Home_WidgetVideo" xml:space="preserve">
     <value>影片資源庫</value>
   </data>
-  <data name="Home_WidgetBBS" xml:space="preserve">
-    <value>戰績資訊</value>
-  </data>
   <data name="Home_CalculatorTooltip" xml:space="preserve">
     <value>養成計算：計算角色與武器養成所需的材料</value>
   </data>
@@ -1796,15 +1718,6 @@
   <data name="Home_CannotLoadCredentials" xml:space="preserve">
     <value>無法載入帳戶憑證</value>
   </data>
-  <data name="Home_BBSSecurityTitle" xml:space="preserve">
-    <value>安全提示</value>
-  </data>
-  <data name="Home_BBSSecurityMessage" xml:space="preserve">
-    <value>進入戰績資訊頁面可能會導致您的帳戶被標註為風險帳戶，進而導致部分功能（如某些自動化工具或特定網頁存取）無法正常使用，是否確認繼續？</value>
-  </data>
-  <data name="Home_BBSConfirm" xml:space="preserve">
-    <value>確認繼續</value>
-  </data>
   <data name="Home_ErrNoGamePath" xml:space="preserve">
     <value>未找到有效的遊戲路徑，請先在設定頁設定遊戲位置</value>
   </data>
@@ -1849,9 +1762,6 @@
   </data>
   <data name="Home_VideoTooltip" xml:space="preserve">
     <value>影片資源庫：可查看各類遊戲角色或遊戲內過場動畫</value>
-  </data>
-  <data name="Home_BBSTooltip" xml:space="preserve">
-    <value>戰績資訊：查詢深境螺旋、幻想真境劇詩等詳細戰績資料</value>
   </data>
   <data name="OtherPage_Title" xml:space="preserve">
     <value>其他設定</value>
@@ -1964,9 +1874,6 @@
   <data name="Account_Login" xml:space="preserve">
     <value>登入</value>
   </data>
-  <data name="Account_DailyCheckin" xml:space="preserve">
-    <value>每日簽到</value>
-  </data>
   <data name="Account_SyncAvatarPendant" xml:space="preserve">
     <value>同步米遊社頭像框</value>
   </data>
@@ -1996,9 +1903,6 @@
   </data>
   <data name="Account_Logout" xml:space="preserve">
     <value>登出</value>
-  </data>
-  <data name="Account_CommunityFeed" xml:space="preserve">
-    <value>社群動態</value>
   </data>
   <data name="Account_Likes" xml:space="preserve">
     <value>獲讚數</value>
@@ -2048,18 +1952,6 @@
   <data name="Account_DeleteBtn" xml:space="preserve">
     <value>刪除</value>
   </data>
-  <data name="Account_CheckingIn" xml:space="preserve">
-    <value>簽到中</value>
-  </data>
-  <data name="Account_CheckinComplete" xml:space="preserve">
-    <value>簽到完成</value>
-  </data>
-  <data name="Account_CheckinFailed" xml:space="preserve">
-    <value>簽到失敗</value>
-  </data>
-  <data name="Account_CheckinException" xml:space="preserve">
-    <value>簽到異常</value>
-  </data>
   <data name="Account_LoginFailed" xml:space="preserve">
     <value>登入失敗</value>
   </data>
@@ -2084,14 +1976,8 @@
   <data name="LoginQR_Title" xml:space="preserve">
     <value>掃碼登入</value>
   </data>
-  <data name="LoginQR_MiyousheQR" xml:space="preserve">
-    <value>米遊社 App 掃碼登入</value>
-  </data>
   <data name="LoginQR_WebPassport" xml:space="preserve">
     <value>網頁通行證登入</value>
-  </data>
-  <data name="LoginQR_HoYoLABWeb" xml:space="preserve">
-    <value>HoYoLAB 網頁登入</value>
   </data>
   <data name="LoginQR_GameAppId" xml:space="preserve">
     <value>遊戲 App ID:</value>
@@ -2141,15 +2027,6 @@
   <data name="Panel_Resources" xml:space="preserve">
     <value>資源管理</value>
   </data>
-  <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>玩家論壇、交流分享與問題回饋</value>
-  </data>
-  <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>進入玩家論壇，交流遊戲心得與尋求協助</value>
-  </data>
-  <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
-  </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>瀏覽影片及管理本機過場動畫</value>
   </data>
@@ -2167,12 +2044,6 @@
   </data>
   <data name="LaunchBtn_Terminating" xml:space="preserve">
     <value>正在終止遊戲...</value>
-  </data>
-  <data name="Checkin_Signed" xml:space="preserve">
-    <value>遊戲已簽到</value>
-  </data>
-  <data name="Checkin_Unsigned" xml:space="preserve">
-    <value>遊戲未簽到</value>
   </data>
   <data name="LaunchErr_NoGamePath" xml:space="preserve">
     <value>未設定遊戲路徑</value>
@@ -2197,15 +2068,6 @@
   </data>
   <data name="Announcement_OpenInEdge" xml:space="preserve">
     <value>在 Edge 中開啟</value>
-  </data>
-  <data name="CommunityPage_Back" xml:space="preserve">
-    <value>上一頁</value>
-  </data>
-  <data name="CommunityPage_Forward" xml:space="preserve">
-    <value>下一頁</value>
-  </data>
-  <data name="CommunityPage_Refresh" xml:space="preserve">
-    <value>重新整理</value>
   </data>
   <data name="HelpPage_SearchPlaceholder" xml:space="preserve">
     <value>搜尋標題、檔案名稱或內容...</value>
@@ -2281,9 +2143,6 @@
   </data>
   <data name="BackgroundInit_PleaseWait" xml:space="preserve">
     <value>快取可能需要一些時間，請耐心等待...</value>
-  </data>
-  <data name="CheckinCalendar_Title" xml:space="preserve">
-    <value>簽到獎勵日曆</value>
   </data>
   <data name="CloudCredential_Title" xml:space="preserve">
     <value>雲端遊戲憑證</value>
@@ -2380,24 +2239,6 @@
   </data>
   <data name="DownloadWindow_Cancel" xml:space="preserve">
     <value>取消</value>
-  </data>
-  <data name="BBSWindow_Title" xml:space="preserve">
-    <value>戰績資訊</value>
-  </data>
-  <data name="BBSWindow_SwitchIdentity" xml:space="preserve">
-    <value>切換身分</value>
-  </data>
-  <data name="BBSWindow_EnterUrl" xml:space="preserve">
-    <value>輸入網址...</value>
-  </data>
-  <data name="BBSWindow_Go" xml:space="preserve">
-    <value>前往</value>
-  </data>
-  <data name="BBSWindow_Save" xml:space="preserve">
-    <value>儲存</value>
-  </data>
-  <data name="BBSWindow_Copy" xml:space="preserve">
-    <value>複製</value>
   </data>
   <data name="BrowserWindow_Title" xml:space="preserve">
     <value>瀏覽器</value>
@@ -3189,9 +3030,6 @@
   <data name="GachaAnalysis_GetRecords" xml:space="preserve">
     <value>取得祈願記錄</value>
   </data>
-  <data name="GachaAnalysis_GetViaMiyoushe" xml:space="preserve">
-    <value>透過米遊社帳號取得</value>
-  </data>
   <data name="GachaAnalysis_GetViaUrl" xml:space="preserve">
     <value>透過 URL 取得</value>
   </data>
@@ -3227,10 +3065,6 @@
   </data>
   <data name="GachaAnalysis_ImportHint" xml:space="preserve">
     <value>選擇一種方式匯入你的祈願記錄，開始分析你的祈願資料</value>
-  </data>
-  <data name="GachaAnalysis_MiyousheDesc" xml:space="preserve">
-    <value>透過目前登入的米遊社
-帳號直接取得記錄</value>
   </data>
   <data name="GachaAnalysis_Recommended" xml:space="preserve">
     <value>推薦</value>
@@ -3364,12 +3198,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Settings_ContinueVisit" xml:space="preserve">
     <value>繼續存取</value>
   </data>
-  <data name="Settings_CommunityCheckinNote" xml:space="preserve">
-    <value>社群簽到說明</value>
-  </data>
-  <data name="Settings_CloudCheckinNote" xml:space="preserve">
-    <value>雲端遊戲簽到說明</value>
-  </data>
   <data name="Settings_Notice" xml:space="preserve">
     <value>提示</value>
   </data>
@@ -3402,27 +3230,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="DownloadWindow_InitTask" xml:space="preserve">
     <value>初始化任務...</value>
-  </data>
-  <data name="CommunityPage_WelcomeTitle" xml:space="preserve">
-    <value>歡迎存取 VanillaBBS，請仔細閱讀以下說明</value>
-  </data>
-  <data name="CommunityPage_AuthTitle" xml:space="preserve">
-    <value>授權請求</value>
-  </data>
-  <data name="CommunityPage_Agree" xml:space="preserve">
-    <value>同意</value>
-  </data>
-  <data name="CommunityPage_Deny" xml:space="preserve">
-    <value>拒絕</value>
-  </data>
-  <data name="CommunityPage_Unknown" xml:space="preserve">
-    <value>未知</value>
-  </data>
-  <data name="CommunityPage_DataRequest" xml:space="preserve">
-    <value>目前網頁請求存取您的以下資料：</value>
-  </data>
-  <data name="CommunityPage_ConsentPrompt" xml:space="preserve">
-    <value>是否同意提供？</value>
   </data>
   <data name="AboutPage_FetchFailed" xml:space="preserve">
     <value>取得失敗</value>
@@ -3666,273 +3473,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Status_UnknownError" xml:space="preserve">
     <value>未知錯誤</value>
   </data>
-  <data name="CheckinCloud_Title" xml:space="preserve">
-    <value>雲端原神簽到</value>
-  </data>
-  <data name="CheckinCloud_MissingCredential" xml:space="preserve">
-    <value>缺少雲端遊戲憑證 (x-rpc-combo_token)</value>
-  </data>
-  <data name="CheckinCloud_TokenExpired" xml:space="preserve">
-    <value>token 失效或帳號狀態受限</value>
-  </data>
-  <data name="CheckinCloud_GainedTime" xml:space="preserve">
-    <value>獲得 {0} 分鐘免費時長</value>
-  </data>
-  <data name="CheckinCloud_CurrentFreeTime" xml:space="preserve">
-    <value>目前免費時長: {0}</value>
-  </data>
-  <data name="CheckinCloud_AlreadyCheckedIn" xml:space="preserve">
-    <value>今日已簽到或已達上限</value>
-  </data>
-  <data name="CheckinCloud_PlayCardStatus" xml:space="preserve">
-    <value>暢玩卡狀態: {0}，米遊幣: {1}</value>
-  </data>
-  <data name="CheckinCloud_Exception" xml:space="preserve">
-    <value>異常: {0}</value>
-  </data>
-  <data name="CheckinCloud_HoursMinutes" xml:space="preserve">
-    <value>{0}小時{1}分鐘</value>
-  </data>
-  <data name="CheckinCloud_HoursOnly" xml:space="preserve">
-    <value>{0}小時</value>
-  </data>
-  <data name="CheckinCloud_MinutesOnly" xml:space="preserve">
-    <value>{0}分鐘</value>
-  </data>
-  <data name="CheckinCommunity_Title" xml:space="preserve">
-    <value>社群簽到</value>
-  </data>
-  <data name="CheckinCommunity_GetTaskFailed" xml:space="preserve">
-    <value>取得任務狀態失敗，請檢查 cookie</value>
-  </data>
-  <data name="CheckinCommunity_TodayDone" xml:space="preserve">
-    <value>今日已完成 ({0} 米遊幣)</value>
-  </data>
-  <data name="CheckinCommunity_SignDoneSkipped" xml:space="preserve">
-    <value>社群簽到已完成，跳過</value>
-  </data>
-  <data name="CheckinCommunity_GetPostsFailed" xml:space="preserve">
-    <value>取得貼文清單失敗，無法執行瀏覽貼文/按讚/分享</value>
-  </data>
-  <data name="CheckinCommunity_ReadDoneSkipped" xml:space="preserve">
-    <value>瀏覽貼文已完成，跳過</value>
-  </data>
-  <data name="CheckinCommunity_LikeDoneSkipped" xml:space="preserve">
-    <value>按讚已完成，跳過</value>
-  </data>
-  <data name="CheckinCommunity_ShareDoneSkipped" xml:space="preserve">
-    <value>分享已完成，跳過</value>
-  </data>
-  <data name="CheckinCommunity_GainedCoins" xml:space="preserve">
-    <value>獲得 {0} 米遊幣 (目前 {1})</value>
-  </data>
-  <data name="CheckinCommunity_CurrentCoins" xml:space="preserve">
-    <value>{0} 米遊幣</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignRequestFailed" xml:space="preserve">
-    <value>原神社群簽到: 請求失敗</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignSuccess" xml:space="preserve">
-    <value>原神社群簽到成功</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignCaptcha" xml:space="preserve">
-    <value>原神社群簽到: 觸發驗證碼，已跳過</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignFailed" xml:space="preserve">
-    <value>原神社群簽到失敗: {0}</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignException" xml:space="preserve">
-    <value>原神社群簽到異常: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadSuccess" xml:space="preserve">
-    <value>閱讀成功: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadFailed" xml:space="preserve">
-    <value>閱讀失敗: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadException" xml:space="preserve">
-    <value>閱讀異常: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_LikeSuccess" xml:space="preserve">
-    <value>按讚成功: {0}</value>
-  </data>
-  <data name="CheckinCommunity_LikeFailed" xml:space="preserve">
-    <value>按讚失敗: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_LikeException" xml:space="preserve">
-    <value>按讚異常: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_ShareSuccess" xml:space="preserve">
-    <value>分享成功: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ShareFailed" xml:space="preserve">
-    <value>分享失敗: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_ShareException" xml:space="preserve">
-    <value>分享異常: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_Exception" xml:space="preserve">
-    <value>異常: {0}</value>
-  </data>
-  <data name="Checkin_NoBoundAccount" xml:space="preserve">
-    <value>未偵測到綁定帳號</value>
-  </data>
-  <data name="Checkin_Reason" xml:space="preserve">
-    <value>，原因: {0}</value>
-  </data>
-  <data name="Checkin_Detail" xml:space="preserve">
-    <value>，詳情: {0}</value>
-  </data>
-  <data name="Checkin_GetInfoFailed" xml:space="preserve">
-    <value> 取得簽到資訊失敗</value>
-  </data>
-  <data name="Checkin_FirstBindWarning" xml:space="preserve">
-    <value>是第一次綁定，請先手動簽到一次</value>
-  </data>
-  <data name="Checkin_AlreadySignedToday" xml:space="preserve">
-    <value>今天已經簽到過了</value>
-  </data>
-  <data name="Checkin_TodayReward" xml:space="preserve">
-    <value>今天獲得的獎勵是{0}</value>
-  </data>
-  <data name="Checkin_SignRequestFailed" xml:space="preserve">
-    <value> 本次簽到請求失敗</value>
-  </data>
-  <data name="Checkin_SignRateLimited" xml:space="preserve">
-    <value> 簽到失敗，觸發 HTTP 429 限流</value>
-  </data>
-  <data name="Checkin_ParseResultFailed" xml:space="preserve">
-    <value> 解析簽到結果失敗</value>
-  </data>
-  <data name="Checkin_SignSuccess" xml:space="preserve">
-    <value>簽到成功</value>
-  </data>
-  <data name="Checkin_SignFailedApi" xml:space="preserve">
-    <value> 簽到失敗，API提示: {0}</value>
-  </data>
-  <data name="Checkin_SignedDays" xml:space="preserve">
-    <value>已簽到{0}天</value>
-  </data>
-  <data name="Checkin_RewardIs" xml:space="preserve">
-    <value>獎勵是{0}</value>
-  </data>
-  <data name="Checkin_NoAccountToSign" xml:space="preserve">
-    <value>沒有可簽到的帳號</value>
-  </data>
-  <data name="Checkin_ParseAccountListFailed" xml:space="preserve">
-    <value>解析帳號清單失敗</value>
-  </data>
-  <data name="Checkin_GetAccountListException" xml:space="preserve">
-    <value>取得帳號清單異常: {0}</value>
-  </data>
-  <data name="Checkin_ParseSignStatusFailed" xml:space="preserve">
-    <value>解析簽到狀態失敗</value>
-  </data>
-  <data name="Checkin_RequestSignStatusException" xml:space="preserve">
-    <value>請求簽到狀態異常: {0}</value>
-  </data>
-  <data name="Checkin_ParseResponseDataFailed" xml:space="preserve">
-    <value>解析帳號清單回應資料失敗</value>
-  </data>
-  <data name="Checkin_NetworkRequestException" xml:space="preserve">
-    <value>網路請求異常: {0}</value>
-  </data>
-  <data name="Checkin_GetCalendarException" xml:space="preserve">
-    <value>取得獎勵日曆異常: {0}</value>
-  </data>
-  <data name="Checkin_AllAccountsSuccess" xml:space="preserve">
-    <value>簽到完成，{0}個帳號全部成功</value>
-  </data>
-  <data name="Checkin_PartialSuccess" xml:space="preserve">
-    <value>簽到完成，{0}個成功，{1}個失敗</value>
-  </data>
-  <data name="Checkin_AllFailed" xml:space="preserve">
-    <value>簽到失敗，共{0}個帳號出錯</value>
-  </data>
-  <data name="Checkin_AllDisabled" xml:space="preserve">
-    <value>所有帳號已被停用</value>
-  </data>
-  <data name="Checkin_AccountNotFound" xml:space="preserve">
-    <value>未找到目前帳號</value>
-  </data>
-  <data name="Checkin_AllDone" xml:space="preserve">
-    <value>全部完成</value>
-  </data>
-  <data name="Checkin_CountFailed" xml:space="preserve">
-    <value>{0}個失敗</value>
-  </data>
-  <data name="Checkin_AccountsSuccess" xml:space="preserve">
-    <value>{0}個帳號成功</value>
-  </data>
-  <data name="Checkin_AccountsFailed" xml:space="preserve">
-    <value>{0}個失敗</value>
-  </data>
-  <data name="Checkin_GameCheckin" xml:space="preserve">
-    <value>遊戲簽到</value>
-  </data>
-  <data name="Checkin_CloudGameCheckin" xml:space="preserve">
-    <value>雲端遊戲簽到</value>
-  </data>
-  <data name="Checkin_CommunityCheckin" xml:space="preserve">
-    <value>社群簽到</value>
-  </data>
-  <data name="Checkin_OSAccountSkipped" xml:space="preserve">
-    <value>國際服 (OS) 帳號已略過</value>
-  </data>
-  <data name="Checkin_NoCloudCredential" xml:space="preserve">
-    <value>未設定雲端遊戲憑證</value>
-  </data>
-  <data name="Checkin_NotConfiguredCredential" xml:space="preserve">
-    <value>未設定憑證</value>
-  </data>
-  <data name="Checkin_ConsecutiveDays" xml:space="preserve">
-    <value>連續{0}天 | 獲得{1}</value>
-  </data>
-  <data name="Checkin_SuccessFailCount" xml:space="preserve">
-    <value>{0}成功，{1}失敗</value>
-  </data>
-  <data name="Checkin_GetStatusFailed" xml:space="preserve">
-    <value>取得狀態失敗</value>
-  </data>
-  <data name="Checkin_SignedToday" xml:space="preserve">
-    <value>今日已簽到</value>
-  </data>
-  <data name="Checkin_UnsignedToday" xml:space="preserve">
-    <value>今日未簽到</value>
-  </data>
-  <data name="Checkin_NotEnabled" xml:space="preserve">
-    <value>簽到功能未啟用</value>
-  </data>
-  <data name="Checkin_NotDetected" xml:space="preserve">
-    <value>未偵測到綁定</value>
-  </data>
-  <data name="Checkin_NotDetectedAccount" xml:space="preserve">
-    <value>未偵測到帳號</value>
-  </data>
-  <data name="Checkin_FeatureNotEnabled" xml:space="preserve">
-    <value>功能未啟用</value>
-  </data>
-  <data name="Checkin_EnableInConfig" xml:space="preserve">
-    <value>config.json中設定Enable=true</value>
-  </data>
-  <data name="Checkin_DefaultUser" xml:space="preserve">
-    <value>使用者{0}</value>
-  </data>
-  <data name="Checkin_GameCheckinProgress" xml:space="preserve">
-    <value>正在遊戲簽到...</value>
-  </data>
-  <data name="Checkin_OSAccountSkippedCommunity" xml:space="preserve">
-    <value>國際服 (OS) 帳號已略過社群簽到</value>
-  </data>
-  <data name="Checkin_CommunityCheckinProgress" xml:space="preserve">
-    <value>正在社群簽到...</value>
-  </data>
-  <data name="Checkin_CloudGameCheckinProgress" xml:space="preserve">
-    <value>正在雲端遊戲簽到...</value>
-  </data>
-  <data name="CheckinGame_Exception" xml:space="preserve">
-    <value>異常: {0}</value>
-  </data>
   <data name="Token_InvalidCookie" xml:space="preserve">
     <value>未提供有效的 Cookie</value>
   </data>
@@ -3971,33 +3511,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Token_RefreshException" xml:space="preserve">
     <value>Cookie重新整理過程中出現異常: {0}</value>
-  </data>
-  <data name="RedeemCode_Expired" xml:space="preserve">
-    <value>已過期</value>
-  </data>
-  <data name="RedeemCode_ExpiringToday" xml:space="preserve">
-    <value>今天到期</value>
-  </data>
-  <data name="RedeemCode_HoursLeft" xml:space="preserve">
-    <value>剩餘 {0} 小時</value>
-  </data>
-  <data name="RedeemCode_DaysLeft" xml:space="preserve">
-    <value>剩餘 {0} 天</value>
-  </data>
-  <data name="RedeemCode_MoreEvents" xml:space="preserve">
-    <value>……以及另外 {0} 個活動</value>
-  </data>
-  <data name="RedeemCode_NewPublished" xml:space="preserve">
-    <value>新兌換碼已發布</value>
-  </data>
-  <data name="RedeemCode_NewContent" xml:space="preserve">
-    <value>發現新的兌換碼活動：\n{0}\n請及時前往遊戲內兌換！</value>
-  </data>
-  <data name="RedeemCode_ExpiringTitle" xml:space="preserve">
-    <value>兌換碼即將失效</value>
-  </data>
-  <data name="RedeemCode_ExpiringContent" xml:space="preserve">
-    <value>活動 {0} 包含可用兌換碼：\n{1}\n請盡快前往遊戲內使用，將在今天之後失效！</value>
   </data>
   <data name="HashCheck_Failed" xml:space="preserve">
     <value>驗證失敗</value>
@@ -4331,18 +3844,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="UserInfo_FeatureRemoved" xml:space="preserve">
     <value>功能已移除</value>
-  </data>
-  <data name="Hoyolab_AsiaServer" xml:space="preserve">
-    <value>亞服</value>
-  </data>
-  <data name="Hoyolab_USAServer" xml:space="preserve">
-    <value>美服</value>
-  </data>
-  <data name="Hoyolab_EuroServer" xml:space="preserve">
-    <value>歐服</value>
-  </data>
-  <data name="Hoyolab_CHTServer" xml:space="preserve">
-    <value>台港澳服</value>
   </data>
   <data name="FilePicker_MainWindowNull" xml:space="preserve">
     <value>主視窗不存在，無法開啟檔案選擇器</value>
@@ -4994,45 +4495,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Backpack_ErrDllMissing" xml:space="preserve">
     <value>缺少背包同步模組 modules/backpack.dll。</value>
   </data>
-  <data name="Checkin_PartialFailed" xml:space="preserve">
-    <value>簽到部分失敗</value>
-  </data>
-  <data name="Checkin_SignNow" xml:space="preserve">
-    <value>立即簽到</value>
-  </data>
-  <data name="Checkin_LoadingStatus" xml:space="preserve">
-    <value>正在載入狀態...</value>
-  </data>
-  <data name="Checkin_Executing" xml:space="preserve">
-    <value>正在執行簽到任務...</value>
-  </data>
-  <data name="Checkin_NotLoggedIn" xml:space="preserve">
-    <value>未登入</value>
-  </data>
-  <data name="Checkin_Complete" xml:space="preserve">
-    <value>簽到完成</value>
-  </data>
-  <data name="Checkin_CredentialFailed" xml:space="preserve">
-    <value>憑證載入失敗</value>
-  </data>
-  <data name="Checkin_ExecuteFailed" xml:space="preserve">
-    <value>執行失敗</value>
-  </data>
-  <data name="Checkin_CredentialUnavailable" xml:space="preserve">
-    <value>無法取得帳戶憑證</value>
-  </data>
-  <data name="Checkin_LoadFailed" xml:space="preserve">
-    <value>載入失敗</value>
-  </data>
-  <data name="Checkin_PleaseLogin" xml:space="preserve">
-    <value>請先登入帳戶</value>
-  </data>
-  <data name="Checkin_CheckingIn" xml:space="preserve">
-    <value>簽到中...</value>
-  </data>
-  <data name="Checkin_AccountLabel" xml:space="preserve">
-    <value>帳號: {0}</value>
-  </data>
   <data name="NotificationPositionTitle" xml:space="preserve">
     <value>通知彈窗位置</value>
   </data>
@@ -5050,57 +4512,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="PositionBottomLeft" xml:space="preserve">
     <value>左下角</value>
-  </data>
-  <data name="UsingHoyolabAccountTitle" xml:space="preserve">
-    <value>使用米遊社 / HoYoLAB 帳戶直接登入遊戲</value>
-  </data>
-  <data name="UsingHoyolabAccountCaption" xml:space="preserve">
-    <value>啟動遊戲時直接以目前選取的米遊社或 HoYoLAB 帳戶身分進入遊戲，無需在遊戲內再次輸入帳號密碼。</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Title" xml:space="preserve">
-    <value>無法開啟</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Message" xml:space="preserve">
-    <value>請先在帳戶設定中登入米遊社或 HoYoLAB 帳戶。</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Title" xml:space="preserve">
-    <value>帳戶登入已過期</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Message" xml:space="preserve">
-    <value>目前帳戶需要重新登入後才能使用此功能。</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Title" xml:space="preserve">
-    <value>未選擇遊戲</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Message" xml:space="preserve">
-    <value>請先在首頁選擇遊戲安裝目錄。</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Title" xml:space="preserve">
-    <value>已開啟</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Message" xml:space="preserve">
-    <value>下次啟動遊戲時將直接以米遊社 / HoYoLAB 帳戶身分進入遊戲，無需再次輸入帳號密碼。</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Title" xml:space="preserve">
-    <value>無法開啟</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Message" xml:space="preserve">
-    <value>目前帳戶暫時無法使用此功能，請檢查帳戶登入狀態後重試。</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Title" xml:space="preserve">
-    <value>暫時無法使用</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Message" xml:space="preserve">
-    <value>網路或服務異常，請稍後再試。</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_Title" xml:space="preserve">
-    <value>帳戶與伺服器不相符</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_OverseaMsg" xml:space="preserve">
-    <value>目前選取的 HoYoLAB 國際服帳戶無法用於啟動中國大陸服遊戲，請切換至對應區域的帳戶。</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_CnMsg" xml:space="preserve">
-    <value>目前選取的米遊社中國大陸服帳戶無法用於啟動國際服遊戲，請切換至對應區域的帳戶。</value>
   </data>
   <data name="HelpPage_TranslateBtn" xml:space="preserve">
     <value>翻譯</value>
@@ -5900,9 +5311,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="PluginSignature_DialogTitle" xml:space="preserve">
     <value>插件簽章校驗結果</value>
   </data>
-  <data name="PluginSignature_Checking" xml:space="preserve">
-    <value>正在校驗插件簽章...</value>
-  </data>
   <data name="PluginSignature_NoPlugins" xml:space="preserve">
     <value>未在 Plugins 目錄中找到任何插件 DLL</value>
   </data>
@@ -6431,15 +5839,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="LangHi" xml:space="preserve">
     <value>印地語</value>
   </data>
-  <data name="Checkin_ConfiguringAccount" xml:space="preserve">
-    <value>正在設定：{0}（{1}）</value>
-  </data>
-  <data name="Checkin_SelectAccount" xml:space="preserve">
-    <value>請選擇下方帳號以設定簽到選項</value>
-  </data>
-  <data name="Checkin_AccountListCaption" xml:space="preserve">
-    <value>勾選參與批次簽到的帳號，點擊帳號編輯選項</value>
-  </data>
   <data name="Label_ShortcutName" xml:space="preserve">
     <value>捷徑名稱</value>
   </data>
@@ -6523,42 +5922,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="LoginQR_UnknownEmail" xml:space="preserve">
     <value>未知信箱</value>
-  </data>
-  <data name="Checkin_ResignTitle" xml:space="preserve">
-    <value>補簽</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormat" xml:space="preserve">
-    <value>本月剩餘可補簽 {0} 次，補簽卡剩餘 {1} 張。確定要補簽嗎？</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormatCn" xml:space="preserve">
-    <value>本月剩餘可補簽 {0} 次，消耗米遊幣 {1}。確定要補簽嗎？</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoinCn" xml:space="preserve">
-    <value>米遊幣不足</value>
-  </data>
-  <data name="Checkin_ResignSuccess" xml:space="preserve">
-    <value>補簽成功</value>
-  </data>
-  <data name="Checkin_ResignFailed" xml:space="preserve">
-    <value>補簽失敗 [{0}] {1}</value>
-  </data>
-  <data name="Checkin_ResignLimitExceeded" xml:space="preserve">
-    <value>補簽次數已用完</value>
-  </data>
-  <data name="Checkin_ResignNotSigned" xml:space="preserve">
-    <value>需先完成今日簽到</value>
-  </data>
-  <data name="Checkin_ResignNoDate" xml:space="preserve">
-    <value>沒有可補簽的日期</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoin" xml:space="preserve">
-    <value>補簽卡不足</value>
-  </data>
-  <data name="Checkin_ResignQueryFailed" xml:space="preserve">
-    <value>查詢補簽資格失敗: {0}</value>
-  </data>
-  <data name="Checkin_ResignUnsupported" xml:space="preserve">
-    <value>目前伺服器暫不支援補簽</value>
   </data>
   <data name="LaunchBtn_Launching" xml:space="preserve">
     <value>點擊取消啟動</value>
@@ -6784,18 +6147,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="GachaAnalysis_CacheReadFailed" xml:space="preserve">
     <value>無法讀取遊戲中的祈願連結，請重新開啟祈願歷史紀錄後重試。</value>
-  </data>
-  <data name="Checkin_UnsupportedGame" xml:space="preserve">
-    <value>此遊戲尚未設定每日獎勵簽到</value>
-  </data>
-  <data name="Checkin_LoginExpired" xml:space="preserve">
-    <value>登入憑證失效，自動重新整理未成功，請重新登入米遊社後再簽到</value>
-  </data>
-  <data name="Checkin_GameCaptcha" xml:space="preserve">
-    <value>簽到需要安全驗證，請在米遊社官方頁面完成驗證</value>
-  </data>
-  <data name="Checkin_SignNotConfirmed" xml:space="preserve">
-    <value>簽到狀態尚未確認，請稍後重試</value>
   </data>
   <data name="Settings_ConfigSaveFailedPathHint" xml:space="preserve">
     <value>資料庫路徑: {0}，請檢查該目錄是否可寫入、磁碟是否可用。</value>
@@ -7074,228 +6425,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="DeviceInfo_SeedTimeInvalid" xml:space="preserve">
     <value>seed_time 必須是有效的 Unix 毫秒時間戳記</value>
   </data>
-  <data name="Miyoushe_Title" xml:space="preserve">
-    <value>米遊社</value>
-  </data>
-  <data name="Miyoushe_CardHint" xml:space="preserve">
-    <value>瀏覽官方資訊、社群貼文與關注動態</value>
-  </data>
-  <data name="Miyoushe_Explore" xml:space="preserve">
-    <value>探索</value>
-  </data>
-  <data name="Miyoushe_Forum" xml:space="preserve">
-    <value>社群主頁</value>
-  </data>
-  <data name="Miyoushe_News" xml:space="preserve">
-    <value>官方資訊</value>
-  </data>
-  <data name="Miyoushe_Following" xml:space="preserve">
-    <value>關注動態</value>
-  </data>
-  <data name="Miyoushe_Favorites" xml:space="preserve">
-    <value>米遊社收藏</value>
-  </data>
-  <data name="Miyoushe_Library" xml:space="preserve">
-    <value>我的內容</value>
-  </data>
-  <data name="Miyoushe_Bookmarks" xml:space="preserve">
-    <value>本機收藏</value>
-  </data>
-  <data name="Miyoushe_History" xml:space="preserve">
-    <value>瀏覽歷史</value>
-  </data>
-  <data name="Miyoushe_MyProfile" xml:space="preserve">
-    <value>我的主頁</value>
-  </data>
-  <data name="Miyoushe_User" xml:space="preserve">
-    <value>作者主頁</value>
-  </data>
-  <data name="Miyoushe_Topic" xml:space="preserve">
-    <value>話題</value>
-  </data>
-  <data name="Miyoushe_Collection" xml:space="preserve">
-    <value>合集</value>
-  </data>
-  <data name="Miyoushe_Search" xml:space="preserve">
-    <value>搜尋結果</value>
-  </data>
-  <data name="Miyoushe_SearchHint" xml:space="preserve">
-    <value>搜尋貼文或貼上貼文 ID / 米遊社連結</value>
-  </data>
-  <data name="Miyoushe_Guest" xml:space="preserve">
-    <value>訪客瀏覽</value>
-  </data>
-  <data name="Miyoushe_GuestHint" xml:space="preserve">
-    <value>公開內容無需登入。個人動態與收藏需選擇啟動器中的中國大陸服帳號。</value>
-  </data>
-  <data name="Miyoushe_AccountHint" xml:space="preserve">
-    <value>切換僅影響此視窗</value>
-  </data>
-  <data name="Miyoushe_LoginHint" xml:space="preserve">
-    <value>請在啟動器帳號管理中登入米遊社中國大陸服帳號，再選擇該帳號。登入過期時請重新登入。</value>
-  </data>
-  <data name="Miyoushe_IdentityError" xml:space="preserve">
-    <value>帳號的裝置指紋無法使用，已切換為訪客。請在帳號管理中重新登入後重試。</value>
-  </data>
-  <data name="Miyoushe_Refresh" xml:space="preserve">
-    <value>重新整理</value>
-  </data>
-  <data name="Miyoushe_RefreshHint" xml:space="preserve">
-    <value>重新整理目前頁面 (F5)</value>
-  </data>
-  <data name="Miyoushe_Refreshed" xml:space="preserve">
-    <value>已重新整理（{0}）</value>
-  </data>
-  <data name="Miyoushe_Empty" xml:space="preserve">
-    <value>這裡還沒有貼文</value>
-  </data>
-  <data name="Miyoushe_More" xml:space="preserve">
-    <value>載入更多</value>
-  </data>
-  <data name="Miyoushe_SelectPost" xml:space="preserve">
-    <value>選擇一篇貼文，開始閱讀</value>
-  </data>
-  <data name="Miyoushe_Save" xml:space="preserve">
-    <value>本機收藏</value>
-  </data>
-  <data name="Miyoushe_CopyLink" xml:space="preserve">
-    <value>複製連結</value>
-  </data>
-  <data name="Miyoushe_Original" xml:space="preserve">
-    <value>開啟原貼文</value>
-  </data>
-  <data name="Miyoushe_Article" xml:space="preserve">
-    <value>正文</value>
-  </data>
-  <data name="Miyoushe_Comments" xml:space="preserve">
-    <value>評論</value>
-  </data>
-  <data name="Miyoushe_HotReplies" xml:space="preserve">
-    <value>熱門評論</value>
-  </data>
-  <data name="Miyoushe_LatestReplies" xml:space="preserve">
-    <value>最新評論</value>
-  </data>
-  <data name="Miyoushe_OldestReplies" xml:space="preserve">
-    <value>最早評論</value>
-  </data>
-  <data name="Miyoushe_OnlyAuthor" xml:space="preserve">
-    <value>只看樓主</value>
-  </data>
-  <data name="Miyoushe_Hot" xml:space="preserve">
-    <value>熱門</value>
-  </data>
-  <data name="Miyoushe_Latest" xml:space="preserve">
-    <value>最新發布</value>
-  </data>
-  <data name="Miyoushe_Featured" xml:space="preserve">
-    <value>精選</value>
-  </data>
-  <data name="Miyoushe_Notices" xml:space="preserve">
-    <value>公告</value>
-  </data>
-  <data name="Miyoushe_Events" xml:space="preserve">
-    <value>活動</value>
-  </data>
-  <data name="Miyoushe_NoComments" xml:space="preserve">
-    <value>暫無評論</value>
-  </data>
-  <data name="Miyoushe_SubReplies" xml:space="preserve">
-    <value>查看 {0} 則樓中樓回覆</value>
-  </data>
-  <data name="Miyoushe_Close" xml:space="preserve">
-    <value>關閉</value>
-  </data>
-  <data name="Miyoushe_Image" xml:space="preserve">
-    <value>檢視圖片</value>
-  </data>
-  <data name="Miyoushe_OpenImage" xml:space="preserve">
-    <value>開啟原圖</value>
-  </data>
-  <data name="Miyoushe_LinkCopied" xml:space="preserve">
-    <value>已複製貼文連結</value>
-  </data>
-  <data name="Miyoushe_SearchTooLong" xml:space="preserve">
-    <value>搜尋內容最多 200 個字元</value>
-  </data>
-  <data name="Miyoushe_Retry" xml:space="preserve">
-    <value>重試</value>
-  </data>
-  <data name="Miyoushe_Timeout" xml:space="preserve">
-    <value>請求逾時，請稍後重試</value>
-  </data>
-  <data name="Miyoushe_Verify" xml:space="preserve">
-    <value>完成安全驗證</value>
-  </data>
-  <data name="Miyoushe_RiskHint" xml:space="preserve">
-    <value>米遊社要求安全驗證，已暫停後續請求。完成官方驗證碼後，將重試剛才的操作。</value>
-  </data>
-  <data name="Miyoushe_VerifyHint" xml:space="preserve">
-    <value>請完成米遊社提供的官方驗證碼。關閉此視窗可取消驗證。</value>
-  </data>
-  <data name="Miyoushe_VerifyLoadError" xml:space="preserve">
-    <value>驗證碼載入失敗，請檢查網路後重試，或在米遊社官方頁面驗證。</value>
-  </data>
-  <data name="Miyoushe_VerifyCancelled" xml:space="preserve">
-    <value>已取消驗證，瀏覽請求仍處於暫停狀態。點擊重試可再次驗證。</value>
-  </data>
-  <data name="Miyoushe_LibraryError" xml:space="preserve">
-    <value>本機收藏或歷史記錄讀取失敗，已有檔案會保留。</value>
-  </data>
-  <data name="Miyoushe_Back" xml:space="preserve">
-    <value>返回上一層</value>
-  </data>
-  <data name="Miyoushe_RightComments" xml:space="preserve">
-    <value>右側評論</value>
-  </data>
-  <data name="Miyoushe_CommentsLayoutHint" xml:space="preserve">
-    <value>開啟後評論顯示在右側欄。關閉後接在正文下方</value>
-  </data>
-  <data name="Miyoushe_LoadingComments" xml:space="preserve">
-    <value>正在載入評論…</value>
-  </data>
-  <data name="Miyoushe_CommentsUnavailable" xml:space="preserve">
-    <value>評論暫未載入，請使用上方提示重試</value>
-  </data>
-  <data name="Miyoushe_Like" xml:space="preserve">
-    <value>讚</value>
-  </data>
-  <data name="Miyoushe_Liked" xml:space="preserve">
-    <value>已按讚</value>
-  </data>
-  <data name="Miyoushe_PublishComment" xml:space="preserve">
-    <value>評論</value>
-  </data>
-  <data name="Miyoushe_Reply" xml:space="preserve">
-    <value>回覆</value>
-  </data>
-  <data name="Miyoushe_ReplyTo" xml:space="preserve">
-    <value>回覆 @{0}</value>
-  </data>
-  <data name="Miyoushe_CommentHint" xml:space="preserve">
-    <value>寫下你的評論（最多 1000 字）</value>
-  </data>
-  <data name="Miyoushe_SendComment" xml:space="preserve">
-    <value>發布到米遊社</value>
-  </data>
-  <data name="Miyoushe_Cancel" xml:space="preserve">
-    <value>取消</value>
-  </data>
-  <data name="Miyoushe_VerifyAndSend" xml:space="preserve">
-    <value>驗證並發布</value>
-  </data>
-  <data name="Miyoushe_Resubmit" xml:space="preserve">
-    <value>重新發布</value>
-  </data>
-  <data name="Miyoushe_CommentSent" xml:space="preserve">
-    <value>評論已提交，已切換至最新評論</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertain" xml:space="preserve">
-    <value>提交結果無法確認，草稿已保留。請先開啟原貼文檢查，確認沒有發布成功後再重新發布。</value>
-  </data>
-  <data name="Miyoushe_CommentRiskHint" xml:space="preserve">
-    <value>米遊社要求安全驗證。點擊「驗證並發布」完成官方驗證碼後提交本次評論。</value>
-  </data>
   <data name="ModTrust_Title" xml:space="preserve">
     <value>程式碼簽署信任（FufuLauncher CA）</value>
   </data>
@@ -7401,7 +6530,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>拒絕存取</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>此裝置已被禁止使用Astra Launcher。{0}{0}UID：{1}{0}原因：{2}{0}{0}如果您認為這是誤判，可以前往以下網址提交申訴（若 UID 顯示為「-」，申訴時可不填）：{0}{3}{0}{0}是否立即開啟申訴頁面？選擇「否」將直接關閉啟動器。</value>
+    <value>此裝置已被禁止使用Astra Launcher。{0}{0}UID：{1}{0}原因：{2}{0}{0}如果您認為這是誤判，可以前往以下網址提交申訴（若 UID 顯示為「-」，申訴時可不填）：{0}{3}</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>存取已被伺服器端撤銷</value>
@@ -7450,153 +6579,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="GameRole_WorldTree" xml:space="preserve">
     <value>世界樹</value>
-  </data>
-  <data name="MiyousheQr_Title" xml:space="preserve">
-    <value>螢幕辨識掃碼</value>
-  </data>
-  <data name="MiyousheQr_Instructions" xml:space="preserve">
-    <value>「一般掃碼」僅讀取選取區域一次。「持續掃碼」會反覆讀取選取區域內的新 QR Code。辨識後將使用目前米遊社帳號登入。按 Esc 或滑鼠右鍵取消框選。</value>
-  </data>
-  <data name="MiyousheQr_CurrentAccount" xml:space="preserve">
-    <value>目前米遊社帳號</value>
-  </data>
-  <data name="MiyousheQr_Target" xml:space="preserve">
-    <value>登入目標</value>
-  </data>
-  <data name="MiyousheQr_ConfirmHint" xml:space="preserve">
-    <value>確認後，顯示該 QR Code 的裝置將登入上方帳號。</value>
-  </data>
-  <data name="MiyousheQr_Capture" xml:space="preserve">
-    <value>一般掃碼</value>
-  </data>
-  <data name="MiyousheQr_Confirm" xml:space="preserve">
-    <value>確認登入</value>
-  </data>
-  <data name="MiyousheQr_SelectionHint" xml:space="preserve">
-    <value>拖曳滑鼠框選 QR Code - 按 Esc 或滑鼠右鍵取消</value>
-  </data>
-  <data name="MiyousheQr_Genshin" xml:space="preserve">
-    <value>原神</value>
-  </data>
-  <data name="MiyousheQr_StarRail" xml:space="preserve">
-    <value>崩壞：星穹鐵道</value>
-  </data>
-  <data name="MiyousheQr_Zzz" xml:space="preserve">
-    <value>絕區零</value>
-  </data>
-  <data name="MiyousheQr_Honkai3" xml:space="preserve">
-    <value>崩壞3</value>
-  </data>
-  <data name="MiyousheQr_PetitPlanet" xml:space="preserve">
-    <value>星布谷地</value>
-  </data>
-  <data name="MiyousheQr_Passport" xml:space="preserve">
-    <value>米哈遊通行證</value>
-  </data>
-  <data name="MiyousheQr_NoAccount" xml:space="preserve">
-    <value>請先在啟動器中登入米遊社帳號。</value>
-  </data>
-  <data name="MiyousheQr_CnOnly" xml:space="preserve">
-    <value>請切換至米遊社中國大陸服帳號後掃碼。</value>
-  </data>
-  <data name="MiyousheQr_CredentialsMissing" xml:space="preserve">
-    <value>目前帳號缺少掃碼所需的憑證，請使用米遊社 App 重新掃碼登入啟動器。</value>
-  </data>
-  <data name="MiyousheQr_AccountChanged" xml:space="preserve">
-    <value>目前米遊社帳號已變更，請重新框選 QR Code。</value>
-  </data>
-  <data name="MiyousheQr_Expired" xml:space="preserve">
-    <value>QR Code 已過期，請在目標裝置上重新整理後重新框選。</value>
-  </data>
-  <data name="MiyousheQr_Unsupported" xml:space="preserve">
-    <value>這不是支援的米哈遊登入 QR Code。支援米哈遊通行證的登入 QR Code，以及原神、崩壞：星穹鐵道、絕區零、崩壞3 和星布谷地的中國大陸服登入 QR Code。</value>
-  </data>
-  <data name="MiyousheQr_NotFound" xml:space="preserve">
-    <value>選取區域內未辨識到 QR Code，請完整框選 QR Code 並留出四周空白。</value>
-  </data>
-  <data name="MiyousheQr_Multiple" xml:space="preserve">
-    <value>辨識到多個 QR Code，請點擊選擇需要登入的一個。</value>
-  </data>
-  <data name="MiyousheQr_Cancelled" xml:space="preserve">
-    <value>已取消框選。</value>
-  </data>
-  <data name="MiyousheQr_Recognizing" xml:space="preserve">
-    <value>正在辨識 QR Code…</value>
-  </data>
-  <data name="MiyousheQr_Ready" xml:space="preserve">
-    <value>已辨識 QR Code，請核對帳號與登入目標後確認。</value>
-  </data>
-  <data name="MiyousheQr_Confirming" xml:space="preserve">
-    <value>正在確認登入…</value>
-  </data>
-  <data name="MiyousheQr_Success" xml:space="preserve">
-    <value>已確認登入，請查看目標裝置。</value>
-  </data>
-  <data name="MiyousheQr_ResultUnknown" xml:space="preserve">
-    <value>未能確定登入結果，請先查看目標裝置。若未登入，請重新整理 QR Code 後重新框選。</value>
-  </data>
-  <data name="MiyousheQr_CaptureFailed" xml:space="preserve">
-    <value>螢幕框選或 QR Code 讀取失敗，請重試。</value>
-  </data>
-  <data name="MiyousheQr_HttpError" xml:space="preserve">
-    <value>掃碼服務網路請求失敗，請重新整理 QR Code 後重試。</value>
-  </data>
-  <data name="MiyousheQr_ResponseError" xml:space="preserve">
-    <value>掃碼服務傳回了無法辨識的結果，請重新整理 QR Code 後重試。</value>
-  </data>
-  <data name="MiyousheQr_Rejected" xml:space="preserve">
-    <value>掃碼請求被拒絕，QR Code 可能已過期或憑證已失效。請重新整理 QR Code。若仍失敗，請重新登入米遊社帳號。</value>
-  </data>
-  <data name="MiyousheQr_Continuous" xml:space="preserve">
-    <value>持續掃碼</value>
-  </data>
-  <data name="MiyousheQr_Stop" xml:space="preserve">
-    <value>停止掃描</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirm" xml:space="preserve">
-    <value>自動確認登入</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirmHint" xml:space="preserve">
-    <value>掃描前勾選後，辨識到支援的新 QR Code 會立即以目前米遊社帳號確認登入。</value>
-  </data>
-  <data name="MiyousheQr_Scanning" xml:space="preserve">
-    <value>正在等待區域內的新 QR Code，已確認 {0} 次。可點擊「停止掃描」結束。</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLogin" xml:space="preserve">
-    <value>登入成功後停止掃描</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLoginHint" xml:space="preserve">
-    <value>勾選後，登入成功會停止持續掃描並移除掃描範圍。取消勾選可繼續掃描後續 QR Code。</value>
-  </data>
-  <data name="MiyousheQr_Stopped" xml:space="preserve">
-    <value>已停止掃描。</value>
-  </data>
-  <data name="MiyousheQr_RegionUnavailable" xml:space="preserve">
-    <value>選取區域已無法使用，請重新框選 QR Code 區域。</value>
-  </data>
-  <data name="MiyousheQr_SessionLimit" xml:space="preserve">
-    <value>本次持續掃描已達到上限，請重新開始掃描。</value>
-  </data>
-  <data name="Checkin_Game_hkrpg_cn" xml:space="preserve">
-    <value>崩壞：星穹鐵道</value>
-  </data>
-  <data name="Checkin_Game_nap_cn" xml:space="preserve">
-    <value>絕區零</value>
-  </data>
-  <data name="Checkin_Game_bh3_cn" xml:space="preserve">
-    <value>崩壞3</value>
-  </data>
-  <data name="Checkin_Game_bh2_cn" xml:space="preserve">
-    <value>崩壞學園2</value>
-  </data>
-  <data name="Checkin_Game_nxx_cn" xml:space="preserve">
-    <value>未定事件簿</value>
-  </data>
-  <data name="Checkin_Game_hyg_cn" xml:space="preserve">
-    <value>星布谷地</value>
-  </data>
-  <data name="Checkin_RequestTooFrequent" xml:space="preserve">
-    <value>請求過於頻繁，請稍後重試</value>
   </data>
   <data name="Plugin_ResinRewardDisable_Title" xml:space="preserve">
     <value>關閉獎勵領取方式</value>
@@ -7694,9 +6676,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Account_Server_Global" xml:space="preserve">
     <value>國際服</value>
-  </data>
-  <data name="Account_LoginMiyoushe" xml:space="preserve">
-    <value>登入（米遊社 / HoYoLAB）</value>
   </data>
   <data name="PluginSettings_ParsePresetFailedDetail_Format" xml:space="preserve">
     <value>無法剖析預設檔案
@@ -7942,9 +6921,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Gacha_UnknownFourStar" xml:space="preserve">
     <value>未知四星</value>
   </data>
-  <data name="Main_GenshinCheckinDone" xml:space="preserve">
-    <value>原神日常簽到已完成</value>
-  </data>
   <data name="PluginStore_LuaTestFailed_Format" xml:space="preserve">
     <value>Lua 指令碼測試失敗: {0}</value>
   </data>
@@ -8107,9 +7083,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Genshin_RoleMismatch" xml:space="preserve">
     <value>請求返回的角色與當前選取的不一致，停止顯示。</value>
-  </data>
-  <data name="Main_GenshinCheckinTitle" xml:space="preserve">
-    <value>原神簽到</value>
   </data>
   <data name="PluginSettings_PresetSwitchedTitle" xml:space="preserve">
     <value>預設已切換</value>
@@ -8462,9 +7435,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Gacha_ImportCancelledExistingUnchanged" xml:space="preserve">
     <value>已取消匯入，現有資料未更改。</value>
   </data>
-  <data name="Gacha_FetchDoneCheckingImages_Format" xml:space="preserve">
-    <value>取得完成，UID {0}，共 {1} 筆記錄，正在檢查圖片資源...</value>
-  </data>
   <data name="Gacha_AuthCode1002" xml:space="preserve">
     <value>米遊社未接受所選角色的認證參數（返回碼 1002）。可使用「從遊戲取得」讀取遊戲產生的連結。</value>
   </data>
@@ -8561,9 +7531,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Plugin_RenameSuccess" xml:space="preserve">
     <value>重新命名成功</value>
   </data>
-  <data name="Main_CheckinStateLoading" xml:space="preserve">
-    <value>遊戲簽到狀態載入中</value>
-  </data>
   <data name="Main_PresetSwitchFailed" xml:space="preserve">
     <value>預設切換失敗</value>
   </data>
@@ -8619,9 +7586,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="GenshinData_WaitingForData" xml:space="preserve">
     <value>等待載入資料...</value>
   </data>
-  <data name="GenshinData_ConnectingMiyoushe" xml:space="preserve">
-    <value>正在連線米遊社...</value>
-  </data>
   <data name="GenshinData_LoginRequired" xml:space="preserve">
     <value>需先登入帳號</value>
   </data>
@@ -8669,9 +7633,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Account_MenuTitle" xml:space="preserve">
     <value>帳戶</value>
-  </data>
-  <data name="Account_Flyout_CommunityUid" xml:space="preserve">
-    <value>米遊社 UID</value>
   </data>
   <data name="Account_Flyout_GameUid" xml:space="preserve">
     <value>遊戲 UID</value>
@@ -8814,9 +7775,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="PluginGameVersion_CardMalformed" xml:space="preserve">
     <value>版本宣告無效</value>
   </data>
-  <data name="TrayCheckin" xml:space="preserve">
-    <value>簽到</value>
-  </data>
   <data name="TranslatePluginContentTitle" xml:space="preserve">
     <value>翻譯外掛內容</value>
   </data>
@@ -8855,963 +7813,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Settings_Telemetry_Caption" xml:space="preserve">
     <value>傳送使用情況，用於統計與問題排查</value>
-  </data>
-  <data name="CloudSync_AccountBtn" xml:space="preserve">
-    <value>雲端存檔中心</value>
-  </data>
-  <data name="CloudSync_AccountFullBtn" xml:space="preserve">
-    <value>Astra Launcher 雲端存檔中心</value>
-  </data>
-  <data name="CloudSync_AccountSectionSubtitle" xml:space="preserve">
-    <value>檢視綁定信箱、保護狀態以及安全選項</value>
-  </data>
-  <data name="CloudSync_AccountSectionTitle" xml:space="preserve">
-    <value>目前帳號資訊</value>
-  </data>
-  <data name="CloudSync_AchievementBtn" xml:space="preserve">
-    <value>雲端存檔管理</value>
-  </data>
-  <data name="CloudSync_AchievementConfirmOverwriteMsg" xml:space="preserve">
-    <value>確定使用目前成就進度覆寫雲端存檔「{0}」嗎？</value>
-  </data>
-  <data name="CloudSync_AchievementCurrentProfile" xml:space="preserve">
-    <value>目前本機檔案：{0}（支援同一帳號上傳多份，或不同帳號分別命名上傳）</value>
-  </data>
-  <data name="CloudSync_AchievementEmptyCloud" xml:space="preserve">
-    <value>雲端暫無成就存檔，可在上方輸入名稱並上傳目前進度。</value>
-  </data>
-  <data name="CloudSync_AchievementImportBtn" xml:space="preserve">
-    <value>拉取匯入</value>
-  </data>
-  <data name="CloudSync_AchievementImportedMsg" xml:space="preserve">
-    <value>已從雲端存檔「{0}」合併匯入，共更新 {1} 個成就進度。</value>
-  </data>
-  <data name="CloudSync_AchievementImportFailedTitle" xml:space="preserve">
-    <value>匯入失敗</value>
-  </data>
-  <data name="CloudSync_AchievementImportSuccessTitle" xml:space="preserve">
-    <value>匯入成功</value>
-  </data>
-  <data name="CloudSync_AchievementInvalidFormatMsg" xml:space="preserve">
-    <value>雲端存檔資料格式異常，無法匯入。</value>
-  </data>
-  <data name="CloudSync_AchievementListSummary" xml:space="preserve">
-    <value>成就雲端存檔 {0} 份 - 全庫 {1}/{2} - 空間 {3}/{4}</value>
-  </data>
-  <data name="CloudSync_AchievementNotSignedInMsg" xml:space="preserve">
-    <value>請先在「Astra Launcher 雲端存檔中心」登入您的雲端存檔帳號，然後再管理雲端成就存檔。</value>
-  </data>
-  <data name="CloudSync_AchievementStatusSyncedFormat" xml:space="preserve">
-    <value>已從雲端「{0}」同步 {1} 個成就</value>
-  </data>
-  <data name="CloudSync_AchievementTitle" xml:space="preserve">
-    <value>成就追蹤 - Astra Launcher 雲端存檔管理</value>
-  </data>
-  <data name="CloudSync_AchievementTooltip" xml:space="preserve">
-    <value>管理 Astra Launcher 雲端成就存檔（上傳 / 匯入 / 覆寫 / 刪除）</value>
-  </data>
-  <data name="CloudSync_AchievementUploadBtn" xml:space="preserve">
-    <value>上傳目前成就進度到雲端</value>
-  </data>
-  <data name="CloudSync_ActionSuccessTitleFormat" xml:space="preserve">
-    <value>{0}成功</value>
-  </data>
-  <data name="CloudSync_ActivateBtn" xml:space="preserve">
-    <value>兌換啟用碼</value>
-  </data>
-  <data name="CloudSync_ActivateFailedTitle" xml:space="preserve">
-    <value>兌換失敗</value>
-  </data>
-  <data name="CloudSync_ActivatePromptEmpty" xml:space="preserve">
-    <value>請輸入啟用碼。</value>
-  </data>
-  <data name="CloudSync_ActivationPlaceholder" xml:space="preserve">
-    <value>請輸入啟用碼</value>
-  </data>
-  <data name="CloudSync_ArchiveNameHeader" xml:space="preserve">
-    <value>存檔名稱</value>
-  </data>
-  <data name="CloudSync_ArchiveNamePlaceholder" xml:space="preserve">
-    <value>支援英文、數字、_、-、.</value>
-  </data>
-  <data name="CloudSync_ArchivesDefaultSubtitle" xml:space="preserve">
-    <value>登入後可檢視與管理已上傳的雲端存檔</value>
-  </data>
-  <data name="CloudSync_ArchivesEmpty" xml:space="preserve">
-    <value>暫無雲端存檔紀錄。</value>
-  </data>
-  <data name="CloudSync_ArchivesFilteredEmpty" xml:space="preserve">
-    <value>目前篩選條件下暫無雲端存檔紀錄。</value>
-  </data>
-  <data name="CloudSync_ArchivesLoadFailedTitle" xml:space="preserve">
-    <value>載入失敗</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedEmpty" xml:space="preserve">
-    <value>帳號處於鎖定狀態，請先在「帳號與安全」透過信箱驗證解鎖。</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedHint" xml:space="preserve">
-    <value>帳號已鎖定，暫無法存取雲端存檔</value>
-  </data>
-  <data name="CloudSync_ArchivesSignInEmpty" xml:space="preserve">
-    <value>請先登入後檢視雲端存檔。</value>
-  </data>
-  <data name="CloudSync_ArchivesSubtitle" xml:space="preserve">
-    <value>檢視、匯出、重新命名、覆寫或刪除已儲存的雲端存檔</value>
-  </data>
-  <data name="CloudSync_ArchivesSummary" xml:space="preserve">
-    <value>共 {0} / {1} 個雲端存檔 - 已佔用 {2} / {3}</value>
-  </data>
-  <data name="CloudSync_ArchivesTitle" xml:space="preserve">
-    <value>雲端存檔列表與管理</value>
-  </data>
-  <data name="CloudSync_AuthSubtitle" xml:space="preserve">
-    <value>登入後即可在不同裝置間安全備份與同步成就進度和祈願紀錄。</value>
-  </data>
-  <data name="CloudSync_AuthTitle" xml:space="preserve">
-    <value>登入或註冊 Astra Launcher 雲端存檔帳號</value>
-  </data>
-  <data name="CloudSync_AutoLoginDesc" xml:space="preserve">
-    <value>已在本機安全儲存登入狀態</value>
-  </data>
-  <data name="CloudSync_BtnDelete" xml:space="preserve">
-    <value>刪除</value>
-  </data>
-  <data name="CloudSync_BtnExportSave" xml:space="preserve">
-    <value>儲存</value>
-  </data>
-  <data name="CloudSync_BtnMergeToLocal" xml:space="preserve">
-    <value>合併匯入</value>
-  </data>
-  <data name="CloudSync_BtnOverwrite" xml:space="preserve">
-    <value>覆寫</value>
-  </data>
-  <data name="CloudSync_BtnRename" xml:space="preserve">
-    <value>重新命名</value>
-  </data>
-  <data name="CloudSync_BusyWaitMsg" xml:space="preserve">
-    <value>目前正在執行其他工作，請稍後再試。</value>
-  </data>
-  <data name="CloudSync_CancelBtn" xml:space="preserve">
-    <value>取消</value>
-  </data>
-  <data name="CloudSync_CannotOperateTitle" xml:space="preserve">
-    <value>無法操作</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpened" xml:space="preserve">
-    <value>已在瀏覽器中開啟驗證頁面，完成後將自動繼續...</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpenFailed" xml:space="preserve">
-    <value>無法開啟系統瀏覽器，請檢查預設瀏覽器設定。</value>
-  </data>
-  <data name="CloudSync_CaptchaHint" xml:space="preserve">
-    <value>請完成下方安全驗證，驗證完成後視窗將自動關閉。</value>
-  </data>
-  <data name="CloudSync_CaptchaLoadError" xml:space="preserve">
-    <value>驗證頁面載入失敗，請點擊右側按鈕在瀏覽器中繼續。</value>
-  </data>
-  <data name="CloudSync_CaptchaOpenBrowser" xml:space="preserve">
-    <value>在瀏覽器中開啟</value>
-  </data>
-  <data name="CloudSync_CaptchaSubmitting" xml:space="preserve">
-    <value>正在確認驗證結果...</value>
-  </data>
-  <data name="CloudSync_CaptchaTitle" xml:space="preserve">
-    <value>安全驗證</value>
-  </data>
-  <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>安全驗證 - Astra Launcher</value>
-  </data>
-  <data name="CloudSync_CloseBtn" xml:space="preserve">
-    <value>關閉</value>
-  </data>
-  <data name="CloudSync_ConfirmBtn" xml:space="preserve">
-    <value>確認</value>
-  </data>
-  <data name="CloudSync_ConfirmLockBtn" xml:space="preserve">
-    <value>確認鎖定</value>
-  </data>
-  <data name="CloudSync_ConfirmNewPasswordHeader" xml:space="preserve">
-    <value>確認新密碼</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteBtn" xml:space="preserve">
-    <value>確認覆寫</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteDiskMsg" xml:space="preserve">
-    <value>確定使用本機檔案「{0}」覆寫雲端存檔「{1}」嗎？</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteTitle" xml:space="preserve">
-    <value>確認覆寫雲端存檔</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordHeader" xml:space="preserve">
-    <value>確認密碼</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordPlaceholder" xml:space="preserve">
-    <value>請再次輸入密碼</value>
-  </data>
-  <data name="CloudSync_ConfirmUnlockBtn" xml:space="preserve">
-    <value>確認解鎖</value>
-  </data>
-  <data name="CloudSync_ContactTip" xml:space="preserve">
-    <value>如有問題，請聯繫 dev@fufu.skin</value>
-  </data>
-  <data name="CloudSync_CycleChallengeBtn" xml:space="preserve">
-    <value>雲端同步</value>
-  </data>
-  <data name="CloudSync_CycleChallengeConfirmOverwriteMsg" xml:space="preserve">
-    <value>確定使用目前所選的本機週期挑戰資料覆蓋雲端存檔「{0}」嗎？</value>
-  </data>
-  <data name="CloudSync_CycleChallengeEmptyCloud" xml:space="preserve">
-    <value>雲端尚無週期挑戰存檔，可在上方選擇範圍並輸入名稱後上傳。</value>
-  </data>
-  <data name="CloudSync_CycleChallengeListSummary" xml:space="preserve">
-    <value>週期挑戰存檔 {0} 份 - 總庫 {1}/{2} - 空間 {3}/{4}</value>
-  </data>
-  <data name="CloudSync_CycleChallengeLocalSummaryFormat" xml:space="preserve">
-    <value>本機統計：{0} 個 UID - 共 {1} 筆紀錄（深淵 {2} / 幻想 {3} / 危戰 {4}）</value>
-  </data>
-  <data name="CloudSync_CycleChallengeManageTooltip" xml:space="preserve">
-    <value>管理週期挑戰雲端存檔（深境螺旋 / 幻想真境劇詩 / 幽境危戰）</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeFailedTitle" xml:space="preserve">
-    <value>週期挑戰資料同步失敗</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeImportBtn" xml:space="preserve">
-    <value>合併匯入</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSuccessTitle" xml:space="preserve">
-    <value>週期挑戰資料同步成功</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSummaryFormat" xml:space="preserve">
-    <value>已同步雲端挑戰存檔「{0}」：新增 {1} 筆，更新更高紀錄 {2} 筆，保留本機 {3} 筆（目前共 {4} 筆）。</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeTip" xml:space="preserve">
-    <value>下載採用遞增補全同步：自動補齊本機缺少的期數並完整保留本機獨有紀錄。同週期僅在雲端成績更優（星數/層數/幕數更高或通關更快）時升級，資料只增不減。</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNoLocalData" xml:space="preserve">
-    <value>目前所選範圍內尚無可上傳的本機週期挑戰紀錄。</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNotSignedInMsg" xml:space="preserve">
-    <value>請先登入 Astra Launcher 雲端存檔帳戶，再上傳或同步週期挑戰紀錄。</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceAllUids" xml:space="preserve">
-    <value>全部 UID（共 {0} 筆紀錄）</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceHeader" xml:space="preserve">
-    <value>上傳資料範圍</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceSingleUid" xml:space="preserve">
-    <value>UID {0}（深淵 {1} / 幻想 {2} / 危戰 {3}）</value>
-  </data>
-  <data name="CloudSync_CycleChallengeTitle" xml:space="preserve">
-    <value>週期挑戰 - Astra Launcher 雲端存檔管理</value>
-  </data>
-  <data name="CloudSync_CycleChallengeUploadBtn" xml:space="preserve">
-    <value>上傳所選週期挑戰紀錄至雲端</value>
-  </data>
-  <data name="CloudSync_DeleteAccountBtn" xml:space="preserve">
-    <value>註銷帳號並清除資料</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneDetail" xml:space="preserve">
-    <value>帳號與全部雲端資料已被永久刪除。</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneTitle" xml:space="preserve">
-    <value>帳號已註銷</value>
-  </data>
-  <data name="CloudSync_DeleteAccountTitle" xml:space="preserve">
-    <value>永久註銷帳號</value>
-  </data>
-  <data name="CloudSync_DeleteAccountWarning" xml:space="preserve">
-    <value>警告：註銷帳號將永久刪除您的全部雲端成就、祈願存檔與帳號資訊，且無法復原，請務必三思而後行！</value>
-  </data>
-  <data name="CloudSync_DeleteAllBtn" xml:space="preserve">
-    <value>清空全部雲端資料</value>
-  </data>
-  <data name="CloudSync_DeleteAllConfirmBtn" xml:space="preserve">
-    <value>確認清空</value>
-  </data>
-  <data name="CloudSync_DeleteAllFailedTitle" xml:space="preserve">
-    <value>清空失敗</value>
-  </data>
-  <data name="CloudSync_DeleteAllMsg" xml:space="preserve">
-    <value>確定要清空目前帳號下所有雲端成就與祈願存檔嗎？（帳號本身將被保留，但全部雲端檔案將被永久清除，請謹慎操作！）</value>
-  </data>
-  <data name="CloudSync_DeleteAllSuccessTitle" xml:space="preserve">
-    <value>已清空</value>
-  </data>
-  <data name="CloudSync_DeleteAllTitle" xml:space="preserve">
-    <value>清空全部雲端資料</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveMsg" xml:space="preserve">
-    <value>確定要永久刪除雲端存檔「{0}」嗎？此操作無法復原。</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveTitle" xml:space="preserve">
-    <value>刪除雲端存檔</value>
-  </data>
-  <data name="CloudSync_DeleteConfirmBtn" xml:space="preserve">
-    <value>確認刪除</value>
-  </data>
-  <data name="CloudSync_DeleteFailedTitle" xml:space="preserve">
-    <value>刪除失敗</value>
-  </data>
-  <data name="CloudSync_DeleteSuccessTitle" xml:space="preserve">
-    <value>已刪除</value>
-  </data>
-  <data name="CloudSync_DownloadFailedTitle" xml:space="preserve">
-    <value>下載失敗</value>
-  </data>
-  <data name="CloudSync_DurationHoursMinsFormat" xml:space="preserve">
-    <value>{0} 小時 {1} 分鐘</value>
-  </data>
-  <data name="CloudSync_DurationMinsSecsFormat" xml:space="preserve">
-    <value>{0} 分 {1} 秒</value>
-  </data>
-  <data name="CloudSync_DurationSecsFormat" xml:space="preserve">
-    <value>{0} 秒</value>
-  </data>
-  <data name="CloudSync_EmailHeader" xml:space="preserve">
-    <value>電子郵件地址</value>
-  </data>
-  <data name="CloudSync_EmailOtpSentDetail" xml:space="preserve">
-    <value>驗證碼已傳送至 {0}，請於 10 分鐘內查收輸入。</value>
-  </data>
-  <data name="CloudSync_EmailPlaceholder" xml:space="preserve">
-    <value>請輸入電子郵件地址</value>
-  </data>
-  <data name="CloudSync_ErrAccountNotFound" xml:space="preserve">
-    <value>找不到該信箱對應的帳號。</value>
-  </data>
-  <data name="CloudSync_ErrActivationDisabled" xml:space="preserve">
-    <value>目前暫未開放啟用碼兌換功能。</value>
-  </data>
-  <data name="CloudSync_ErrActivationExhausted" xml:space="preserve">
-    <value>該啟用碼的可用名額已領完。</value>
-  </data>
-  <data name="CloudSync_ErrActivationInvalid" xml:space="preserve">
-    <value>啟用碼無效，請核對後重試。</value>
-  </data>
-  <data name="CloudSync_ErrActivationRedeemed" xml:space="preserve">
-    <value>目前帳號已兌換過該啟用碼，同一啟用碼僅可兌換一次。</value>
-  </data>
-  <data name="CloudSync_ErrArchiveExists" xml:space="preserve">
-    <value>雲端已存在同名存檔。如需替換，請勾選「若存在同名存檔則直接覆寫」。</value>
-  </data>
-  <data name="CloudSync_ErrArchiveNotFound" xml:space="preserve">
-    <value>找不到目標雲端存檔，請重新整理列表後重試。</value>
-  </data>
-  <data name="CloudSync_ErrAuthRequired" xml:space="preserve">
-    <value>登入狀態已過期，請重新登入。</value>
-  </data>
-  <data name="CloudSync_ErrCaptchaFailed" xml:space="preserve">
-    <value>安全驗證已過期或未通過，請重試。</value>
-  </data>
-  <data name="CloudSync_ErrEmailRegistered" xml:space="preserve">
-    <value>該信箱已註冊，請直接登入或使用重設密碼。</value>
-  </data>
-  <data name="CloudSync_ErrEnterCodeFirst" xml:space="preserve">
-    <value>請先取得並輸入信箱驗證碼。</value>
-  </data>
-  <data name="CloudSync_ErrFileLimit" xml:space="preserve">
-    <value>雲端存檔數量已達上限，請先刪除舊存檔或直接覆寫已有存檔。</value>
-  </data>
-  <data name="CloudSync_ErrGeneric" xml:space="preserve">
-    <value>操作未能完成，請檢查網路連線後重試。</value>
-  </data>
-  <data name="CloudSync_ErrInvalidCredentials" xml:space="preserve">
-    <value>信箱或密碼錯誤，請檢查後重試。</value>
-  </data>
-  <data name="CloudSync_ErrInvalidEmail" xml:space="preserve">
-    <value>請輸入有效的電子郵件地址。</value>
-  </data>
-  <data name="CloudSync_ErrInvalidFormat" xml:space="preserve">
-    <value>存檔檔案格式校驗未通過，請確認檔案內容完整有效。</value>
-  </data>
-  <data name="CloudSync_ErrInvalidSlot" xml:space="preserve">
-    <value>存檔名稱僅支援 1-64 位英文、數字、底線(_)、連接號(-)或點(.)，且必須以字母或數字開頭、不能以點結尾或包含連續兩點。</value>
-  </data>
-  <data name="CloudSync_ErrLocked" xml:space="preserve">
-    <value>目前帳號處於鎖定狀態，不允許存取或修改雲端存檔。請前往「雲端存檔中心 -&gt; 帳號與安全」透過信箱驗證解鎖。</value>
-  </data>
-  <data name="CloudSync_ErrOtpAttempts" xml:space="preserve">
-    <value>驗證碼嘗試次數過多，請重新取得驗證碼。</value>
-  </data>
-  <data name="CloudSync_ErrOtpCooldown" xml:space="preserve">
-    <value>操作過於頻繁，請稍後再試。</value>
-  </data>
-  <data name="CloudSync_ErrOtpExpired" xml:space="preserve">
-    <value>信箱驗證碼已過期，請重新傳送。</value>
-  </data>
-  <data name="CloudSync_ErrOtpInvalid" xml:space="preserve">
-    <value>信箱驗證碼錯誤，請檢查後重試。</value>
-  </data>
-  <data name="CloudSync_ErrPasswordLength" xml:space="preserve">
-    <value>密碼長度須為 8 至 128 個字元。</value>
-  </data>
-  <data name="CloudSync_ErrPasswordMismatch" xml:space="preserve">
-    <value>兩次輸入的密碼不一致。</value>
-  </data>
-  <data name="CloudSync_ErrPayloadTooLarge" xml:space="preserve">
-    <value>上傳資料大小超出允許限制。</value>
-  </data>
-  <data name="CloudSync_ErrQuotaExceeded" xml:space="preserve">
-    <value>今日操作或配額已達上限，請明日配額重置後再試。</value>
-  </data>
-  <data name="CloudSync_ErrRateLimited" xml:space="preserve">
-    <value>請求過於頻繁，請稍後再試。</value>
-  </data>
-  <data name="CloudSync_ErrServiceUnavailable" xml:space="preserve">
-    <value>雲端服務節點暫時無法使用，請稍後重試。</value>
-  </data>
-  <data name="CloudSync_ErrStorageLimit" xml:space="preserve">
-    <value>雲端儲存空間不足，可清理部分舊存檔或使用啟用碼擴容。</value>
-  </data>
-  <data name="CloudSync_ErrUnsupportedDataType" xml:space="preserve">
-    <value>不支援的存檔資料類型。</value>
-  </data>
-  <data name="CloudSync_FileFilterJson" xml:space="preserve">
-    <value>存檔檔案</value>
-  </data>
-  <data name="CloudSync_FilterAll" xml:space="preserve">
-    <value>全部類型</value>
-  </data>
-  <data name="CloudSync_FilterChallenge" xml:space="preserve">
-    <value>週期挑戰</value>
-  </data>
-  <data name="CloudSync_FilterPlayTime" xml:space="preserve">
-    <value>遊戲時長</value>
-  </data>
-  <data name="CloudSync_FilterUiaf" xml:space="preserve">
-    <value>成就存檔</value>
-  </data>
-  <data name="CloudSync_FilterUigf" xml:space="preserve">
-    <value>祈願紀錄</value>
-  </data>
-  <data name="CloudSync_GachaAllUidsOption" xml:space="preserve">
-    <value>全部本機帳號合併（共 {0} 個 UID）</value>
-  </data>
-  <data name="CloudSync_GachaConfirmOverwriteMsg" xml:space="preserve">
-    <value>確定使用所選本機祈願紀錄覆寫雲端存檔「{0}」嗎？</value>
-  </data>
-  <data name="CloudSync_GachaEmptyCloud" xml:space="preserve">
-    <value>雲端暫無祈願紀錄存檔，可選擇帳號資料並上傳。</value>
-  </data>
-  <data name="CloudSync_GachaEmptyDesc" xml:space="preserve">
-    <value>同步與管理多帳號祈願雲端存檔</value>
-  </data>
-  <data name="CloudSync_GachaEmptyTitle" xml:space="preserve">
-    <value>從雲端復原 / 管理</value>
-  </data>
-  <data name="CloudSync_GachaExportErrorTitle" xml:space="preserve">
-    <value>產生存檔失敗</value>
-  </data>
-  <data name="CloudSync_GachaImportBtn" xml:space="preserve">
-    <value>復原匯入</value>
-  </data>
-  <data name="CloudSync_GachaImportedMsg" xml:space="preserve">
-    <value>已從雲端存檔「{0}」匯入 {1} 個帳號，共合併 {2} 筆祈願紀錄。</value>
-  </data>
-  <data name="CloudSync_GachaListSummary" xml:space="preserve">
-    <value>祈願雲端存檔 {0} 份 - 全庫 {1}/{2} - 空間 {3}/{4}</value>
-  </data>
-  <data name="CloudSync_GachaNoLocalDataHint" xml:space="preserve">
-    <value>目前本機暫無祈願紀錄，您仍可直接從下方雲端存檔復原歷史紀錄。</value>
-  </data>
-  <data name="CloudSync_GachaNoRecordsSelected" xml:space="preserve">
-    <value>所選帳號下暫無有效祈願紀錄可供上傳。</value>
-  </data>
-  <data name="CloudSync_GachaNotSignedInMsg" xml:space="preserve">
-    <value>請先在「Astra Launcher 雲端存檔中心」登入您的雲端存檔帳號，然後再管理祈願雲端存檔。</value>
-  </data>
-  <data name="CloudSync_GachaSourceHeader" xml:space="preserve">
-    <value>選擇要上傳的本機帳號資料</value>
-  </data>
-  <data name="CloudSync_GachaTitle" xml:space="preserve">
-    <value>祈願分析 - Astra Launcher 雲端存檔管理</value>
-  </data>
-  <data name="CloudSync_GachaToolbarBtn" xml:space="preserve">
-    <value>雲端存檔</value>
-  </data>
-  <data name="CloudSync_GachaUidOptionFormat" xml:space="preserve">
-    <value>UID {0}（{1} 筆紀錄）</value>
-  </data>
-  <data name="CloudSync_GachaUploadBtn" xml:space="preserve">
-    <value>上傳所選祈願紀錄到雲端</value>
-  </data>
-  <data name="CloudSync_GotoUnlockBtn" xml:space="preserve">
-    <value>前往解鎖</value>
-  </data>
-  <data name="CloudSync_HintTitle" xml:space="preserve">
-    <value>提示</value>
-  </data>
-  <data name="CloudSync_InputCurrentPwd" xml:space="preserve">
-    <value>請輸入目前登入密碼確認</value>
-  </data>
-  <data name="CloudSync_InputOtpRequired" xml:space="preserve">
-    <value>請先輸入信箱驗證碼。</value>
-  </data>
-  <data name="CloudSync_LabelAutoLogin" xml:space="preserve">
-    <value>自動登入</value>
-  </data>
-  <data name="CloudSync_LabelEmail" xml:space="preserve">
-    <value>綁定信箱</value>
-  </data>
-  <data name="CloudSync_LabelLockedAt" xml:space="preserve">
-    <value>鎖定時間</value>
-  </data>
-  <data name="CloudSync_LabelStatus" xml:space="preserve">
-    <value>帳號狀態</value>
-  </data>
-  <data name="CloudSync_LoadingArchivesText" xml:space="preserve">
-    <value>正在載入雲端存檔列表...</value>
-  </data>
-  <data name="CloudSync_LockAccountBtn" xml:space="preserve">
-    <value>鎖定帳號（信箱驗證）</value>
-  </data>
-  <data name="CloudSync_LockBlockedDelete" xml:space="preserve">
-    <value>鎖定狀態下不允許註銷帳號，請先透過信箱驗證解鎖。</value>
-  </data>
-  <data name="CloudSync_LockDesc" xml:space="preserve">
-    <value>鎖定後將禁止存取與修改雲端存檔及註銷帳號。只有手動透過信箱驗證解鎖後才能恢復使用。</value>
-  </data>
-  <data name="CloudSync_LockedBannerDetail" xml:space="preserve">
-    <value>鎖定狀態下不允許檢視配額或管理雲端存檔，請先在「帳號與安全」完成信箱驗證解鎖。</value>
-  </data>
-  <data name="CloudSync_LockedBannerTitle" xml:space="preserve">
-    <value>帳號已鎖定</value>
-  </data>
-  <data name="CloudSync_LockHint" xml:space="preserve">
-    <value>提示：鎖定帳號後將暫禁存取、上傳或刪除雲端存檔，亦無法註銷帳號。需透過信箱驗證手動解鎖後方可恢復正常使用。</value>
-  </data>
-  <data name="CloudSync_LockTitle" xml:space="preserve">
-    <value>鎖定帳號</value>
-  </data>
-  <data name="CloudSync_LoginFailedTitle" xml:space="preserve">
-    <value>登入失敗</value>
-  </data>
-  <data name="CloudSync_LogoutBtn" xml:space="preserve">
-    <value>登出</value>
-  </data>
-  <data name="CloudSync_LogoutConfirmText" xml:space="preserve">
-    <value>確定要登出目前 Astra Launcher 雲端存檔帳號嗎？登出後將清除本機儲存的登入狀態。</value>
-  </data>
-  <data name="CloudSync_LogoutRevokeAllCheck" xml:space="preserve">
-    <value>同時登出其他裝置上的登入狀態</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessDetail" xml:space="preserve">
-    <value>本機登入狀態已清除。</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessTitle" xml:space="preserve">
-    <value>已登出</value>
-  </data>
-  <data name="CloudSync_ModeLogin" xml:space="preserve">
-    <value>登入</value>
-  </data>
-  <data name="CloudSync_ModeRegister" xml:space="preserve">
-    <value>註冊帳號</value>
-  </data>
-  <data name="CloudSync_ModeReset" xml:space="preserve">
-    <value>重設密碼</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccess" xml:space="preserve">
-    <value>兌換成功</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccessDetail" xml:space="preserve">
-    <value>啟用碼兌換成功，配額擴容已即時生效。</value>
-  </data>
-  <data name="CloudSync_MsgCancelled" xml:space="preserve">
-    <value>已取消</value>
-  </data>
-  <data name="CloudSync_MsgCaptchaCancelled" xml:space="preserve">
-    <value>您已取消安全驗證。</value>
-  </data>
-  <data name="CloudSync_MsgDeleteAllSuccess" xml:space="preserve">
-    <value>已清除全部 {0} 個雲端存檔。</value>
-  </data>
-  <data name="CloudSync_MsgDeleteSuccess" xml:space="preserve">
-    <value>已刪除雲端存檔「{0}」。</value>
-  </data>
-  <data name="CloudSync_MsgLockedSuccess" xml:space="preserve">
-    <value>帳號已進入鎖定狀態。</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedDetail" xml:space="preserve">
-    <value>登入成功，但該帳號目前處於鎖定狀態。請先透過信箱驗證解鎖後再存取雲端存檔。</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedTitle" xml:space="preserve">
-    <value>登入成功（帳號已鎖定）</value>
-  </data>
-  <data name="CloudSync_MsgLoginRequiredFirst" xml:space="preserve">
-    <value>請先登入。</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccess" xml:space="preserve">
-    <value>登入成功</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccessDetail" xml:space="preserve">
-    <value>登入成功，已為您開啟雲端同步服務。</value>
-  </data>
-  <data name="CloudSync_MsgOverwritten" xml:space="preserve">
-    <value>已覆寫更新雲端存檔「{0}」。</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccess" xml:space="preserve">
-    <value>註冊成功</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccessDetail" xml:space="preserve">
-    <value>帳號註冊成功並已自動登入。</value>
-  </data>
-  <data name="CloudSync_MsgRenameSuccess" xml:space="preserve">
-    <value>已重新命名為「{0}」。</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccess" xml:space="preserve">
-    <value>密碼已重設</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccessDetail" xml:space="preserve">
-    <value>密碼修改成功，請使用新密碼登入。</value>
-  </data>
-  <data name="CloudSync_MsgUnlockedSuccess" xml:space="preserve">
-    <value>帳號已解鎖，所有雲端存檔功能已恢復正常。</value>
-  </data>
-  <data name="CloudSync_MsgUploadedNew" xml:space="preserve">
-    <value>已上傳新存檔「{0}」。</value>
-  </data>
-  <data name="CloudSync_MsgUploadFailedTitle" xml:space="preserve">
-    <value>上傳失敗</value>
-  </data>
-  <data name="CloudSync_MsgUploadSuccess" xml:space="preserve">
-    <value>上傳成功</value>
-  </data>
-  <data name="CloudSync_NavAccount" xml:space="preserve">
-    <value>帳號與安全</value>
-  </data>
-  <data name="CloudSync_NavArchives" xml:space="preserve">
-    <value>雲端存檔</value>
-  </data>
-  <data name="CloudSync_NavQuota" xml:space="preserve">
-    <value>配額與擴容</value>
-  </data>
-  <data name="CloudSync_NotLockedText" xml:space="preserve">
-    <value>未鎖定</value>
-  </data>
-  <data name="CloudSync_NotLoggedInShort" xml:space="preserve">
-    <value>未登入</value>
-  </data>
-  <data name="CloudSync_NotSignedInDialogTitle" xml:space="preserve">
-    <value>未登入 Astra Launcher 雲端存檔</value>
-  </data>
-  <data name="CloudSync_OpenBtn" xml:space="preserve">
-    <value>開啟</value>
-  </data>
-  <data name="CloudSync_OpenCenterBtn" xml:space="preserve">
-    <value>開啟雲端存檔中心</value>
-  </data>
-  <data name="CloudSync_OpenFileFailedTitle" xml:space="preserve">
-    <value>開啟檔案失敗</value>
-  </data>
-  <data name="CloudSync_OtpHeader" xml:space="preserve">
-    <value>信箱驗證碼</value>
-  </data>
-  <data name="CloudSync_OtpPlaceholder" xml:space="preserve">
-    <value>請輸入 6 位驗證碼</value>
-  </data>
-  <data name="CloudSync_OtpSendingBtn" xml:space="preserve">
-    <value>傳送中…</value>
-  </data>
-  <data name="CloudSync_OtpResendIn" xml:space="preserve">
-    <value>{0} 秒後重發</value>
-  </data>
-  <data name="CloudSync_OtpSentTitle" xml:space="preserve">
-    <value>驗證碼已傳送</value>
-  </data>
-  <data name="CloudSync_OverwriteExistingCheck" xml:space="preserve">
-    <value>若存在同名存檔則直接覆寫</value>
-  </data>
-  <data name="CloudSync_OverwriteFailedTitle" xml:space="preserve">
-    <value>覆寫失敗</value>
-  </data>
-  <data name="CloudSync_OverwriteSuccessTitle" xml:space="preserve">
-    <value>覆寫成功</value>
-  </data>
-  <data name="CloudSync_PasswordHeader" xml:space="preserve">
-    <value>密碼</value>
-  </data>
-  <data name="CloudSync_PasswordNewHeader" xml:space="preserve">
-    <value>新密碼</value>
-  </data>
-  <data name="CloudSync_PasswordPlaceholder" xml:space="preserve">
-    <value>請輸入 8-128 位密碼</value>
-  </data>
-  <data name="CloudSync_ShowPassword" xml:space="preserve">
-    <value>顯示密碼</value>
-  </data>
-  <data name="CloudSync_HidePassword" xml:space="preserve">
-    <value>隱藏密碼</value>
-  </data>
-  <data name="CloudSync_PasswordRequired" xml:space="preserve">
-    <value>請輸入登入密碼。</value>
-  </data>
-  <data name="CloudSync_PasswordSetHeader" xml:space="preserve">
-    <value>設定密碼</value>
-  </data>
-  <data name="CloudSync_PlayTimeConfirmOverwriteMsg" xml:space="preserve">
-    <value>確定使用目前本機遊戲時長紀錄覆寫雲端存檔「{0}」嗎？</value>
-  </data>
-  <data name="CloudSync_PlayTimeEmptyCloud" xml:space="preserve">
-    <value>雲端暫無遊戲時長存檔，可在上方輸入名稱並上傳目前紀錄。</value>
-  </data>
-  <data name="CloudSync_PlayTimeListSummary" xml:space="preserve">
-    <value>遊戲時長雲端存檔 {0} 份 - 全庫 {1}/{2} - 空間 {3}/{4}</value>
-  </data>
-  <data name="CloudSync_PlayTimeLocalSummaryFormat" xml:space="preserve">
-    <value>本機目前統計：{0} 天 - 累計 {1}（含 {2} 筆時段紀錄）</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedAddedFormat" xml:space="preserve">
-    <value>已從「{0}」疊加 +{1}，目前累計總時長：{2}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedNoGainFormat" xml:space="preserve">
-    <value>已校對「{0}」：未新增時長（時段完全重疊或未超過現有資料），目前累計總時長：{1}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedOverlapFormat" xml:space="preserve">
-    <value>已從「{0}」疊加 +{1}（已自動去除重疊時段 {2}），目前累計總時長：{3}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeFailedTitle" xml:space="preserve">
-    <value>合併匯入遊戲時長失敗</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeImportBtn" xml:space="preserve">
-    <value>合併匯入</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeSuccessTitle" xml:space="preserve">
-    <value>遊戲時長合併完成</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeTip" xml:space="preserve">
-    <value>下載匯入採用增量疊加規則：現有本機資料不會減少，僅累計新增遊玩時長並自動對重複時間段去重。</value>
-  </data>
-  <data name="CloudSync_PlayTimeNotSignedInMsg" xml:space="preserve">
-    <value>請先在 Astra Launcher 雲端存檔中心登入帳戶，再上傳或同步遊戲時長紀錄。</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncBtn" xml:space="preserve">
-    <value>雲端同步</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncTooltip" xml:space="preserve">
-    <value>上傳或增量合併雲端遊戲時長存檔</value>
-  </data>
-  <data name="CloudSync_PlayTimeTitle" xml:space="preserve">
-    <value>遊戲時長 - Astra Launcher 雲端存檔管理</value>
-  </data>
-  <data name="CloudSync_PlayTimeUploadBtn" xml:space="preserve">
-    <value>上傳目前遊戲時長到雲端</value>
-  </data>
-  <data name="CloudSync_QuotaDefaultSubtitle" xml:space="preserve">
-    <value>重新整理檢視目前空間與今日配額使用情況</value>
-  </data>
-  <data name="CloudSync_QuotaDeletesLabel" xml:space="preserve">
-    <value>今日刪除 / 清理次數</value>
-  </data>
-  <data name="CloudSync_QuotaFailedTitle" xml:space="preserve">
-    <value>取得配額失敗</value>
-  </data>
-  <data name="CloudSync_QuotaFilesLabel" xml:space="preserve">
-    <value>存檔檔案數量</value>
-  </data>
-  <data name="CloudSync_QuotaFilesValue" xml:space="preserve">
-    <value>{0} / {1} 個（剩餘 {2} 個）</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadyLocked" xml:space="preserve">
-    <value>目前帳號已鎖定，暫無法檢視配額或使用擴容碼。請先透過信箱驗證解鎖。</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadySignIn" xml:space="preserve">
-    <value>請先在「帳號與安全」中登入 Astra Launcher 雲端存檔帳號。</value>
-  </data>
-  <data name="CloudSync_QuotaOpsLabel" xml:space="preserve">
-    <value>今日總操作次數</value>
-  </data>
-  <data name="CloudSync_QuotaRefreshBtn" xml:space="preserve">
-    <value>重新整理配額</value>
-  </data>
-  <data name="CloudSync_QuotaResetInfo" xml:space="preserve">
-    <value>統計日期：{0} - 下次配額重置：{1}</value>
-  </data>
-  <data name="CloudSync_QuotaStorageLabel" xml:space="preserve">
-    <value>雲端儲存空間</value>
-  </data>
-  <data name="CloudSync_QuotaStorageValue" xml:space="preserve">
-    <value>{0} / {1}（剩餘 {2}）</value>
-  </data>
-  <data name="CloudSync_QuotaTitle" xml:space="preserve">
-    <value>雲端空間與每日配額</value>
-  </data>
-  <data name="CloudSync_QuotaUploadsLabel" xml:space="preserve">
-    <value>今日上傳 / 覆寫次數</value>
-  </data>
-  <data name="CloudSync_QuotaUsedRemaining" xml:space="preserve">
-    <value>已用 {0} / {1}（剩餘 {2}）</value>
-  </data>
-  <data name="CloudSync_ReadFileFailedTitle" xml:space="preserve">
-    <value>讀取檔案失敗</value>
-  </data>
-  <data name="CloudSync_RefreshBtn" xml:space="preserve">
-    <value>重新整理</value>
-  </data>
-  <data name="CloudSync_RefreshDoneTitle" xml:space="preserve">
-    <value>已重新整理</value>
-  </data>
-  <data name="CloudSync_RefreshFailedTitle" xml:space="preserve">
-    <value>重新整理失敗</value>
-  </data>
-  <data name="CloudSync_RefreshListBtn" xml:space="preserve">
-    <value>重新整理列表</value>
-  </data>
-  <data name="CloudSync_RefreshStatusBtn" xml:space="preserve">
-    <value>重新整理狀態</value>
-  </data>
-  <data name="CloudSync_RefreshStatusResultFormat" xml:space="preserve">
-    <value>目前帳號狀態：{0}。</value>
-  </data>
-  <data name="CloudSync_RegisterFailedTitle" xml:space="preserve">
-    <value>註冊失敗</value>
-  </data>
-  <data name="CloudSync_RenameConfirmBtn" xml:space="preserve">
-    <value>確定重新命名</value>
-  </data>
-  <data name="CloudSync_RenameFailedTitle" xml:space="preserve">
-    <value>重新命名失敗</value>
-  </data>
-  <data name="CloudSync_RenameNewHeader" xml:space="preserve">
-    <value>新存檔名稱</value>
-  </data>
-  <data name="CloudSync_RenameOldName" xml:space="preserve">
-    <value>原名稱：{0}</value>
-  </data>
-  <data name="CloudSync_RenameOverwriteCheck" xml:space="preserve">
-    <value>若目標名稱已存在則覆蓋</value>
-  </data>
-  <data name="CloudSync_RenameSuccessTitle" xml:space="preserve">
-    <value>重新命名成功</value>
-  </data>
-  <data name="CloudSync_RenameTitle" xml:space="preserve">
-    <value>重新命名雲端存檔</value>
-  </data>
-  <data name="CloudSync_ResetFailedTitle" xml:space="preserve">
-    <value>重設失敗</value>
-  </data>
-  <data name="CloudSync_SaveFileFailedTitle" xml:space="preserve">
-    <value>儲存檔案失敗</value>
-  </data>
-  <data name="CloudSync_SaveSuccessDetail" xml:space="preserve">
-    <value>雲端存檔「{0}」已儲存至 {1}。</value>
-  </data>
-  <data name="CloudSync_SaveSuccessTitle" xml:space="preserve">
-    <value>儲存成功</value>
-  </data>
-  <data name="CloudSync_SecurityActionsTitle" xml:space="preserve">
-    <value>安全與帳號管理</value>
-  </data>
-  <data name="CloudSync_SelectedFileFormat" xml:space="preserve">
-    <value>已選擇：{0}</value>
-  </data>
-  <data name="CloudSync_SendFailedTitle" xml:space="preserve">
-    <value>傳送失敗</value>
-  </data>
-  <data name="CloudSync_SendingEmail" xml:space="preserve">
-    <value>正在傳送驗證郵件...</value>
-  </data>
-  <data name="CloudSync_SendOtpBtn" xml:space="preserve">
-    <value>傳送驗證碼</value>
-  </data>
-  <data name="CloudSync_SessionExpiredTitle" xml:space="preserve">
-    <value>登入已失效</value>
-  </data>
-  <data name="CloudSync_SettingsCaption" xml:space="preserve">
-    <value>管理雲端存檔帳號、檢視空間與每日配額，並同步成就與祈願紀錄</value>
-  </data>
-  <data name="CloudSync_SettingsTitle" xml:space="preserve">
-    <value>Astra Launcher 雲端存檔中心</value>
-  </data>
-  <data name="CloudSync_SizeSummaryFormat" xml:space="preserve">
-    <value>{0}（原始 {1}）</value>
-  </data>
-  <data name="CloudSync_StartUploadBtn" xml:space="preserve">
-    <value>開始上傳</value>
-  </data>
-  <data name="CloudSync_StatusLocked" xml:space="preserve">
-    <value>已鎖定</value>
-  </data>
-  <data name="CloudSync_StatusNormal" xml:space="preserve">
-    <value>正常</value>
-  </data>
-  <data name="CloudSync_StatusSuffixLocked" xml:space="preserve">
-    <value>{0} - 已鎖定</value>
-  </data>
-  <data name="CloudSync_StatusSuffixNormal" xml:space="preserve">
-    <value>{0} - 正常</value>
-  </data>
-  <data name="CloudSync_SubmitLogin" xml:space="preserve">
-    <value>登入</value>
-  </data>
-  <data name="CloudSync_SubmitRegister" xml:space="preserve">
-    <value>完成註冊並登入</value>
-  </data>
-  <data name="CloudSync_SubmitReset" xml:space="preserve">
-    <value>確認重設密碼</value>
-  </data>
-  <data name="CloudSync_TypeBadgeChallenge" xml:space="preserve">
-    <value>週期挑戰</value>
-  </data>
-  <data name="CloudSync_TypeBadgePlayTime" xml:space="preserve">
-    <value>遊戲時長</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUiaf" xml:space="preserve">
-    <value>成就存檔</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUigf" xml:space="preserve">
-    <value>祈願紀錄</value>
-  </data>
-  <data name="CloudSync_UnlockAccountBtn" xml:space="preserve">
-    <value>解鎖帳號（信箱驗證）</value>
-  </data>
-  <data name="CloudSync_UnlockDesc" xml:space="preserve">
-    <value>完成綁定信箱驗證後，即可解除鎖定並恢復全部雲端存檔功能。</value>
-  </data>
-  <data name="CloudSync_UnlockTitle" xml:space="preserve">
-    <value>解鎖帳號</value>
-  </data>
-  <data name="CloudSync_UpgradeActiveFormat" xml:space="preserve">
-    <value>擴容生效中，有效期至：{0}{1}</value>
-  </data>
-  <data name="CloudSync_UpgradeDeltaFormat" xml:space="preserve">
-    <value>（空間 +{0}，檔案 +{1}，上傳 +{2}，刪除 +{3}，操作 +{4}）</value>
-  </data>
-  <data name="CloudSync_UpgradeDisclaimer" xml:space="preserve">
-    <value>兌換碼僅供開發者除錯使用，非付費可得</value>
-  </data>
-  <data name="CloudSync_UpgradeInactive" xml:space="preserve">
-    <value>目前未啟用擴容方案，使用有效啟用碼可提升儲存空間與每日配額上限。</value>
-  </data>
-  <data name="CloudSync_UpgradeTitle" xml:space="preserve">
-    <value>啟用碼配額擴容</value>
-  </data>
-  <data name="CloudSync_UploadDataTypeHeader" xml:space="preserve">
-    <value>資料類型</value>
-  </data>
-  <data name="CloudSync_UploadFileDialogTitle" xml:space="preserve">
-    <value>上傳本機存檔檔案</value>
-  </data>
-  <data name="CloudSync_UploadLocalBtn" xml:space="preserve">
-    <value>上傳本機檔案</value>
-  </data>
-  <data name="CloudSync_UploadTypeChallengeOption" xml:space="preserve">
-    <value>週期挑戰紀錄</value>
-  </data>
-  <data name="CloudSync_UploadTypePlayTimeOption" xml:space="preserve">
-    <value>遊戲時長紀錄</value>
-  </data>
-  <data name="CloudSync_UploadTypeUiafOption" xml:space="preserve">
-    <value>成就紀錄</value>
-  </data>
-  <data name="CloudSync_UploadTypeUigfOption" xml:space="preserve">
-    <value>祈願紀錄</value>
-  </data>
-  <data name="CloudSync_WindowTitle" xml:space="preserve">
-    <value>Astra Launcher 雲端存檔中心</value>
-  </data>
-  <data name="CloudSync_NavHutao" xml:space="preserve">
-    <value>胡桃雲</value>
   </data>
   <data name="HutaoSync_SectionTitle" xml:space="preserve">
     <value>胡桃雲</value>
@@ -10151,96 +8152,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="HutaoSync_ErrSelectChallengeFirst" xml:space="preserve">
     <value>請先勾選至少一筆要上傳的挑戰紀錄</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentDefault" xml:space="preserve">
-    <value>目前正在使用的成就檔案</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentNamedFormat" xml:space="preserve">
-    <value>目前正在使用的成就檔案（{0}）</value>
-  </data>
-  <data name="CloudSync_UiafTargetNamedFormat" xml:space="preserve">
-    <value>本機備份檔案：{0}</value>
-  </data>
-  <data name="CloudSync_UiafTargetNewProfile" xml:space="preserve">
-    <value>建立新的本機成就檔案...</value>
-  </data>
-  <data name="CloudSync_UiafDefaultProfileName" xml:space="preserve">
-    <value>預設成就檔案</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileEmptyErr" xml:space="preserve">
-    <value>請輸入新成就檔案的名稱</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileExistsErr" xml:space="preserve">
-    <value>已存在同名成就檔案，請換一個名稱</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailed" xml:space="preserve">
-    <value>匯入成就存檔失敗，請檢查檔案是否完整</value>
-  </data>
-  <data name="CloudSync_UiafImportDialogTitle" xml:space="preserve">
-    <value>匯入成就存檔到軟體</value>
-  </data>
-  <data name="CloudSync_UiafImportSummaryFormat" xml:space="preserve">
-    <value>該雲端成就存檔包含 {0} 筆成就紀錄（其中 {1} 項已完成）。請選擇要匯入的本機成就檔案位置：</value>
-  </data>
-  <data name="CloudSync_UiafTargetHeader" xml:space="preserve">
-    <value>匯入目標檔案</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileHeader" xml:space="preserve">
-    <value>新檔案名稱</value>
-  </data>
-  <data name="CloudSync_UiafNewProfilePlaceholder" xml:space="preserve">
-    <value>請輸入新本機成就檔案名稱</value>
-  </data>
-  <data name="CloudSync_UiafImportTip" xml:space="preserve">
-    <value>匯入時會自動與目標檔案合併，只保留更高的成就完成進度，不會覆蓋您原本已完成的成就。</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessTitle" xml:space="preserve">
-    <value>成就已匯入軟體</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessFormat" xml:space="preserve">
-    <value>已將雲端存檔「{0}」匯入本機成就檔案「{1}」，共更新 {2} 項成就進度。</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailedTitle" xml:space="preserve">
-    <value>成就匯入失敗</value>
-  </data>
-  <data name="CloudSync_UigfImportDialogTitle" xml:space="preserve">
-    <value>匯入祈願存檔到軟體</value>
-  </data>
-  <data name="CloudSync_UigfImportSummary" xml:space="preserve">
-    <value>請選擇要匯入至本機祈願分析的角色 UID：</value>
-  </data>
-  <data name="CloudSync_UigfImportTip" xml:space="preserve">
-    <value>將自動依紀錄編號合併去重並補充物品名稱，不會遺失您本機原有的抽卡紀錄。</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessTitle" xml:space="preserve">
-    <value>祈願紀錄已匯入軟體</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessFormat" xml:space="preserve">
-    <value>已將雲端存檔「{0}」中的 {1} 個角色（共 {2} 筆紀錄，目前定位 UID {3}）合併匯入本機祈願分析庫。</value>
-  </data>
-  <data name="CloudSync_UigfMergeFailedTitle" xml:space="preserve">
-    <value>祈願紀錄匯入失敗</value>
-  </data>
-  <data name="CloudSync_ImportConfirmBtn" xml:space="preserve">
-    <value>開始匯入</value>
-  </data>
-  <data name="CloudSync_AccountHutaoTitle" xml:space="preserve">
-    <value>胡桃雲帳號</value>
-  </data>
-  <data name="CloudSync_AccountHutaoDesc" xml:space="preserve">
-    <value>在此登入並管理您的胡桃雲帳號。將紀錄儲存至雲端存檔或從雲端存檔上傳至胡桃雲時，仍需登入並解鎖 Astra Launcher 雲端存檔帳號。</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedOut" xml:space="preserve">
-    <value>目前未登入胡桃雲</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedInFormat" xml:space="preserve">
-    <value>目前已登入：{0}</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignInBtn" xml:space="preserve">
-    <value>前往登入</value>
-  </data>
-  <data name="CloudSync_AccountHutaoManageBtn" xml:space="preserve">
-    <value>前往管理</value>
   </data>
   <data name="HutaoSync_SubTabAccount" xml:space="preserve">
     <value>胡桃帳號</value>
@@ -11138,262 +9049,11 @@ UIGF v4.x/3.0/2.x</value>
   <data name="CloudCredential_RemoveFailed" xml:space="preserve">
     <value>憑證未能刪除，請重試。</value>
   </data>
-  <data name="Checkin_MoveFailed" xml:space="preserve">
-    <value>簽到順序儲存失敗</value>
-  </data>
-  <data name="Checkin_MoveFailedMessage" xml:space="preserve">
-    <value>無法儲存新的簽到順序，已恢復原順序。</value>
-  </data>
   <data name="PluginInstallWindowTitle" xml:space="preserve">
     <value>插件安裝</value>
   </data>
   <data name="PluginInstallWindowUninstallTitle" xml:space="preserve">
     <value>插件解除安裝</value>
-  </data>
-  <data name="MiyousheShop_Title" xml:space="preserve">
-    <value>兌換中心</value>
-  </data>
-  <data name="MiyousheShop_GameFilter" xml:space="preserve">
-    <value>商品分區</value>
-  </data>
-  <data name="MiyousheShop_ResizeDetails" xml:space="preserve">
-    <value>調整商品詳情欄寬度</value>
-  </data>
-  <data name="MiyousheShop_SelectGoods" xml:space="preserve">
-    <value>選擇商品查看詳情</value>
-  </data>
-  <data name="MiyousheShop_Notes" xml:space="preserve">
-    <value>兌換限制與說明</value>
-  </data>
-  <data name="MiyousheShop_OfficialGoods" xml:space="preserve">
-    <value>在官方商城查看</value>
-  </data>
-  <data name="MiyousheShop_OfficialHistory" xml:space="preserve">
-    <value>查看官方明細</value>
-  </data>
-  <data name="MiyousheShop_EmptyGoods" xml:space="preserve">
-    <value>這個分區暫無商品。</value>
-  </data>
-  <data name="MiyousheShop_Price" xml:space="preserve">
-    <value>{0:N0} 米遊幣</value>
-  </data>
-  <data name="MiyousheShop_CoinUnit" xml:space="preserve">
-    <value>米遊幣</value>
-  </data>
-  <data name="MiyousheShop_Upcoming" xml:space="preserve">
-    <value>尚未開賣</value>
-  </data>
-  <data name="MiyousheShop_Unlimited" xml:space="preserve">
-    <value>庫存不限</value>
-  </data>
-  <data name="MiyousheShop_Stock" xml:space="preserve">
-    <value>剩餘 {0:N0} 件</value>
-  </data>
-  <data name="MiyousheShop_SoldOut" xml:space="preserve">
-    <value>已售罄</value>
-  </data>
-  <data name="MiyousheShop_Unavailable" xml:space="preserve">
-    <value>暫不可兌換</value>
-  </data>
-  <data name="MiyousheShop_BeijingTime" xml:space="preserve">
-    <value>北京時間 {0:yyyy-MM-dd HH:mm:ss}</value>
-  </data>
-  <data name="MiyousheShop_CatalogOpening" xml:space="preserve">
-    <value>開賣 {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_CatalogRestock" xml:space="preserve">
-    <value>補貨 {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_StartTime" xml:space="preserve">
-    <value>開始兌換 - 北京時間</value>
-  </data>
-  <data name="MiyousheShop_NextBatchTime" xml:space="preserve">
-    <value>下一批開放 - 北京時間</value>
-  </data>
-  <data name="MiyousheShop_EndTime" xml:space="preserve">
-    <value>兌換截止 - 北京時間</value>
-  </data>
-  <data name="MiyousheShop_NextBatchQuantity" xml:space="preserve">
-    <value>下批共 {0:N0} 件</value>
-  </data>
-  <data name="MiyousheShop_Countdown" xml:space="preserve">
-    <value>還有 {0} 天 {1:00}:{2:00}:{3:00}</value>
-  </data>
-  <data name="MiyousheShop_Schedule" xml:space="preserve">
-    <value>到點自動兌換</value>
-  </data>
-  <data name="MiyousheShop_Scheduled" xml:space="preserve">
-    <value>已新增兌換計畫</value>
-  </data>
-  <data name="MiyousheShop_Remove" xml:space="preserve">
-    <value>移除</value>
-  </data>
-  <data name="MiyousheShop_Notification" xml:space="preserve">
-    <value>米遊幣兌換計畫</value>
-  </data>
-  <data name="MiyousheShop_LoadError" xml:space="preserve">
-    <value>商品清單載入失敗，請重新整理後再試。</value>
-  </data>
-  <data name="MiyousheShop_DetailError" xml:space="preserve">
-    <value>商品詳情載入失敗，請重新整理後再試。</value>
-  </data>
-  <data name="MiyousheShop_OpenError" xml:space="preserve">
-    <value>無法開啟官方商城，請在米遊社 App 的兌換中心查看。</value>
-  </data>
-  <data name="MiyousheShop_Plans" xml:space="preserve">
-    <value>兌換計畫</value>
-  </data>
-  <data name="MiyousheShop_BackToGoods" xml:space="preserve">
-    <value>返回商品</value>
-  </data>
-  <data name="MiyousheShop_CommunityGame" xml:space="preserve">
-    <value>社群版塊</value>
-  </data>
-  <data name="MiyousheShop_AllGoods" xml:space="preserve">
-    <value>全部商品</value>
-  </data>
-  <data name="MiyousheShop_ExchangeNow" xml:space="preserve">
-    <value>立即兌換</value>
-  </data>
-  <data name="MiyousheShop_PlanHint" xml:space="preserve">
-    <value>定點計畫會在對應場次開放時提交 1 件。請保持啟動器執行或常駐於系統匣。</value>
-  </data>
-  <data name="MiyousheShop_EmptyPlans" xml:space="preserve">
-    <value>暫無兌換計畫。</value>
-  </data>
-  <data name="MiyousheShop_PlanPending" xml:space="preserve">
-    <value>待執行</value>
-  </data>
-  <data name="MiyousheShop_PlanSubmitting" xml:space="preserve">
-    <value>正在準備提交</value>
-  </data>
-  <data name="MiyousheShop_PlanSucceeded" xml:space="preserve">
-    <value>兌換成功</value>
-  </data>
-  <data name="MiyousheShop_PlanFailed" xml:space="preserve">
-    <value>兌換未完成</value>
-  </data>
-  <data name="MiyousheShop_PlanVerification" xml:space="preserve">
-    <value>需要人工驗證</value>
-  </data>
-  <data name="MiyousheShop_PlanUnknown" xml:space="preserve">
-    <value>結果待確認，請先核對官方兌換紀錄</value>
-  </data>
-  <data name="MiyousheShop_PlanMissed" xml:space="preserve">
-    <value>已錯過</value>
-  </data>
-  <data name="MiyousheShop_PlanReviewed" xml:space="preserve">
-    <value>已核對</value>
-  </data>
-  <data name="MiyousheShop_Target" xml:space="preserve">
-    <value>兌換至</value>
-  </data>
-  <data name="MiyousheShop_Confirm" xml:space="preserve">
-    <value>確認</value>
-  </data>
-  <data name="MiyousheShop_Cancel" xml:space="preserve">
-    <value>取消</value>
-  </data>
-  <data name="MiyousheShop_ConfirmItem" xml:space="preserve">
-    <value>商品：{0} × 1
-消耗：{1}
-帳號：{2}</value>
-  </data>
-  <data name="MiyousheShop_ConfirmScheduled" xml:space="preserve">
-    <value>將於北京時間 {0:yyyy-MM-dd HH:mm:ss} 自動提交兌換。</value>
-  </data>
-  <data name="MiyousheShop_ConfirmImmediate" xml:space="preserve">
-    <value>確認後將向米遊社提交兌換。</value>
-  </data>
-  <data name="MiyousheShop_LoginRequired" xml:space="preserve">
-    <value>請選擇已登入的中國大陸服米遊社帳號，或重新登入後再試。</value>
-  </data>
-  <data name="MiyousheShop_Unsupported" xml:space="preserve">
-    <value>此商品需在米遊社官方商城兌換。</value>
-  </data>
-  <data name="MiyousheShop_NoTarget" xml:space="preserve">
-    <value>找不到此商品所需的綁定角色或收件地址，請在米遊社確認後再試。</value>
-  </data>
-  <data name="MiyousheShop_LimitReached" xml:space="preserve">
-    <value>該帳號已達到商品限兌次數。</value>
-  </data>
-  <data name="MiyousheShop_LimitReachedLabel" xml:space="preserve">
-    <value>已達兌換上限</value>
-  </data>
-  <data name="MiyousheShop_RateLimited" xml:space="preserve">
-    <value>商城請求頻率受限。</value>
-  </data>
-  <data name="MiyousheShop_ManualVerification" xml:space="preserve">
-    <value>請在米遊社官方商城完成人工驗證。</value>
-  </data>
-  <data name="MiyousheShop_PrepareError" xml:space="preserve">
-    <value>無法準備兌換請求，請核對登入狀態與網路連線。</value>
-  </data>
-  <data name="MiyousheShop_SaleChanged" xml:space="preserve">
-    <value>商品狀態或開賣時間已變更，請重新整理後確認。</value>
-  </data>
-  <data name="MiyousheShop_Conflict" xml:space="preserve">
-    <value>計畫已存在、場次已過，或有待核對的兌換。</value>
-  </data>
-  <data name="MiyousheShop_PlanError" xml:space="preserve">
-    <value>無法讀取或儲存兌換計畫。</value>
-  </data>
-  <data name="MiyousheShop_Resolve" xml:space="preserve">
-    <value>標記已核對</value>
-  </data>
-  <data name="MiyousheShop_ResolveHint" xml:space="preserve">
-    <value>請先核對米遊社官方兌換紀錄與米遊幣扣除情況。確認後將解除該商品的提交限制。</value>
-  </data>
-  <data name="MiyoushePendant_Open" xml:space="preserve">
-    <value>更換頭像框</value>
-  </data>
-  <data name="MiyoushePendant_Hint" xml:space="preserve">
-    <value>選擇頭像框查看預覽，已擁有的頭像框可直接配戴。</value>
-  </data>
-  <data name="MiyoushePendant_OwnedOnly" xml:space="preserve">
-    <value>只看已擁有</value>
-  </data>
-  <data name="MiyoushePendant_Select" xml:space="preserve">
-    <value>選擇一個頭像框預覽效果</value>
-  </data>
-  <data name="MiyoushePendant_Equip" xml:space="preserve">
-    <value>使用此頭像框</value>
-  </data>
-  <data name="MiyoushePendant_Equipped" xml:space="preserve">
-    <value>目前配戴</value>
-  </data>
-  <data name="MiyoushePendant_Remove" xml:space="preserve">
-    <value>取消配戴頭像框</value>
-  </data>
-  <data name="MiyoushePendant_Author" xml:space="preserve">
-    <value>作者：{0}</value>
-  </data>
-  <data name="MiyoushePendant_Remain" xml:space="preserve">
-    <value>剩餘 {0} 天 {1} 小時</value>
-  </data>
-  <data name="MiyoushePendant_Expired" xml:space="preserve">
-    <value>已過期</value>
-  </data>
-  <data name="MiyoushePendant_NotOwned" xml:space="preserve">
-    <value>未擁有</value>
-  </data>
-  <data name="MiyoushePendant_Updated" xml:space="preserve">
-    <value>頭像框已更換</value>
-  </data>
-  <data name="MiyoushePendant_Removed" xml:space="preserve">
-    <value>已取消配戴頭像框</value>
-  </data>
-  <data name="MiyoushePendant_LoginRequired" xml:space="preserve">
-    <value>請先選擇已登入的米遊社帳號</value>
-  </data>
-  <data name="MiyoushePendant_LoadError" xml:space="preserve">
-    <value>頭像框載入失敗，請稍後再試</value>
-  </data>
-  <data name="MiyoushePendant_UpdateError" xml:space="preserve">
-    <value>頭像框更換失敗，請稍後再試</value>
-  </data>
-  <data name="MiyoushePendant_Empty" xml:space="preserve">
-    <value>暫無頭像框。</value>
   </data>
   <data name="Settings_SslCheck_Title" xml:space="preserve">
     <value>SSL 憑證驗證</value>
@@ -11406,12 +9066,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="SslCheck_DialogTitle" xml:space="preserve">
     <value>SSL 憑證驗證結果</value>
-  </data>
-  <data name="SslCheck_CheckingInitial" xml:space="preserve">
-    <value>正在依網域歸併並堆疊 HTTPS 位址...</value>
-  </data>
-  <data name="SslCheck_CheckingProgress" xml:space="preserve">
-    <value>正在解析並驗證去重 ({0}/{1}): {2}</value>
   </data>
   <data name="SslCheck_NoEndpoints" xml:space="preserve">
     <value>未偵測到任何有效的 HTTPS 網域。</value>
@@ -11609,9 +9263,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Account_InvalidLoginRelogin" xml:space="preserve">
     <value>登入資訊無效，請重新登入社群帳號。</value>
-  </data>
-  <data name="Account_MissingHoyolabUidCookie" xml:space="preserve">
-    <value>Cookie 中缺少 HoYoLAB UID</value>
   </data>
   <data name="Account_Removed" xml:space="preserve">
     <value>社群帳號已移除。</value>
@@ -11890,12 +9541,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Cache_EmptyDownloadedFile" xml:space="preserve">
     <value>下載完成後快取檔案為空。</value>
   </data>
-  <data name="Checkin_Game_hk4e_cn" xml:space="preserve">
-    <value>原神</value>
-  </data>
-  <data name="CheckinCalendar_MonthTitle_Format" xml:space="preserve">
-    <value>{0} 月 簽到獎勵日曆</value>
-  </data>
   <data name="CloudCredential_AddUidCapturedTitle_Format" xml:space="preserve">
     <value>新增雲端遊戲憑證 - {0} (已取得)</value>
   </data>
@@ -11931,18 +9576,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Common_Warning" xml:space="preserve">
     <value>警告</value>
-  </data>
-  <data name="CommunityPage_AccountNickname_Format" xml:space="preserve">
-    <value>帳戶暱稱: {0}</value>
-  </data>
-  <data name="CommunityPage_WelcomeDesc" xml:space="preserve">
-    <value>本論壇由 CodeCubist 與 Vanilla 聯合策劃，並透過 Astra Launcher 作為平台發布。
-
-它不同於 QQ 頻道與米遊社，並非為了取代它們而生，而是為了更方便玩家分享與更快速地解答疑問。您可以在這裡發布您的遊戲內容、詢問一切關於軟體的問題，或分享您的日常生活。只要遵守社群規範，我們都歡迎您發文交流。
-
-關於軟體更新的通知也會在這裡發布，同時您也可以直接與我們的開發者交流。
-
-目前網站僅在試營運階段，若實際表現效果較好，我們將會進行正式的人工重構並上線。</value>
   </data>
   <data name="ControlPanel_SecurityTipTitle" xml:space="preserve">
     <value>安全提示</value>
@@ -12387,9 +10020,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="HighCpuUsage_SampleUsage_Format" xml:space="preserve">
     <value>最近一次取樣佔用約 {0:F1}%</value>
   </data>
-  <data name="HoyolabCheckin_Title" xml:space="preserve">
-    <value>HoYoLAB 自動簽到</value>
-  </data>
   <data name="Inventory_ApiRequestFailed" xml:space="preserve">
     <value>背包介面請求失敗，請檢查該角色的登入與授權狀態。</value>
   </data>
@@ -12404,9 +10034,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Inventory_LoginRequired" xml:space="preserve">
     <value>請先登入米遊社帳號</value>
-  </data>
-  <data name="Inventory_RequestingMiyoushe" xml:space="preserve">
-    <value>正在請求米遊社...</value>
   </data>
   <data name="Inventory_SyncFailed_Format" xml:space="preserve">
     <value>同步失敗: {0}</value>
@@ -12525,12 +10152,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="LoginQR_ScanRejected" xml:space="preserve">
     <value>掃描請求遭拒</value>
   </data>
-  <data name="LoginQR_ScanWithMiyoushe" xml:space="preserve">
-    <value>請使用米遊社 App 掃描 QR Code</value>
-  </data>
-  <data name="LoginQR_ScanWithMiyousheOrGame" xml:space="preserve">
-    <value>請使用米遊社或對應遊戲內掃描 QR Code</value>
-  </data>
   <data name="LoginQR_SendCaptchaException_Format" xml:space="preserve">
     <value>傳送異常: {0}</value>
   </data>
@@ -12557,63 +10178,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="MapPage_TopMostOn" xml:space="preserve">
     <value>最上層顯示 (開)</value>
-  </data>
-  <data name="Miyoushe_CommentLengthLimit" xml:space="preserve">
-    <value>留言需包含 1 至 1000 個字元</value>
-  </data>
-  <data name="Miyoushe_DeviceIdentityIncomplete" xml:space="preserve">
-    <value>米遊社帳號的裝置身分不完整</value>
-  </data>
-  <data name="Miyoushe_InteractiveFallback" xml:space="preserve">
-    <value>[互動內容：請在原貼文查看]</value>
-  </data>
-  <data name="Miyoushe_InvalidId" xml:space="preserve">
-    <value>無效的米遊社 ID</value>
-  </data>
-  <data name="Miyoushe_LibraryLoadFailedIO" xml:space="preserve">
-    <value>本機收藏檔案讀取失敗，已保留原檔案；請修復後重新開啟視窗</value>
-  </data>
-  <data name="Miyoushe_LoginCnAccountFirst" xml:space="preserve">
-    <value>請先在啟動器帳號管理中登入米遊社中國大陸服帳號，再選擇該帳號</value>
-  </data>
-  <data name="Miyoushe_NoPendingVerify" xml:space="preserve">
-    <value>沒有待處理的驗證</value>
-  </data>
-  <data name="Miyoushe_PostUnavailable" xml:space="preserve">
-    <value>貼文內容無法使用</value>
-  </data>
-  <data name="Miyoushe_RateLimitedManual" xml:space="preserve">
-    <value>請求頻率受限，請稍後手動重試</value>
-  </data>
-  <data name="Miyoushe_RateLimitedWait_Format" xml:space="preserve">
-    <value>請求頻率受限，請等待 {0} 秒再重試</value>
-  </data>
-  <data name="Miyoushe_ReloginRequired" xml:space="preserve">
-    <value>請重新登入米遊社帳號</value>
-  </data>
-  <data name="Miyoushe_ResponseTooLarge" xml:space="preserve">
-    <value>回應內容過大</value>
-  </data>
-  <data name="Miyoushe_SecurityVerifyRequired" xml:space="preserve">
-    <value>米遊社要求完成安全驗證</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertainIO" xml:space="preserve">
-    <value>留言送出結果暫時無法確認，請先檢查原貼文，避免重複發送</value>
-  </data>
-  <data name="Miyoushe_UnrecognizedResponse" xml:space="preserve">
-    <value>米遊社回傳了無法識別的回應</value>
-  </data>
-  <data name="Miyoushe_VerifyFailedRetry" xml:space="preserve">
-    <value>驗證未成功，請重試</value>
-  </data>
-  <data name="Miyoushe_VerifyNoCaptchaProvided" xml:space="preserve">
-    <value>服務未提供可用的驗證碼，請在米遊社官方頁面完成驗證</value>
-  </data>
-  <data name="Miyoushe_VerifyParamsIncomplete" xml:space="preserve">
-    <value>驗證參數不完整，請在米遊社官方頁面完成驗證</value>
-  </data>
-  <data name="Miyoushe_VoteInteractiveFallback" xml:space="preserve">
-    <value>[投票：請在原貼文參與]</value>
   </data>
   <data name="ModTrust_AdminRequiredInstall" xml:space="preserve">
     <value>需要系統管理員權限才能完成憑證安裝</value>
@@ -12755,9 +10319,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="ModTrust_Policy_AnyEku" xml:space="preserve">
     <value>憑證包含寬泛用途 OID (anyExtendedKeyUsage)</value>
-  </data>
-  <data name="ModTrust_Policy_CabForumOid_Format" xml:space="preserve">
-    <value>憑證包含 CA/Browser Forum 策略 OID（{0}，含 EV 策略）</value>
   </data>
   <data name="ModTrust_Policy_IsCa" xml:space="preserve">
     <value>簽署憑證為 CA 憑證</value>
@@ -12944,9 +10505,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="ServiceOverview_Title" xml:space="preserve">
     <value>服務狀態總覽</value>
-  </data>
-  <data name="Settings_CloudCheckinNoteDesc" xml:space="preserve">
-    <value>開啟雲端遊戲簽到需要為對應帳號新增雲端遊戲登入憑證，否則將跳過雲端遊戲簽到</value>
   </data>
   <data name="Settings_CpuWarningDisabledDesc" xml:space="preserve">
     <value>關閉後，啟動器即使長期高 CPU 佔用也不會再主動提示。若遇到卡頓、發熱或異常耗電，請自行留意並及時回報問題。</value>

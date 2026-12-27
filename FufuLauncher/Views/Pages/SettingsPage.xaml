@@ -321,72 +321,12 @@
                         </FontIcon>
                     </NavigationViewItem.Icon>
                 </NavigationViewItem>
-                <NavigationViewItem Content="{helpers:Loc Key=HomeCardDisplayTitle}" Visibility="Collapsed" Tag="HomeCardsItem">
-                    <NavigationViewItem.Icon>
-                        <FontIcon Glyph="&#xF133;"
-                                  FontFamily="{StaticResource FluentIconsFont}"
-                                  RenderTransformOrigin="0.5,0.5">
-                            <FontIcon.RenderTransform>
-                                <ScaleTransform ScaleX="1.25" ScaleY="1.25" />
-                            </FontIcon.RenderTransform>
-                        </FontIcon>
-                    </NavigationViewItem.Icon>
-                </NavigationViewItem>
-                <NavigationViewItem Content="{helpers:Loc Key=SectionGameAnnouncement}" Visibility="Collapsed" Tag="GameAnnouncementItem">
-                    <NavigationViewItem.Icon>
-                        <FontIcon Glyph="&#xF537;"
-                                  FontFamily="{StaticResource FluentIconsFont}"
-                                  RenderTransformOrigin="0.5,0.5">
-                            <FontIcon.RenderTransform>
-                                <ScaleTransform ScaleX="1.25" ScaleY="1.25" />
-                            </FontIcon.RenderTransform>
-                        </FontIcon>
-                    </NavigationViewItem.Icon>
-                </NavigationViewItem>
-                <NavigationViewItem Content="{helpers:Loc Key=WidgetItemsTitle}" Visibility="Collapsed" Tag="WidgetsItem">
-                    <NavigationViewItem.Icon>
-                        <FontIcon Glyph="&#xE6C4;"
-                                  FontFamily="{StaticResource FluentIconsFont}"
-                                  RenderTransformOrigin="0.5,0.5">
-                            <FontIcon.RenderTransform>
-                                <ScaleTransform ScaleX="1.25" ScaleY="1.25" />
-                            </FontIcon.RenderTransform>
-                        </FontIcon>
-                    </NavigationViewItem.Icon>
-                </NavigationViewItem>
-                <NavigationViewItem Content="{helpers:Loc Key=NotesItemsTitle}" Visibility="Collapsed" Tag="NotesItem">
-                    <NavigationViewItem.Icon>
-                        <FontIcon Glyph="&#xF56B;"
-                                  FontFamily="{StaticResource FluentIconsFont}"
-                                  RenderTransformOrigin="0.5,0.5">
-                            <FontIcon.RenderTransform>
-                                <ScaleTransform ScaleX="1.25" ScaleY="1.25" />
-                            </FontIcon.RenderTransform>
-                        </FontIcon>
-                    </NavigationViewItem.Icon>
-                </NavigationViewItem>
-                <NavigationViewItem Content="{helpers:Loc Key=SectionHomeText}" Tag="HomeTextItem">
-                    <NavigationViewItem.Icon>
-                        <FontIcon Glyph="&#xF7E4;"
-                                  FontFamily="{StaticResource FluentIconsFont}"
-                                  RenderTransformOrigin="0.5,0.5">
-                            <FontIcon.RenderTransform>
-                                <ScaleTransform ScaleX="1.25" ScaleY="1.25" />
-                            </FontIcon.RenderTransform>
-                        </FontIcon>
-                    </NavigationViewItem.Icon>
-                </NavigationViewItem>
-                <NavigationViewItem Content="{helpers:Loc Key=ImageSource_Title}" Visibility="Collapsed" Tag="ImageSourceItem">
-                    <NavigationViewItem.Icon>
-                        <FontIcon Glyph="&#xF488;"
-                                  FontFamily="{StaticResource FluentIconsFont}"
-                                  RenderTransformOrigin="0.5,0.5">
-                            <FontIcon.RenderTransform>
-                                <ScaleTransform ScaleX="1.25" ScaleY="1.25" />
-                            </FontIcon.RenderTransform>
-                        </FontIcon>
-                    </NavigationViewItem.Icon>
-                </NavigationViewItem>
+
+
+
+
+
+
                 <NavigationViewItem Content="{helpers:Loc Key=SectionBackground}" Tag="BackgroundItem">
                     <NavigationViewItem.Icon>
                         <FontIcon Glyph="&#xE725;"
@@ -445,17 +385,7 @@
                         </FontIcon>
                     </NavigationViewItem.Icon>
                 </NavigationViewItem>
-                <NavigationViewItem Content="{helpers:Loc Key=SectionCheckinSettings}" Visibility="Collapsed" Tag="CheckinSettingsItem">
-                    <NavigationViewItem.Icon>
-                        <FontIcon Glyph="&#xF21C;"
-                                  FontFamily="{StaticResource FluentIconsFont}"
-                                  RenderTransformOrigin="0.5,0.5">
-                            <FontIcon.RenderTransform>
-                                <ScaleTransform ScaleX="1.25" ScaleY="1.25" />
-                            </FontIcon.RenderTransform>
-                        </FontIcon>
-                    </NavigationViewItem.Icon>
-                </NavigationViewItem>
+
 
                 <NavigationViewItemHeader Content="{helpers:Loc Key=SettingsGroupApp}" />
 
@@ -525,17 +455,7 @@
                         </FontIcon>
                     </NavigationViewItem.Icon>
                 </NavigationViewItem>
-                <NavigationViewItem Content="{helpers:Loc Key=SectionUpdate}" Visibility="Collapsed" Tag="UpdateItem">
-                    <NavigationViewItem.Icon>
-                        <FontIcon Glyph="&#xF190;"
-                                  FontFamily="{StaticResource FluentIconsFont}"
-                                  RenderTransformOrigin="0.5,0.5">
-                            <FontIcon.RenderTransform>
-                                <ScaleTransform ScaleX="1.25" ScaleY="1.25" />
-                            </FontIcon.RenderTransform>
-                        </FontIcon>
-                    </NavigationViewItem.Icon>
-                </NavigationViewItem>
+
 
                 <NavigationViewItemHeader Content="{helpers:Loc Key=SettingsGroupAbout}" />
 
@@ -561,17 +481,7 @@
                         </FontIcon>
                     </NavigationViewItem.Icon>
                 </NavigationViewItem>
-                <NavigationViewItem Content="{helpers:Loc Key=SectionServiceStatus}" Visibility="Collapsed" Tag="ServiceStatusItem">
-                    <NavigationViewItem.Icon>
-                        <FontIcon Glyph="&#xE9DC;"
-                                  FontFamily="{StaticResource FluentIconsFont}"
-                                  RenderTransformOrigin="0.5,0.5">
-                            <FontIcon.RenderTransform>
-                                <ScaleTransform ScaleX="1.25" ScaleY="1.25" />
-                            </FontIcon.RenderTransform>
-                        </FontIcon>
-                    </NavigationViewItem.Icon>
-                </NavigationViewItem>
+
 
             </NavigationView.MenuItems>
         </NavigationView>
@@ -792,455 +702,17 @@
                         </Border>
                     </StackPanel>
 
-                    <StackPanel x:Name="HomeCardsItem" Visibility="Collapsed" Style="{StaticResource SectionBlockStyle}">
-                        <TextBlock Text="{helpers:Loc Key=HomeCardDisplayTitle}"
-                                   Style="{StaticResource SectionHeaderStyle}" />
-                        <Border Style="{StaticResource SettingsCardStyle}" Translation="0,0,32">
-                            <Border.Shadow>
-                                <ThemeShadow />
-                            </Border.Shadow>
-                            <StackPanel>
-                                <TextBlock Style="{StaticResource CardIntroStyle}"
-                                           Text="{helpers:Loc Key=HomeCardDisplayCaption}" />
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
 
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF565;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=HideGameNewsCard}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.IsHideGameNewsCardEnabled, Mode=TwoWay}" />
-                                </Grid>
 
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
 
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF21C;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=HideCheckinCard}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.IsHideCheckinCardEnabled, Mode=TwoWay}" />
-                                </Grid>
 
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
 
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xE618;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=ShowPresetCard}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.IsShowPresetCardEnabled, Mode=TwoWay}" />
-                                </Grid>
 
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
 
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xE6C4;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=ShowWidgetCard}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.IsShowWidgetCardEnabled, Mode=TwoWay}" />
-                                </Grid>
 
-                            </StackPanel>
-                        </Border>
-                    </StackPanel>
 
-                    <StackPanel x:Name="GameAnnouncementItem" Visibility="Collapsed" Style="{StaticResource SectionBlockStyle}">
-                        <TextBlock Text="{helpers:Loc Key=SectionGameAnnouncement}"
-                                   Style="{StaticResource SectionHeaderStyle}" />
-                        <Border Style="{StaticResource SettingsCardStyle}" Translation="0,0,32">
-                            <Border.Shadow>
-                                <ThemeShadow />
-                            </Border.Shadow>
-                            <StackPanel>
-                                <TextBlock Style="{StaticResource CardIntroStyle}"
-                                           Text="{helpers:Loc Key=GameAnnouncementViewModeCaption}" />
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
 
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xE5F2;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=GameAnnouncementViewModeTitle}" />
-                                    </StackPanel>
-                                    <ComboBox Grid.Column="2"
-                                              Style="{StaticResource RowComboBoxStyle}"
-                                              SelectedIndex="{x:Bind ViewModel.AnnouncementViewMode, Mode=TwoWay, Converter={StaticResource EnumToIntConverter}}">
-                                        <ComboBoxItem Content="{helpers:Loc Key=GameAnnouncementViewModeNew}" />
-                                        <ComboBoxItem Content="{helpers:Loc Key=GameAnnouncementViewModeClassic}" />
-                                    </ComboBox>
-                                </Grid>
 
-                            </StackPanel>
-                        </Border>
-                    </StackPanel>
-
-                    <StackPanel x:Name="WidgetsItem" Visibility="Collapsed" Style="{StaticResource SectionBlockStyle}">
-                        <TextBlock Text="{helpers:Loc Key=WidgetItemsTitle}"
-                                   Style="{StaticResource SectionHeaderStyle}" />
-                        <Border Style="{StaticResource SettingsCardStyle}" Translation="0,0,32">
-                            <Border.Shadow>
-                                <ThemeShadow />
-                            </Border.Shadow>
-                            <StackPanel>
-                                <TextBlock Style="{StaticResource CardIntroStyle}"
-                                           Text="{helpers:Loc Key=WidgetItemsCaption}" />
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF836;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=WidgetAchievement}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.ShowWidgetAchievement, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF8F2;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=WidgetInventory}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.ShowWidgetInventory, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xE2DF;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=WidgetPlayerRole}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.ShowWidgetPlayerRole, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF56B;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=WidgetDailyNoteWindow}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.ShowWidgetDailyNoteWindow, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF84C;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=WidgetVideo}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.ShowWidgetVideo, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xE68A;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=WidgetBBS}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.ShowWidgetBBS, Mode=TwoWay}" />
-                                </Grid>
-
-                            </StackPanel>
-                        </Border>
-                    </StackPanel>
-
-                    <StackPanel x:Name="NotesItem" Visibility="Collapsed" Style="{StaticResource SectionBlockStyle}">
-                        <TextBlock Text="{helpers:Loc Key=NotesItemsTitle}" Style="{StaticResource SectionHeaderStyle}" />
-                        <Border Style="{StaticResource SettingsCardStyle}" Translation="0,0,32">
-                            <Border.Shadow>
-                                <ThemeShadow />
-                            </Border.Shadow>
-                            <StackPanel>
-                                <TextBlock Style="{StaticResource CardIntroStyle}"
-                                           Text="{helpers:Loc Key=NotesItemsCaption}" />
-                                <InfoBar FontFamily="{StaticResource AppGlobalFont}"
-                                         Style="{StaticResource RowInfoBarStyle}"
-                                         Severity="Warning"
-                                         Title="{helpers:Loc Key=NotesWarningTitle}"
-                                         Message="{helpers:Loc Key=NotesWarningMessage}" />
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF56B;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=HideNotesCard}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.IsHideDailyNoteCardEnabled, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xE590;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=ShowResin}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.ShowDailyNoteResin, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xE35D;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=ShowDailyTasks}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.ShowDailyNoteDailyTasks, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF54F;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=ShowHomeCoin}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.ShowDailyNoteHomeCoin, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF310;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=ShowExpeditions}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.ShowDailyNoteExpeditions, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF18D;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=ShowTransformer}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.ShowDailyNoteTransformer, Mode=TwoWay}" />
-                                </Grid>
-
-                            </StackPanel>
-                        </Border>
-                    </StackPanel>
-
-                    <StackPanel x:Name="HomeTextItem" Style="{StaticResource SectionBlockStyle}">
-                        <TextBlock Text="{helpers:Loc Key=SectionHomeText}" Style="{StaticResource SectionHeaderStyle}" />
-                        <Border Style="{StaticResource SettingsCardStyle}" Translation="0,0,32">
-                            <Border.Shadow>
-                                <ThemeShadow />
-                            </Border.Shadow>
-                            <StackPanel>
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF565;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=GameNewsTextColorTitle}" />
-                                    </StackPanel>
-                                </Grid>
-                                <StackPanel Style="{StaticResource RowSubPanelStyle}" Orientation="Horizontal"
-                                            Spacing="20">
-                                    <TextBox Header="{helpers:Loc Key=ColorHex}"
-                                             Width="140"
-                                             PlaceholderText="#FFFFFF"
-                                             Text="{x:Bind ViewModel.GameNewsCardTextColor, Mode=TwoWay}" />
-                                    <StackPanel VerticalAlignment="Bottom">
-                                        <TextBlock Text="{helpers:Loc Key=Opacity}" Margin="0,0,0,6" FontSize="12"
-                                                   Opacity="0.75" />
-                                        <Slider Width="220" Minimum="0" Maximum="1" StepFrequency="0.05"
-                                                Value="{x:Bind ViewModel.GameNewsCardTextOpacity, Mode=TwoWay}" />
-                                    </StackPanel>
-                                </StackPanel>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xE994;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=LaunchBtnTextColorTitle}" />
-                                    </StackPanel>
-                                </Grid>
-                                <StackPanel Style="{StaticResource RowSubPanelStyle}" Orientation="Horizontal"
-                                            Spacing="20">
-                                    <TextBox Header="{helpers:Loc Key=ColorHex}"
-                                             Width="140"
-                                             PlaceholderText="#FFFFFF"
-                                             Text="{x:Bind ViewModel.LaunchButtonTextColor, Mode=TwoWay}" />
-                                    <StackPanel VerticalAlignment="Bottom">
-                                        <TextBlock Text="{helpers:Loc Key=Opacity}" Margin="0,0,0,6" FontSize="12"
-                                                   Opacity="0.75" />
-                                        <Slider Width="220" Minimum="0" Maximum="1" StepFrequency="0.05"
-                                                Value="{x:Bind ViewModel.LaunchButtonTextOpacity, Mode=TwoWay}" />
-                                    </StackPanel>
-                                </StackPanel>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF21C;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=CheckinTextColorTitle}" />
-                                    </StackPanel>
-                                </Grid>
-                                <StackPanel Style="{StaticResource RowSubPanelStyle}" Orientation="Horizontal"
-                                            Spacing="20" Margin="36,0,0,0">
-                                    <TextBox Header="{helpers:Loc Key=ColorHex}"
-                                             Width="140"
-                                             PlaceholderText="#FFFFFF"
-                                             Text="{x:Bind ViewModel.GameCheckinTextColor, Mode=TwoWay}" />
-                                    <StackPanel VerticalAlignment="Bottom">
-                                        <TextBlock Text="{helpers:Loc Key=Opacity}" Margin="0,0,0,6" FontSize="12"
-                                                   Opacity="0.75" />
-                                        <Slider Width="220" Minimum="0" Maximum="1" StepFrequency="0.05"
-                                                Value="{x:Bind ViewModel.GameCheckinTextOpacity, Mode=TwoWay}" />
-                                    </StackPanel>
-                                </StackPanel>
-
-                            </StackPanel>
-                        </Border>
-                    </StackPanel>
-
-                    <StackPanel x:Name="ImageSourceItem" Visibility="Collapsed" Style="{StaticResource SectionBlockStyle}">
-                        <TextBlock Text="{helpers:Loc Key=ImageSource_Title}"
-                                   Style="{StaticResource SectionHeaderStyle}" />
-                        <controls:ImageSourcePanel x:Name="ImageSourcePreviewPanel" />
-                    </StackPanel>
 
                     <StackPanel x:Name="BackgroundItem" Style="{StaticResource SectionBlockStyle}">
                         <TextBlock Text="{helpers:Loc Key=SectionBackground}"
@@ -2201,282 +1673,7 @@
                         </Border>
                     </StackPanel>
 
-                    <StackPanel x:Name="CheckinSettingsItem" Visibility="Collapsed" Style="{StaticResource SectionBlockStyle}">
-                        <TextBlock Text="{helpers:Loc Key=SectionCheckinSettings}"
-                                   Style="{StaticResource SectionHeaderStyle}" />
-                        <Border Style="{StaticResource SettingsCardStyle}" Translation="0,0,32">
-                            <Border.Shadow>
-                                <ThemeShadow />
-                            </Border.Shadow>
-                            <StackPanel>
 
-                                <TextBlock Text="{x:Bind ViewModel.CheckinOptionsCaption, Mode=OneWay}"
-                                           Margin="36,12,16,0" TextWrapping="Wrap"
-                                           Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}"
-                                           MaxLines="2"
-                                           TextTrimming="CharacterEllipsis"
-                                           Visibility="{x:Bind ViewModel.IsBatchCheckinEnabled, Mode=OneWay}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF21C;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=GameCheckin}" />
-                                        <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                   Text="{helpers:Loc Key=GameCheckinCaption}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsEnabled="{x:Bind ViewModel.CanEditCheckinOptions, Mode=OneWay}"
-                                                  IsOn="{x:Bind ViewModel.IsGameCheckinEnabled, Mode=TwoWay}" />
-                                </Grid>
-
-                                <ItemsControl ItemsSource="{x:Bind ViewModel.CheckinGames, Mode=OneWay}"
-                                              Margin="36,0,0,10"
-                                              IsEnabled="{x:Bind ViewModel.CanEditCheckinGames, Mode=OneWay}">
-                                    <ItemsControl.ItemsPanel>
-                                        <ItemsPanelTemplate>
-                                            <StackPanel Orientation="Horizontal" Spacing="12" />
-                                        </ItemsPanelTemplate>
-                                    </ItemsControl.ItemsPanel>
-                                    <ItemsControl.ItemTemplate>
-                                        <DataTemplate x:DataType="models:CheckinGameItem">
-                                            <CheckBox Content="{x:Bind DisplayName}" MinWidth="0"
-                                                      IsChecked="{x:Bind IsSelected, Mode=TwoWay}" />
-                                        </DataTemplate>
-                                    </ItemsControl.ItemTemplate>
-                                </ItemsControl>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF45A;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=CommunityCheckin}" />
-                                        <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                   Text="{helpers:Loc Key=CommunityCheckinCaption}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsEnabled="{x:Bind ViewModel.CanEditCheckinOptions, Mode=OneWay}"
-                                                  IsOn="{x:Bind ViewModel.IsCommunityCheckinEnabled, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF2E4;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=CloudGameCheckin}" />
-                                        <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                   Text="{helpers:Loc Key=CloudGameCheckinCaption}" />
-                                    </StackPanel>
-                                    <Button Grid.Column="2"
-                                            Style="{StaticResource RowInfoButtonStyle}"
-                                            Click="OnCloudGameCheckinInfoClick">
-                                        <FontIcon Glyph="&#xE946;" FontSize="15"
-                                                  Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
-                                    </Button>
-                                    <ToggleSwitch Grid.Column="3" Style="{StaticResource RowToggleStyle}"
-                                                  Margin="8,0,0,0"
-                                                  IsEnabled="{x:Bind ViewModel.CanEditCheckinOptions, Mode=OneWay}"
-                                                  IsOn="{x:Bind ViewModel.IsCloudGameCheckinEnabled, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF0A8;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=AutoCheckinOnLaunch}" />
-                                        <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                   Text="{helpers:Loc Key=AutoCheckinCaption}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.IsAutoCheckinEnabled, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xEC92;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=BatchCheckin}" />
-                                        <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                   Text="{helpers:Loc Key=BatchCheckinCaption}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.IsBatchCheckinEnabled, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xE8FC;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=AccountListTitle}" />
-                                        <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                   Text="{helpers:Loc Key=Checkin_AccountListCaption}" />
-                                    </StackPanel>
-                                    <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="4"
-                                                VerticalAlignment="Center" Margin="16,0,0,0">
-                                        <TextBlock Text="{helpers:Loc Key=CaptchaQuestion}"
-                                                   Style="{ThemeResource CaptionTextBlockStyle}"
-                                                   Opacity="0.6" VerticalAlignment="Center">
-                                            <ToolTipService.ToolTip>
-                                                <TextBlock Text="{helpers:Loc Key=CaptchaTooltip}"
-                                                           TextWrapping="Wrap" MaxWidth="300" />
-                                            </ToolTipService.ToolTip>
-                                        </TextBlock>
-                                        <HyperlinkButton Content="{helpers:Loc Key=SelfHostedVersion}"
-                                                         Click="OnIndependentDeploymentClick"
-                                                         FontSize="12"
-                                                         Padding="0"
-                                                         VerticalAlignment="Center">
-                                            <ToolTipService.ToolTip>
-                                                <TextBlock Text="{helpers:Loc Key=CaptchaTooltip}"
-                                                           TextWrapping="Wrap" MaxWidth="300" />
-                                            </ToolTipService.ToolTip>
-                                        </HyperlinkButton>
-                                    </StackPanel>
-                                </Grid>
-                                <StackPanel Style="{StaticResource RowSubPanelStyle}">
-                                    <Grid>
-                                        <Grid.ColumnDefinitions>
-                                            <ColumnDefinition Width="*" MaxWidth="680" />
-                                        </Grid.ColumnDefinitions>
-                                        <Border CornerRadius="8"
-                                                Background="{ThemeResource CardBackgroundFillColorSecondaryBrush}"
-                                                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
-                                                BorderThickness="1"
-                                                Padding="8"
-                                                HorizontalAlignment="Stretch">
-                                            <ListView ItemsSource="{x:Bind ViewModel.CheckinAccounts, Mode=OneWay}"
-                                                      SelectedItem="{x:Bind ViewModel.SelectedCheckinAccount, Mode=TwoWay}"
-                                                      SelectionMode="Single" Height="180"
-                                                      ScrollViewer.HorizontalScrollBarVisibility="Disabled"
-                                                      HorizontalContentAlignment="Stretch"
-                                                      Background="Transparent">
-                                                <ListView.ItemTemplate>
-                                                    <DataTemplate x:DataType="models:CheckinAccountItem">
-                                                        <Grid Padding="0,4" ColumnSpacing="12">
-                                                            <Grid.ColumnDefinitions>
-                                                                <ColumnDefinition Width="Auto" />
-                                                                <ColumnDefinition Width="*" />
-                                                                <ColumnDefinition Width="Auto" />
-                                                            </Grid.ColumnDefinitions>
-                                                            <CheckBox
-                                                                IsChecked="{Binding IsSelected, Mode=TwoWay}"
-                                                                IsEnabled="{Binding DataContext.IsBatchCheckinEnabled, ElementName=SettingsPageRoot, Mode=OneWay}"
-                                                                MinWidth="0"
-                                                                VerticalAlignment="Center" />
-                                                            <StackPanel Grid.Column="1" VerticalAlignment="Center">
-                                                                <TextBlock Text="{Binding Nickname}" FontSize="14"
-                                                                           TextTrimming="CharacterEllipsis"
-                                                                           ToolTipService.ToolTip="{Binding Nickname}" />
-                                                                <TextBlock Text="{Binding Uid}" FontSize="12"
-                                                                           Opacity="0.7" />
-                                                            </StackPanel>
-                                                            <StackPanel Grid.Column="2" Orientation="Horizontal"
-                                                                        Spacing="4" VerticalAlignment="Center">
-                                                                <Button
-                                                                    Click="OnCheckinAccountMoveUpClick"
-                                                                    Tag="{Binding}"
-                                                                    IsEnabled="{Binding CanMoveUp, Mode=OneWay}"
-                                                                    Width="32" Height="32" Padding="0"
-                                                                    AutomationProperties.Name="&#x2191;">
-                                                                    <FontIcon Glyph="&#xE70E;" FontSize="14" />
-                                                                </Button>
-                                                                <Button
-                                                                    Click="OnCheckinAccountMoveDownClick"
-                                                                    Tag="{Binding}"
-                                                                    IsEnabled="{Binding CanMoveDown, Mode=OneWay}"
-                                                                    Width="32" Height="32" Padding="0"
-                                                                    AutomationProperties.Name="&#x2193;">
-                                                                    <FontIcon Glyph="&#xE70D;" FontSize="14" />
-                                                                </Button>
-                                                                <Button Click="OnCloudCredentialClick"
-                                                                        Tag="{Binding Uid}"
-                                                                        Margin="16,0,0,0"
-                                                                        Width="32" Height="32"
-                                                                        Padding="0" CornerRadius="6"
-                                                                        Background="Transparent"
-                                                                        BorderThickness="0">
-                                                                    <ToolTipService.ToolTip>
-                                                                        <ToolTip
-                                                                            Content="{helpers:Loc Key=AddCloudCredentialTooltip}" />
-                                                                    </ToolTipService.ToolTip>
-                                                                    <Grid>
-                                                                        <FontIcon Glyph="&#xE753;" FontSize="14"
-                                                                                Foreground="{ThemeResource TextFillColorSecondaryBrush}"
-                                                                                Visibility="{Binding HasCloudCredential, Mode=OneWay, Converter={StaticResource BoolToVisibilityConverter}, ConverterParameter=Inverse}" />
-                                                                        <FontIcon Glyph="&#xE753;" FontSize="14"
-                                                                                Foreground="{ThemeResource SystemAccentColor}"
-                                                                                Visibility="{Binding HasCloudCredential, Mode=OneWay, Converter={StaticResource BoolToVisibilityConverter}}" />
-                                                                    </Grid>
-                                                                </Button>
-                                                                <Grid Width="32" Height="32">
-                                                                    <Button Click="OnRemoveCloudCredentialClick"
-                                                                            Tag="{Binding Uid}"
-                                                                            Width="32" Height="32"
-                                                                            Padding="0" CornerRadius="6"
-                                                                            Background="Transparent"
-                                                                            BorderThickness="0"
-                                                                            Visibility="{Binding HasCloudCredential, Mode=OneWay, Converter={StaticResource BoolToVisibilityConverter}}">
-                                                                        <ToolTipService.ToolTip>
-                                                                            <ToolTip
-                                                                                Content="{helpers:Loc Key=RemoveCloudCredentialTooltip}" />
-                                                                        </ToolTipService.ToolTip>
-                                                                        <FontIcon Glyph="&#xE74D;" FontSize="14"
-                                                                                Foreground="{ThemeResource SystemFillColorCriticalBrush}" />
-                                                                    </Button>
-                                                                </Grid>
-                                                            </StackPanel>
-                                                        </Grid>
-                                                    </DataTemplate>
-                                                </ListView.ItemTemplate>
-                                            </ListView>
-                                        </Border>
-                                    </Grid>
-                                </StackPanel>
-
-                            </StackPanel>
-                        </Border>
-                    </StackPanel>
 
                     <StackPanel x:Name="LanguageItem" Style="{StaticResource SectionBlockStyle}">
                         <TextBlock Text="{helpers:Loc Key=SectionLanguage}" Style="{StaticResource SectionHeaderStyle}" />
@@ -2887,32 +2084,6 @@
                                                   IsOn="{x:Bind ViewModel.IsBetterGICloseOnExitEnabled, Mode=TwoWay}" />
                                 </Grid>
 
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF201;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=BrowserCacheTitle}" />
-                                        <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                   Text="{helpers:Loc Key=BrowserCacheCaption}" />
-                                    </StackPanel>
-                                    <StackPanel Grid.Column="2" Style="{StaticResource RowSubRowStyle}"
-                                                Margin="16,0,0,0">
-                                        <TextBlock Text="{x:Bind ViewModel.WebView2CacheSize, Mode=OneWay}"
-                                                   VerticalAlignment="Center"
-                                                   FontSize="14"
-                                                   FontWeight="SemiBold" />
-                                        <Button Style="{StaticResource PresetButtonStyle}"
-                                                Content="{helpers:Loc Key=ClearCacheBtn}"
-                                                Command="{x:Bind ViewModel.ClearWebView2CacheCommand}" />
-                                    </StackPanel>
-                                </Grid>
 
                                 <Rectangle Style="{StaticResource RowDividerStyle}" />
 
@@ -3027,34 +2198,9 @@
                                                   IsOn="{x:Bind ViewModel.IsCaptchaNoticeEnabled, Mode=TwoWay}" />
                                 </Grid>
 
-                                <Rectangle x:Name="DeviceInfoRowDivider"
-                                           Style="{StaticResource RowDividerStyle}"
-                                           Visibility="Collapsed" />
 
-                                <Grid x:Name="DeviceInfoRow"
-                                      Style="{StaticResource SettingsRowStyle}"
-                                      Visibility="Collapsed">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF5E0;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=DeviceInfo_Title}" />
-                                        <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                   Text="{helpers:Loc Key=DeviceInfo_Caption}" />
-                                    </StackPanel>
-                                    <Button Grid.Column="2"
-                                            Style="{StaticResource RowButtonStyle}"
-                                            Click="OnOpenDeviceInfoWindowClick">
-                                        <StackPanel Orientation="Horizontal" Spacing="8">
-                                            <FontIcon Glyph="&#xE8A7;" FontSize="14" />
-                                            <TextBlock Text="{helpers:Loc Key=OtherPage_Open}" />
-                                        </StackPanel>
-                                    </Button>
-                                </Grid>
+
+
 
                                 <Rectangle Style="{StaticResource RowDividerStyle}" />
 
@@ -3092,14 +2238,7 @@
                                         <TextBlock Style="{StaticResource RowTitleStyle}"
                                                    Text="{helpers:Loc Key=UpdateAchievementDbBtn}" />
                                     </StackPanel>
-                                    <Button Grid.Column="2"
-                                            Style="{StaticResource RowButtonStyle}"
-                                            Click="OnOpenAchievementUpdaterClick">
-                                        <StackPanel Orientation="Horizontal" Spacing="8">
-                                            <FontIcon Glyph="&#xE8A7;" FontSize="14" />
-                                            <TextBlock Text="{helpers:Loc Key=OtherPage_Open}" />
-                                        </StackPanel>
-                                    </Button>
+
                                 </Grid>
 
                                 <Rectangle Style="{StaticResource RowDividerStyle}" />
@@ -3239,104 +2378,7 @@
                         </Border>
                     </StackPanel>
 
-                    <StackPanel x:Name="UpdateItem" Visibility="Collapsed" Style="{StaticResource SectionBlockStyle}">
-                        <TextBlock Text="{helpers:Loc Key=SectionUpdate}" Style="{StaticResource SectionHeaderStyle}" />
-                        <Border Style="{StaticResource SettingsCardStyle}" Translation="0,0,32">
-                            <Border.Shadow>
-                                <ThemeShadow />
-                            </Border.Shadow>
-                            <StackPanel>
 
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xE6B6;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=PluginMirrorAccelerationTitle}" />
-                                        <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                   Text="{helpers:Loc Key=PluginMirrorAccelerationCaption}" />
-                                    </StackPanel>
-                                    <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
-                                                  IsOn="{x:Bind ViewModel.IsPluginMirrorAccelerationEnabled, Mode=TwoWay}" />
-                                </Grid>
-
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <StackPanel x:Name="PredownloadDevPanel" Visibility="Collapsed">
-
-                                    <Grid Style="{StaticResource SettingsRowStyle}">
-                                        <Grid.ColumnDefinitions>
-                                            <ColumnDefinition Width="Auto" />
-                                            <ColumnDefinition Width="*" />
-                                            <ColumnDefinition Width="Auto" />
-                                        </Grid.ColumnDefinitions>
-                                        <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xE774;" />
-                                        <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                            <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                       Text="{helpers:Loc Key=GameUpdate_PredownloadTargetTitle}" />
-                                            <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                       Text="{helpers:Loc Key=GameUpdate_PredownloadTargetCaption}" />
-                                        </StackPanel>
-                                        <ComboBox x:Name="PredownloadTargetCombo"
-                                                  Grid.Column="2"
-                                                  Style="{StaticResource RowComboBoxStyle}"
-                                                  MinWidth="220"
-                                                  DisplayMemberPath="Label"
-                                                  SelectionChanged="OnPredownloadTargetSelectionChanged" />
-                                    </Grid>
-
-                                    <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                    <Grid Style="{StaticResource SettingsRowStyle}">
-                                        <Grid.ColumnDefinitions>
-                                            <ColumnDefinition Width="Auto" />
-                                            <ColumnDefinition Width="*" />
-                                            <ColumnDefinition Width="Auto" />
-                                        </Grid.ColumnDefinitions>
-                                        <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xE896;" />
-                                        <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                            <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                       Text="{helpers:Loc Key=GameUpdate_PredownloadTitle}" />
-                                            <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                       Text="{helpers:Loc Key=GameUpdate_PredownloadCaption}" />
-                                        </StackPanel>
-                                        <Button x:Name="BtnPredownloadGame"
-                                                Grid.Column="2"
-                                                Style="{StaticResource RowButtonStyle}"
-                                                Content="{helpers:Loc Key=PreDownload_Start}"
-                                                Click="OnStartPredownloadClick" />
-                                    </Grid>
-
-                                    <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                    <Grid x:Name="ApplyPredownloadRow" Style="{StaticResource SettingsRowStyle}">
-                                        <Grid.ColumnDefinitions>
-                                            <ColumnDefinition Width="Auto" />
-                                            <ColumnDefinition Width="*" />
-                                            <ColumnDefinition Width="Auto" />
-                                        </Grid.ColumnDefinitions>
-                                        <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xF150;" />
-                                        <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                            <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                       Text="{helpers:Loc Key=GameUpdate_ApplyBtnTitle}" />
-                                            <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                       Text="{helpers:Loc Key=GameUpdate_ApplyBtnCaption}" />
-                                        </StackPanel>
-                                        <Button x:Name="BtnApplyPredownload"
-                                                Grid.Column="2"
-                                                Style="{StaticResource RowButtonStyle}"
-                                                Content="{helpers:Loc Key=GameUpdate_ApplyPredownloadStart}"
-                                                Click="OnApplyPredownloadClick" />
-                                    </Grid>
-                                </StackPanel>
-
-                            </StackPanel>
-                        </Border>
-                    </StackPanel>
 
                     <StackPanel x:Name="AboutItem" Visibility="Collapsed" Style="{StaticResource SectionBlockStyle}">
                         <TextBlock Text="{helpers:Loc Key=SectionAbout}" Style="{StaticResource SectionHeaderStyle}" />
@@ -3361,18 +2403,8 @@
                                                    Text="{x:Bind ViewModel.AppVersion, Mode=OneWay}" />
                                     </StackPanel>
                                     <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
-                                        <HyperlinkButton AutomationProperties.Name="GitHub"
-                                                         NavigateUri="{x:Bind constants:ApiEndpoints.ToUri(constants:ApiEndpoints.GithubRepoUrl)}">
-                                            <StackPanel Orientation="Horizontal" Spacing="6">
-                                                <!-- GitHub Octicons mark-github-16 (MIT), see Licenses/Octicons-LICENSE.txt -->
-                                                <Path Width="16" Height="16" Stretch="Uniform" VerticalAlignment="Center"
-                                                      Fill="{ThemeResource TextFillColorPrimaryBrush}"
-                                                      Data="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656" />
-                                                <TextBlock Text="GitHub" VerticalAlignment="Center" />
-                                            </StackPanel>
-                                        </HyperlinkButton>
-                                        <HyperlinkButton Content="{helpers:Loc Key=AboutPage_OfficialWebsite}"
-                                                         NavigateUri="{x:Bind constants:ApiEndpoints.ToUri(constants:ApiEndpoints.OfficialWebsiteUrl)}" />
+
+
                                         <Button Style="{StaticResource RowButtonStyle}"
                                                 Content="{helpers:Loc Key=AboutUsBtn}"
                                                 Click="OnOpenAboutWindowClick" />
@@ -3381,21 +2413,7 @@
 
                                 <Rectangle Style="{StaticResource RowDividerStyle}" />
 
-                                <Button x:Name="EasterEggButton"
-                                        HorizontalAlignment="Center"
-                                        Margin="0,14,0,6"
-                                        Background="Transparent"
-                                        BorderThickness="0"
-                                        Click="OnEasterEggClick"
-                                        ToolTipService.ToolTip="???">
-                                    <StackPanel Orientation="Horizontal" Spacing="8">
-                                        <FontIcon Glyph="&#xEB52;" FontFamily="{ThemeResource SymbolThemeFontFamily}"
-                                                  Foreground="#FFB6C1" />
-                                        <TextBlock Text="Remember me"
-                                                   Foreground="{ThemeResource TextFillColorSecondaryBrush}"
-                                                   FontSize="12" />
-                                    </StackPanel>
-                                </Button>
+
                             </StackPanel>
                         </Border>
                     </StackPanel>
@@ -3422,10 +2440,7 @@
                                         <TextBlock Style="{StaticResource RowCaptionStyle}"
                                                    Text="{helpers:Loc Key=SecurityAuthCaption}" />
                                     </StackPanel>
-                                    <Button Grid.Column="2"
-                                            Style="{StaticResource RowButtonStyle}"
-                                            Content="{helpers:Loc Key=SecurityAuthBtn}"
-                                            Click="OnOpenSecurityAuthClick" />
+
                                 </Grid>
 
                                 <Rectangle Style="{StaticResource RowDividerStyle}" />
@@ -3620,67 +2635,14 @@
                                                    TextWrapping="Wrap"
                                                    Text="{helpers:Loc Key=ModTrust_SyncCaption}" />
                                     </StackPanel>
-                                    <Button x:Name="ModTrustSyncButton"
-                                            Grid.Column="2"
-                                            VerticalAlignment="Center"
-                                            Style="{StaticResource RowButtonStyle}"
-                                            Content="{helpers:Loc Key=ModTrust_SyncBtn}"
-                                            Click="OnModTrustSyncClick" />
+
                                 </Grid>
 
                             </StackPanel>
                         </Border>
                     </StackPanel>
 
-                    <StackPanel x:Name="ServiceStatusItem" Visibility="Collapsed" Style="{StaticResource SectionBlockStyle}">
-                        <TextBlock Text="{helpers:Loc Key=SectionServiceStatus}"
-                                   Style="{StaticResource SectionHeaderStyle}" />
-                        <Border Style="{StaticResource SettingsCardStyle}" Translation="0,0,32">
-                            <Border.Shadow>
-                                <ThemeShadow />
-                            </Border.Shadow>
-                            <StackPanel>
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xE9DC;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}"
-                                                   Text="{helpers:Loc Key=ServiceStatus_OpenTitle}" />
-                                        <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                   Text="{helpers:Loc Key=ServiceStatus_OpenCaption}" />
-                                    </StackPanel>
-                                    <Button Grid.Column="2"
-                                            Style="{StaticResource RowButtonStyle}"
-                                            Content="{helpers:Loc Key=ServiceStatus_OpenButton}"
-                                            Click="OnOpenServiceStatusWindowClick" />
-                                </Grid>
 
-                                <Rectangle Style="{StaticResource RowDividerStyle}" />
-
-                                <Grid Style="{StaticResource SettingsRowStyle}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-                                    <FontIcon Style="{StaticResource RowIconStyle}" Glyph="&#xE774;" />
-                                    <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}" Text="{helpers:Loc Key=Settings_ServiceOverview}" />
-                                        <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                   Text="{helpers:Loc Key=Settings_ServiceOverviewDesc}" />
-                                    </StackPanel>
-                                    <Button Grid.Column="2"
-                                            Style="{StaticResource RowButtonStyle}"
-                                            Content="{helpers:Loc Key=Common_Open}"
-                                            Click="OnOpenServiceOverviewClick" />
-                                </Grid>
-                            </StackPanel>
-                        </Border>
-                    </StackPanel>
 
                 </StackPanel>
             </ScrollViewer>

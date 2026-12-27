@@ -21,8 +21,6 @@ public partial class App
 
     private const int BanCheckExitCode = 4;
 
-    private const uint MB_YESNO = 0x00000004;
-    private const int IDYES = 6;
 
 
     private async Task<IReadOnlyList<string>> LoadUidLookupAsync()
@@ -66,16 +64,11 @@ public partial class App
             result.AppealUrl);
 
 
-        var choice = MessageBox(
+        MessageBox(
             IntPtr.Zero,
             message,
             "BanCheck_KilledTitle".GetLocalized(),
-            MB_YESNO | MB_ICONERROR);
-
-        if (choice == IDYES)
-        {
-            OpenAppealUrl(result.AppealUrl);
-        }
+            MB_ICONERROR);
 
         await RequestShutdownAsync();
         return true;
@@ -114,26 +107,7 @@ public partial class App
     }
 
 
-    private static void OpenAppealUrl(string? url)
-    {
-        try
-        {
-            if (string.IsNullOrWhiteSpace(url)) return;
 
-            if (!Uri.TryCreate(url, UriKind.Absolute, out var uri) ||
-                (uri.Scheme != Uri.UriSchemeHttps && uri.Scheme != Uri.UriSchemeHttp))
-            {
-                DebugLog.Info("App.BackgroundTasks", $"[BanCheck] Refused to open non-http(s) appeal link: {url}");
-                return;
-            }
-
-            Process.Start(new ProcessStartInfo(uri.AbsoluteUri) { UseShellExecute = true });
-        }
-        catch (Exception ex)
-        {
-            DebugLog.Info("App.BackgroundTasks", $"[BanCheck] Failed to open appeal link - {ex.Message}");
-        }
-    }
 
     private async Task PlayStartupSoundDelayedAsync()
     {
@@ -216,7 +190,7 @@ public partial class App
             if (soundPath == null || string.IsNullOrEmpty(soundPath.ToString())) return;
 
             string path = soundPath.ToString();
-            if (!File.Exists(path))
+            if (!Uri.TryCreate(path, UriKind.Absolute, out var soundUri) || !soundUri.IsFile || soundUri.IsUnc || !File.Exists(path))
             {
                 DebugLog.Info("App.BackgroundTasks", $"Startup sound file not found: {path}");
                 return;
@@ -228,7 +202,7 @@ public partial class App
                 {
                     var mediaPlayer = new MediaPlayer();
                     MediaPlayerHelper.DisableSystemMediaControls(mediaPlayer);
-                    mediaPlayer.Source = MediaSource.CreateFromUri(new Uri(path));
+                    mediaPlayer.Source = MediaSource.CreateFromUri(soundUri);
                     mediaPlayer.Volume = 0.7;
 
                     int disposed = 0;

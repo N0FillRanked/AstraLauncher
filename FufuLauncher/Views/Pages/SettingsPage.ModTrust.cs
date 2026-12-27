@@ -71,10 +71,6 @@ public sealed partial class SettingsPage
                 ModTrustUninstallMachineButton.IsEnabled = status.PackageVerified && status.MachineScopeManaged;
             }
 
-            if (ModTrustSyncButton != null)
-            {
-                ModTrustSyncButton.IsEnabled = CodeSigningTrustService.GetPinnedRootThumbprint() != null;
-            }
         }
         catch (Exception ex)
         {
@@ -108,8 +104,7 @@ public sealed partial class SettingsPage
             installed = "ModTrust_NotInstalled".GetLocalized();
         }
 
-        var text = string.Format("ModTrust_StatusFormat".GetLocalized(), installed,
-            status.SyncEndpoint ?? CodeSigningTrustService.DefaultSyncEndpoint);
+        var text = installed;
 
         if (status.MachineProvidesTrust && !status.UserScopeManaged)
         {
@@ -222,50 +217,7 @@ public sealed partial class SettingsPage
         }
     }
 
-    private async void OnModTrustSyncClick(object sender, RoutedEventArgs e)
-    {
-        if (ModTrustSyncButton != null) ModTrustSyncButton.IsEnabled = false;
 
-        try
-        {
-            var confirmed = await ShowSafeDialogAsync(new ContentDialog
-            {
-                Title = "ModTrust_SyncTitle".GetLocalized(),
-                Content = "ModTrust_SyncConfirm".GetLocalized(),
-                PrimaryButtonText = "OkBtn".GetLocalized(),
-                CloseButtonText = "CancelBtn".GetLocalized(),
-                XamlRoot = XamlRoot
-            });
-
-            if (confirmed != ContentDialogResult.Primary) return;
-
-            var result = await TrustService.SyncFromEndpointAsync();
-
-            await ShowSafeDialogAsync(new ContentDialog
-            {
-                Title = result.Ok ? "Success".GetLocalized() : "Failure".GetLocalized(),
-                Content = result.Message,
-                CloseButtonText = "OkBtn".GetLocalized(),
-                XamlRoot = XamlRoot
-            });
-        }
-        catch (Exception ex)
-        {
-            DebugLog.Info("SettingsPage.ModTrust", $"[ModTrust] Failed to sync trust packages: {ex}");
-            await ShowSafeDialogAsync(new ContentDialog
-            {
-                Title = "ErrorTitle".GetLocalized(),
-                Content = ex.Message,
-                CloseButtonText = "OkBtn".GetLocalized(),
-                XamlRoot = XamlRoot
-            });
-        }
-        finally
-        {
-            if (ModTrustSyncButton != null) ModTrustSyncButton.IsEnabled = true;
-            await RefreshModTrustUiAsync();
-        }
-    }
 
     private async Task InstallOrUninstallAsync(TrustStoreScope scope, bool install)
     {

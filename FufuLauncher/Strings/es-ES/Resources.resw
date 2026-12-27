@@ -265,9 +265,6 @@ Si continúas, se ignorará esta advertencia y el Hash de este ajuste se actuali
   <data name="SectionStartupSound" xml:space="preserve">
     <value>Sonido de inicio</value>
   </data>
-  <data name="SectionCheckinSettings" xml:space="preserve">
-    <value>Configuración de check-in</value>
-  </data>
   <data name="SectionAdvancedOptions" xml:space="preserve">
     <value>Opciones avanzadas</value>
   </data>
@@ -361,9 +358,6 @@ Si continúas, se ignorará esta advertencia y el Hash de este ajuste se actuali
   <data name="HideGameNewsCard" xml:space="preserve">
     <value>Ocultar tarjeta de noticias</value>
   </data>
-  <data name="HideCheckinCard" xml:space="preserve">
-    <value>Ocultar tarjeta de check-in</value>
-  </data>
   <data name="ShowPresetCard" xml:space="preserve">
     <value>Mostrar tarjeta de ajustes rápidos</value>
   </data>
@@ -393,9 +387,6 @@ Si continúas, se ignorará esta advertencia y el Hash de este ajuste se actuali
   </data>
   <data name="WidgetVideo" xml:space="preserve">
     <value>Mostrar videoteca</value>
-  </data>
-  <data name="WidgetBBS" xml:space="preserve">
-    <value>Mostrar crónica de batalla</value>
   </data>
   <data name="LaunchButtonBgColorTitle" xml:space="preserve">
     <value>Color de fondo del botón de inicio</value>
@@ -480,9 +471,6 @@ Si continúas, se ignorará esta advertencia y el Hash de este ajuste se actuali
   </data>
   <data name="LaunchBtnTextColorTitle" xml:space="preserve">
     <value>Color y opacidad del texto del botón de inicio</value>
-  </data>
-  <data name="CheckinTextColorTitle" xml:space="preserve">
-    <value>Color y opacidad del texto de check-in</value>
   </data>
   <data name="AppLangTitle" xml:space="preserve">
     <value>Idioma de la aplicación</value>
@@ -754,18 +742,6 @@ Si continúas, se ignorará esta advertencia y el Hash de este ajuste se actuali
   <data name="ClearAudioFile" xml:space="preserve">
     <value>Limpiar archivo de audio</value>
   </data>
-  <data name="GameCheckin" xml:space="preserve">
-    <value>Check-in del juego</value>
-  </data>
-  <data name="GameCheckinCaption" xml:space="preserve">
-    <value>Reclama las recompensas diarias de check-in de Miyoushe (Protogemas, Mora, etc.). Puedes seleccionar otros juegos abajo para hacer el check-in a la vez.</value>
-  </data>
-  <data name="CommunityCheckin" xml:space="preserve">
-    <value>Check-in de comunidad</value>
-  </data>
-  <data name="CommunityCheckinCaption" xml:space="preserve">
-    <value>Registra tu asistencia en la sección de Genshin Impact de Miyoushe para ganar monedas Miyou</value>
-  </data>
   <data name="Like" xml:space="preserve">
     <value>Me gusta</value>
   </data>
@@ -774,24 +750,6 @@ Si continúas, se ignorará esta advertencia y el Hash de este ajuste se actuali
   </data>
   <data name="Share" xml:space="preserve">
     <value>Compartir</value>
-  </data>
-  <data name="CloudGameCheckin" xml:space="preserve">
-    <value>Check-in de juego en la nube</value>
-  </data>
-  <data name="CloudGameCheckinCaption" xml:space="preserve">
-    <value>Reclama recompensas de check-in de juego en la nube. Requiere añadir credenciales de juego en la nube en la lista de cuentas.</value>
-  </data>
-  <data name="AutoCheckinOnLaunch" xml:space="preserve">
-    <value>Check-in automático al iniciar</value>
-  </data>
-  <data name="AutoCheckinCaption" xml:space="preserve">
-    <value>Realiza check-in automáticamente al iniciar si aún no lo has hecho hoy</value>
-  </data>
-  <data name="BatchCheckin" xml:space="preserve">
-    <value>Check-in por lotes</value>
-  </data>
-  <data name="BatchCheckinCaption" xml:space="preserve">
-    <value>Ejecutar tareas de check-in para todas las cuentas marcadas; de lo contrario solo se usa la cuenta actual</value>
   </data>
   <data name="AccountListTitle" xml:space="preserve">
     <value>Lista de cuentas</value>
@@ -1243,14 +1201,8 @@ Si continúas, se ignorará esta advertencia y el Hash de este ajuste se actuali
   <data name="LatestVersionLabel" xml:space="preserve">
     <value>Última versión</value>
   </data>
-  <data name="CheckingEllipsis" xml:space="preserve">
-    <value>Comprobando...</value>
-  </data>
   <data name="PreDownloadLabel" xml:space="preserve">
     <value>Recursos de predescarga</value>
-  </data>
-  <data name="LatestRedeemCodesTitle" xml:space="preserve">
-    <value>Últimos códigos de canje</value>
   </data>
   <data name="CopyBtn" xml:space="preserve">
     <value>Copiar</value>
@@ -1384,9 +1336,6 @@ Si continúas, se ignorará esta advertencia y el Hash de este ajuste se actuali
   </data>
   <data name="Err_FpsMonitorNeedsAdmin" xml:space="preserve">
     <value>Error al activar la monitorización de FPS: esta función requiere ejecutar el launcher como administrador.</value>
-  </data>
-  <data name="Msg_NoNewRedeemCodes" xml:space="preserve">
-    <value>No hay nuevos códigos de canje ahora mismo</value>
   </data>
   <data name="Err_FetchFailedCheckNetwork" xml:space="preserve">
     <value>Error al obtener datos. Por favor, comprueba tu conexión de red.</value>
@@ -1596,9 +1545,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   <data name="NavSettings" xml:space="preserve">
     <value>Ajustes</value>
   </data>
-  <data name="NavCommunity" xml:space="preserve">
-    <value>Comunidad</value>
-  </data>
   <data name="TrayRestartAsAdministrator" xml:space="preserve">
     <value>Reiniciar como administrador</value>
   </data>
@@ -1607,9 +1553,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   </data>
   <data name="TrayExit" xml:space="preserve">
     <value>Salir</value>
-  </data>
-  <data name="SysStatusChecking" xml:space="preserve">
-    <value>Comprobando estado de la red...</value>
   </data>
   <data name="NotificationCenter" xml:space="preserve">
     <value>Notificaciones</value>
@@ -1661,18 +1604,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   <data name="HiddenFeatureMessage" xml:space="preserve">
     <value>Esta función está oculta. Reactívala en Ajustes.</value>
   </data>
-  <data name="RedeemCodeExpired" xml:space="preserve">
-    <value>Aviso de código de canje caducado</value>
-  </data>
-  <data name="RedeemCodeToday" xml:space="preserve">
-    <value>Aviso de código de canje de hoy</value>
-  </data>
-  <data name="RedeemCodeNew" xml:space="preserve">
-    <value>Nuevo código de canje publicado</value>
-  </data>
-  <data name="RedeemCodeExpiring" xml:space="preserve">
-    <value>Código de canje a punto de caducar</value>
-  </data>
   <data name="HomeTab_Events" xml:space="preserve">
     <value>Eventos</value>
   </data>
@@ -1682,14 +1613,8 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   <data name="HomeTab_News" xml:space="preserve">
     <value>Noticias</value>
   </data>
-  <data name="Home_CheckinCard" xml:space="preserve">
-    <value>Registro diario</value>
-  </data>
   <data name="Home_RefreshCookie" xml:space="preserve">
     <value>Actualizar token</value>
-  </data>
-  <data name="Home_GoToCheckinConfig" xml:space="preserve">
-    <value>Ir a configuración de check-in</value>
   </data>
   <data name="Home_RewardsCalendar" xml:space="preserve">
     <value>Calendario de recompensas</value>
@@ -1745,9 +1670,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   <data name="Home_WidgetVideo" xml:space="preserve">
     <value>Videoteca</value>
   </data>
-  <data name="Home_WidgetBBS" xml:space="preserve">
-    <value>Crónica de batalla</value>
-  </data>
   <data name="Home_CalculatorTooltip" xml:space="preserve">
     <value>Calculadora: Calcula los materiales necesarios para desarrollar personajes y armas</value>
   </data>
@@ -1796,15 +1718,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   <data name="Home_CannotLoadCredentials" xml:space="preserve">
     <value>No se pueden cargar las credenciales de la cuenta</value>
   </data>
-  <data name="Home_BBSSecurityTitle" xml:space="preserve">
-    <value>Aviso de seguridad</value>
-  </data>
-  <data name="Home_BBSSecurityMessage" xml:space="preserve">
-    <value>Acceder a la página de la Crónica de Batalla puede marcar tu cuenta como cuenta de riesgo, lo que podría impedir que algunas funciones funcionen correctamente. ¿Continuar de todos modos?</value>
-  </data>
-  <data name="Home_BBSConfirm" xml:space="preserve">
-    <value>Confirmar</value>
-  </data>
   <data name="Home_ErrNoGamePath" xml:space="preserve">
     <value>No se encontró una ruta de juego válida. Por favor, establece la ubicación del juego en Ajustes primero.</value>
   </data>
@@ -1849,9 +1762,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   </data>
   <data name="Home_VideoTooltip" xml:space="preserve">
     <value>Videoteca: Explora demostraciones de personajes y cinemáticas del juego</value>
-  </data>
-  <data name="Home_BBSTooltip" xml:space="preserve">
-    <value>Crónica de batalla: Consulta registros de batalla detallados como Espiral del Abismo y Teatro de la Imaginación</value>
   </data>
   <data name="OtherPage_Title" xml:space="preserve">
     <value>Otros ajustes</value>
@@ -1964,9 +1874,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   <data name="Account_Login" xml:space="preserve">
     <value>Iniciar sesión</value>
   </data>
-  <data name="Account_DailyCheckin" xml:space="preserve">
-    <value>Check-in diario</value>
-  </data>
   <data name="Account_SyncAvatarPendant" xml:space="preserve">
     <value>Sincronizar marco de avatar de Miyoushe</value>
   </data>
@@ -1996,9 +1903,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   </data>
   <data name="Account_Logout" xml:space="preserve">
     <value>Cerrar sesión</value>
-  </data>
-  <data name="Account_CommunityFeed" xml:space="preserve">
-    <value>Feed de comunidad</value>
   </data>
   <data name="Account_Likes" xml:space="preserve">
     <value>Me gusta</value>
@@ -2048,18 +1952,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   <data name="Account_DeleteBtn" xml:space="preserve">
     <value>Eliminar</value>
   </data>
-  <data name="Account_CheckingIn" xml:space="preserve">
-    <value>Haciendo check-in...</value>
-  </data>
-  <data name="Account_CheckinComplete" xml:space="preserve">
-    <value>Check-in completado</value>
-  </data>
-  <data name="Account_CheckinFailed" xml:space="preserve">
-    <value>Check-in fallido</value>
-  </data>
-  <data name="Account_CheckinException" xml:space="preserve">
-    <value>Error de check-in</value>
-  </data>
   <data name="Account_LoginFailed" xml:space="preserve">
     <value>Inicio de sesión fallido</value>
   </data>
@@ -2084,14 +1976,8 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   <data name="LoginQR_Title" xml:space="preserve">
     <value>Inicio de sesión con código QR</value>
   </data>
-  <data name="LoginQR_MiyousheQR" xml:space="preserve">
-    <value>Inicio de sesión con QR de la app Miyoushe</value>
-  </data>
   <data name="LoginQR_WebPassport" xml:space="preserve">
     <value>Inicio de sesión con pasaporte web</value>
-  </data>
-  <data name="LoginQR_HoYoLABWeb" xml:space="preserve">
-    <value>Inicio de sesión web de HoYoLAB</value>
   </data>
   <data name="LoginQR_GameAppId" xml:space="preserve">
     <value>ID de app del juego:</value>
@@ -2141,15 +2027,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   <data name="Panel_Resources" xml:space="preserve">
     <value>Gestión de recursos</value>
   </data>
-  <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>Foro de jugadores, intercambio y comentarios</value>
-  </data>
-  <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>Únete al foro de jugadores para compartir consejos y obtener ayuda</value>
-  </data>
-  <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
-  </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>Mediateca y biblioteca de recursos</value>
   </data>
@@ -2167,12 +2044,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   </data>
   <data name="LaunchBtn_Terminating" xml:space="preserve">
     <value>Cerrando juego...</value>
-  </data>
-  <data name="Checkin_Signed" xml:space="preserve">
-    <value>Check-in realizado hoy</value>
-  </data>
-  <data name="Checkin_Unsigned" xml:space="preserve">
-    <value>Check-in no realizado</value>
   </data>
   <data name="LaunchErr_NoGamePath" xml:space="preserve">
     <value>Ruta del juego no establecida</value>
@@ -2197,15 +2068,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   </data>
   <data name="Announcement_OpenInEdge" xml:space="preserve">
     <value>Abrir en Edge</value>
-  </data>
-  <data name="CommunityPage_Back" xml:space="preserve">
-    <value>Atrás</value>
-  </data>
-  <data name="CommunityPage_Forward" xml:space="preserve">
-    <value>Adelante</value>
-  </data>
-  <data name="CommunityPage_Refresh" xml:space="preserve">
-    <value>Actualizar</value>
   </data>
   <data name="HelpPage_SearchPlaceholder" xml:space="preserve">
     <value>Buscar título, nombre de archivo o contenido...</value>
@@ -2281,9 +2143,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   </data>
   <data name="BackgroundInit_PleaseWait" xml:space="preserve">
     <value>El almacenamiento en caché puede tardar un poco, por favor espera...</value>
-  </data>
-  <data name="CheckinCalendar_Title" xml:space="preserve">
-    <value>Calendario de recompensas de check-in</value>
   </data>
   <data name="CloudCredential_Title" xml:space="preserve">
     <value>Credenciales de juego en la nube</value>
@@ -2380,24 +2239,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   </data>
   <data name="DownloadWindow_Cancel" xml:space="preserve">
     <value>Cancelar</value>
-  </data>
-  <data name="BBSWindow_Title" xml:space="preserve">
-    <value>Crónica de batalla</value>
-  </data>
-  <data name="BBSWindow_SwitchIdentity" xml:space="preserve">
-    <value>Cambiar identidad</value>
-  </data>
-  <data name="BBSWindow_EnterUrl" xml:space="preserve">
-    <value>Introducir URL...</value>
-  </data>
-  <data name="BBSWindow_Go" xml:space="preserve">
-    <value>Ir</value>
-  </data>
-  <data name="BBSWindow_Save" xml:space="preserve">
-    <value>Guardar</value>
-  </data>
-  <data name="BBSWindow_Copy" xml:space="preserve">
-    <value>Copiar</value>
   </data>
   <data name="BrowserWindow_Title" xml:space="preserve">
     <value>Navegador</value>
@@ -3189,9 +3030,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   <data name="GachaAnalysis_GetRecords" xml:space="preserve">
     <value>Obtener registros de gachapón</value>
   </data>
-  <data name="GachaAnalysis_GetViaMiyoushe" xml:space="preserve">
-    <value>Obtener mediante cuenta Miyoushe</value>
-  </data>
   <data name="GachaAnalysis_GetViaUrl" xml:space="preserve">
     <value>Obtener mediante URL</value>
   </data>
@@ -3227,10 +3065,6 @@ Por favor, confirma que seleccionaste el directorio de instalación que contiene
   </data>
   <data name="GachaAnalysis_ImportHint" xml:space="preserve">
     <value>Elige un método para importar tus registros de deseos y comenzar a analizar tus datos de gachapón</value>
-  </data>
-  <data name="GachaAnalysis_MiyousheDesc" xml:space="preserve">
-    <value>Obtén registros directamente mediante
-tu cuenta de Miyoushe iniciada</value>
   </data>
   <data name="GachaAnalysis_Recommended" xml:space="preserve">
     <value>Recomendado</value>
@@ -3364,12 +3198,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Settings_ContinueVisit" xml:space="preserve">
     <value>Continuar</value>
   </data>
-  <data name="Settings_CommunityCheckinNote" xml:space="preserve">
-    <value>Información de check-in de comunidad</value>
-  </data>
-  <data name="Settings_CloudCheckinNote" xml:space="preserve">
-    <value>Información de check-in de juego en la nube</value>
-  </data>
   <data name="Settings_Notice" xml:space="preserve">
     <value>Aviso</value>
   </data>
@@ -3402,27 +3230,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="DownloadWindow_InitTask" xml:space="preserve">
     <value>Inicializando tarea...</value>
-  </data>
-  <data name="CommunityPage_WelcomeTitle" xml:space="preserve">
-    <value>Bienvenido a VanillaBBS, por favor lee lo siguiente</value>
-  </data>
-  <data name="CommunityPage_AuthTitle" xml:space="preserve">
-    <value>Solicitud de autorización</value>
-  </data>
-  <data name="CommunityPage_Agree" xml:space="preserve">
-    <value>Aceptar</value>
-  </data>
-  <data name="CommunityPage_Deny" xml:space="preserve">
-    <value>Denegar</value>
-  </data>
-  <data name="CommunityPage_Unknown" xml:space="preserve">
-    <value>Desconocido</value>
-  </data>
-  <data name="CommunityPage_DataRequest" xml:space="preserve">
-    <value>La página actual solicita acceso a los siguientes datos:</value>
-  </data>
-  <data name="CommunityPage_ConsentPrompt" xml:space="preserve">
-    <value>¿Aceptas proporcionarlos?</value>
   </data>
   <data name="AboutPage_FetchFailed" xml:space="preserve">
     <value>Error de obtención</value>
@@ -3666,273 +3473,6 @@ Archivos buscados:
   <data name="Status_UnknownError" xml:space="preserve">
     <value>Error desconocido</value>
   </data>
-  <data name="CheckinCloud_Title" xml:space="preserve">
-    <value>Check-in de Genshin en la nube</value>
-  </data>
-  <data name="CheckinCloud_MissingCredential" xml:space="preserve">
-    <value>Falta credencial de juego en la nube (x-rpc-combo_token)</value>
-  </data>
-  <data name="CheckinCloud_TokenExpired" xml:space="preserve">
-    <value>Token caducado o cuenta restringida</value>
-  </data>
-  <data name="CheckinCloud_GainedTime" xml:space="preserve">
-    <value>Has obtenido {0} minutos de tiempo gratuito</value>
-  </data>
-  <data name="CheckinCloud_CurrentFreeTime" xml:space="preserve">
-    <value>Tiempo gratuito actual: {0}</value>
-  </data>
-  <data name="CheckinCloud_AlreadyCheckedIn" xml:space="preserve">
-    <value>Ya se hizo check-in hoy o se alcanzó el límite</value>
-  </data>
-  <data name="CheckinCloud_PlayCardStatus" xml:space="preserve">
-    <value>Estado de tarjeta de juego: {0}, monedas Miyou: {1}</value>
-  </data>
-  <data name="CheckinCloud_Exception" xml:space="preserve">
-    <value>Excepción: {0}</value>
-  </data>
-  <data name="CheckinCloud_HoursMinutes" xml:space="preserve">
-    <value>{0} h {1} min</value>
-  </data>
-  <data name="CheckinCloud_HoursOnly" xml:space="preserve">
-    <value>{0} h</value>
-  </data>
-  <data name="CheckinCloud_MinutesOnly" xml:space="preserve">
-    <value>{0} min</value>
-  </data>
-  <data name="CheckinCommunity_Title" xml:space="preserve">
-    <value>Check-in de comunidad</value>
-  </data>
-  <data name="CheckinCommunity_GetTaskFailed" xml:space="preserve">
-    <value>Error al obtener el estado de la tarea. Por favor, verifica tu cookie.</value>
-  </data>
-  <data name="CheckinCommunity_TodayDone" xml:space="preserve">
-    <value>Completado hoy ({0} monedas Miyou)</value>
-  </data>
-  <data name="CheckinCommunity_SignDoneSkipped" xml:space="preserve">
-    <value>Registro de comunidad ya hecho, omitido</value>
-  </data>
-  <data name="CheckinCommunity_GetPostsFailed" xml:space="preserve">
-    <value>Error al obtener lista de publicaciones. No se puede leer/dar me gusta/compartir.</value>
-  </data>
-  <data name="CheckinCommunity_ReadDoneSkipped" xml:space="preserve">
-    <value>Lectura ya hecha, omitida</value>
-  </data>
-  <data name="CheckinCommunity_LikeDoneSkipped" xml:space="preserve">
-    <value>Me gusta ya hecho, omitido</value>
-  </data>
-  <data name="CheckinCommunity_ShareDoneSkipped" xml:space="preserve">
-    <value>Compartir ya hecho, omitido</value>
-  </data>
-  <data name="CheckinCommunity_GainedCoins" xml:space="preserve">
-    <value>Obtenidas {0} monedas Miyou (actual: {1})</value>
-  </data>
-  <data name="CheckinCommunity_CurrentCoins" xml:space="preserve">
-    <value>{0} monedas Miyou</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignRequestFailed" xml:space="preserve">
-    <value>Registro de comunidad Genshin: solicitud fallida</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignSuccess" xml:space="preserve">
-    <value>Registro de comunidad Genshin exitoso</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignCaptcha" xml:space="preserve">
-    <value>Registro de comunidad Genshin: CAPTCHA activado, omitido</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignFailed" xml:space="preserve">
-    <value>Registro de comunidad Genshin fallido: {0}</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignException" xml:space="preserve">
-    <value>Excepción en registro de comunidad Genshin: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadSuccess" xml:space="preserve">
-    <value>Lectura exitosa: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadFailed" xml:space="preserve">
-    <value>Lectura fallida: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadException" xml:space="preserve">
-    <value>Excepción de lectura: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_LikeSuccess" xml:space="preserve">
-    <value>Me gusta exitoso: {0}</value>
-  </data>
-  <data name="CheckinCommunity_LikeFailed" xml:space="preserve">
-    <value>Me gusta fallido: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_LikeException" xml:space="preserve">
-    <value>Excepción de me gusta: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_ShareSuccess" xml:space="preserve">
-    <value>Compartir exitoso: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ShareFailed" xml:space="preserve">
-    <value>Compartir fallido: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_ShareException" xml:space="preserve">
-    <value>Excepción de compartir: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_Exception" xml:space="preserve">
-    <value>Excepción: {0}</value>
-  </data>
-  <data name="Checkin_NoBoundAccount" xml:space="preserve">
-    <value>No se detectó cuenta vinculada</value>
-  </data>
-  <data name="Checkin_Reason" xml:space="preserve">
-    <value>, razón: {0}</value>
-  </data>
-  <data name="Checkin_Detail" xml:space="preserve">
-    <value>, detalle: {0}</value>
-  </data>
-  <data name="Checkin_GetInfoFailed" xml:space="preserve">
-    <value>Error al obtener información de check-in</value>
-  </data>
-  <data name="Checkin_FirstBindWarning" xml:space="preserve">
-    <value>se vincula por primera vez. Por favor, haz check-in manualmente una vez primero.</value>
-  </data>
-  <data name="Checkin_AlreadySignedToday" xml:space="preserve">
-    <value>Ya has hecho check-in hoy</value>
-  </data>
-  <data name="Checkin_TodayReward" xml:space="preserve">
-    <value>La recompensa de hoy es {0}</value>
-  </data>
-  <data name="Checkin_SignRequestFailed" xml:space="preserve">
-    <value>Esta solicitud de check-in falló</value>
-  </data>
-  <data name="Checkin_SignRateLimited" xml:space="preserve">
-    <value>Check-in fallido, límite de tasa HTTP 429</value>
-  </data>
-  <data name="Checkin_ParseResultFailed" xml:space="preserve">
-    <value>Error al analizar resultado de check-in</value>
-  </data>
-  <data name="Checkin_SignSuccess" xml:space="preserve">
-    <value>Check-in exitoso</value>
-  </data>
-  <data name="Checkin_SignFailedApi" xml:space="preserve">
-    <value>Check-in fallido, la API dice: {0}</value>
-  </data>
-  <data name="Checkin_SignedDays" xml:space="preserve">
-    <value>Registrado durante {0} días</value>
-  </data>
-  <data name="Checkin_RewardIs" xml:space="preserve">
-    <value>La recompensa es {0}</value>
-  </data>
-  <data name="Checkin_NoAccountToSign" xml:space="preserve">
-    <value>No hay cuentas disponibles para check-in</value>
-  </data>
-  <data name="Checkin_ParseAccountListFailed" xml:space="preserve">
-    <value>Error al analizar lista de cuentas</value>
-  </data>
-  <data name="Checkin_GetAccountListException" xml:space="preserve">
-    <value>Excepción al obtener lista de cuentas: {0}</value>
-  </data>
-  <data name="Checkin_ParseSignStatusFailed" xml:space="preserve">
-    <value>Error al analizar estado de registro</value>
-  </data>
-  <data name="Checkin_RequestSignStatusException" xml:space="preserve">
-    <value>Excepción al solicitar estado de registro: {0}</value>
-  </data>
-  <data name="Checkin_ParseResponseDataFailed" xml:space="preserve">
-    <value>Error al analizar datos de respuesta de lista de cuentas</value>
-  </data>
-  <data name="Checkin_NetworkRequestException" xml:space="preserve">
-    <value>Excepción de solicitud de red: {0}</value>
-  </data>
-  <data name="Checkin_GetCalendarException" xml:space="preserve">
-    <value>Excepción al obtener calendario de recompensas: {0}</value>
-  </data>
-  <data name="Checkin_AllAccountsSuccess" xml:space="preserve">
-    <value>Check-in completado. Las {0} cuentas tuvieron éxito.</value>
-  </data>
-  <data name="Checkin_PartialSuccess" xml:space="preserve">
-    <value>Check-in completado. {0} exitosas, {1} fallidas.</value>
-  </data>
-  <data name="Checkin_AllFailed" xml:space="preserve">
-    <value>Check-in fallido. {0} cuentas tuvieron errores.</value>
-  </data>
-  <data name="Checkin_AllDisabled" xml:space="preserve">
-    <value>Todas las cuentas están desactivadas</value>
-  </data>
-  <data name="Checkin_AccountNotFound" xml:space="preserve">
-    <value>Cuenta actual no encontrada</value>
-  </data>
-  <data name="Checkin_AllDone" xml:space="preserve">
-    <value>Todo hecho</value>
-  </data>
-  <data name="Checkin_CountFailed" xml:space="preserve">
-    <value>{0} fallidas</value>
-  </data>
-  <data name="Checkin_AccountsSuccess" xml:space="preserve">
-    <value>{0} cuentas exitosas</value>
-  </data>
-  <data name="Checkin_AccountsFailed" xml:space="preserve">
-    <value>{0} fallidas</value>
-  </data>
-  <data name="Checkin_GameCheckin" xml:space="preserve">
-    <value>Check-in del juego</value>
-  </data>
-  <data name="Checkin_CloudGameCheckin" xml:space="preserve">
-    <value>Check-in de juego en la nube</value>
-  </data>
-  <data name="Checkin_CommunityCheckin" xml:space="preserve">
-    <value>Check-in de comunidad</value>
-  </data>
-  <data name="Checkin_OSAccountSkipped" xml:space="preserve">
-    <value>Cuenta OS omitida</value>
-  </data>
-  <data name="Checkin_NoCloudCredential" xml:space="preserve">
-    <value>No hay credencial de juego en la nube configurada</value>
-  </data>
-  <data name="Checkin_NotConfiguredCredential" xml:space="preserve">
-    <value>Credencial no configurada</value>
-  </data>
-  <data name="Checkin_ConsecutiveDays" xml:space="preserve">
-    <value>{0} días consecutivos | Recompensa: {1}</value>
-  </data>
-  <data name="Checkin_SuccessFailCount" xml:space="preserve">
-    <value>{0} exitosas, {1} fallidas</value>
-  </data>
-  <data name="Checkin_GetStatusFailed" xml:space="preserve">
-    <value>Error al obtener estado</value>
-  </data>
-  <data name="Checkin_SignedToday" xml:space="preserve">
-    <value>Registrado hoy</value>
-  </data>
-  <data name="Checkin_UnsignedToday" xml:space="preserve">
-    <value>No registrado hoy</value>
-  </data>
-  <data name="Checkin_NotEnabled" xml:space="preserve">
-    <value>Función de check-in no activada</value>
-  </data>
-  <data name="Checkin_NotDetected" xml:space="preserve">
-    <value>No se detectó vinculación</value>
-  </data>
-  <data name="Checkin_NotDetectedAccount" xml:space="preserve">
-    <value>No se detectó cuenta</value>
-  </data>
-  <data name="Checkin_FeatureNotEnabled" xml:space="preserve">
-    <value>Función no activada</value>
-  </data>
-  <data name="Checkin_EnableInConfig" xml:space="preserve">
-    <value>Establece Enable=true en config.json</value>
-  </data>
-  <data name="Checkin_DefaultUser" xml:space="preserve">
-    <value>Usuario{0}</value>
-  </data>
-  <data name="Checkin_GameCheckinProgress" xml:space="preserve">
-    <value>Haciendo check-in en el juego...</value>
-  </data>
-  <data name="Checkin_OSAccountSkippedCommunity" xml:space="preserve">
-    <value>Cuenta OS omitida en check-in de comunidad</value>
-  </data>
-  <data name="Checkin_CommunityCheckinProgress" xml:space="preserve">
-    <value>Haciendo check-in en comunidad...</value>
-  </data>
-  <data name="Checkin_CloudGameCheckinProgress" xml:space="preserve">
-    <value>Haciendo check-in en juego en la nube...</value>
-  </data>
-  <data name="CheckinGame_Exception" xml:space="preserve">
-    <value>Excepción: {0}</value>
-  </data>
   <data name="Token_InvalidCookie" xml:space="preserve">
     <value>No se proporcionó cookie válida</value>
   </data>
@@ -3971,33 +3511,6 @@ Archivos buscados:
   </data>
   <data name="Token_RefreshException" xml:space="preserve">
     <value>Ocurrió una excepción durante la actualización de cookie: {0}</value>
-  </data>
-  <data name="RedeemCode_Expired" xml:space="preserve">
-    <value>Caducado</value>
-  </data>
-  <data name="RedeemCode_ExpiringToday" xml:space="preserve">
-    <value>Caduca hoy</value>
-  </data>
-  <data name="RedeemCode_HoursLeft" xml:space="preserve">
-    <value>{0} horas restantes</value>
-  </data>
-  <data name="RedeemCode_DaysLeft" xml:space="preserve">
-    <value>{0} días restantes</value>
-  </data>
-  <data name="RedeemCode_MoreEvents" xml:space="preserve">
-    <value>...y {0} eventos más</value>
-  </data>
-  <data name="RedeemCode_NewPublished" xml:space="preserve">
-    <value>Nuevo código de canje publicado</value>
-  </data>
-  <data name="RedeemCode_NewContent" xml:space="preserve">
-    <value>Nuevo evento de código de canje encontrado:\n{0}\n¡Por favor, canjéalo en el juego cuanto antes!</value>
-  </data>
-  <data name="RedeemCode_ExpiringTitle" xml:space="preserve">
-    <value>Código de canje a punto de caducar</value>
-  </data>
-  <data name="RedeemCode_ExpiringContent" xml:space="preserve">
-    <value>El evento {0} tiene códigos disponibles:\n{1}\nPor favor, úsalos en el juego lo antes posible. ¡Caducan hoy!</value>
   </data>
   <data name="HashCheck_Failed" xml:space="preserve">
     <value>Verificación fallida</value>
@@ -4331,18 +3844,6 @@ Archivos buscados:
   </data>
   <data name="UserInfo_FeatureRemoved" xml:space="preserve">
     <value>Función eliminada</value>
-  </data>
-  <data name="Hoyolab_AsiaServer" xml:space="preserve">
-    <value>Servidor de Asia</value>
-  </data>
-  <data name="Hoyolab_USAServer" xml:space="preserve">
-    <value>Servidor de América</value>
-  </data>
-  <data name="Hoyolab_EuroServer" xml:space="preserve">
-    <value>Servidor de Europa</value>
-  </data>
-  <data name="Hoyolab_CHTServer" xml:space="preserve">
-    <value>Servidor TW/HK/MO</value>
   </data>
   <data name="FilePicker_MainWindowNull" xml:space="preserve">
     <value>La ventana principal no existe, no se puede abrir el selector de archivos</value>
@@ -4994,45 +4495,6 @@ Detalles: {0}</value>
   <data name="Backpack_ErrDllMissing" xml:space="preserve">
     <value>Falta el módulo de sincronización del inventario modules/backpack.dll.</value>
   </data>
-  <data name="Checkin_SignNow" xml:space="preserve">
-    <value>Registrarse ahora</value>
-  </data>
-  <data name="Checkin_LoadingStatus" xml:space="preserve">
-    <value>Cargando estado...</value>
-  </data>
-  <data name="Checkin_NotLoggedIn" xml:space="preserve">
-    <value>Sin iniciar sesión</value>
-  </data>
-  <data name="Checkin_PleaseLogin" xml:space="preserve">
-    <value>Inicia sesión primero</value>
-  </data>
-  <data name="Checkin_CredentialFailed" xml:space="preserve">
-    <value>Error al cargar credenciales</value>
-  </data>
-  <data name="Checkin_CredentialUnavailable" xml:space="preserve">
-    <value>No se pueden obtener las credenciales</value>
-  </data>
-  <data name="Checkin_CheckingIn" xml:space="preserve">
-    <value>Registrando...</value>
-  </data>
-  <data name="Checkin_Executing" xml:space="preserve">
-    <value>Realizando registro...</value>
-  </data>
-  <data name="Checkin_Complete" xml:space="preserve">
-    <value>Registro completado</value>
-  </data>
-  <data name="Checkin_PartialFailed" xml:space="preserve">
-    <value>Registro parcialmente fallido</value>
-  </data>
-  <data name="Checkin_LoadFailed" xml:space="preserve">
-    <value>Error de carga</value>
-  </data>
-  <data name="Checkin_ExecuteFailed" xml:space="preserve">
-    <value>Error de ejecución</value>
-  </data>
-  <data name="Checkin_AccountLabel" xml:space="preserve">
-    <value>Cuenta: {0}</value>
-  </data>
   <data name="NotificationPositionTitle" xml:space="preserve">
     <value>Posición de las notificaciones</value>
   </data>
@@ -5050,57 +4512,6 @@ Detalles: {0}</value>
   </data>
   <data name="PositionBottomLeft" xml:space="preserve">
     <value>Esquina inferior izquierda</value>
-  </data>
-  <data name="UsingHoyolabAccountTitle" xml:space="preserve">
-    <value>Iniciar sesión en el juego con cuenta de Miyoushe/HoYoLAB</value>
-  </data>
-  <data name="UsingHoyolabAccountCaption" xml:space="preserve">
-    <value>Inicia el juego directamente con la cuenta de Miyoushe o HoYoLAB seleccionada, sin tener que volver a introducir credenciales dentro del juego.</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Title" xml:space="preserve">
-    <value>No se puede activar</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Message" xml:space="preserve">
-    <value>Inicia sesión primero con una cuenta de Miyoushe o HoYoLAB en Ajustes de cuenta.</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Title" xml:space="preserve">
-    <value>La sesión de la cuenta ha caducado</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Message" xml:space="preserve">
-    <value>Debes volver a iniciar sesión con la cuenta actual para usar esta función.</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Title" xml:space="preserve">
-    <value>Juego no seleccionado</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Message" xml:space="preserve">
-    <value>Selecciona primero el directorio de instalación del juego en la página principal.</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Title" xml:space="preserve">
-    <value>Activado</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Message" xml:space="preserve">
-    <value>La próxima vez que inicies el juego entrarás directamente con la cuenta de Miyoushe/HoYoLAB, sin volver a introducir credenciales.</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Title" xml:space="preserve">
-    <value>No se puede activar</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Message" xml:space="preserve">
-    <value>Esta función no está disponible temporalmente para la cuenta actual. Comprueba el estado de inicio de sesión y vuelve a intentarlo.</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Title" xml:space="preserve">
-    <value>Temporalmente no disponible</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Message" xml:space="preserve">
-    <value>Problema de red o del servicio. Inténtalo de nuevo más tarde.</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_Title" xml:space="preserve">
-    <value>La cuenta no coincide con el servidor</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_OverseaMsg" xml:space="preserve">
-    <value>La cuenta de HoYoLAB (servidor global) seleccionada no se puede usar para iniciar la versión de China continental del juego. Cambia a una cuenta que coincida con el servidor actual.</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_CnMsg" xml:space="preserve">
-    <value>La cuenta de miHoYo (servidor chino) seleccionada no se puede usar para iniciar el juego en el servidor global. Cambia a la cuenta de la región correspondiente.</value>
   </data>
   <data name="HelpPage_TranslateBtn" xml:space="preserve">
     <value>Traducir</value>
@@ -5900,9 +5311,6 @@ Haz clic en el botón inferior para abrir el navegador y descargar manualmente.<
   <data name="PluginSignature_DialogTitle" xml:space="preserve">
     <value>Resultados de firma de plugins</value>
   </data>
-  <data name="PluginSignature_Checking" xml:space="preserve">
-    <value>Verificando firmas de plugins...</value>
-  </data>
   <data name="PluginSignature_NoPlugins" xml:space="preserve">
     <value>No se encontraron archivos DLL de plugins en la carpeta Plugins.</value>
   </data>
@@ -6431,15 +5839,6 @@ Haz clic en el botón inferior para abrir el navegador y descargar manualmente.<
   <data name="LangHi" xml:space="preserve">
     <value>Hindi</value>
   </data>
-  <data name="Checkin_ConfiguringAccount" xml:space="preserve">
-    <value>Configurando: {0} ({1})</value>
-  </data>
-  <data name="Checkin_SelectAccount" xml:space="preserve">
-    <value>Selecciona una cuenta a continuación para configurar sus opciones de check-in</value>
-  </data>
-  <data name="Checkin_AccountListCaption" xml:space="preserve">
-    <value>Marca las cuentas que participarán en el check-in por lotes, selecciona una cuenta para editar sus opciones</value>
-  </data>
   <data name="Label_ShortcutName" xml:space="preserve">
     <value>Nombre del acceso directo</value>
   </data>
@@ -6523,42 +5922,6 @@ Haz clic en el botón inferior para abrir el navegador y descargar manualmente.<
   </data>
   <data name="LoginQR_UnknownEmail" xml:space="preserve">
     <value>Correo electrónico desconocido</value>
-  </data>
-  <data name="Checkin_ResignTitle" xml:space="preserve">
-    <value>Check-in retroactivo</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormat" xml:space="preserve">
-    <value>Quedan {0} recuperaciones de check-in este mes y {1} tarjeta(s) de recuperación restante(s). ¿Quieres recuperar el check-in ahora?</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormatCn" xml:space="preserve">
-    <value>Quedan {0} recuperaciones de check-in este mes, con un coste de {1} monedas Miyou. ¿Quieres recuperar el check-in ahora?</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoinCn" xml:space="preserve">
-    <value>Monedas Miyou insuficientes</value>
-  </data>
-  <data name="Checkin_ResignSuccess" xml:space="preserve">
-    <value>Check-in recuperado correctamente</value>
-  </data>
-  <data name="Checkin_ResignFailed" xml:space="preserve">
-    <value>Error al recuperar el check-in [{0}] {1}</value>
-  </data>
-  <data name="Checkin_ResignLimitExceeded" xml:space="preserve">
-    <value>Se ha agotado el cupo de recuperaciones de check-in</value>
-  </data>
-  <data name="Checkin_ResignNotSigned" xml:space="preserve">
-    <value>Primero debes completar el check-in de hoy</value>
-  </data>
-  <data name="Checkin_ResignNoDate" xml:space="preserve">
-    <value>No hay fechas disponibles para recuperar el check-in</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoin" xml:space="preserve">
-    <value>Tarjetas de recuperación de check-in insuficientes</value>
-  </data>
-  <data name="Checkin_ResignQueryFailed" xml:space="preserve">
-    <value>Error al consultar la elegibilidad de recuperación de check-in: {0}</value>
-  </data>
-  <data name="Checkin_ResignUnsupported" xml:space="preserve">
-    <value>El servidor actual no admite la recuperación de check-in</value>
   </data>
   <data name="LaunchBtn_Launching" xml:space="preserve">
     <value>Cancelar inicio</value>
@@ -6788,18 +6151,6 @@ Compatible con los servidores oficiales de China, Bilibili y globales sin necesi
   </data>
   <data name="GachaAnalysis_CacheReadFailed" xml:space="preserve">
     <value>No se pudo leer el enlace del historial de deseos desde el juego. Vuelve a abrir el historial de deseos e inténtalo de nuevo.</value>
-  </data>
-  <data name="Checkin_UnsupportedGame" xml:space="preserve">
-    <value>El check-in de recompensas diarias no está configurado para este juego</value>
-  </data>
-  <data name="Checkin_LoginExpired" xml:space="preserve">
-    <value>La sesión ha caducado y no se pudo renovar automáticamente. Vuelve a iniciar sesión en Miyoushe antes de realizar el check-in.</value>
-  </data>
-  <data name="Checkin_GameCaptcha" xml:space="preserve">
-    <value>Se requiere verificación de seguridad. Complétala en la página oficial de Miyoushe.</value>
-  </data>
-  <data name="Checkin_SignNotConfirmed" xml:space="preserve">
-    <value>El estado del check-in aún no se ha confirmado. Inténtalo de nuevo más tarde.</value>
   </data>
   <data name="Settings_ConfigSaveFailedPathHint" xml:space="preserve">
     <value>Ruta de la base de datos: {0}. Comprueba que el directorio tenga permisos de escritura y el disco esté disponible.</value>
@@ -7078,228 +6429,6 @@ Error: {0}</value>
   <data name="DeviceInfo_SeedTimeInvalid" xml:space="preserve">
     <value>seed_time debe ser una marca de tiempo Unix válida en milisegundos</value>
   </data>
-  <data name="Miyoushe_Title" xml:space="preserve">
-    <value>Miyoushe</value>
-  </data>
-  <data name="Miyoushe_CardHint" xml:space="preserve">
-    <value>Explora noticias oficiales, publicaciones de la comunidad y creadores seguidos</value>
-  </data>
-  <data name="Miyoushe_Explore" xml:space="preserve">
-    <value>Explorar</value>
-  </data>
-  <data name="Miyoushe_Forum" xml:space="preserve">
-    <value>Comunidad</value>
-  </data>
-  <data name="Miyoushe_News" xml:space="preserve">
-    <value>Noticias oficiales</value>
-  </data>
-  <data name="Miyoushe_Following" xml:space="preserve">
-    <value>Siguiendo</value>
-  </data>
-  <data name="Miyoushe_Favorites" xml:space="preserve">
-    <value>Favoritos de Miyoushe</value>
-  </data>
-  <data name="Miyoushe_Library" xml:space="preserve">
-    <value>Mi contenido</value>
-  </data>
-  <data name="Miyoushe_Bookmarks" xml:space="preserve">
-    <value>Marcadores locales</value>
-  </data>
-  <data name="Miyoushe_History" xml:space="preserve">
-    <value>Historial de navegación</value>
-  </data>
-  <data name="Miyoushe_MyProfile" xml:space="preserve">
-    <value>Mi perfil</value>
-  </data>
-  <data name="Miyoushe_User" xml:space="preserve">
-    <value>Perfil del autor</value>
-  </data>
-  <data name="Miyoushe_Topic" xml:space="preserve">
-    <value>Tema</value>
-  </data>
-  <data name="Miyoushe_Collection" xml:space="preserve">
-    <value>Colección</value>
-  </data>
-  <data name="Miyoushe_Search" xml:space="preserve">
-    <value>Resultados de búsqueda</value>
-  </data>
-  <data name="Miyoushe_SearchHint" xml:space="preserve">
-    <value>Buscar publicaciones o pegar ID de publicación / enlace de Miyoushe</value>
-  </data>
-  <data name="Miyoushe_Guest" xml:space="preserve">
-    <value>Modo invitado</value>
-  </data>
-  <data name="Miyoushe_GuestHint" xml:space="preserve">
-    <value>El contenido público está disponible como invitado. Para ver tus noticias personales y favoritos, selecciona una cuenta del servidor de China en el launcher.</value>
-  </data>
-  <data name="Miyoushe_AccountHint" xml:space="preserve">
-    <value>El cambio solo se aplica a esta ventana</value>
-  </data>
-  <data name="Miyoushe_LoginHint" xml:space="preserve">
-    <value>Inicia sesión en una cuenta del servidor de China en la administración de cuentas del launcher y selecciónala aquí. Vuelve a iniciar sesión si la sesión ha caducado.</value>
-  </data>
-  <data name="Miyoushe_IdentityError" xml:space="preserve">
-    <value>La identidad del dispositivo de la cuenta no está disponible. Se ha cambiado al modo invitado. Inicia sesión de nuevo en la administración de cuentas y vuelve a intentarlo.</value>
-  </data>
-  <data name="Miyoushe_Refresh" xml:space="preserve">
-    <value>Actualizar</value>
-  </data>
-  <data name="Miyoushe_RefreshHint" xml:space="preserve">
-    <value>Actualizar la página actual (F5)</value>
-  </data>
-  <data name="Miyoushe_Refreshed" xml:space="preserve">
-    <value>Actualizado ({0})</value>
-  </data>
-  <data name="Miyoushe_Empty" xml:space="preserve">
-    <value>No hay publicaciones que mostrar</value>
-  </data>
-  <data name="Miyoushe_More" xml:space="preserve">
-    <value>Cargar más</value>
-  </data>
-  <data name="Miyoushe_SelectPost" xml:space="preserve">
-    <value>Selecciona una publicación para empezar a leer</value>
-  </data>
-  <data name="Miyoushe_Save" xml:space="preserve">
-    <value>Guardar localmente</value>
-  </data>
-  <data name="Miyoushe_CopyLink" xml:space="preserve">
-    <value>Copiar enlace</value>
-  </data>
-  <data name="Miyoushe_Original" xml:space="preserve">
-    <value>Abrir publicación original</value>
-  </data>
-  <data name="Miyoushe_Article" xml:space="preserve">
-    <value>Artículo</value>
-  </data>
-  <data name="Miyoushe_Comments" xml:space="preserve">
-    <value>Comentarios</value>
-  </data>
-  <data name="Miyoushe_HotReplies" xml:space="preserve">
-    <value>Comentarios destacados</value>
-  </data>
-  <data name="Miyoushe_LatestReplies" xml:space="preserve">
-    <value>Comentarios más recientes</value>
-  </data>
-  <data name="Miyoushe_OldestReplies" xml:space="preserve">
-    <value>Comentarios más antiguos</value>
-  </data>
-  <data name="Miyoushe_OnlyAuthor" xml:space="preserve">
-    <value>Solo autor</value>
-  </data>
-  <data name="Miyoushe_Hot" xml:space="preserve">
-    <value>Populares</value>
-  </data>
-  <data name="Miyoushe_Latest" xml:space="preserve">
-    <value>Más recientes</value>
-  </data>
-  <data name="Miyoushe_Featured" xml:space="preserve">
-    <value>Destacado</value>
-  </data>
-  <data name="Miyoushe_Notices" xml:space="preserve">
-    <value>Avisos</value>
-  </data>
-  <data name="Miyoushe_Events" xml:space="preserve">
-    <value>Eventos</value>
-  </data>
-  <data name="Miyoushe_NoComments" xml:space="preserve">
-    <value>Todavía no hay comentarios</value>
-  </data>
-  <data name="Miyoushe_SubReplies" xml:space="preserve">
-    <value>Ver {0} respuestas</value>
-  </data>
-  <data name="Miyoushe_Close" xml:space="preserve">
-    <value>Cerrar</value>
-  </data>
-  <data name="Miyoushe_Image" xml:space="preserve">
-    <value>Imagen</value>
-  </data>
-  <data name="Miyoushe_OpenImage" xml:space="preserve">
-    <value>Abrir imagen original</value>
-  </data>
-  <data name="Miyoushe_LinkCopied" xml:space="preserve">
-    <value>Enlace de la publicación copiado</value>
-  </data>
-  <data name="Miyoushe_SearchTooLong" xml:space="preserve">
-    <value>El texto de búsqueda no puede superar los 200 caracteres</value>
-  </data>
-  <data name="Miyoushe_Retry" xml:space="preserve">
-    <value>Reintentar</value>
-  </data>
-  <data name="Miyoushe_Timeout" xml:space="preserve">
-    <value>Se agotó el tiempo de espera de la solicitud. Inténtalo de nuevo.</value>
-  </data>
-  <data name="Miyoushe_Verify" xml:space="preserve">
-    <value>Completar verificación de seguridad</value>
-  </data>
-  <data name="Miyoushe_RiskHint" xml:space="preserve">
-    <value>Miyoushe requiere una verificación de seguridad. Se han pausado las solicitudes. Completa el captcha oficial para reintentar la última operación.</value>
-  </data>
-  <data name="Miyoushe_VerifyHint" xml:space="preserve">
-    <value>Completa el captcha oficial proporcionado por Miyoushe. Cierra esta ventana para cancelar.</value>
-  </data>
-  <data name="Miyoushe_VerifyLoadError" xml:space="preserve">
-    <value>Error al cargar el captcha. Comprueba tu conexión e inténtalo de nuevo, o verifícate en el sitio web oficial de Miyoushe.</value>
-  </data>
-  <data name="Miyoushe_VerifyCancelled" xml:space="preserve">
-    <value>Verificación cancelada. Las solicitudes de navegación siguen en pausa. Haz clic en Reintentar para verificar de nuevo.</value>
-  </data>
-  <data name="Miyoushe_LibraryError" xml:space="preserve">
-    <value>No se pudieron leer los marcadores locales o el historial. El archivo existente se ha conservado.</value>
-  </data>
-  <data name="Miyoushe_Back" xml:space="preserve">
-    <value>Volver atrás</value>
-  </data>
-  <data name="Miyoushe_RightComments" xml:space="preserve">
-    <value>Comentarios laterales</value>
-  </data>
-  <data name="Miyoushe_CommentsLayoutHint" xml:space="preserve">
-    <value>Muestra los comentarios en la barra lateral derecha; desactívalo para situarlos debajo de la publicación</value>
-  </data>
-  <data name="Miyoushe_LoadingComments" xml:space="preserve">
-    <value>Cargando comentarios…</value>
-  </data>
-  <data name="Miyoushe_CommentsUnavailable" xml:space="preserve">
-    <value>Los comentarios no están disponibles. Utiliza el mensaje anterior para reintentar.</value>
-  </data>
-  <data name="Miyoushe_Like" xml:space="preserve">
-    <value>Me gusta</value>
-  </data>
-  <data name="Miyoushe_Liked" xml:space="preserve">
-    <value>Te gusta</value>
-  </data>
-  <data name="Miyoushe_PublishComment" xml:space="preserve">
-    <value>Comentar</value>
-  </data>
-  <data name="Miyoushe_Reply" xml:space="preserve">
-    <value>Responder</value>
-  </data>
-  <data name="Miyoushe_ReplyTo" xml:space="preserve">
-    <value>Responder a @{0}</value>
-  </data>
-  <data name="Miyoushe_CommentHint" xml:space="preserve">
-    <value>Escribe un comentario (hasta 1000 caracteres)</value>
-  </data>
-  <data name="Miyoushe_SendComment" xml:space="preserve">
-    <value>Publicar en Miyoushe</value>
-  </data>
-  <data name="Miyoushe_Cancel" xml:space="preserve">
-    <value>Cancelar</value>
-  </data>
-  <data name="Miyoushe_VerifyAndSend" xml:space="preserve">
-    <value>Verificar y publicar</value>
-  </data>
-  <data name="Miyoushe_Resubmit" xml:space="preserve">
-    <value>Publicar de nuevo</value>
-  </data>
-  <data name="Miyoushe_CommentSent" xml:space="preserve">
-    <value>Comentario enviado; mostrando los comentarios más recientes</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertain" xml:space="preserve">
-    <value>No se pudo confirmar el resultado del envío. Se ha conservado tu borrador. Comprueba la publicación original antes de intentar publicar de nuevo.</value>
-  </data>
-  <data name="Miyoushe_CommentRiskHint" xml:space="preserve">
-    <value>Miyoushe requiere verificación de seguridad. Haz clic en «Verificar y publicar» para completar el captcha oficial y enviar este comentario.</value>
-  </data>
   <data name="ModTrust_Title" xml:space="preserve">
     <value>Confianza de firma de código (FufuLauncher CA)</value>
   </data>
@@ -7403,7 +6532,7 @@ Error: {0}</value>
     <value>Acceso denegado</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>Se ha bloqueado el uso de Astra Launcher en este dispositivo.{0}{0}UID: {1}{0}Motivo: {2}{0}{0}Si consideras que se trata de un error, puedes enviar una reclamación en la siguiente dirección (si el UID muestra «-», déjalo en blanco en el formulario):{0}{3}{0}{0}¿Deseas abrir la página de reclamación ahora? Si eliges «No», el launcher se cerrará.</value>
+    <value>Se ha bloqueado el uso de Astra Launcher en este dispositivo.{0}{0}UID: {1}{0}Motivo: {2}{0}{0}Si consideras que se trata de un error, puedes enviar una reclamación en la siguiente dirección (si el UID muestra «-», déjalo en blanco en el formulario):{0}{3}</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>el servidor ha revocado el acceso</value>
@@ -7452,153 +6581,6 @@ Error: {0}</value>
   </data>
   <data name="GameRole_WorldTree" xml:space="preserve">
     <value>Irminsul</value>
-  </data>
-  <data name="MiyousheQr_Title" xml:space="preserve">
-    <value>Escáner QR de pantalla</value>
-  </data>
-  <data name="MiyousheQr_Instructions" xml:space="preserve">
-    <value>«Escanear una vez» lee la región seleccionada una sola vez; «Escaneo continuo» busca continuamente nuevos códigos QR en la región seleccionada. Tras reconocerlo, se iniciará sesión con la cuenta actual de Miyoushe. Pulsa Esc o haz clic derecho para cancelar la selección.</value>
-  </data>
-  <data name="MiyousheQr_CurrentAccount" xml:space="preserve">
-    <value>Cuenta actual de Miyoushe</value>
-  </data>
-  <data name="MiyousheQr_Target" xml:space="preserve">
-    <value>Destino de inicio de sesión</value>
-  </data>
-  <data name="MiyousheQr_ConfirmHint" xml:space="preserve">
-    <value>Tras confirmar, el dispositivo que muestra este código iniciará sesión con la cuenta indicada arriba.</value>
-  </data>
-  <data name="MiyousheQr_Capture" xml:space="preserve">
-    <value>Escanear una vez</value>
-  </data>
-  <data name="MiyousheQr_Confirm" xml:space="preserve">
-    <value>Confirmar inicio de sesión</value>
-  </data>
-  <data name="MiyousheQr_SelectionHint" xml:space="preserve">
-    <value>Arrastra el ratón para seleccionar el código QR · Esc o clic derecho para cancelar</value>
-  </data>
-  <data name="MiyousheQr_Genshin" xml:space="preserve">
-    <value>Genshin Impact</value>
-  </data>
-  <data name="MiyousheQr_StarRail" xml:space="preserve">
-    <value>Honkai: Star Rail</value>
-  </data>
-  <data name="MiyousheQr_Zzz" xml:space="preserve">
-    <value>Zenless Zone Zero</value>
-  </data>
-  <data name="MiyousheQr_Honkai3" xml:space="preserve">
-    <value>Honkai Impact 3rd</value>
-  </data>
-  <data name="MiyousheQr_PetitPlanet" xml:space="preserve">
-    <value>Petit Planet</value>
-  </data>
-  <data name="MiyousheQr_Passport" xml:space="preserve">
-    <value>Cuenta de miHoYo</value>
-  </data>
-  <data name="MiyousheQr_NoAccount" xml:space="preserve">
-    <value>Inicia sesión primero en Miyoushe desde el launcher.</value>
-  </data>
-  <data name="MiyousheQr_CnOnly" xml:space="preserve">
-    <value>Cambia a una cuenta de Miyoushe de China continental antes de escanear.</value>
-  </data>
-  <data name="MiyousheQr_CredentialsMissing" xml:space="preserve">
-    <value>Esta cuenta no dispone de las credenciales necesarias para escanear. Vuelve a iniciar sesión en el launcher escaneando con la app de Miyoushe.</value>
-  </data>
-  <data name="MiyousheQr_AccountChanged" xml:space="preserve">
-    <value>La cuenta actual de Miyoushe ha cambiado. Vuelve a seleccionar el código QR.</value>
-  </data>
-  <data name="MiyousheQr_Expired" xml:space="preserve">
-    <value>El código QR ha caducado. Actualízalo en el dispositivo de destino y vuelve a seleccionarlo.</value>
-  </data>
-  <data name="MiyousheQr_Unsupported" xml:space="preserve">
-    <value>Código QR de inicio de sesión no compatible. Solo se admiten códigos de cuenta miHoYo y de los servidores chinos de Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd y Petit Planet.</value>
-  </data>
-  <data name="MiyousheQr_NotFound" xml:space="preserve">
-    <value>No se encontró ningún código QR en la zona seleccionada. Selecciona el código completo dejando algo de margen alrededor.</value>
-  </data>
-  <data name="MiyousheQr_Multiple" xml:space="preserve">
-    <value>Se detectaron varios códigos QR. Haz clic en la zona verde del que deseas utilizar. Pulsa Esc o clic derecho para cancelar.</value>
-  </data>
-  <data name="MiyousheQr_Cancelled" xml:space="preserve">
-    <value>Selección cancelada.</value>
-  </data>
-  <data name="MiyousheQr_Recognizing" xml:space="preserve">
-    <value>Reconociendo código QR…</value>
-  </data>
-  <data name="MiyousheQr_Ready" xml:space="preserve">
-    <value>Código QR reconocido. Comprueba la cuenta y el destino de inicio de sesión antes de confirmar.</value>
-  </data>
-  <data name="MiyousheQr_Confirming" xml:space="preserve">
-    <value>Confirmando inicio de sesión…</value>
-  </data>
-  <data name="MiyousheQr_Success" xml:space="preserve">
-    <value>Inicio de sesión confirmado. Revisa el dispositivo de destino.</value>
-  </data>
-  <data name="MiyousheQr_ResultUnknown" xml:space="preserve">
-    <value>No se pudo determinar el resultado del inicio de sesión. Revisa primero el dispositivo de destino. Si no se ha iniciado sesión, actualiza el código QR y vuelve a seleccionarlo.</value>
-  </data>
-  <data name="MiyousheQr_CaptureFailed" xml:space="preserve">
-    <value>Error al capturar la pantalla o leer el código QR. Inténtalo de nuevo.</value>
-  </data>
-  <data name="MiyousheQr_HttpError" xml:space="preserve">
-    <value>Error de red en el servicio de escaneo. Actualiza el código QR y vuelve a intentarlo.</value>
-  </data>
-  <data name="MiyousheQr_ResponseError" xml:space="preserve">
-    <value>El servicio de escaneo devolvió una respuesta no válida. Actualiza el código QR y vuelve a intentarlo.</value>
-  </data>
-  <data name="MiyousheQr_Rejected" xml:space="preserve">
-    <value>Se rechazó la solicitud de escaneo. Es posible que el código QR haya caducado o que las credenciales no sean válidas. Actualiza el código QR o vuelve a iniciar sesión en Miyoushe si sigue fallando.</value>
-  </data>
-  <data name="MiyousheQr_Continuous" xml:space="preserve">
-    <value>Escaneo continuo</value>
-  </data>
-  <data name="MiyousheQr_Stop" xml:space="preserve">
-    <value>Detener escaneo</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirm" xml:space="preserve">
-    <value>Confirmar inicio de sesión automáticamente</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirmHint" xml:space="preserve">
-    <value>Si marcas esta opción antes de escanear, al detectar un nuevo código QR compatible se confirmará el inicio de sesión de inmediato con la cuenta actual de Miyoushe.</value>
-  </data>
-  <data name="MiyousheQr_Scanning" xml:space="preserve">
-    <value>Esperando un nuevo código QR en el área; se han confirmado {0} inicios de sesión. Haz clic en «Detener escaneo» para finalizar.</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLogin" xml:space="preserve">
-    <value>Detener escaneo tras iniciar sesión</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLoginHint" xml:space="preserve">
-    <value>Al marcar esta opción, se detendrá el escaneo continuo y se eliminará el marco tras un inicio de sesión exitoso. Desmárcala si deseas seguir escaneando más códigos QR.</value>
-  </data>
-  <data name="MiyousheQr_Stopped" xml:space="preserve">
-    <value>Escaneo detenido.</value>
-  </data>
-  <data name="MiyousheQr_RegionUnavailable" xml:space="preserve">
-    <value>La región seleccionada ya no está disponible. Vuelve a seleccionar el área del código QR.</value>
-  </data>
-  <data name="MiyousheQr_SessionLimit" xml:space="preserve">
-    <value>La sesión de escaneo continuo ha alcanzado su límite. Inicia una nueva sesión.</value>
-  </data>
-  <data name="Checkin_Game_hkrpg_cn" xml:space="preserve">
-    <value>Honkai: Star Rail</value>
-  </data>
-  <data name="Checkin_Game_nap_cn" xml:space="preserve">
-    <value>Zenless Zone Zero</value>
-  </data>
-  <data name="Checkin_Game_bh3_cn" xml:space="preserve">
-    <value>Honkai Impact 3rd</value>
-  </data>
-  <data name="Checkin_Game_bh2_cn" xml:space="preserve">
-    <value>Houkai Gakuen 2</value>
-  </data>
-  <data name="Checkin_Game_nxx_cn" xml:space="preserve">
-    <value>Tears of Themis</value>
-  </data>
-  <data name="Checkin_Game_hyg_cn" xml:space="preserve">
-    <value>Petit Planet</value>
-  </data>
-  <data name="Checkin_RequestTooFrequent" xml:space="preserve">
-    <value>Las solicitudes son demasiado frecuentes. Inténtalo de nuevo más tarde.</value>
   </data>
   <data name="Plugin_ResinRewardDisable_Title" xml:space="preserve">
     <value>Desactivar un método de reclamo de recompensas</value>
@@ -7696,9 +6678,6 @@ Error: {0}</value>
   </data>
   <data name="Account_Server_Global" xml:space="preserve">
     <value>Servidor global</value>
-  </data>
-  <data name="Account_LoginMiyoushe" xml:space="preserve">
-    <value>Iniciar sesión (Miyoushe / HoYoLAB)</value>
   </data>
   <data name="PluginSettings_ParsePresetFailedDetail_Format" xml:space="preserve">
     <value>No se puede analizar el archivo de perfil
@@ -7944,9 +6923,6 @@ Detalles: {0}</value>
   <data name="Gacha_UnknownFourStar" xml:space="preserve">
     <value>4 estrellas desconocido</value>
   </data>
-  <data name="Main_GenshinCheckinDone" xml:space="preserve">
-    <value>Registro diario de Genshin Impact completado</value>
-  </data>
   <data name="PluginStore_LuaTestFailed_Format" xml:space="preserve">
     <value>Prueba de script Lua fallida: {0}</value>
   </data>
@@ -8109,9 +7085,6 @@ Detalles: {0}</value>
   </data>
   <data name="Genshin_RoleMismatch" xml:space="preserve">
     <value>El personaje devuelto no coincide con el seleccionado; deteniendo visualización.</value>
-  </data>
-  <data name="Main_GenshinCheckinTitle" xml:space="preserve">
-    <value>Registro de Genshin</value>
   </data>
   <data name="PluginSettings_PresetSwitchedTitle" xml:space="preserve">
     <value>Perfil cambiado</value>
@@ -8464,9 +7437,6 @@ Detalles: {0}</value>
   <data name="Gacha_ImportCancelledExistingUnchanged" xml:space="preserve">
     <value>Importación cancelada; datos existentes sin cambios.</value>
   </data>
-  <data name="Gacha_FetchDoneCheckingImages_Format" xml:space="preserve">
-    <value>Obtención completada (UID {0}, {1} registros); verificando imágenes...</value>
-  </data>
   <data name="Gacha_AuthCode1002" xml:space="preserve">
     <value>HoYoLAB rechazó los parámetros (código 1002). Prueba «Obtener desde el juego».</value>
   </data>
@@ -8563,9 +7533,6 @@ Detalles: {0}</value>
   <data name="Plugin_RenameSuccess" xml:space="preserve">
     <value>Cambiado de nombre con éxito</value>
   </data>
-  <data name="Main_CheckinStateLoading" xml:space="preserve">
-    <value>Cargando estado de registro del juego</value>
-  </data>
   <data name="Main_PresetSwitchFailed" xml:space="preserve">
     <value>Error al cambiar de perfil</value>
   </data>
@@ -8621,9 +7588,6 @@ Detalles: {0}</value>
   <data name="GenshinData_WaitingForData" xml:space="preserve">
     <value>Esperando para cargar datos...</value>
   </data>
-  <data name="GenshinData_ConnectingMiyoushe" xml:space="preserve">
-    <value>Conectando a Miyoushe...</value>
-  </data>
   <data name="GenshinData_LoginRequired" xml:space="preserve">
     <value>Se requiere iniciar sesión</value>
   </data>
@@ -8671,9 +7635,6 @@ Detalles: {0}</value>
   </data>
   <data name="Account_MenuTitle" xml:space="preserve">
     <value>Cuenta</value>
-  </data>
-  <data name="Account_Flyout_CommunityUid" xml:space="preserve">
-    <value>UID de comunidad</value>
   </data>
   <data name="Account_Flyout_GameUid" xml:space="preserve">
     <value>UID de juego</value>
@@ -8816,9 +7777,6 @@ Detalles: {0}</value>
   <data name="PluginGameVersion_CardMalformed" xml:space="preserve">
     <value>Requisito de versión no válido</value>
   </data>
-  <data name="TrayCheckin" xml:space="preserve">
-    <value>Registro diario</value>
-  </data>
   <data name="TranslatePluginContentTitle" xml:space="preserve">
     <value>Traducir el contenido de los plugins</value>
   </data>
@@ -8857,963 +7815,6 @@ Detalles: {0}</value>
   </data>
   <data name="Settings_Telemetry_Caption" xml:space="preserve">
     <value>Enviar información de uso para estadísticas y solución de problemas</value>
-  </data>
-  <data name="CloudSync_AccountBtn" xml:space="preserve">
-    <value>Archivo Cloud</value>
-  </data>
-  <data name="CloudSync_AccountFullBtn" xml:space="preserve">
-    <value>Archivo en la Nube de Astra Launcher</value>
-  </data>
-  <data name="CloudSync_AccountSectionSubtitle" xml:space="preserve">
-    <value>Consulta el correo vinculado, estado y opciones de seguridad</value>
-  </data>
-  <data name="CloudSync_AccountSectionTitle" xml:space="preserve">
-    <value>Información de la cuenta</value>
-  </data>
-  <data name="CloudSync_AchievementBtn" xml:space="preserve">
-    <value>Archivo Cloud</value>
-  </data>
-  <data name="CloudSync_AchievementConfirmOverwriteMsg" xml:space="preserve">
-    <value>¿Sobrescribir "{0}" con tu progreso actual?</value>
-  </data>
-  <data name="CloudSync_AchievementCurrentProfile" xml:space="preserve">
-    <value>Perfil local: {0} (admite múltiples copias y cuentas)</value>
-  </data>
-  <data name="CloudSync_AchievementEmptyCloud" xml:space="preserve">
-    <value>No hay archivos de logros en la nube.</value>
-  </data>
-  <data name="CloudSync_AchievementImportBtn" xml:space="preserve">
-    <value>Importar</value>
-  </data>
-  <data name="CloudSync_AchievementImportedMsg" xml:space="preserve">
-    <value>"{0}" importado: {1} logros actualizados.</value>
-  </data>
-  <data name="CloudSync_AchievementImportFailedTitle" xml:space="preserve">
-    <value>Error al importar</value>
-  </data>
-  <data name="CloudSync_AchievementImportSuccessTitle" xml:space="preserve">
-    <value>Importado</value>
-  </data>
-  <data name="CloudSync_AchievementInvalidFormatMsg" xml:space="preserve">
-    <value>Formato de archivo inválido.</value>
-  </data>
-  <data name="CloudSync_AchievementListSummary" xml:space="preserve">
-    <value>{0} logros · {1}/{2} total · {3}/{4}</value>
-  </data>
-  <data name="CloudSync_AchievementNotSignedInMsg" xml:space="preserve">
-    <value>Inicia sesión en Astra Launcher Cloud primero.</value>
-  </data>
-  <data name="CloudSync_AchievementStatusSyncedFormat" xml:space="preserve">
-    <value>{1} logros sincronizados desde "{0}"</value>
-  </data>
-  <data name="CloudSync_AchievementTitle" xml:space="preserve">
-    <value>Logros · Astra Launcher Cloud</value>
-  </data>
-  <data name="CloudSync_AchievementTooltip" xml:space="preserve">
-    <value>Gestionar archivos de logros en la nube de Astra Launcher (subir / importar / sobrescribir / eliminar)</value>
-  </data>
-  <data name="CloudSync_AchievementUploadBtn" xml:space="preserve">
-    <value>Subir logros actuales</value>
-  </data>
-  <data name="CloudSync_ActionSuccessTitleFormat" xml:space="preserve">
-    <value>{0} completado</value>
-  </data>
-  <data name="CloudSync_ActivateBtn" xml:space="preserve">
-    <value>Canjear</value>
-  </data>
-  <data name="CloudSync_ActivateFailedTitle" xml:space="preserve">
-    <value>Error al canjear</value>
-  </data>
-  <data name="CloudSync_ActivatePromptEmpty" xml:space="preserve">
-    <value>Introduce un código de activación.</value>
-  </data>
-  <data name="CloudSync_ActivationPlaceholder" xml:space="preserve">
-    <value>Introduce el código</value>
-  </data>
-  <data name="CloudSync_ArchiveNameHeader" xml:space="preserve">
-    <value>Nombre del archivo</value>
-  </data>
-  <data name="CloudSync_ArchiveNamePlaceholder" xml:space="preserve">
-    <value>Solo letras, números, _, -, .</value>
-  </data>
-  <data name="CloudSync_ArchivesDefaultSubtitle" xml:space="preserve">
-    <value>Inicia sesión para gestionar tus archivos</value>
-  </data>
-  <data name="CloudSync_ArchivesEmpty" xml:space="preserve">
-    <value>No hay archivos en la nube.</value>
-  </data>
-  <data name="CloudSync_ArchivesFilteredEmpty" xml:space="preserve">
-    <value>No hay archivos que coincidan con el filtro.</value>
-  </data>
-  <data name="CloudSync_ArchivesLoadFailedTitle" xml:space="preserve">
-    <value>Error al cargar</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedEmpty" xml:space="preserve">
-    <value>Cuenta bloqueada. Desbloquéala en Cuenta y Seguridad.</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedHint" xml:space="preserve">
-    <value>Cuenta bloqueada; acceso deshabilitado</value>
-  </data>
-  <data name="CloudSync_ArchivesSignInEmpty" xml:space="preserve">
-    <value>Inicia sesión para ver tus archivos.</value>
-  </data>
-  <data name="CloudSync_ArchivesSubtitle" xml:space="preserve">
-    <value>Ver, guardar, renombrar, sobrescribir o eliminar archivos en la nube</value>
-  </data>
-  <data name="CloudSync_ArchivesSummary" xml:space="preserve">
-    <value>{0} / {1} archivos · {2} / {3} usado</value>
-  </data>
-  <data name="CloudSync_ArchivesTitle" xml:space="preserve">
-    <value>Archivos en la Nube</value>
-  </data>
-  <data name="CloudSync_AuthSubtitle" xml:space="preserve">
-    <value>Inicia sesión para respaldar y sincronizar tus logros e historial de deseos entre dispositivos.</value>
-  </data>
-  <data name="CloudSync_AuthTitle" xml:space="preserve">
-    <value>Iniciar sesión o registrarse en Astra Launcher Cloud</value>
-  </data>
-  <data name="CloudSync_AutoLoginDesc" xml:space="preserve">
-    <value>Sesión guardada de forma segura en este dispositivo</value>
-  </data>
-  <data name="CloudSync_BtnDelete" xml:space="preserve">
-    <value>Eliminar</value>
-  </data>
-  <data name="CloudSync_BtnExportSave" xml:space="preserve">
-    <value>Guardar</value>
-  </data>
-  <data name="CloudSync_BtnMergeToLocal" xml:space="preserve">
-    <value>Combinar</value>
-  </data>
-  <data name="CloudSync_BtnOverwrite" xml:space="preserve">
-    <value>Sobrescribir</value>
-  </data>
-  <data name="CloudSync_BtnRename" xml:space="preserve">
-    <value>Renombrar</value>
-  </data>
-  <data name="CloudSync_BusyWaitMsg" xml:space="preserve">
-    <value>Otra operación está en curso.</value>
-  </data>
-  <data name="CloudSync_CancelBtn" xml:space="preserve">
-    <value>Cancelar</value>
-  </data>
-  <data name="CloudSync_CannotOperateTitle" xml:space="preserve">
-    <value>No disponible</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpened" xml:space="preserve">
-    <value>Página abierta en el navegador. Esperando...</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpenFailed" xml:space="preserve">
-    <value>No se pudo abrir el navegador.</value>
-  </data>
-  <data name="CloudSync_CaptchaHint" xml:space="preserve">
-    <value>Completa la verificación. La ventana se cerrará automáticamente al terminar.</value>
-  </data>
-  <data name="CloudSync_CaptchaLoadError" xml:space="preserve">
-    <value>Error al cargar. Haz clic en Abrir en el navegador.</value>
-  </data>
-  <data name="CloudSync_CaptchaOpenBrowser" xml:space="preserve">
-    <value>Abrir en el navegador</value>
-  </data>
-  <data name="CloudSync_CaptchaSubmitting" xml:space="preserve">
-    <value>Confirmando verificación...</value>
-  </data>
-  <data name="CloudSync_CaptchaTitle" xml:space="preserve">
-    <value>Verificación de seguridad</value>
-  </data>
-  <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>Verificación - Astra Launcher</value>
-  </data>
-  <data name="CloudSync_CloseBtn" xml:space="preserve">
-    <value>Cerrar</value>
-  </data>
-  <data name="CloudSync_ConfirmBtn" xml:space="preserve">
-    <value>Confirmar</value>
-  </data>
-  <data name="CloudSync_ConfirmLockBtn" xml:space="preserve">
-    <value>Confirmar bloqueo</value>
-  </data>
-  <data name="CloudSync_ConfirmNewPasswordHeader" xml:space="preserve">
-    <value>Confirmar nueva contraseña</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteBtn" xml:space="preserve">
-    <value>Sobrescribir</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteDiskMsg" xml:space="preserve">
-    <value>¿Sobrescribir "{1}" con "{0}"?</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteTitle" xml:space="preserve">
-    <value>Confirmar sobrescritura</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordHeader" xml:space="preserve">
-    <value>Confirmar contraseña</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordPlaceholder" xml:space="preserve">
-    <value>Repite la contraseña</value>
-  </data>
-  <data name="CloudSync_ConfirmUnlockBtn" xml:space="preserve">
-    <value>Desbloquear</value>
-  </data>
-  <data name="CloudSync_ContactTip" xml:space="preserve">
-    <value>Si tienes algún problema, contacta con dev@fufu.skin</value>
-  </data>
-  <data name="CloudSync_CycleChallengeBtn" xml:space="preserve">
-    <value>Sinc. nube</value>
-  </data>
-  <data name="CloudSync_CycleChallengeConfirmOverwriteMsg" xml:space="preserve">
-    <value>¿Sobrescribir el archivo en la nube "{0}" con los registros locales seleccionados?</value>
-  </data>
-  <data name="CloudSync_CycleChallengeEmptyCloud" xml:space="preserve">
-    <value>No hay archivos de desafíos en la nube. Escribe un nombre arriba para subir tus datos.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeListSummary" xml:space="preserve">
-    <value>Archivos de desafío {0} · Total {1}/{2} · Usado {3}/{4}</value>
-  </data>
-  <data name="CloudSync_CycleChallengeLocalSummaryFormat" xml:space="preserve">
-    <value>Local: {0} UID · {1} registros (Abismo {2} / Teatro {3} / Estigio {4})</value>
-  </data>
-  <data name="CloudSync_CycleChallengeManageTooltip" xml:space="preserve">
-    <value>Gestionar archivos en la nube de desafíos periódicos (Espiral del Abismo / Teatro Fantástico / Ofensiva Estigia)</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeFailedTitle" xml:space="preserve">
-    <value>Error al sincronizar desafíos</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeImportBtn" xml:space="preserve">
-    <value>Combinar e importar</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSuccessTitle" xml:space="preserve">
-    <value>Datos de desafío sincronizados</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSummaryFormat" xml:space="preserve">
-    <value>Sincronizado "{0}": +{1} periodos nuevos, {2} mejorados, {3} locales conservados (total {4} registros).</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeTip" xml:space="preserve">
-    <value>La descarga fusiona de forma acumulativa: se añaden los periodos faltantes, se conservan los locales y los duplicados solo se actualizan si la nube tiene más estrellas, mayor piso/acto o mejor tiempo.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNoLocalData" xml:space="preserve">
-    <value>No hay registros locales de desafíos para el alcance seleccionado.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNotSignedInMsg" xml:space="preserve">
-    <value>Inicia sesión en el Archivo en la nube de Astra Launcher antes de subir o sincronizar registros de desafíos.</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceAllUids" xml:space="preserve">
-    <value>Todos los UID ({0} registros)</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceHeader" xml:space="preserve">
-    <value>Alcance de subida</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceSingleUid" xml:space="preserve">
-    <value>UID {0} (Abismo {1} / Teatro {2} / Estigio {3})</value>
-  </data>
-  <data name="CloudSync_CycleChallengeTitle" xml:space="preserve">
-    <value>Desafío periódico · Archivo en la nube de Astra Launcher</value>
-  </data>
-  <data name="CloudSync_CycleChallengeUploadBtn" xml:space="preserve">
-    <value>Subir desafíos seleccionados a la nube</value>
-  </data>
-  <data name="CloudSync_DeleteAccountBtn" xml:space="preserve">
-    <value>Eliminar cuenta y datos</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneDetail" xml:space="preserve">
-    <value>Tu cuenta y todos los datos en la nube fueron eliminados.</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneTitle" xml:space="preserve">
-    <value>Cuenta eliminada</value>
-  </data>
-  <data name="CloudSync_DeleteAccountTitle" xml:space="preserve">
-    <value>Eliminar cuenta permanentemente</value>
-  </data>
-  <data name="CloudSync_DeleteAccountWarning" xml:space="preserve">
-    <value>Advertencia: Se eliminarán permanentemente todos tus archivos y tu cuenta.</value>
-  </data>
-  <data name="CloudSync_DeleteAllBtn" xml:space="preserve">
-    <value>Borrar todos los datos</value>
-  </data>
-  <data name="CloudSync_DeleteAllConfirmBtn" xml:space="preserve">
-    <value>Borrar todo</value>
-  </data>
-  <data name="CloudSync_DeleteAllFailedTitle" xml:space="preserve">
-    <value>Error al borrar</value>
-  </data>
-  <data name="CloudSync_DeleteAllMsg" xml:space="preserve">
-    <value>¿Seguro que quieres borrar todos los archivos de logros y deseos en la nube? Tu cuenta seguirá activa, pero todos los archivos en la nube se eliminarán permanentemente.</value>
-  </data>
-  <data name="CloudSync_DeleteAllSuccessTitle" xml:space="preserve">
-    <value>Borrado</value>
-  </data>
-  <data name="CloudSync_DeleteAllTitle" xml:space="preserve">
-    <value>Borrar todos los datos en la nube</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveMsg" xml:space="preserve">
-    <value>¿Eliminar permanentemente "{0}"? No se puede deshacer.</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveTitle" xml:space="preserve">
-    <value>Eliminar archivo</value>
-  </data>
-  <data name="CloudSync_DeleteConfirmBtn" xml:space="preserve">
-    <value>Eliminar</value>
-  </data>
-  <data name="CloudSync_DeleteFailedTitle" xml:space="preserve">
-    <value>Error al eliminar</value>
-  </data>
-  <data name="CloudSync_DeleteSuccessTitle" xml:space="preserve">
-    <value>Eliminado</value>
-  </data>
-  <data name="CloudSync_DownloadFailedTitle" xml:space="preserve">
-    <value>Error de descarga</value>
-  </data>
-  <data name="CloudSync_DurationHoursMinsFormat" xml:space="preserve">
-    <value>{0} h {1} min</value>
-  </data>
-  <data name="CloudSync_DurationMinsSecsFormat" xml:space="preserve">
-    <value>{0} min {1} s</value>
-  </data>
-  <data name="CloudSync_DurationSecsFormat" xml:space="preserve">
-    <value>{0} s</value>
-  </data>
-  <data name="CloudSync_EmailHeader" xml:space="preserve">
-    <value>Correo electrónico</value>
-  </data>
-  <data name="CloudSync_EmailOtpSentDetail" xml:space="preserve">
-    <value>Código enviado a {0}. Válido 10 minutos.</value>
-  </data>
-  <data name="CloudSync_EmailPlaceholder" xml:space="preserve">
-    <value>Introduce tu correo</value>
-  </data>
-  <data name="CloudSync_ErrAccountNotFound" xml:space="preserve">
-    <value>Cuenta no encontrada.</value>
-  </data>
-  <data name="CloudSync_ErrActivationDisabled" xml:space="preserve">
-    <value>El canje no está disponible actualmente.</value>
-  </data>
-  <data name="CloudSync_ErrActivationExhausted" xml:space="preserve">
-    <value>Este código ha alcanzado su límite de usos.</value>
-  </data>
-  <data name="CloudSync_ErrActivationInvalid" xml:space="preserve">
-    <value>Código inválido.</value>
-  </data>
-  <data name="CloudSync_ErrActivationRedeemed" xml:space="preserve">
-    <value>Ya has canjeado este código.</value>
-  </data>
-  <data name="CloudSync_ErrArchiveExists" xml:space="preserve">
-    <value>Ya existe un archivo con este nombre.</value>
-  </data>
-  <data name="CloudSync_ErrArchiveNotFound" xml:space="preserve">
-    <value>No se encontró el archivo en la nube. Actualiza la lista e inténtalo de nuevo.</value>
-  </data>
-  <data name="CloudSync_ErrAuthRequired" xml:space="preserve">
-    <value>Sesión expirada. Vuelve a iniciar sesión.</value>
-  </data>
-  <data name="CloudSync_ErrCaptchaFailed" xml:space="preserve">
-    <value>Verificación fallida o expirada.</value>
-  </data>
-  <data name="CloudSync_ErrEmailRegistered" xml:space="preserve">
-    <value>Este correo ya está registrado.</value>
-  </data>
-  <data name="CloudSync_ErrEnterCodeFirst" xml:space="preserve">
-    <value>Introduce el código recibido por correo.</value>
-  </data>
-  <data name="CloudSync_ErrFileLimit" xml:space="preserve">
-    <value>Se alcanzó el límite de archivos en la nube. Elimina un archivo antiguo o sobrescribe uno existente.</value>
-  </data>
-  <data name="CloudSync_ErrGeneric" xml:space="preserve">
-    <value>Error en la operación. Comprueba tu conexión.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidCredentials" xml:space="preserve">
-    <value>Correo o contraseña incorrectos.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidEmail" xml:space="preserve">
-    <value>Introduce un correo válido.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidFormat" xml:space="preserve">
-    <value>Error al validar el formato del archivo. Comprueba que su contenido sea completo y válido.</value>
-  </data>
-  <data name="CloudSync_ErrInvalidSlot" xml:space="preserve">
-    <value>El nombre del archivo admite de 1 a 64 letras, números, _, - o .; debe empezar por una letra o un número, no terminar en punto y no contener dos puntos seguidos.</value>
-  </data>
-  <data name="CloudSync_ErrLocked" xml:space="preserve">
-    <value>La cuenta está bloqueada. Desbloquéala en Archivo Cloud.</value>
-  </data>
-  <data name="CloudSync_ErrOtpAttempts" xml:space="preserve">
-    <value>Demasiados intentos incorrectos.</value>
-  </data>
-  <data name="CloudSync_ErrOtpCooldown" xml:space="preserve">
-    <value>Espera un momento antes de intentarlo de nuevo.</value>
-  </data>
-  <data name="CloudSync_ErrOtpExpired" xml:space="preserve">
-    <value>El código de verificación por correo ha caducado. Solicita uno nuevo.</value>
-  </data>
-  <data name="CloudSync_ErrOtpInvalid" xml:space="preserve">
-    <value>Código incorrecto.</value>
-  </data>
-  <data name="CloudSync_ErrPasswordLength" xml:space="preserve">
-    <value>La contraseña debe tener entre 8 y 128 caracteres.</value>
-  </data>
-  <data name="CloudSync_ErrPasswordMismatch" xml:space="preserve">
-    <value>Las contraseñas no coinciden.</value>
-  </data>
-  <data name="CloudSync_ErrPayloadTooLarge" xml:space="preserve">
-    <value>El tamaño supera el límite permitido.</value>
-  </data>
-  <data name="CloudSync_ErrQuotaExceeded" xml:space="preserve">
-    <value>Se alcanzó la cuota diaria. Vuelve a intentarlo mañana cuando se restablezca.</value>
-  </data>
-  <data name="CloudSync_ErrRateLimited" xml:space="preserve">
-    <value>Demasiadas solicitudes.</value>
-  </data>
-  <data name="CloudSync_ErrServiceUnavailable" xml:space="preserve">
-    <value>El servicio en la nube no está disponible temporalmente. Inténtalo más tarde.</value>
-  </data>
-  <data name="CloudSync_ErrStorageLimit" xml:space="preserve">
-    <value>Espacio en la nube insuficiente.</value>
-  </data>
-  <data name="CloudSync_ErrUnsupportedDataType" xml:space="preserve">
-    <value>Tipo de datos no compatible.</value>
-  </data>
-  <data name="CloudSync_FileFilterJson" xml:space="preserve">
-    <value>Archivos de datos</value>
-  </data>
-  <data name="CloudSync_FilterAll" xml:space="preserve">
-    <value>Todos</value>
-  </data>
-  <data name="CloudSync_FilterChallenge" xml:space="preserve">
-    <value>Desafío periódico</value>
-  </data>
-  <data name="CloudSync_FilterPlayTime" xml:space="preserve">
-    <value>Tiempo de juego</value>
-  </data>
-  <data name="CloudSync_FilterUiaf" xml:space="preserve">
-    <value>Logros</value>
-  </data>
-  <data name="CloudSync_FilterUigf" xml:space="preserve">
-    <value>Deseos</value>
-  </data>
-  <data name="CloudSync_GachaAllUidsOption" xml:space="preserve">
-    <value>Todas las cuentas locales ({0} UID)</value>
-  </data>
-  <data name="CloudSync_GachaConfirmOverwriteMsg" xml:space="preserve">
-    <value>¿Sobrescribir "{0}" con los datos seleccionados?</value>
-  </data>
-  <data name="CloudSync_GachaEmptyCloud" xml:space="preserve">
-    <value>No hay archivos de deseos en la nube.</value>
-  </data>
-  <data name="CloudSync_GachaEmptyDesc" xml:space="preserve">
-    <value>Sincronizar deseos multi-cuenta</value>
-  </data>
-  <data name="CloudSync_GachaEmptyTitle" xml:space="preserve">
-    <value>Restaurar / Nube</value>
-  </data>
-  <data name="CloudSync_GachaExportErrorTitle" xml:space="preserve">
-    <value>Error al exportar</value>
-  </data>
-  <data name="CloudSync_GachaImportBtn" xml:space="preserve">
-    <value>Restaurar</value>
-  </data>
-  <data name="CloudSync_GachaImportedMsg" xml:space="preserve">
-    <value>Importadas {1} cuenta(s) ({2} registros) de "{0}".</value>
-  </data>
-  <data name="CloudSync_GachaListSummary" xml:space="preserve">
-    <value>{0} deseos · {1}/{2} total · {3}/{4}</value>
-  </data>
-  <data name="CloudSync_GachaNoLocalDataHint" xml:space="preserve">
-    <value>No hay datos locales. Puedes restaurar abajo.</value>
-  </data>
-  <data name="CloudSync_GachaNoRecordsSelected" xml:space="preserve">
-    <value>No hay registros válidos para esta cuenta.</value>
-  </data>
-  <data name="CloudSync_GachaNotSignedInMsg" xml:space="preserve">
-    <value>Inicia sesión en Astra Launcher Cloud primero.</value>
-  </data>
-  <data name="CloudSync_GachaSourceHeader" xml:space="preserve">
-    <value>Cuenta local para subir</value>
-  </data>
-  <data name="CloudSync_GachaTitle" xml:space="preserve">
-    <value>Análisis de Deseos · Astra Launcher Cloud</value>
-  </data>
-  <data name="CloudSync_GachaToolbarBtn" xml:space="preserve">
-    <value>Nube</value>
-  </data>
-  <data name="CloudSync_GachaUidOptionFormat" xml:space="preserve">
-    <value>UID {0} ({1} registros)</value>
-  </data>
-  <data name="CloudSync_GachaUploadBtn" xml:space="preserve">
-    <value>Subir selección</value>
-  </data>
-  <data name="CloudSync_GotoUnlockBtn" xml:space="preserve">
-    <value>Ir a desbloquear</value>
-  </data>
-  <data name="CloudSync_HintTitle" xml:space="preserve">
-    <value>Aviso</value>
-  </data>
-  <data name="CloudSync_InputCurrentPwd" xml:space="preserve">
-    <value>Introduce tu contraseña actual</value>
-  </data>
-  <data name="CloudSync_InputOtpRequired" xml:space="preserve">
-    <value>Introduce el código de verificación.</value>
-  </data>
-  <data name="CloudSync_LabelAutoLogin" xml:space="preserve">
-    <value>Inicio automático</value>
-  </data>
-  <data name="CloudSync_LabelEmail" xml:space="preserve">
-    <value>Correo</value>
-  </data>
-  <data name="CloudSync_LabelLockedAt" xml:space="preserve">
-    <value>Bloqueada el</value>
-  </data>
-  <data name="CloudSync_LabelStatus" xml:space="preserve">
-    <value>Estado</value>
-  </data>
-  <data name="CloudSync_LoadingArchivesText" xml:space="preserve">
-    <value>Cargando archivos en la nube...</value>
-  </data>
-  <data name="CloudSync_LockAccountBtn" xml:space="preserve">
-    <value>Bloquear cuenta (Correo)</value>
-  </data>
-  <data name="CloudSync_LockBlockedDelete" xml:space="preserve">
-    <value>No se puede eliminar una cuenta bloqueada. Desbloquéala primero.</value>
-  </data>
-  <data name="CloudSync_LockDesc" xml:space="preserve">
-    <value>El bloqueo impide el acceso a los archivos hasta verificar manualmente por correo.</value>
-  </data>
-  <data name="CloudSync_LockedBannerDetail" xml:space="preserve">
-    <value>No puedes consultar cuotas ni archivos mientras esté bloqueada.</value>
-  </data>
-  <data name="CloudSync_LockedBannerTitle" xml:space="preserve">
-    <value>Cuenta bloqueada</value>
-  </data>
-  <data name="CloudSync_LockHint" xml:space="preserve">
-    <value>Nota: El bloqueo impide ver, subir o borrar archivos y eliminar la cuenta hasta desbloquearla manualmente por correo.</value>
-  </data>
-  <data name="CloudSync_LockTitle" xml:space="preserve">
-    <value>Bloquear cuenta</value>
-  </data>
-  <data name="CloudSync_LoginFailedTitle" xml:space="preserve">
-    <value>Error al iniciar sesión</value>
-  </data>
-  <data name="CloudSync_LogoutBtn" xml:space="preserve">
-    <value>Cerrar sesión</value>
-  </data>
-  <data name="CloudSync_LogoutConfirmText" xml:space="preserve">
-    <value>¿Cerrar sesión de Astra Launcher Cloud en este dispositivo?</value>
-  </data>
-  <data name="CloudSync_LogoutRevokeAllCheck" xml:space="preserve">
-    <value>Cerrar sesión también en otros dispositivos</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessDetail" xml:space="preserve">
-    <value>Estado de sesión local eliminado.</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessTitle" xml:space="preserve">
-    <value>Sesión cerrada</value>
-  </data>
-  <data name="CloudSync_ModeLogin" xml:space="preserve">
-    <value>Iniciar sesión</value>
-  </data>
-  <data name="CloudSync_ModeRegister" xml:space="preserve">
-    <value>Registrarse</value>
-  </data>
-  <data name="CloudSync_ModeReset" xml:space="preserve">
-    <value>Restablecer contraseña</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccess" xml:space="preserve">
-    <value>Canjeado</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccessDetail" xml:space="preserve">
-    <value>Ampliación de cuota activada.</value>
-  </data>
-  <data name="CloudSync_MsgCancelled" xml:space="preserve">
-    <value>Cancelado</value>
-  </data>
-  <data name="CloudSync_MsgCaptchaCancelled" xml:space="preserve">
-    <value>Verificación cancelada.</value>
-  </data>
-  <data name="CloudSync_MsgDeleteAllSuccess" xml:space="preserve">
-    <value>Se eliminaron {0} archivo(s).</value>
-  </data>
-  <data name="CloudSync_MsgDeleteSuccess" xml:space="preserve">
-    <value>Archivo "{0}" eliminado.</value>
-  </data>
-  <data name="CloudSync_MsgLockedSuccess" xml:space="preserve">
-    <value>Tu cuenta ahora está bloqueada.</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedDetail" xml:space="preserve">
-    <value>Sesión iniciada, pero la cuenta está bloqueada.</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedTitle" xml:space="preserve">
-    <value>Sesión iniciada (Bloqueada)</value>
-  </data>
-  <data name="CloudSync_MsgLoginRequiredFirst" xml:space="preserve">
-    <value>Inicia sesión primero.</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccess" xml:space="preserve">
-    <value>Sesión iniciada</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccessDetail" xml:space="preserve">
-    <value>Sesión iniciada correctamente.</value>
-  </data>
-  <data name="CloudSync_MsgOverwritten" xml:space="preserve">
-    <value>Archivo "{0}" sobrescrito.</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccess" xml:space="preserve">
-    <value>Cuenta creada</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccessDetail" xml:space="preserve">
-    <value>Cuenta registrada e iniciada automáticamente.</value>
-  </data>
-  <data name="CloudSync_MsgRenameSuccess" xml:space="preserve">
-    <value>Renombrado a "{0}".</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccess" xml:space="preserve">
-    <value>Contraseña restablecida</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccessDetail" xml:space="preserve">
-    <value>Contraseña actualizada. Inicia sesión con la nueva.</value>
-  </data>
-  <data name="CloudSync_MsgUnlockedSuccess" xml:space="preserve">
-    <value>Cuenta desbloqueada. Se han restablecido todas las funciones de archivos en la nube.</value>
-  </data>
-  <data name="CloudSync_MsgUploadedNew" xml:space="preserve">
-    <value>Archivo "{0}" subido.</value>
-  </data>
-  <data name="CloudSync_MsgUploadFailedTitle" xml:space="preserve">
-    <value>Error al subir</value>
-  </data>
-  <data name="CloudSync_MsgUploadSuccess" xml:space="preserve">
-    <value>Subido</value>
-  </data>
-  <data name="CloudSync_NavAccount" xml:space="preserve">
-    <value>Cuenta y Seguridad</value>
-  </data>
-  <data name="CloudSync_NavArchives" xml:space="preserve">
-    <value>Archivos en la Nube</value>
-  </data>
-  <data name="CloudSync_NavQuota" xml:space="preserve">
-    <value>Cuota y Mejoras</value>
-  </data>
-  <data name="CloudSync_NotLockedText" xml:space="preserve">
-    <value>Sin bloqueo</value>
-  </data>
-  <data name="CloudSync_NotLoggedInShort" xml:space="preserve">
-    <value>Sin sesión</value>
-  </data>
-  <data name="CloudSync_NotSignedInDialogTitle" xml:space="preserve">
-    <value>Sin sesión en Astra Launcher Cloud</value>
-  </data>
-  <data name="CloudSync_OpenBtn" xml:space="preserve">
-    <value>Abrir</value>
-  </data>
-  <data name="CloudSync_OpenCenterBtn" xml:space="preserve">
-    <value>Abrir Archivo Cloud</value>
-  </data>
-  <data name="CloudSync_OpenFileFailedTitle" xml:space="preserve">
-    <value>Error al abrir archivo</value>
-  </data>
-  <data name="CloudSync_OtpHeader" xml:space="preserve">
-    <value>Código de verificación</value>
-  </data>
-  <data name="CloudSync_OtpPlaceholder" xml:space="preserve">
-    <value>Introduce el código de 6 dígitos</value>
-  </data>
-  <data name="CloudSync_OtpSendingBtn" xml:space="preserve">
-    <value>Enviando…</value>
-  </data>
-  <data name="CloudSync_OtpResendIn" xml:space="preserve">
-    <value>Reenviar en {0} s</value>
-  </data>
-  <data name="CloudSync_OtpSentTitle" xml:space="preserve">
-    <value>Código enviado</value>
-  </data>
-  <data name="CloudSync_OverwriteExistingCheck" xml:space="preserve">
-    <value>Sobrescribir si ya existe un archivo con este nombre</value>
-  </data>
-  <data name="CloudSync_OverwriteFailedTitle" xml:space="preserve">
-    <value>Error al sobrescribir</value>
-  </data>
-  <data name="CloudSync_OverwriteSuccessTitle" xml:space="preserve">
-    <value>Sobrescrito</value>
-  </data>
-  <data name="CloudSync_PasswordHeader" xml:space="preserve">
-    <value>Contraseña</value>
-  </data>
-  <data name="CloudSync_PasswordNewHeader" xml:space="preserve">
-    <value>Nueva contraseña</value>
-  </data>
-  <data name="CloudSync_PasswordPlaceholder" xml:space="preserve">
-    <value>Introduce una contraseña de 8 a 128 caracteres</value>
-  </data>
-  <data name="CloudSync_ShowPassword" xml:space="preserve">
-    <value>Mostrar contraseña</value>
-  </data>
-  <data name="CloudSync_HidePassword" xml:space="preserve">
-    <value>Ocultar contraseña</value>
-  </data>
-  <data name="CloudSync_PasswordRequired" xml:space="preserve">
-    <value>Introduce tu contraseña.</value>
-  </data>
-  <data name="CloudSync_PasswordSetHeader" xml:space="preserve">
-    <value>Establecer contraseña</value>
-  </data>
-  <data name="CloudSync_PlayTimeConfirmOverwriteMsg" xml:space="preserve">
-    <value>¿Sobrescribir el archivo en la nube «{0}» con los registros locales de tiempo de juego?</value>
-  </data>
-  <data name="CloudSync_PlayTimeEmptyCloud" xml:space="preserve">
-    <value>Aún no hay archivos de tiempo de juego en la nube. Escribe un nombre arriba y sube tus registros actuales.</value>
-  </data>
-  <data name="CloudSync_PlayTimeListSummary" xml:space="preserve">
-    <value>{0} archivos de tiempo · Total {1}/{2} · {3}/{4}</value>
-  </data>
-  <data name="CloudSync_PlayTimeLocalSummaryFormat" xml:space="preserve">
-    <value>Registros locales: {0} días · Total {1} ({2} segmentos)</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedAddedFormat" xml:space="preserve">
-    <value>Se sumó +{1} desde «{0}». Tiempo total: {2}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedNoGainFormat" xml:space="preserve">
-    <value>«{0}» verificado: sin tiempo nuevo (intervalos superpuestos o no superan los datos locales). Total: {1}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedOverlapFormat" xml:space="preserve">
-    <value>Se sumó +{1} desde «{0}» ({2} de tiempo superpuesto deduplicado). Total: {3}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeFailedTitle" xml:space="preserve">
-    <value>Error al combinar el tiempo de juego</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeImportBtn" xml:space="preserve">
-    <value>Combinar e importar</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeSuccessTitle" xml:space="preserve">
-    <value>Tiempo de juego combinado</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeTip" xml:space="preserve">
-    <value>La descarga se combina de forma aditiva con los datos locales: el tiempo existente nunca disminuye y los intervalos repetidos se deduplican automáticamente.</value>
-  </data>
-  <data name="CloudSync_PlayTimeNotSignedInMsg" xml:space="preserve">
-    <value>Inicia sesión primero en Astra Launcher Cloud para subir o sincronizar los registros de tiempo de juego.</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncBtn" xml:space="preserve">
-    <value>Sincronización Cloud</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncTooltip" xml:space="preserve">
-    <value>Subir o combinar aditivamente archivos de tiempo de juego en la nube</value>
-  </data>
-  <data name="CloudSync_PlayTimeTitle" xml:space="preserve">
-    <value>Tiempo de juego · Astra Launcher Cloud</value>
-  </data>
-  <data name="CloudSync_PlayTimeUploadBtn" xml:space="preserve">
-    <value>Subir tiempo de juego actual</value>
-  </data>
-  <data name="CloudSync_QuotaDefaultSubtitle" xml:space="preserve">
-    <value>Actualiza para ver el uso actual y diario</value>
-  </data>
-  <data name="CloudSync_QuotaDeletesLabel" xml:space="preserve">
-    <value>Eliminaciones diarias</value>
-  </data>
-  <data name="CloudSync_QuotaFailedTitle" xml:space="preserve">
-    <value>Error al cargar cuotas</value>
-  </data>
-  <data name="CloudSync_QuotaFilesLabel" xml:space="preserve">
-    <value>Archivos guardados</value>
-  </data>
-  <data name="CloudSync_QuotaFilesValue" xml:space="preserve">
-    <value>{0} / {1} archivos (quedan {2})</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadyLocked" xml:space="preserve">
-    <value>Cuenta bloqueada. Desbloquéala primero.</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadySignIn" xml:space="preserve">
-    <value>Inicia sesión primero en Cuenta y Seguridad.</value>
-  </data>
-  <data name="CloudSync_QuotaOpsLabel" xml:space="preserve">
-    <value>Operaciones diarias</value>
-  </data>
-  <data name="CloudSync_QuotaRefreshBtn" xml:space="preserve">
-    <value>Actualizar</value>
-  </data>
-  <data name="CloudSync_QuotaResetInfo" xml:space="preserve">
-    <value>Fecha: {0} · Próximo reinicio: {1}</value>
-  </data>
-  <data name="CloudSync_QuotaStorageLabel" xml:space="preserve">
-    <value>Espacio en la nube</value>
-  </data>
-  <data name="CloudSync_QuotaStorageValue" xml:space="preserve">
-    <value>{0} / {1} (quedan {2})</value>
-  </data>
-  <data name="CloudSync_QuotaTitle" xml:space="preserve">
-    <value>Almacenamiento y Cuotas Diarias</value>
-  </data>
-  <data name="CloudSync_QuotaUploadsLabel" xml:space="preserve">
-    <value>Subidas / Sobrescrituras diarias</value>
-  </data>
-  <data name="CloudSync_QuotaUsedRemaining" xml:space="preserve">
-    <value>{0} / {1} usado (quedan {2})</value>
-  </data>
-  <data name="CloudSync_ReadFileFailedTitle" xml:space="preserve">
-    <value>Error al leer archivo</value>
-  </data>
-  <data name="CloudSync_RefreshBtn" xml:space="preserve">
-    <value>Actualizar</value>
-  </data>
-  <data name="CloudSync_RefreshDoneTitle" xml:space="preserve">
-    <value>Actualizado</value>
-  </data>
-  <data name="CloudSync_RefreshFailedTitle" xml:space="preserve">
-    <value>Error al actualizar</value>
-  </data>
-  <data name="CloudSync_RefreshListBtn" xml:space="preserve">
-    <value>Actualizar</value>
-  </data>
-  <data name="CloudSync_RefreshStatusBtn" xml:space="preserve">
-    <value>Actualizar</value>
-  </data>
-  <data name="CloudSync_RefreshStatusResultFormat" xml:space="preserve">
-    <value>Estado de la cuenta: {0}.</value>
-  </data>
-  <data name="CloudSync_RegisterFailedTitle" xml:space="preserve">
-    <value>Error al registrarse</value>
-  </data>
-  <data name="CloudSync_RenameConfirmBtn" xml:space="preserve">
-    <value>Renombrar</value>
-  </data>
-  <data name="CloudSync_RenameFailedTitle" xml:space="preserve">
-    <value>Error al renombrar</value>
-  </data>
-  <data name="CloudSync_RenameNewHeader" xml:space="preserve">
-    <value>Nuevo nombre</value>
-  </data>
-  <data name="CloudSync_RenameOldName" xml:space="preserve">
-    <value>Nombre actual: {0}</value>
-  </data>
-  <data name="CloudSync_RenameOverwriteCheck" xml:space="preserve">
-    <value>Sobrescribir si el destino ya existe</value>
-  </data>
-  <data name="CloudSync_RenameSuccessTitle" xml:space="preserve">
-    <value>Renombrado</value>
-  </data>
-  <data name="CloudSync_RenameTitle" xml:space="preserve">
-    <value>Renombrar archivo</value>
-  </data>
-  <data name="CloudSync_ResetFailedTitle" xml:space="preserve">
-    <value>Error al restablecer</value>
-  </data>
-  <data name="CloudSync_SaveFileFailedTitle" xml:space="preserve">
-    <value>Error al guardar archivo</value>
-  </data>
-  <data name="CloudSync_SaveSuccessDetail" xml:space="preserve">
-    <value>Archivo "{0}" guardado en {1}.</value>
-  </data>
-  <data name="CloudSync_SaveSuccessTitle" xml:space="preserve">
-    <value>Guardado</value>
-  </data>
-  <data name="CloudSync_SecurityActionsTitle" xml:space="preserve">
-    <value>Seguridad y Cuenta</value>
-  </data>
-  <data name="CloudSync_SelectedFileFormat" xml:space="preserve">
-    <value>Seleccionado: {0}</value>
-  </data>
-  <data name="CloudSync_SendFailedTitle" xml:space="preserve">
-    <value>Error al enviar</value>
-  </data>
-  <data name="CloudSync_SendingEmail" xml:space="preserve">
-    <value>Enviando correo...</value>
-  </data>
-  <data name="CloudSync_SendOtpBtn" xml:space="preserve">
-    <value>Enviar código</value>
-  </data>
-  <data name="CloudSync_SessionExpiredTitle" xml:space="preserve">
-    <value>Sesión expirada</value>
-  </data>
-  <data name="CloudSync_SettingsCaption" xml:space="preserve">
-    <value>Gestiona tu cuenta en la nube, cuotas diarias y sincroniza logros y deseos</value>
-  </data>
-  <data name="CloudSync_SettingsTitle" xml:space="preserve">
-    <value>Archivo en la Nube de Astra Launcher</value>
-  </data>
-  <data name="CloudSync_SizeSummaryFormat" xml:space="preserve">
-    <value>{0} (original {1})</value>
-  </data>
-  <data name="CloudSync_StartUploadBtn" xml:space="preserve">
-    <value>Subir</value>
-  </data>
-  <data name="CloudSync_StatusLocked" xml:space="preserve">
-    <value>Bloqueada</value>
-  </data>
-  <data name="CloudSync_StatusNormal" xml:space="preserve">
-    <value>Normal</value>
-  </data>
-  <data name="CloudSync_StatusSuffixLocked" xml:space="preserve">
-    <value>{0} · Bloqueada</value>
-  </data>
-  <data name="CloudSync_StatusSuffixNormal" xml:space="preserve">
-    <value>{0} · Normal</value>
-  </data>
-  <data name="CloudSync_SubmitLogin" xml:space="preserve">
-    <value>Iniciar sesión</value>
-  </data>
-  <data name="CloudSync_SubmitRegister" xml:space="preserve">
-    <value>Registrarse e iniciar sesión</value>
-  </data>
-  <data name="CloudSync_SubmitReset" xml:space="preserve">
-    <value>Restablecer contraseña</value>
-  </data>
-  <data name="CloudSync_TypeBadgeChallenge" xml:space="preserve">
-    <value>Desafío periódico</value>
-  </data>
-  <data name="CloudSync_TypeBadgePlayTime" xml:space="preserve">
-    <value>Tiempo de juego</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUiaf" xml:space="preserve">
-    <value>Logros</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUigf" xml:space="preserve">
-    <value>Deseos</value>
-  </data>
-  <data name="CloudSync_UnlockAccountBtn" xml:space="preserve">
-    <value>Desbloquear cuenta (Correo)</value>
-  </data>
-  <data name="CloudSync_UnlockDesc" xml:space="preserve">
-    <value>Completa la verificación por correo para restaurar el acceso.</value>
-  </data>
-  <data name="CloudSync_UnlockTitle" xml:space="preserve">
-    <value>Desbloquear cuenta</value>
-  </data>
-  <data name="CloudSync_UpgradeActiveFormat" xml:space="preserve">
-    <value>Ampliación activa hasta: {0}{1}</value>
-  </data>
-  <data name="CloudSync_UpgradeDeltaFormat" xml:space="preserve">
-    <value> (Espacio +{0}, Archivos +{1}, Subidas +{2}, Bajas +{3}, Ops +{4})</value>
-  </data>
-  <data name="CloudSync_UpgradeDisclaimer" xml:space="preserve">
-    <value>Los códigos de canje son solo para depuración de desarrolladores y no son de pago.</value>
-  </data>
-  <data name="CloudSync_UpgradeInactive" xml:space="preserve">
-    <value>Sin ampliación activa. Canjea un código válido para ampliar los límites.</value>
-  </data>
-  <data name="CloudSync_UpgradeTitle" xml:space="preserve">
-    <value>Código de Ampliación</value>
-  </data>
-  <data name="CloudSync_UploadDataTypeHeader" xml:space="preserve">
-    <value>Tipo de datos</value>
-  </data>
-  <data name="CloudSync_UploadFileDialogTitle" xml:space="preserve">
-    <value>Subir archivo local</value>
-  </data>
-  <data name="CloudSync_UploadLocalBtn" xml:space="preserve">
-    <value>Subir archivo local</value>
-  </data>
-  <data name="CloudSync_UploadTypeChallengeOption" xml:space="preserve">
-    <value>Registros de desafío</value>
-  </data>
-  <data name="CloudSync_UploadTypePlayTimeOption" xml:space="preserve">
-    <value>Registros de tiempo</value>
-  </data>
-  <data name="CloudSync_UploadTypeUiafOption" xml:space="preserve">
-    <value>Logros</value>
-  </data>
-  <data name="CloudSync_UploadTypeUigfOption" xml:space="preserve">
-    <value>Historial de deseos</value>
-  </data>
-  <data name="CloudSync_WindowTitle" xml:space="preserve">
-    <value>Archivo en la Nube de Astra Launcher</value>
-  </data>
-  <data name="CloudSync_NavHutao" xml:space="preserve">
-    <value>Hutao Cloud</value>
   </data>
   <data name="HutaoSync_SectionTitle" xml:space="preserve">
     <value>Hutao Cloud</value>
@@ -10153,96 +8154,6 @@ Detalles: {0}</value>
   </data>
   <data name="HutaoSync_ErrSelectChallengeFirst" xml:space="preserve">
     <value>Selecciona al menos un registro de desafío para subir</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentDefault" xml:space="preserve">
-    <value>Perfil de logros activo actualmente</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentNamedFormat" xml:space="preserve">
-    <value>Perfil activo actualmente ({0})</value>
-  </data>
-  <data name="CloudSync_UiafTargetNamedFormat" xml:space="preserve">
-    <value>Perfil de respaldo local: {0}</value>
-  </data>
-  <data name="CloudSync_UiafTargetNewProfile" xml:space="preserve">
-    <value>Crear nuevo perfil local de logros...</value>
-  </data>
-  <data name="CloudSync_UiafDefaultProfileName" xml:space="preserve">
-    <value>Perfil predeterminado</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileEmptyErr" xml:space="preserve">
-    <value>Introduce un nombre para el nuevo perfil de logros</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileExistsErr" xml:space="preserve">
-    <value>Ya existe un perfil de logros con ese nombre</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailed" xml:space="preserve">
-    <value>Error al importar el archivo de logros. Comprueba los datos del archivo.</value>
-  </data>
-  <data name="CloudSync_UiafImportDialogTitle" xml:space="preserve">
-    <value>Importar archivo de logros al programa</value>
-  </data>
-  <data name="CloudSync_UiafImportSummaryFormat" xml:space="preserve">
-    <value>Este archivo en la nube contiene {0} registros de logros ({1} completados). Elige en qué perfil local de logros importarlo:</value>
-  </data>
-  <data name="CloudSync_UiafTargetHeader" xml:space="preserve">
-    <value>Perfil de destino</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileHeader" xml:space="preserve">
-    <value>Nombre del nuevo perfil</value>
-  </data>
-  <data name="CloudSync_UiafNewProfilePlaceholder" xml:space="preserve">
-    <value>Introduce el nombre del nuevo perfil local</value>
-  </data>
-  <data name="CloudSync_UiafImportTip" xml:space="preserve">
-    <value>La fusión conserva el progreso más alto y los logros completados sin sobrescribir los ya terminados.</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessTitle" xml:space="preserve">
-    <value>Logros importados</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessFormat" xml:space="preserve">
-    <value>Se importó el archivo en la nube «{0}» en el perfil local «{1}» y se actualizaron {2} logro(s).</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailedTitle" xml:space="preserve">
-    <value>Error al importar logros</value>
-  </data>
-  <data name="CloudSync_UigfImportDialogTitle" xml:space="preserve">
-    <value>Importar archivo de deseos al programa</value>
-  </data>
-  <data name="CloudSync_UigfImportSummary" xml:space="preserve">
-    <value>Selecciona los UID de personaje que deseas importar a tu historial de deseos local:</value>
-  </data>
-  <data name="CloudSync_UigfImportTip" xml:space="preserve">
-    <value>Los registros se fusionarán por ID sin perder tu historial de deseos local existente.</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessTitle" xml:space="preserve">
-    <value>Historial de deseos importado</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessFormat" xml:space="preserve">
-    <value>Se fusionaron {1} personaje(s) ({2} registros procesados, UID activo {3}) del archivo «{0}» en tu historial de deseos local.</value>
-  </data>
-  <data name="CloudSync_UigfMergeFailedTitle" xml:space="preserve">
-    <value>Error al importar el historial de deseos</value>
-  </data>
-  <data name="CloudSync_ImportConfirmBtn" xml:space="preserve">
-    <value>Importar</value>
-  </data>
-  <data name="CloudSync_AccountHutaoTitle" xml:space="preserve">
-    <value>Cuenta de Hutao Cloud</value>
-  </data>
-  <data name="CloudSync_AccountHutaoDesc" xml:space="preserve">
-    <value>Inicia sesión y gestiona tu cuenta de Hutao Cloud aquí. Para guardar en archivos en la nube o subir desde ellos sigue siendo necesario iniciar sesión y desbloquear tu cuenta de Archivos en la Nube de Astra Launcher.</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedOut" xml:space="preserve">
-    <value>Sin sesión iniciada en Hutao Cloud</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedInFormat" xml:space="preserve">
-    <value>Sesión iniciada como: {0}</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignInBtn" xml:space="preserve">
-    <value>Iniciar sesión</value>
-  </data>
-  <data name="CloudSync_AccountHutaoManageBtn" xml:space="preserve">
-    <value>Gestionar</value>
   </data>
   <data name="HutaoSync_SubTabAccount" xml:space="preserve">
     <value>Cuenta Hutao</value>
@@ -11140,262 +9051,11 @@ Detalles: {0}</value>
   <data name="CloudCredential_RemoveFailed" xml:space="preserve">
     <value>No se pudo eliminar la credencial. Inténtalo de nuevo.</value>
   </data>
-  <data name="Checkin_MoveFailed" xml:space="preserve">
-    <value>Error al guardar el orden de check-in</value>
-  </data>
-  <data name="Checkin_MoveFailedMessage" xml:space="preserve">
-    <value>No se pudo guardar el nuevo orden de check-in. Se ha restaurado el orden anterior.</value>
-  </data>
   <data name="PluginInstallWindowTitle" xml:space="preserve">
     <value>Instalación de plugin</value>
   </data>
   <data name="PluginInstallWindowUninstallTitle" xml:space="preserve">
     <value>Desinstalación de plugin</value>
-  </data>
-  <data name="MiyousheShop_Title" xml:space="preserve">
-    <value>Centro de canje</value>
-  </data>
-  <data name="MiyousheShop_GameFilter" xml:space="preserve">
-    <value>Categoría de artículos</value>
-  </data>
-  <data name="MiyousheShop_ResizeDetails" xml:space="preserve">
-    <value>Ajustar el ancho del panel de detalles del artículo</value>
-  </data>
-  <data name="MiyousheShop_SelectGoods" xml:space="preserve">
-    <value>Selecciona un artículo para ver sus detalles</value>
-  </data>
-  <data name="MiyousheShop_Notes" xml:space="preserve">
-    <value>Límites y detalles del canje</value>
-  </data>
-  <data name="MiyousheShop_OfficialGoods" xml:space="preserve">
-    <value>Ver en la tienda oficial</value>
-  </data>
-  <data name="MiyousheShop_OfficialHistory" xml:space="preserve">
-    <value>Ver historial oficial de canjes</value>
-  </data>
-  <data name="MiyousheShop_EmptyGoods" xml:space="preserve">
-    <value>No hay artículos en esta categoría.</value>
-  </data>
-  <data name="MiyousheShop_Price" xml:space="preserve">
-    <value>{0:N0} monedas Miyou</value>
-  </data>
-  <data name="MiyousheShop_CoinUnit" xml:space="preserve">
-    <value>Monedas Miyou</value>
-  </data>
-  <data name="MiyousheShop_Upcoming" xml:space="preserve">
-    <value>Próximamente</value>
-  </data>
-  <data name="MiyousheShop_Unlimited" xml:space="preserve">
-    <value>Existencias ilimitadas</value>
-  </data>
-  <data name="MiyousheShop_Stock" xml:space="preserve">
-    <value>{0:N0} disponibles</value>
-  </data>
-  <data name="MiyousheShop_SoldOut" xml:space="preserve">
-    <value>Agotado</value>
-  </data>
-  <data name="MiyousheShop_Unavailable" xml:space="preserve">
-    <value>No disponible</value>
-  </data>
-  <data name="MiyousheShop_BeijingTime" xml:space="preserve">
-    <value>{0:yyyy-MM-dd HH:mm:ss} (hora de Pekín)</value>
-  </data>
-  <data name="MiyousheShop_CatalogOpening" xml:space="preserve">
-    <value>Abre: {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_CatalogRestock" xml:space="preserve">
-    <value>Reposición: {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_StartTime" xml:space="preserve">
-    <value>Inicio del canje · hora de Pekín</value>
-  </data>
-  <data name="MiyousheShop_NextBatchTime" xml:space="preserve">
-    <value>Siguiente lote · hora de Pekín</value>
-  </data>
-  <data name="MiyousheShop_EndTime" xml:space="preserve">
-    <value>Fin del canje · hora de Pekín</value>
-  </data>
-  <data name="MiyousheShop_NextBatchQuantity" xml:space="preserve">
-    <value>{0:N0} artículos en el siguiente lote</value>
-  </data>
-  <data name="MiyousheShop_Countdown" xml:space="preserve">
-    <value>Faltan {0} d {1:00}:{2:00}:{3:00}</value>
-  </data>
-  <data name="MiyousheShop_Schedule" xml:space="preserve">
-    <value>Canjear al abrirse la venta</value>
-  </data>
-  <data name="MiyousheShop_Scheduled" xml:space="preserve">
-    <value>Plan de canje añadido</value>
-  </data>
-  <data name="MiyousheShop_Remove" xml:space="preserve">
-    <value>Quitar</value>
-  </data>
-  <data name="MiyousheShop_Notification" xml:space="preserve">
-    <value>Plan de canje de monedas Miyou</value>
-  </data>
-  <data name="MiyousheShop_LoadError" xml:space="preserve">
-    <value>No se pudieron cargar los artículos. Actualiza para intentarlo de nuevo.</value>
-  </data>
-  <data name="MiyousheShop_DetailError" xml:space="preserve">
-    <value>No se pudieron cargar los detalles del artículo. Actualiza para intentarlo de nuevo.</value>
-  </data>
-  <data name="MiyousheShop_OpenError" xml:space="preserve">
-    <value>No se pudo abrir la tienda oficial. Abre el Centro de canje en la app de Miyoushe.</value>
-  </data>
-  <data name="MiyousheShop_Plans" xml:space="preserve">
-    <value>Planes de canje</value>
-  </data>
-  <data name="MiyousheShop_BackToGoods" xml:space="preserve">
-    <value>Volver a artículos</value>
-  </data>
-  <data name="MiyousheShop_CommunityGame" xml:space="preserve">
-    <value>Sección de comunidad</value>
-  </data>
-  <data name="MiyousheShop_AllGoods" xml:space="preserve">
-    <value>Todos los artículos</value>
-  </data>
-  <data name="MiyousheShop_ExchangeNow" xml:space="preserve">
-    <value>Canjear ahora</value>
-  </data>
-  <data name="MiyousheShop_PlanHint" xml:space="preserve">
-    <value>Los planes programados envían la solicitud de 1 artículo cuando comienza la venta. Mantén Astra Launcher abierto o en la bandeja del sistema.</value>
-  </data>
-  <data name="MiyousheShop_EmptyPlans" xml:space="preserve">
-    <value>No hay planes de canje.</value>
-  </data>
-  <data name="MiyousheShop_PlanPending" xml:space="preserve">
-    <value>Programado</value>
-  </data>
-  <data name="MiyousheShop_PlanSubmitting" xml:space="preserve">
-    <value>Preparando envío</value>
-  </data>
-  <data name="MiyousheShop_PlanSucceeded" xml:space="preserve">
-    <value>Canjeado</value>
-  </data>
-  <data name="MiyousheShop_PlanFailed" xml:space="preserve">
-    <value>Canje no completado</value>
-  </data>
-  <data name="MiyousheShop_PlanVerification" xml:space="preserve">
-    <value>Requiere verificación manual</value>
-  </data>
-  <data name="MiyousheShop_PlanUnknown" xml:space="preserve">
-    <value>Resultado pendiente de confirmación; comprueba primero tu historial oficial de canjes</value>
-  </data>
-  <data name="MiyousheShop_PlanMissed" xml:space="preserve">
-    <value>Perdido</value>
-  </data>
-  <data name="MiyousheShop_PlanReviewed" xml:space="preserve">
-    <value>Revisado</value>
-  </data>
-  <data name="MiyousheShop_Target" xml:space="preserve">
-    <value>Canjear para</value>
-  </data>
-  <data name="MiyousheShop_Confirm" xml:space="preserve">
-    <value>Confirmar</value>
-  </data>
-  <data name="MiyousheShop_Cancel" xml:space="preserve">
-    <value>Cancelar</value>
-  </data>
-  <data name="MiyousheShop_ConfirmItem" xml:space="preserve">
-    <value>Artículo: {0} × 1
-Coste: {1}
-Cuenta: {2}</value>
-  </data>
-  <data name="MiyousheShop_ConfirmScheduled" xml:space="preserve">
-    <value>El canje se enviará automáticamente el {0:yyyy-MM-dd HH:mm:ss} (hora de Pekín).</value>
-  </data>
-  <data name="MiyousheShop_ConfirmImmediate" xml:space="preserve">
-    <value>Confirma para enviar este canje a Miyoushe.</value>
-  </data>
-  <data name="MiyousheShop_LoginRequired" xml:space="preserve">
-    <value>Selecciona una cuenta de Miyoushe de China continental con sesión iniciada o vuelve a iniciar sesión.</value>
-  </data>
-  <data name="MiyousheShop_Unsupported" xml:space="preserve">
-    <value>Este artículo debe canjearse en la tienda oficial de Miyoushe.</value>
-  </data>
-  <data name="MiyousheShop_NoTarget" xml:space="preserve">
-    <value>No se encontró el personaje vinculado ni la dirección de envío necesarios. Compruébalo en Miyoushe e inténtalo de nuevo.</value>
-  </data>
-  <data name="MiyousheShop_LimitReached" xml:space="preserve">
-    <value>Esta cuenta ya alcanzó el límite de canjes para este artículo.</value>
-  </data>
-  <data name="MiyousheShop_LimitReachedLabel" xml:space="preserve">
-    <value>Límite de canjes alcanzado</value>
-  </data>
-  <data name="MiyousheShop_RateLimited" xml:space="preserve">
-    <value>La tienda está limitando la frecuencia de solicitudes.</value>
-  </data>
-  <data name="MiyousheShop_ManualVerification" xml:space="preserve">
-    <value>Completa la verificación manual en la tienda oficial de Miyoushe.</value>
-  </data>
-  <data name="MiyousheShop_PrepareError" xml:space="preserve">
-    <value>No se pudo preparar la solicitud de canje. Comprueba tu sesión y la red.</value>
-  </data>
-  <data name="MiyousheShop_SaleChanged" xml:space="preserve">
-    <value>El estado del artículo o la hora de venta han cambiado. Actualiza para confirmarlo.</value>
-  </data>
-  <data name="MiyousheShop_Conflict" xml:space="preserve">
-    <value>El plan ya existe, la venta ya ha pasado o hay un canje pendiente de revisión.</value>
-  </data>
-  <data name="MiyousheShop_PlanError" xml:space="preserve">
-    <value>No se pudieron leer ni guardar los planes de canje.</value>
-  </data>
-  <data name="MiyousheShop_Resolve" xml:space="preserve">
-    <value>Marcar como revisado</value>
-  </data>
-  <data name="MiyousheShop_ResolveHint" xml:space="preserve">
-    <value>Comprueba primero tu historial oficial de canjes en Miyoushe y la deducción de monedas Miyou. Al confirmar se desbloquean futuros envíos para este artículo.</value>
-  </data>
-  <data name="MiyoushePendant_Open" xml:space="preserve">
-    <value>Cambiar marco de avatar</value>
-  </data>
-  <data name="MiyoushePendant_Hint" xml:space="preserve">
-    <value>Selecciona un marco de avatar para previsualizarlo. Los marcos que ya posees se pueden equipar directamente.</value>
-  </data>
-  <data name="MiyoushePendant_OwnedOnly" xml:space="preserve">
-    <value>Solo los que poseo</value>
-  </data>
-  <data name="MiyoushePendant_Select" xml:space="preserve">
-    <value>Selecciona un marco de avatar para previsualizar</value>
-  </data>
-  <data name="MiyoushePendant_Equip" xml:space="preserve">
-    <value>Usar este marco</value>
-  </data>
-  <data name="MiyoushePendant_Equipped" xml:space="preserve">
-    <value>En uso</value>
-  </data>
-  <data name="MiyoushePendant_Remove" xml:space="preserve">
-    <value>Quitar marco de avatar</value>
-  </data>
-  <data name="MiyoushePendant_Author" xml:space="preserve">
-    <value>Autor: {0}</value>
-  </data>
-  <data name="MiyoushePendant_Remain" xml:space="preserve">
-    <value>Quedan {0} d {1} h</value>
-  </data>
-  <data name="MiyoushePendant_Expired" xml:space="preserve">
-    <value>Caducado</value>
-  </data>
-  <data name="MiyoushePendant_NotOwned" xml:space="preserve">
-    <value>No obtenido</value>
-  </data>
-  <data name="MiyoushePendant_Updated" xml:space="preserve">
-    <value>Marco de avatar actualizado</value>
-  </data>
-  <data name="MiyoushePendant_Removed" xml:space="preserve">
-    <value>Se quitó el marco de avatar</value>
-  </data>
-  <data name="MiyoushePendant_LoginRequired" xml:space="preserve">
-    <value>Selecciona primero una cuenta de Miyoushe con sesión iniciada</value>
-  </data>
-  <data name="MiyoushePendant_LoadError" xml:space="preserve">
-    <value>Error al cargar los marcos de avatar. Inténtalo de nuevo más tarde.</value>
-  </data>
-  <data name="MiyoushePendant_UpdateError" xml:space="preserve">
-    <value>Error al cambiar el marco de avatar. Inténtalo de nuevo más tarde.</value>
-  </data>
-  <data name="MiyoushePendant_Empty" xml:space="preserve">
-    <value>No hay marcos de avatar disponibles.</value>
   </data>
   <data name="Settings_SslCheck_Title" xml:space="preserve">
     <value>Verificación de certificados SSL</value>
@@ -11408,12 +9068,6 @@ Cuenta: {2}</value>
   </data>
   <data name="SslCheck_DialogTitle" xml:space="preserve">
     <value>Resultados de verificación SSL</value>
-  </data>
-  <data name="SslCheck_CheckingInitial" xml:space="preserve">
-    <value>Agrupando direcciones HTTPS por dominio...</value>
-  </data>
-  <data name="SslCheck_CheckingProgress" xml:space="preserve">
-    <value>Resolviendo y verificando dominios únicos ({0}/{1}): {2}</value>
   </data>
   <data name="SslCheck_NoEndpoints" xml:space="preserve">
     <value>No se detectó ningún dominio HTTPS válido.</value>
@@ -11611,9 +9265,6 @@ Error al cargar la biografía.</value>
   </data>
   <data name="Account_InvalidLoginRelogin" xml:space="preserve">
     <value>Información de inicio de sesión no válida. Vuelve a iniciar sesión en tu cuenta de comunidad.</value>
-  </data>
-  <data name="Account_MissingHoyolabUidCookie" xml:space="preserve">
-    <value>Falta el UID de HoYoLAB en la Cookie</value>
   </data>
   <data name="Account_Removed" xml:space="preserve">
     <value>Se ha eliminado la cuenta de comunidad.</value>
@@ -11892,12 +9543,6 @@ Se conservará todo tu progreso actual (los logros completados no se perderán).
   <data name="Cache_EmptyDownloadedFile" xml:space="preserve">
     <value>El archivo en caché descargado está vacío.</value>
   </data>
-  <data name="Checkin_Game_hk4e_cn" xml:space="preserve">
-    <value>Genshin Impact</value>
-  </data>
-  <data name="CheckinCalendar_MonthTitle_Format" xml:space="preserve">
-    <value>Calendario de recompensas · Mes {0}</value>
-  </data>
   <data name="CloudCredential_AddUidCapturedTitle_Format" xml:space="preserve">
     <value>Añadir credenciales de juego en la nube - {0} (capturadas)</value>
   </data>
@@ -11933,18 +9578,6 @@ Se conservará todo tu progreso actual (los logros completados no se perderán).
   </data>
   <data name="Common_Warning" xml:space="preserve">
     <value>Advertencia</value>
-  </data>
-  <data name="CommunityPage_AccountNickname_Format" xml:space="preserve">
-    <value>Apodo de cuenta: {0}</value>
-  </data>
-  <data name="CommunityPage_WelcomeDesc" xml:space="preserve">
-    <value>Este foro fue cofundado por CodeCubist y Vanilla, con Astra Launcher como plataforma.
-
-A diferencia de los canales de QQ o Miyoushe, no pretende sustituirlos: su objetivo es facilitar que los jugadores compartan contenido y resuelvan dudas más rápido. Puedes publicar contenido sobre el juego, consultar cualquier duda sobre el programa o compartir tu día a día siempre que respetes las normas de la comunidad.
-
-También publicamos aquí avisos de actualizaciones del software y puedes hablar directamente con los desarrolladores.
-
-De momento el sitio está en fase de pruebas; si funciona bien, realizaremos un lanzamiento formal tras rehacerlo.</value>
   </data>
   <data name="ControlPanel_SecurityTipTitle" xml:space="preserve">
     <value>Aviso de seguridad</value>
@@ -12389,9 +10022,6 @@ Los usuarios del servidor global pueden importar registros mediante «Obtener po
   <data name="HighCpuUsage_SampleUsage_Format" xml:space="preserve">
     <value>Último uso de CPU muestreado: ~{0:F1}%</value>
   </data>
-  <data name="HoyolabCheckin_Title" xml:space="preserve">
-    <value>Check-in automático de HoYoLAB</value>
-  </data>
   <data name="Inventory_ApiRequestFailed" xml:space="preserve">
     <value>Error al solicitar la API del inventario. Comprueba el estado de sesión y autorización de este personaje.</value>
   </data>
@@ -12406,9 +10036,6 @@ Los usuarios del servidor global pueden importar registros mediante «Obtener po
   </data>
   <data name="Inventory_LoginRequired" xml:space="preserve">
     <value>Inicia sesión primero en una cuenta de Miyoushe</value>
-  </data>
-  <data name="Inventory_RequestingMiyoushe" xml:space="preserve">
-    <value>Consultando Miyoushe...</value>
   </data>
   <data name="Inventory_SyncFailed_Format" xml:space="preserve">
     <value>Error de sincronización: {0}</value>
@@ -12527,12 +10154,6 @@ Los usuarios del servidor global pueden importar registros mediante «Obtener po
   <data name="LoginQR_ScanRejected" xml:space="preserve">
     <value>Solicitud de escaneo rechazada</value>
   </data>
-  <data name="LoginQR_ScanWithMiyoushe" xml:space="preserve">
-    <value>Escanea el código QR con la app de Miyoushe</value>
-  </data>
-  <data name="LoginQR_ScanWithMiyousheOrGame" xml:space="preserve">
-    <value>Escanea el código QR con Miyoushe o dentro del juego</value>
-  </data>
   <data name="LoginQR_SendCaptchaException_Format" xml:space="preserve">
     <value>Excepción al enviar: {0}</value>
   </data>
@@ -12559,63 +10180,6 @@ Los usuarios del servidor global pueden importar registros mediante «Obtener po
   </data>
   <data name="MapPage_TopMostOn" xml:space="preserve">
     <value>Siempre visible (Activado)</value>
-  </data>
-  <data name="Miyoushe_CommentLengthLimit" xml:space="preserve">
-    <value>El comentario debe tener entre 1 y 1000 caracteres</value>
-  </data>
-  <data name="Miyoushe_DeviceIdentityIncomplete" xml:space="preserve">
-    <value>La identidad del dispositivo de la cuenta de Miyoushe está incompleta</value>
-  </data>
-  <data name="Miyoushe_InteractiveFallback" xml:space="preserve">
-    <value>[Contenido interactivo: ver en la publicación original]</value>
-  </data>
-  <data name="Miyoushe_InvalidId" xml:space="preserve">
-    <value>ID de Miyoushe no válido</value>
-  </data>
-  <data name="Miyoushe_LibraryLoadFailedIO" xml:space="preserve">
-    <value>Error al leer el archivo local de favoritos (archivo original conservado); repáralo y vuelve a abrir la ventana</value>
-  </data>
-  <data name="Miyoushe_LoginCnAccountFirst" xml:space="preserve">
-    <value>Inicia sesión primero en una cuenta de Miyoushe de China continental en Ajustes de cuenta y luego selecciónala</value>
-  </data>
-  <data name="Miyoushe_NoPendingVerify" xml:space="preserve">
-    <value>No hay verificaciones pendientes</value>
-  </data>
-  <data name="Miyoushe_PostUnavailable" xml:space="preserve">
-    <value>Contenido de la publicación no disponible</value>
-  </data>
-  <data name="Miyoushe_RateLimitedManual" xml:space="preserve">
-    <value>Límite de frecuencia alcanzado; reinténtalo manualmente más tarde</value>
-  </data>
-  <data name="Miyoushe_RateLimitedWait_Format" xml:space="preserve">
-    <value>Límite de frecuencia alcanzado; espera {0} segundo(s) antes de reintentar</value>
-  </data>
-  <data name="Miyoushe_ReloginRequired" xml:space="preserve">
-    <value>Vuelve a iniciar sesión en tu cuenta de Miyoushe</value>
-  </data>
-  <data name="Miyoushe_ResponseTooLarge" xml:space="preserve">
-    <value>El tamaño de la respuesta es demasiado grande</value>
-  </data>
-  <data name="Miyoushe_SecurityVerifyRequired" xml:space="preserve">
-    <value>Miyoushe requiere completar una verificación de seguridad</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertainIO" xml:space="preserve">
-    <value>No se pudo confirmar si se envió el comentario; comprueba primero la publicación original para evitar respuestas duplicadas</value>
-  </data>
-  <data name="Miyoushe_UnrecognizedResponse" xml:space="preserve">
-    <value>Miyoushe devolvió una respuesta irreconocible</value>
-  </data>
-  <data name="Miyoushe_VerifyFailedRetry" xml:space="preserve">
-    <value>La verificación no tuvo éxito; inténtalo de nuevo</value>
-  </data>
-  <data name="Miyoushe_VerifyNoCaptchaProvided" xml:space="preserve">
-    <value>El servicio no proporcionó un CAPTCHA válido; completa la verificación en la página oficial de Miyoushe</value>
-  </data>
-  <data name="Miyoushe_VerifyParamsIncomplete" xml:space="preserve">
-    <value>Parámetros de verificación incompletos; completa la verificación en la página oficial de Miyoushe</value>
-  </data>
-  <data name="Miyoushe_VoteInteractiveFallback" xml:space="preserve">
-    <value>[Encuesta: participa en la publicación original]</value>
   </data>
   <data name="ModTrust_AdminRequiredInstall" xml:space="preserve">
     <value>Se requieren privilegios de administrador para instalar el certificado</value>
@@ -12757,9 +10321,6 @@ Los usuarios del servidor global pueden importar registros mediante «Obtener po
   </data>
   <data name="ModTrust_Policy_AnyEku" xml:space="preserve">
     <value>El certificado incluye anyExtendedKeyUsage</value>
-  </data>
-  <data name="ModTrust_Policy_CabForumOid_Format" xml:space="preserve">
-    <value>El certificado incluye un OID de directiva CA/Browser Forum ({0}, incluye directivas EV)</value>
   </data>
   <data name="ModTrust_Policy_IsCa" xml:space="preserve">
     <value>El certificado del firmante es un certificado de CA</value>
@@ -12946,9 +10507,6 @@ Los usuarios del servidor global pueden importar registros mediante «Obtener po
   </data>
   <data name="ServiceOverview_Title" xml:space="preserve">
     <value>Resumen de estado de servicios</value>
-  </data>
-  <data name="Settings_CloudCheckinNoteDesc" xml:space="preserve">
-    <value>El check-in del juego en la nube requiere añadir credenciales de juego en la nube a la cuenta correspondiente; de lo contrario se omitirá.</value>
   </data>
   <data name="Settings_CpuWarningDisabledDesc" xml:space="preserve">
     <value>Al desactivarlo, el launcher dejará de avisarte durante un uso elevado prolongado de CPU. Si notas tirones, calentamiento o consumo excesivo de batería, presta atención e informa del problema.</value>

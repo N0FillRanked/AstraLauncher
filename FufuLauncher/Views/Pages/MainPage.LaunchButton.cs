@@ -69,32 +69,11 @@ public sealed partial class MainPage
         storyboard.Begin();
     }
 
-    private void Copyright_PointerEntered(object sender, PointerRoutedEventArgs e)
-    {
-        AnimateCopyrightOpacity(0.8);
-    }
 
-    private void Copyright_PointerExited(object sender, PointerRoutedEventArgs e)
-    {
-        AnimateCopyrightOpacity(0.05);
-    }
 
-    private void AnimateCopyrightOpacity(double toOpacity)
-    {
-        var storyboard = new Storyboard();
-        var animation = new DoubleAnimation
-        {
-            To = toOpacity,
-            Duration = new Duration(TimeSpan.FromMilliseconds(300)),
-            EnableDependentAnimation = true
-        };
 
-        Storyboard.SetTarget(animation, CopyrightText);
-        Storyboard.SetTargetProperty(animation, "Opacity");
 
-        storyboard.Children.Add(animation);
-        storyboard.Begin();
-    }
+
 
     private void ScreenshotButton_PointerEntered(object sender, PointerRoutedEventArgs e)
     {

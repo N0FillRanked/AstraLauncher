@@ -61,13 +61,6 @@ public static class TrustCertCli
                     break;
                 }
 
-                case "sync":
-                {
-                    var url = GetOption(args, "--url");
-                    result = service.SyncFromEndpointAsync(url).GetAwaiter().GetResult();
-                    break;
-                }
-
                 default:
                     result = new TrustOperationResult { Ok = false, Message = string.Format("ModTrust_UnknownAction_Format".GetLocalized(), action) };
                     break;
@@ -109,7 +102,6 @@ public static class TrustCertCli
         builder.AppendLine($"Revoked entries      : {status.RevokedCount}");
         builder.AppendLine($"Installed (user)     : {status.InstalledForCurrentUser}");
         builder.AppendLine($"Installed (machine)  : {status.InstalledForLocalMachine}");
-        builder.AppendLine($"Sync endpoint        : {status.SyncEndpoint}");
         builder.AppendLine($"Trust mode           : {ModTrustGate.ReadMode()}");
         builder.AppendLine($"Trust policy file    : {ModTrustGate.PolicyFilePath}");
         builder.AppendLine();

@@ -37,7 +37,7 @@ public sealed class LocalEditionTests
         var window = XDocument.Load(Path.Combine(Project, "MainWindow.xaml"));
         var tags = window.Descendants().Where(e => e.Name.LocalName == "NavigationViewItem")
             .Select(e => ((string?)e.Attribute("Tag"))?.Split('.').Last()).ToArray();
-        Assert.Equal(new[] { "MainViewModel", "PluginSettingsViewModel", "PluginViewModel", "SettingsViewModel" }, tags);
+        Assert.Equal(new[] { "MainViewModel", "PlayTimeStatistics", "PluginSettingsViewModel", "PluginViewModel", "SettingsViewModel" }, tags);
     }
 
     [Fact]

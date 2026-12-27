@@ -36,41 +36,13 @@
                                Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
                 </StackPanel>
 
-                <Grid Grid.Column="1">
-                    <Grid.RowDefinitions>
-                        <RowDefinition Height="Auto" />
-                        <RowDefinition Height="*" />
-                    </Grid.RowDefinitions>
-
-                    <TextBlock Grid.Row="0" Text="{helpers:Loc Key=AboutPage_Contributors}"
-                               Style="{ThemeResource SubtitleTextBlockStyle}" HorizontalAlignment="Left"
-                               Margin="0,0,0,16" />
-                    <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
-                        <Grid>
-                            <ProgressRing x:Name="ContributorsLoadingRing" Width="40" Height="40"
-                                          HorizontalAlignment="Center" VerticalAlignment="Center" />
-                            <StackPanel x:Name="ContributorsErrorPanel" Orientation="Vertical" Spacing="8"
-                                        HorizontalAlignment="Center" VerticalAlignment="Center" Visibility="Collapsed">
-                                <FontIcon FontFamily="{StaticResource FluentIconsFont}" Glyph="&#xF3F1;" FontSize="40"
-                                          Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
-                                <TextBlock x:Name="ContributorsErrorText" Text="{helpers:Loc Key=AboutPage_LoadFailed}"
-                                           FontSize="14" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
-                            </StackPanel>
-                            <StackPanel x:Name="ContributorsContentPanel" HorizontalAlignment="Center"
-                                        Visibility="Collapsed" Padding="0,0,20,0">
-                                <Grid x:Name="ContributorsContainer" />
-                            </StackPanel>
-                        </Grid>
-                    </ScrollViewer>
-                </Grid>
+                <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="10">
+                    <TextBlock FontSize="20" Text="Astra Launcher" />
+                    <TextBlock Text="N0FillRanked · Codex" />
+                    <TextBlock Text="FufuLauncher · CodeCubist" />
+                    <TextBlock Text="MIT License" />
+                </StackPanel>
             </Grid>
-
-            <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" Spacing="24"
-                        Margin="0,16,0,0">
-                <HyperlinkButton Content="{helpers:Loc Key=AboutPage_ReportIssue}"
-                                 NavigateUri="{x:Bind constants:ApiEndpoints.ToUri(constants:ApiEndpoints.GithubIssuesUrl)}" />
-                <HyperlinkButton Content="{helpers:Loc Key=AboutPage_ContactAuthor}" Click="ContactAuthor_Click" />
-            </StackPanel>
         </Grid>
     </Grid>
 </Page>

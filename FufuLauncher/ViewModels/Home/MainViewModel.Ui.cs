@@ -26,7 +26,6 @@ public partial class MainViewModel
     [ObservableProperty] private Visibility _widgetPlayerRoleVisibility = Visibility.Visible;
     [ObservableProperty] private Visibility _widgetDailyNoteWindowVisibility = Visibility.Visible;
     [ObservableProperty] private Visibility _widgetVideoVisibility = Visibility.Visible;
-    [ObservableProperty] private Visibility _widgetBBSVisibility = Visibility.Visible;
 
     [ObservableProperty] private Brush _panelBackgroundBrush;
     [ObservableProperty] private double _infoCardHeight = 285;
@@ -111,92 +110,10 @@ public partial class MainViewModel
         }
     }
 
-    private async Task LoadCardVisibilityAsync()
-    {
-        var hideNewsCardJson = await _localSettingsService.ReadSettingAsync("IsHideGameNewsCardEnabled");
-        bool isNewsCardHidden = hideNewsCardJson != null && Convert.ToBoolean(hideNewsCardJson);
-        GameNewsCardVisibility = isNewsCardHidden ? Visibility.Collapsed : Visibility.Visible;
 
-        var hideCheckinCardJson = await _localSettingsService.ReadSettingAsync("IsHideCheckinCardEnabled");
-        bool isCheckinCardHidden = hideCheckinCardJson != null && Convert.ToBoolean(hideCheckinCardJson);
-        CheckinCardVisibility = isCheckinCardHidden ? Visibility.Collapsed : Visibility.Visible;
-
-        var hideDailyNoteCardJson = await _localSettingsService.ReadSettingAsync("IsHideDailyNoteCardEnabled");
-        bool isDailyNoteCardHidden = hideDailyNoteCardJson == null || Convert.ToBoolean(hideDailyNoteCardJson);
-        DailyNoteCardVisibility = isDailyNoteCardHidden ? Visibility.Collapsed : Visibility.Visible;
-
-        int activeCount = 0;
-
-        var showResinJson = await _localSettingsService.ReadSettingAsync("ShowDailyNoteResin");
-        bool showResin = showResinJson == null || Convert.ToBoolean(showResinJson);
-        if (showResin) activeCount++;
-        ShowResin = showResin ? Visibility.Visible : Visibility.Collapsed;
-
-        var showDailyTasksJson = await _localSettingsService.ReadSettingAsync("ShowDailyNoteDailyTasks");
-        bool showDailyTasks = (showDailyTasksJson == null || Convert.ToBoolean(showDailyTasksJson)) && activeCount < 3;
-        if (showDailyTasks) activeCount++;
-        ShowDailyTasks = showDailyTasks ? Visibility.Visible : Visibility.Collapsed;
-
-        var showHomeCoinJson = await _localSettingsService.ReadSettingAsync("ShowDailyNoteHomeCoin");
-        bool showHomeCoin = (showHomeCoinJson == null || Convert.ToBoolean(showHomeCoinJson)) && activeCount < 3;
-        if (showHomeCoin) activeCount++;
-        ShowHomeCoin = showHomeCoin ? Visibility.Visible : Visibility.Collapsed;
-
-        var showExpeditionsJson = await _localSettingsService.ReadSettingAsync("ShowDailyNoteExpeditions");
-        bool showExpeditions =
-            (showExpeditionsJson == null || Convert.ToBoolean(showExpeditionsJson)) && activeCount < 3;
-        if (showExpeditions) activeCount++;
-        ShowExpeditions = showExpeditions ? Visibility.Visible : Visibility.Collapsed;
-
-        var showTransformerJson = await _localSettingsService.ReadSettingAsync("ShowDailyNoteTransformer");
-        bool showTransformer =
-            (showTransformerJson == null || Convert.ToBoolean(showTransformerJson)) && activeCount < 3;
-        ShowTransformer = showTransformer ? Visibility.Visible : Visibility.Collapsed;
-
-        var showPresetCardJson = await _localSettingsService.ReadSettingAsync("IsShowPresetCardEnabled");
-        bool isShowPresetCard = showPresetCardJson != null && Convert.ToBoolean(showPresetCardJson);
-        PresetCardVisibility = isShowPresetCard ? Visibility.Visible : Visibility.Collapsed;
-
-        var isShowWidgetCardJson = await _localSettingsService.ReadSettingAsync("IsShowWidgetCardEnabled");
-        bool isShowWidgetCard = isShowWidgetCardJson != null && Convert.ToBoolean(isShowWidgetCardJson);
-        WidgetCardVisibility = isShowWidgetCard ? Visibility.Visible : Visibility.Collapsed;
-
-        var showWidgetAchievementJson = await _localSettingsService.ReadSettingAsync("ShowWidgetAchievement");
-        WidgetAchievementVisibility =
-            (showWidgetAchievementJson == null || Convert.ToBoolean(showWidgetAchievementJson))
-                ? Visibility.Visible
-                : Visibility.Collapsed;
-
-        var showWidgetInventoryJson = await _localSettingsService.ReadSettingAsync("ShowWidgetInventory");
-        WidgetInventoryVisibility = (showWidgetInventoryJson == null || Convert.ToBoolean(showWidgetInventoryJson))
-            ? Visibility.Visible
-            : Visibility.Collapsed;
-
-        var showWidgetPlayerRoleJson = await _localSettingsService.ReadSettingAsync("ShowWidgetPlayerRole");
-        WidgetPlayerRoleVisibility = (showWidgetPlayerRoleJson == null || Convert.ToBoolean(showWidgetPlayerRoleJson))
-            ? Visibility.Visible
-            : Visibility.Collapsed;
-
-        var showWidgetDailyNoteWindowJson = await _localSettingsService.ReadSettingAsync("ShowWidgetDailyNoteWindow");
-        WidgetDailyNoteWindowVisibility =
-            (showWidgetDailyNoteWindowJson == null || Convert.ToBoolean(showWidgetDailyNoteWindowJson))
-                ? Visibility.Visible
-                : Visibility.Collapsed;
-
-        var showWidgetVideoJson = await _localSettingsService.ReadSettingAsync("ShowWidgetVideo");
-        WidgetVideoVisibility = (showWidgetVideoJson == null || Convert.ToBoolean(showWidgetVideoJson))
-            ? Visibility.Visible
-            : Visibility.Collapsed;
-
-        var showWidgetBBSJson = await _localSettingsService.ReadSettingAsync("ShowWidgetBBS");
-        WidgetBBSVisibility = (showWidgetBBSJson == null || Convert.ToBoolean(showWidgetBBSJson))
-            ? Visibility.Visible
-            : Visibility.Collapsed;
-    }
 
     private async Task LoadUserPreferencesAsync()
     {
-        await LoadCardVisibilityAsync();
         var pref = await _localSettingsService.ReadSettingAsync("PreferVideoBackground");
         if (pref != null)
         {

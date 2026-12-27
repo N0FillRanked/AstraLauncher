@@ -1,0 +1,78 @@
+<UserControl
+    x:Class="FufuLauncher.Controls.NewYearGreeting"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,44,0,0"
+    IsHitTestVisible="False" IsTabStop="False">
+    <Grid x:Name="Card" Width="354" Height="92">
+        <Grid.Resources>
+            <Storyboard x:Key="Celebrate">
+                <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Card" Storyboard.TargetProperty="Opacity">
+                    <LinearDoubleKeyFrame KeyTime="0:0:0" Value="0"/>
+                    <LinearDoubleKeyFrame KeyTime="0:0:0.4" Value="1"/>
+                    <LinearDoubleKeyFrame KeyTime="0:0:5.4" Value="1"/>
+                    <LinearDoubleKeyFrame KeyTime="0:0:6" Value="0"/>
+                </DoubleAnimationUsingKeyFrames>
+                <DoubleAnimation Storyboard.TargetName="Arrival" Storyboard.TargetProperty="Y"
+                                 From="-16" To="0" Duration="0:0:0.65">
+                    <DoubleAnimation.EasingFunction><CubicEase EasingMode="EaseOut"/></DoubleAnimation.EasingFunction>
+                </DoubleAnimation>
+                <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Blossom" Storyboard.TargetProperty="Opacity">
+                    <LinearDoubleKeyFrame KeyTime="0:0:0.2" Value="0"/>
+                    <LinearDoubleKeyFrame KeyTime="0:0:0.75" Value="1"/>
+                    <LinearDoubleKeyFrame KeyTime="0:0:2.1" Value="0.5"/>
+                    <LinearDoubleKeyFrame KeyTime="0:0:3.4" Value="1"/>
+                    <LinearDoubleKeyFrame KeyTime="0:0:5.4" Value="0.68"/>
+                </DoubleAnimationUsingKeyFrames>
+                <DoubleAnimation Storyboard.TargetName="Petals" Storyboard.TargetProperty="Angle"
+                                 From="72" To="0" Duration="0:0:3.4">
+                    <DoubleAnimation.EasingFunction><CubicEase EasingMode="EaseOut"/></DoubleAnimation.EasingFunction>
+                </DoubleAnimation>
+                <DoubleAnimation Storyboard.TargetName="Orbit" Storyboard.TargetProperty="Angle"
+                                 From="-28" To="36" Duration="0:0:6"/>
+            </Storyboard>
+        </Grid.Resources>
+        <Grid.RenderTransform><TranslateTransform x:Name="Arrival"/></Grid.RenderTransform>
+        <Border CornerRadius="26" BorderThickness="1" BorderBrush="#69FBCFE4">
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0.85">
+                    <GradientStop Color="#F84D2F49" Offset="0"/>
+                    <GradientStop Color="#F3261D3C" Offset="0.5"/>
+                    <GradientStop Color="#F43A2D53" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.Background>
+        </Border>
+        <Canvas Width="354" Height="92">
+            <Canvas x:Name="Blossom" Canvas.Left="52" Canvas.Top="46">
+                <Canvas.RenderTransform><RotateTransform x:Name="Petals"/></Canvas.RenderTransform>
+                <Path Stroke="#FFE4B6" StrokeThickness="1.6" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+                      Data="M0 -12 V-24 M0 12 V24 M-12 0 H-24 M12 0 H24
+                            M-8 -8 L-20 -20 M8 8 L20 20 M8 -8 L20 -20 M-8 8 L-20 20"/>
+                <Path Stroke="#FFB6D3" StrokeThickness="2.4" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+                      Data="M-6 -14 L-9 -21 M6 -14 L9 -21 M-6 14 L-9 21 M6 14 L9 21
+                            M-14 -6 L-21 -9 M14 -6 L21 -9 M-14 6 L-21 9 M14 6 L21 9"/>
+                <Path Fill="#FFF3DF" Data="M0 -9 Q0 0 9 0 Q0 0 0 9 Q0 0 -9 0 Q0 0 0 -9Z"/>
+            </Canvas>
+            <Canvas Canvas.Left="302" Canvas.Top="46">
+                <Canvas.RenderTransform><RotateTransform x:Name="Orbit"/></Canvas.RenderTransform>
+                <Path Stroke="#E1C7FF" StrokeThickness="1.5" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+                      Data="M0 -13 V-25 M0 13 V25 M-13 0 H-25 M13 0 H25
+                            M-9 -9 L-16 -16 M9 9 L16 16 M9 -9 L16 -16 M-9 9 L-16 16"/>
+                <Path Stroke="#FFD0DB" StrokeThickness="3" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+                      Data="M-10 -23 l-1 -2 M10 -23 l1 -2 M-10 23 l-1 2 M10 23 l1 2
+                            M-23 -10 l-2 -1 M23 -10 l2 -1 M-23 10 l-2 1 M23 10 l2 1"/>
+                <Path Fill="#FFDFB8" Data="M0 -10 Q0 0 10 0 Q0 0 0 10 Q0 0 -10 0 Q0 0 0 -10Z"/>
+            </Canvas>
+            <Path Fill="#FFF0D9" Data="M93 16 Q93 22 99 22 Q93 22 93 28 Q93 22 87 22 Q93 22 93 16Z
+                                        M266 56 Q266 63 273 63 Q266 63 266 70 Q266 63 259 63 Q266 63 266 56Z"/>
+            <Path Stroke="#E5C9FF" StrokeThickness="3" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+                  Data="M90 62 h0.1 M102 74 h0.1 M263 31 h0.1 M250 17 h0.1"/>
+        </Canvas>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="3">
+            <TextBlock x:Name="Occasion" TextAlignment="Center" FontSize="13" FontWeight="SemiBold"
+                       Foreground="#FFDBB3" CharacterSpacing="145"/>
+            <TextBlock Text="新年快乐" TextAlignment="Center" FontSize="29" FontWeight="SemiBold"
+                       CharacterSpacing="160" Foreground="#FFF1F7"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

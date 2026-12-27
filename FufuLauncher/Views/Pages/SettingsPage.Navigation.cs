@@ -122,26 +122,7 @@ public sealed partial class SettingsPage
         element.StartBringIntoView(bringIntoViewOptions);
     }
 
-    public async Task NavigateToCheckinSettingsAsync()
-    {
-        await ViewModel.RequestSectionAsync(SettingsSectionIds.Checkin);
 
-        var checkinNavItem = SettingsNavigationView.MenuItems
-            .OfType<NavigationViewItem>()
-            .FirstOrDefault(item => item.Tag?.ToString() == "CheckinSettingsItem");
-
-        if (checkinNavItem != null)
-        {
-            SettingsNavigationView.SelectedItem = checkinNavItem;
-        }
-
-        await Task.Delay(120);
-
-        if (CheckinSettingsItem != null)
-        {
-            BringElementIntoView(CheckinSettingsItem);
-        }
-    }
 
     public async Task NavigateToNotificationPositionAsync()
     {

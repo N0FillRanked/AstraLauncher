@@ -10,7 +10,6 @@ public partial class GameLauncherService
     private const string UseInjectionKey = "UseInjection";
     public const string CustomLaunchParametersKey = "CustomLaunchParameters";
     public const string IsCustomLaunchParametersEnabledKey = "IsCustomLaunchParametersEnabled";
-    private const string UsingHoyolabAccountKey = "UsingHoyolabAccount";
     public const string GenshinHDRConfigKey = "IsGenshinHDRForcedEnabled";
 
     public bool IsGamePathSelected()
@@ -97,18 +96,9 @@ public partial class GameLauncherService
             $"[LaunchService] Saved custom parameter enabled state: {enabled}");
     }
 
-    public async Task<bool> GetUsingHoyolabAccountAsync()
-    {
-        var obj = await _localSettingsService.ReadSettingAsync(UsingHoyolabAccountKey);
-        return obj != null && Convert.ToBoolean(obj);
-    }
 
-    public async Task SetUsingHoyolabAccountAsync(bool value)
-    {
-        await _localSettingsService.SaveSettingAsync(UsingHoyolabAccountKey, value);
-        DebugLog.Info("GameLauncherService.Configuration",
-            $"[LaunchService] Saved Miyoushe account launch option: {value}");
-    }
+
+
 
     private async Task ApplyGenshinHDRConfigAsync(LaunchFlowLog logBuilder)
     {

@@ -100,7 +100,6 @@ public sealed partial class MainWindow
 
         _slideshowTimer?.Stop();
 
-        _networkMonitorService.Stop();
         _messageDismissTimer.Stop();
 
 

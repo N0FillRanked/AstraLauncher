@@ -13,7 +13,6 @@ using FufuLauncher.Messages;
 using FufuLauncher.Models;
 using FufuLauncher.Services;
 using FufuLauncher.Services.Background;
-using FufuLauncher.Services.MiHoYo.DailyNote;
 using Microsoft.UI.Dispatching;
 using FufuLauncher.Helpers;
 
@@ -23,15 +22,11 @@ namespace FufuLauncher.ViewModels
     {
         #region 服务字段
 
-        private readonly IHoyoverseContentService _contentService;
         private readonly IBackgroundRenderer _backgroundRenderer;
         private readonly IDevBuildDetectionService _devBuildDetectionService;
         private readonly ILocalSettingsService _localSettingsService;
-        private readonly IHoyoverseCheckinService _checkinService;
-        private readonly IUnifiedCheckinService _unifiedCheckinService;
         private readonly IGameLauncherService _gameLauncherService;
         private readonly INotificationService _notificationService;
-        private readonly DailyNoteCardService _dailyNoteCardService;
         private readonly GameSessionService _gameSessionService;
         private readonly DispatcherQueue _dispatcherQueue;
 
@@ -40,29 +35,20 @@ namespace FufuLauncher.ViewModels
         #region 构造函数与消息订阅
 
         public MainViewModel(
-            IHoyoverseBackgroundService backgroundService,
-            IHoyoverseContentService contentService,
             IBackgroundRenderer backgroundRenderer,
             IDevBuildDetectionService devBuildDetectionService,
             ILocalSettingsService localSettingsService,
-            IHoyoverseCheckinService checkinService,
-            IUnifiedCheckinService unifiedCheckinService,
             IGameLauncherService gameLauncherService,
             ILauncherService launcherService,
             INavigationService navigationService,
             INotificationService notificationService,
-            DailyNoteCardService dailyNoteCardService,
             GameSessionService gameSessionService)
         {
-            _contentService = contentService;
             _backgroundRenderer = backgroundRenderer;
             _devBuildDetectionService = devBuildDetectionService;
             _localSettingsService = localSettingsService;
-            _checkinService = checkinService;
-            _unifiedCheckinService = unifiedCheckinService;
             _gameLauncherService = gameLauncherService;
             _notificationService = notificationService;
-            _dailyNoteCardService = dailyNoteCardService;
             _gameSessionService = gameSessionService;
             _dispatcherQueue = App.MainWindow.DispatcherQueue;
 
@@ -71,27 +57,15 @@ namespace FufuLauncher.ViewModels
                 await LoadTextStylesAsync();
             });
 
-            WeakReferenceMessenger.Default.Register<CardVisibilityChangedMessage>(this, async (r, m) =>
-            {
-                await LoadCardVisibilityAsync();
-            });
-
-
-            _bannerTimer = _dispatcherQueue.CreateTimer();
-            _bannerTimer.Interval = TimeSpan.FromSeconds(5);
-            _bannerTimer.Tick += (s, e) => RotateBanner();
-
             LoadBackgroundCommand = new AsyncRelayCommand(LoadBackgroundAsync);
             TogglePanelCommand = new RelayCommand(() => IsPanelExpanded = !IsPanelExpanded);
             ToggleInfoCardCommand = new RelayCommand(ToggleInfoCard);
             ToggleBackgroundTypeCommand = new RelayCommand(ToggleBackgroundType);
-            ExecuteCheckinCommand = new AsyncRelayCommand(ExecuteCheckinAsync);
             LaunchGameCommand =
                 new AsyncRelayCommand(() => LaunchGameAsync(false), AsyncRelayCommandOptions.AllowConcurrentExecutions);
             HomeGameCommand =
                 new AsyncRelayCommand(() => LaunchGameAsync(true), AsyncRelayCommandOptions.AllowConcurrentExecutions);
             OpenScreenshotFolderCommand = new AsyncRelayCommand(OpenScreenshotFolderAsync);
-            SelectSpecificBackgroundCommand = new AsyncRelayCommand<BackgroundUrlInfo>(SelectSpecificBackgroundAsync);
 
             OpenPresetManagerCommand = new AsyncRelayCommand(OpenPresetManagerAsync);
             QuickSwitchPresetCommand = new RelayCommand<PresetModel>(QuickSwitchPreset);
@@ -165,7 +139,7 @@ namespace FufuLauncher.ViewModels
         {
             DebugLog.Info("MainViewModel", "[MainViewModel] Page returned, refreshing server config...");
 
-            await RefreshSettingsAsync();
+            _cachedProcessNames = null;
             await LoadUserPreferencesAsync();
 
             var refreshGameTask = ForceRefreshGameStateAsync();
@@ -174,18 +148,11 @@ namespace FufuLauncher.ViewModels
             await Task.WhenAll(refreshGameTask, loadPinnedPresetsTask);
         }
 
-        private async Task RefreshSettingsAsync()
-        {
-            _cachedProcessNames = null;
-            var isInternationalObj = await _localSettingsService.ReadSettingAsync("IsInternationalAccount");
-            _isInternationalAccount = isInternationalObj != null && isInternationalObj.ToString().ToLower() == "true";
-            DebugLog.Info("MainViewModel", $"[MainViewModel] Config refresh: {_isInternationalAccount}");
-        }
+
 
         public void Cleanup()
         {
             FpsOverlayService.Instance.StopOverlay();
-            _bannerTimer?.Stop();
             try
             {
                 _gameMonitoringCts?.Cancel();

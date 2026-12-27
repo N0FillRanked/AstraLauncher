@@ -8,7 +8,7 @@ using System.Text.Json;
 using FufuLauncher.Contracts.Services;
 using FufuLauncher.Models;
 using FufuLauncher.Services.Security;
-using MihoyoBBS;
+using FufuLauncher.Models.LegacyAccount;
 using FufuLauncher.Helpers;
 
 namespace FufuLauncher.Services;

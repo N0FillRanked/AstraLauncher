@@ -126,7 +126,6 @@ public sealed partial class MainWindow
     {
         _isMainUiLoaded = false;
         SystemMessageBar.Visibility = Visibility.Collapsed;
-        _networkMonitorService.Stop();
 
         Width = 850;
         Height = 560;
@@ -163,6 +162,7 @@ public sealed partial class MainWindow
 
         _isMainUiLoaded = true;
         SystemMessageBar.Visibility = Visibility.Visible;
+        CheckNewYear();
     }
 
     private void NavigationView_SelectionChanged(NavigationView sender, NavigationViewSelectionChangedEventArgs args)
@@ -196,8 +196,6 @@ public sealed partial class MainWindow
 
     private void NavigationView_PaneOpened(NavigationView sender, object args)
     {
-        if (AccountNavText != null)
-            AccountNavText.Visibility = Visibility.Visible;
 
         if (_notificationPosition == NotificationPosition.TopLeft ||
             _notificationPosition == NotificationPosition.BottomLeft)
@@ -208,8 +206,6 @@ public sealed partial class MainWindow
 
     private void NavigationView_PaneClosed(NavigationView sender, object args)
     {
-        if (AccountNavText != null)
-            AccountNavText.Visibility = Visibility.Collapsed;
 
         if (_notificationPosition == NotificationPosition.TopLeft ||
             _notificationPosition == NotificationPosition.BottomLeft)
@@ -233,6 +229,7 @@ public sealed partial class MainWindow
 
         var pageType = viewModelTag switch
         {
+            "PlayTimeStatistics" => typeof(Views.PlayTimePage),
             HomeNavTag => typeof(Views.MainPage),
             SettingsNavTag => typeof(Views.SettingsPage),
             "FufuLauncher.ViewModels.PluginViewModel" => typeof(Views.PluginPage),
@@ -310,7 +307,7 @@ public sealed partial class MainWindow
         {
             if (ContentFrame.Content is Views.SettingsPage settingsPage)
             {
-                await settingsPage.NavigateToCheckinSettingsAsync();
+                await Task.CompletedTask;
                 return;
             }
 

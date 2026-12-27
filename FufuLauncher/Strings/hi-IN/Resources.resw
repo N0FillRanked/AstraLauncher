@@ -105,9 +105,6 @@
   <data name="SectionStartupSound" xml:space="preserve">
     <value>स्टार्टअप ध्वनि</value>
   </data>
-  <data name="SectionCheckinSettings" xml:space="preserve">
-    <value>चेक-इन कॉन्फ़िगरेशन</value>
-  </data>
   <data name="SectionAdvancedOptions" xml:space="preserve">
     <value>उन्नत विकल्प</value>
   </data>
@@ -201,9 +198,6 @@
   <data name="HideGameNewsCard" xml:space="preserve">
     <value>गेम समाचार कार्ड छिपाएँ</value>
   </data>
-  <data name="HideCheckinCard" xml:space="preserve">
-    <value>चेक-इन कार्ड छिपाएँ</value>
-  </data>
   <data name="ShowPresetCard" xml:space="preserve">
     <value>क्विक प्रीसेट कार्ड दिखाएँ</value>
   </data>
@@ -233,9 +227,6 @@
   </data>
   <data name="WidgetVideo" xml:space="preserve">
     <value>वीडियो लाइब्रेरी दिखाएँ</value>
-  </data>
-  <data name="WidgetBBS" xml:space="preserve">
-    <value>बैटल क्रॉनिकल दिखाएँ</value>
   </data>
   <data name="LaunchButtonBgColorTitle" xml:space="preserve">
     <value>लॉन्च बटन पृष्ठभूमि रंग</value>
@@ -338,9 +329,6 @@
   </data>
   <data name="LaunchBtnTextColorTitle" xml:space="preserve">
     <value>लॉन्च बटन टेक्स्ट रंग और अपारदर्शिता</value>
-  </data>
-  <data name="CheckinTextColorTitle" xml:space="preserve">
-    <value>गेम चेक-इन टेक्स्ट रंग और अपारदर्शिता</value>
   </data>
   <data name="AppLangTitle" xml:space="preserve">
     <value>ऐप प्रदर्शन भाषा</value>
@@ -486,57 +474,6 @@
   <data name="InjectionCaption" xml:space="preserve">
     <value>बिल्ट-इन लॉन्चर के इंजन से प्लगइन लोड करता है; स्टैंडअलोन बाहरी प्रोग्राम का उपयोग करता है — बिल्ट-इन असंगत होने पर उपयोगी।</value>
   </data>
-  <data name="UsingHoyolabAccountTitle" xml:space="preserve">
-    <value>Miyoushe/HoYoLAB खाते से गेम में लॉगिन करें</value>
-  </data>
-  <data name="UsingHoyolabAccountCaption" xml:space="preserve">
-    <value>अपने वर्तमान चयनित Miyoushe या HoYoLAB खाते से सीधे गेम लॉन्च करें; गेम में फिर से क्रेडेंशियल दर्ज करने की आवश्यकता नहीं।</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Title" xml:space="preserve">
-    <value>सक्षम नहीं किया जा सकता</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Message" xml:space="preserve">
-    <value>कृपया पहले खाता सेटिंग्स में Miyoushe या HoYoLAB खाते में लॉगिन करें।</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Title" xml:space="preserve">
-    <value>खाता सत्र समाप्त हो गया</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Message" xml:space="preserve">
-    <value>इस सुविधा का उपयोग करने से पहले आपके वर्तमान खाते को फिर से साइन इन करना होगा।</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Title" xml:space="preserve">
-    <value>गेम चयनित नहीं है</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Message" xml:space="preserve">
-    <value>कृपया पहले होम पेज पर गेम इंस्टॉलेशन निर्देशिका चुनें।</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Title" xml:space="preserve">
-    <value>सक्षम</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Message" xml:space="preserve">
-    <value>अगली बार गेम लॉन्च करने पर आप सीधे अपने Miyoushe/HoYoLAB खाते से प्रवेश करेंगे। क्रेडेंशियल फिर से दर्ज करने की आवश्यकता नहीं।</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Title" xml:space="preserve">
-    <value>सक्षम नहीं किया जा सकता</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Message" xml:space="preserve">
-    <value>यह खाता अभी इस सुविधा का उपयोग नहीं कर सकता। कृपया खाता सत्र जाँचें और पुनः प्रयास करें।</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Title" xml:space="preserve">
-    <value>अस्थायी रूप से अनुपलब्ध</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Message" xml:space="preserve">
-    <value>नेटवर्क या सेवा त्रुटि। कृपया बाद में पुनः प्रयास करें।</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_Title" xml:space="preserve">
-    <value>खाता सर्वर से मेल नहीं खाता</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_OverseaMsg" xml:space="preserve">
-    <value>चयनित HoYoLAB विदेशी खाते का उपयोग गेम के चीनी मुख्यभूमि संस्करण को लॉन्च करने के लिए नहीं किया जा सकता। कृपया वर्तमान सर्वर से मेल खाने वाले खाते पर स्विच करें।</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_CnMsg" xml:space="preserve">
-    <value>चयनित Miyoushe चीनी मुख्यभूमि खाते का उपयोग गेम के विदेशी संस्करण को लॉन्च करने के लिए नहीं किया जा सकता। कृपया वर्तमान सर्वर से मेल खाने वाले खाते पर स्विच करें।</value>
-  </data>
   <data name="RedeemReminderTitle" xml:space="preserve">
     <value>रिडीम कोड अनुस्मारक</value>
   </data>
@@ -666,18 +603,6 @@
   <data name="ClearAudioFile" xml:space="preserve">
     <value>ऑडियो फ़ाइल साफ़ करें</value>
   </data>
-  <data name="GameCheckin" xml:space="preserve">
-    <value>गेम चेक-इन</value>
-  </data>
-  <data name="GameCheckinCaption" xml:space="preserve">
-    <value>Miyoushe दैनिक चेक-इन पुरस्कार (प्रिमोजेम, मोरा आदि) प्राप्त करें। एक साथ चेक-इन करने के लिए नीचे अन्य गेम चुनें।</value>
-  </data>
-  <data name="CommunityCheckin" xml:space="preserve">
-    <value>कम्युनिटी चेक-इन</value>
-  </data>
-  <data name="CommunityCheckinCaption" xml:space="preserve">
-    <value>Miyoushe के Genshin Impact अनुभाग में चेक-इन करके MiYou कॉइन पाएँ</value>
-  </data>
   <data name="Like" xml:space="preserve">
     <value>पसंद करें</value>
   </data>
@@ -686,24 +611,6 @@
   </data>
   <data name="Share" xml:space="preserve">
     <value>साझा करें</value>
-  </data>
-  <data name="CloudGameCheckin" xml:space="preserve">
-    <value>क्लाउड गेम चेक-इन</value>
-  </data>
-  <data name="CloudGameCheckinCaption" xml:space="preserve">
-    <value>क्लाउड गेमिंग चेक-इन पुरस्कार प्राप्त करें। खाता सूची में क्लाउड गेमिंग क्रेडेंशियल जोड़ना आवश्यक है।</value>
-  </data>
-  <data name="AutoCheckinOnLaunch" xml:space="preserve">
-    <value>लॉन्च पर ऑटो चेक-इन</value>
-  </data>
-  <data name="AutoCheckinCaption" xml:space="preserve">
-    <value>यदि आपने आज पहले से चेक-इन नहीं किया है तो लॉन्च पर स्वतः चेक-इन करें</value>
-  </data>
-  <data name="BatchCheckin" xml:space="preserve">
-    <value>बैच चेक-इन</value>
-  </data>
-  <data name="BatchCheckinCaption" xml:space="preserve">
-    <value>सभी चयनित खातों के लिए चेक-इन कार्य चलाएँ; अन्यथा केवल वर्तमान खाता उपयोग होता है</value>
   </data>
   <data name="AccountListTitle" xml:space="preserve">
     <value>खाता सूची</value>
@@ -1161,14 +1068,8 @@
   <data name="LatestVersionLabel" xml:space="preserve">
     <value>नवीनतम संस्करण</value>
   </data>
-  <data name="CheckingEllipsis" xml:space="preserve">
-    <value>जाँच हो रही है...</value>
-  </data>
   <data name="PreDownloadLabel" xml:space="preserve">
     <value>प्री-डाउनलोड संसाधन</value>
-  </data>
-  <data name="LatestRedeemCodesTitle" xml:space="preserve">
-    <value>नवीनतम रिडीम कोड</value>
   </data>
   <data name="CopyBtn" xml:space="preserve">
     <value>कॉपी करें</value>
@@ -1302,9 +1203,6 @@
   </data>
   <data name="Err_FpsMonitorNeedsAdmin" xml:space="preserve">
     <value>FPS मॉनिटरिंग सक्षम करने में विफल: इस सुविधा के लिए लॉन्चर को व्यवस्थापक के रूप में चलाना आवश्यक है।</value>
-  </data>
-  <data name="Msg_NoNewRedeemCodes" xml:space="preserve">
-    <value>अभी कोई नया रिडीम कोड नहीं</value>
   </data>
   <data name="Err_FetchFailedCheckNetwork" xml:space="preserve">
     <value>प्राप्त करने में विफल। कृपया अपना नेटवर्क कनेक्शन जाँचें।</value>
@@ -1514,9 +1412,6 @@
   <data name="NavSettings" xml:space="preserve">
     <value>सेटिंग्स</value>
   </data>
-  <data name="NavCommunity" xml:space="preserve">
-    <value>कम्युनिटी</value>
-  </data>
   <data name="TrayRestartAsAdministrator" xml:space="preserve">
     <value>व्यवस्थापक के रूप में पुनः प्रारंभ करें</value>
   </data>
@@ -1525,9 +1420,6 @@
   </data>
   <data name="TrayExit" xml:space="preserve">
     <value>बाहर निकलें</value>
-  </data>
-  <data name="SysStatusChecking" xml:space="preserve">
-    <value>नेटवर्क स्थिति जाँची जा रही है...</value>
   </data>
   <data name="NotificationCenter" xml:space="preserve">
     <value>सूचनाएँ</value>
@@ -1579,18 +1471,6 @@
   <data name="HiddenFeatureMessage" xml:space="preserve">
     <value>यह सुविधा छिपी हुई है। इसे सेटिंग्स में पुनः सक्षम करें।</value>
   </data>
-  <data name="RedeemCodeExpired" xml:space="preserve">
-    <value>रिडीम कोड समाप्ति अनुस्मारक</value>
-  </data>
-  <data name="RedeemCodeToday" xml:space="preserve">
-    <value>आज का रिडीम कोड अनुस्मारक</value>
-  </data>
-  <data name="RedeemCodeNew" xml:space="preserve">
-    <value>नया रिडीम कोड प्रकाशित</value>
-  </data>
-  <data name="RedeemCodeExpiring" xml:space="preserve">
-    <value>रिडीम कोड जल्द समाप्त होगा</value>
-  </data>
   <data name="HomeTab_Events" xml:space="preserve">
     <value>इवेंट</value>
   </data>
@@ -1600,14 +1480,8 @@
   <data name="HomeTab_News" xml:space="preserve">
     <value>समाचार</value>
   </data>
-  <data name="Home_CheckinCard" xml:space="preserve">
-    <value>चेक-इन</value>
-  </data>
   <data name="Home_RefreshCookie" xml:space="preserve">
     <value>टोकन रीफ़्रेश करें</value>
-  </data>
-  <data name="Home_GoToCheckinConfig" xml:space="preserve">
-    <value>चेक-इन कॉन्फ़िगरेशन पर जाएँ</value>
   </data>
   <data name="Home_RewardsCalendar" xml:space="preserve">
     <value>पुरस्कार कैलेंडर</value>
@@ -1663,9 +1537,6 @@
   <data name="Home_WidgetVideo" xml:space="preserve">
     <value>वीडियो लाइब्रेरी</value>
   </data>
-  <data name="Home_WidgetBBS" xml:space="preserve">
-    <value>बैटल क्रॉनिकल</value>
-  </data>
   <data name="Home_CalculatorTooltip" xml:space="preserve">
     <value>कैलकुलेटर: पात्रों और हथियारों को विकसित करने के लिए आवश्यक सामग्री की गणना करें</value>
   </data>
@@ -1714,15 +1585,6 @@
   <data name="Home_CannotLoadCredentials" xml:space="preserve">
     <value>खाता क्रेडेंशियल लोड करने में असमर्थ</value>
   </data>
-  <data name="Home_BBSSecurityTitle" xml:space="preserve">
-    <value>सुरक्षा सूचना</value>
-  </data>
-  <data name="Home_BBSSecurityMessage" xml:space="preserve">
-    <value>बैटल क्रॉनिकल पेज तक पहुँचने पर आपका खाता जोखिम खाते के रूप में चिह्नित हो सकता है, जिससे कुछ सुविधाएँ ठीक से काम नहीं कर सकतीं। फिर भी जारी रखें?</value>
-  </data>
-  <data name="Home_BBSConfirm" xml:space="preserve">
-    <value>पुष्टि करें</value>
-  </data>
   <data name="Home_ErrNoGamePath" xml:space="preserve">
     <value>कोई मान्य गेम पथ नहीं मिला। कृपया पहले सेटिंग्स में गेम स्थान सेट करें।</value>
   </data>
@@ -1767,9 +1629,6 @@
   </data>
   <data name="Home_VideoTooltip" xml:space="preserve">
     <value>वीडियो लाइब्रेरी: पात्र डेमो और इन-गेम कटसीन ब्राउज़ करें</value>
-  </data>
-  <data name="Home_BBSTooltip" xml:space="preserve">
-    <value>बैटल क्रॉनिकल: स्पाइरल एबिस और इमेजिनेरियम थिएटर जैसे विस्तृत युद्ध रिकॉर्ड देखें</value>
   </data>
   <data name="OtherPage_Title" xml:space="preserve">
     <value>अन्य सेटिंग्स</value>
@@ -1882,9 +1741,6 @@
   <data name="Account_Login" xml:space="preserve">
     <value>लॉगिन</value>
   </data>
-  <data name="Account_DailyCheckin" xml:space="preserve">
-    <value>दैनिक चेक-इन</value>
-  </data>
   <data name="Account_SyncAvatarPendant" xml:space="preserve">
     <value>Miyoushe अवतार फ़्रेम सिंक करें</value>
   </data>
@@ -1914,9 +1770,6 @@
   </data>
   <data name="Account_Logout" xml:space="preserve">
     <value>लॉग आउट</value>
-  </data>
-  <data name="Account_CommunityFeed" xml:space="preserve">
-    <value>कम्युनिटी फ़ीड</value>
   </data>
   <data name="Account_Likes" xml:space="preserve">
     <value>पसंद</value>
@@ -1966,18 +1819,6 @@
   <data name="Account_DeleteBtn" xml:space="preserve">
     <value>हटाएँ</value>
   </data>
-  <data name="Account_CheckingIn" xml:space="preserve">
-    <value>चेक-इन हो रहा है...</value>
-  </data>
-  <data name="Account_CheckinComplete" xml:space="preserve">
-    <value>चेक-इन पूर्ण</value>
-  </data>
-  <data name="Account_CheckinFailed" xml:space="preserve">
-    <value>चेक-इन विफल</value>
-  </data>
-  <data name="Account_CheckinException" xml:space="preserve">
-    <value>चेक-इन त्रुटि</value>
-  </data>
   <data name="Account_LoginFailed" xml:space="preserve">
     <value>लॉगिन विफल</value>
   </data>
@@ -2001,9 +1842,6 @@
   </data>
   <data name="LoginQR_Title" xml:space="preserve">
     <value>QR कोड लॉगिन</value>
-  </data>
-  <data name="LoginQR_MiyousheQR" xml:space="preserve">
-    <value>Miyoushe ऐप QR लॉगिन</value>
   </data>
   <data name="LoginQR_WebPassport" xml:space="preserve">
     <value>वेब पासपोर्ट लॉगिन</value>
@@ -2116,42 +1954,6 @@
   <data name="LoginQR_UnknownEmail" xml:space="preserve">
     <value>अज्ञात ईमेल</value>
   </data>
-  <data name="Checkin_ResignTitle" xml:space="preserve">
-    <value>पुनः चेक-इन</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormat" xml:space="preserve">
-    <value>इस महीने {0} पुनः चेक-इन शेष हैं और {1} री-साइन कार्ड उपलब्ध हैं। अभी पुनः चेक-इन करें?</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormatCn" xml:space="preserve">
-    <value>इस महीने {0} पुनः चेक-इन शेष हैं, लागत {1} MiYou कॉइन है। अभी पुनः चेक-इन करें?</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoinCn" xml:space="preserve">
-    <value>पर्याप्त MiYou कॉइन नहीं हैं</value>
-  </data>
-  <data name="Checkin_ResignSuccess" xml:space="preserve">
-    <value>पुनः चेक-इन सफल</value>
-  </data>
-  <data name="Checkin_ResignFailed" xml:space="preserve">
-    <value>पुनः चेक-इन विफल [{0}] {1}</value>
-  </data>
-  <data name="Checkin_ResignLimitExceeded" xml:space="preserve">
-    <value>पुनः चेक-इन की सीमा समाप्त हो गई है</value>
-  </data>
-  <data name="Checkin_ResignNotSigned" xml:space="preserve">
-    <value>कृपया पहले आज का चेक-इन पूरा करें</value>
-  </data>
-  <data name="Checkin_ResignNoDate" xml:space="preserve">
-    <value>पुनः चेक-इन के लिए कोई तिथि उपलब्ध नहीं है</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoin" xml:space="preserve">
-    <value>पर्याप्त री-साइन कार्ड नहीं हैं</value>
-  </data>
-  <data name="Checkin_ResignQueryFailed" xml:space="preserve">
-    <value>पुनः चेक-इन पात्रता जाँचने में विफल: {0}</value>
-  </data>
-  <data name="Checkin_ResignUnsupported" xml:space="preserve">
-    <value>इस सर्वर पर पुनः चेक-इन समर्थित नहीं है</value>
-  </data>
   <data name="Panel_Toolbox" xml:space="preserve">
     <value>टूलबॉक्स</value>
   </data>
@@ -2169,15 +1971,6 @@
   </data>
   <data name="Panel_Resources" xml:space="preserve">
     <value>संसाधन प्रबंधन</value>
-  </data>
-  <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>खिलाड़ी फ़ोरम, विचार-विमर्श और प्रतिक्रिया</value>
-  </data>
-  <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>सुझाव साझा करने और सहायता पाने के लिए खिलाड़ी फ़ोरम में शामिल हों</value>
-  </data>
-  <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
   </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>मीडिया और संसाधन लाइब्रेरी</value>
@@ -2206,12 +1999,6 @@
   <data name="LaunchCancelled_Msg" xml:space="preserve">
     <value>गेम लॉन्च प्रक्रिया समाप्त कर दी गई है।</value>
   </data>
-  <data name="Checkin_Signed" xml:space="preserve">
-    <value>आज चेक-इन किया</value>
-  </data>
-  <data name="Checkin_Unsigned" xml:space="preserve">
-    <value>चेक-इन नहीं किया</value>
-  </data>
   <data name="LaunchErr_NoGamePath" xml:space="preserve">
     <value>गेम पथ सेट नहीं</value>
   </data>
@@ -2235,15 +2022,6 @@
   </data>
   <data name="Announcement_OpenInEdge" xml:space="preserve">
     <value>Edge में खोलें</value>
-  </data>
-  <data name="CommunityPage_Back" xml:space="preserve">
-    <value>पीछे</value>
-  </data>
-  <data name="CommunityPage_Forward" xml:space="preserve">
-    <value>आगे</value>
-  </data>
-  <data name="CommunityPage_Refresh" xml:space="preserve">
-    <value>रीफ़्रेश करें</value>
   </data>
   <data name="HelpPage_SearchPlaceholder" xml:space="preserve">
     <value>शीर्षक, फ़ाइल नाम या सामग्री खोजें...</value>
@@ -2319,9 +2097,6 @@
   </data>
   <data name="BackgroundInit_PleaseWait" xml:space="preserve">
     <value>कैशिंग में कुछ समय लग सकता है, कृपया प्रतीक्षा करें...</value>
-  </data>
-  <data name="CheckinCalendar_Title" xml:space="preserve">
-    <value>चेक-इन पुरस्कार कैलेंडर</value>
   </data>
   <data name="CloudCredential_Title" xml:space="preserve">
     <value>क्लाउड गेम क्रेडेंशियल</value>
@@ -2532,24 +2307,6 @@
   </data>
   <data name="DownloadWindow_Cancel" xml:space="preserve">
     <value>रद्द करें</value>
-  </data>
-  <data name="BBSWindow_Title" xml:space="preserve">
-    <value>युद्ध रिकॉर्ड</value>
-  </data>
-  <data name="BBSWindow_SwitchIdentity" xml:space="preserve">
-    <value>पहचान स्विच करें</value>
-  </data>
-  <data name="BBSWindow_EnterUrl" xml:space="preserve">
-    <value>URL दर्ज करें...</value>
-  </data>
-  <data name="BBSWindow_Go" xml:space="preserve">
-    <value>जाएँ</value>
-  </data>
-  <data name="BBSWindow_Save" xml:space="preserve">
-    <value>सहेजें</value>
-  </data>
-  <data name="BBSWindow_Copy" xml:space="preserve">
-    <value>कॉपी करें</value>
   </data>
   <data name="BrowserWindow_Title" xml:space="preserve">
     <value>ब्राउज़र</value>
@@ -3341,9 +3098,6 @@
   <data name="GachaAnalysis_GetRecords" xml:space="preserve">
     <value>गाचा रिकॉर्ड प्राप्त करें</value>
   </data>
-  <data name="GachaAnalysis_GetViaMiyoushe" xml:space="preserve">
-    <value>Miyoushe खाते से प्राप्त करें</value>
-  </data>
   <data name="GachaAnalysis_GetViaUrl" xml:space="preserve">
     <value>URL से प्राप्त करें</value>
   </data>
@@ -3379,10 +3133,6 @@
   </data>
   <data name="GachaAnalysis_ImportHint" xml:space="preserve">
     <value>अपने विश रिकॉर्ड आयात करने और गाचा डेटा का विश्लेषण शुरू करने के लिए एक विधि चुनें</value>
-  </data>
-  <data name="GachaAnalysis_MiyousheDesc" xml:space="preserve">
-    <value>अपने लॉगिन किए गए
-Miyoushe खाते से सीधे रिकॉर्ड प्राप्त करें</value>
   </data>
   <data name="GachaAnalysis_Recommended" xml:space="preserve">
     <value>अनुशंसित</value>
@@ -3531,12 +3281,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Settings_ContinueVisit" xml:space="preserve">
     <value>जारी रखें</value>
   </data>
-  <data name="Settings_CommunityCheckinNote" xml:space="preserve">
-    <value>कम्युनिटी चेक-इन जानकारी</value>
-  </data>
-  <data name="Settings_CloudCheckinNote" xml:space="preserve">
-    <value>क्लाउड गेम चेक-इन जानकारी</value>
-  </data>
   <data name="Settings_Notice" xml:space="preserve">
     <value>सूचना</value>
   </data>
@@ -3566,27 +3310,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="DownloadWindow_InitTask" xml:space="preserve">
     <value>कार्य प्रारंभ हो रहा है...</value>
-  </data>
-  <data name="CommunityPage_WelcomeTitle" xml:space="preserve">
-    <value>VanillaBBS में आपका स्वागत है, कृपया निम्न पढ़ें</value>
-  </data>
-  <data name="CommunityPage_AuthTitle" xml:space="preserve">
-    <value>प्राधिकरण अनुरोध</value>
-  </data>
-  <data name="CommunityPage_Agree" xml:space="preserve">
-    <value>सहमत</value>
-  </data>
-  <data name="CommunityPage_Deny" xml:space="preserve">
-    <value>अस्वीकार</value>
-  </data>
-  <data name="CommunityPage_Unknown" xml:space="preserve">
-    <value>अज्ञात</value>
-  </data>
-  <data name="CommunityPage_DataRequest" xml:space="preserve">
-    <value>वर्तमान पेज आपके निम्न डेटा तक पहुँच का अनुरोध करता है:</value>
-  </data>
-  <data name="CommunityPage_ConsentPrompt" xml:space="preserve">
-    <value>क्या आप प्रदान करने के लिए सहमत हैं?</value>
   </data>
   <data name="AboutPage_FetchFailed" xml:space="preserve">
     <value>प्राप्त करने में विफल</value>
@@ -3830,273 +3553,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Status_UnknownError" xml:space="preserve">
     <value>अज्ञात त्रुटि</value>
   </data>
-  <data name="CheckinCloud_Title" xml:space="preserve">
-    <value>क्लाउड जेनशिन चेक-इन</value>
-  </data>
-  <data name="CheckinCloud_MissingCredential" xml:space="preserve">
-    <value>क्लाउड गेम क्रेडेंशियल गायब (x-rpc-combo_token)</value>
-  </data>
-  <data name="CheckinCloud_TokenExpired" xml:space="preserve">
-    <value>टोकन समाप्त हो गया या खाता प्रतिबंधित है</value>
-  </data>
-  <data name="CheckinCloud_GainedTime" xml:space="preserve">
-    <value>{0} मिनट का निःशुल्क समय प्राप्त हुआ</value>
-  </data>
-  <data name="CheckinCloud_CurrentFreeTime" xml:space="preserve">
-    <value>वर्तमान निःशुल्क समय: {0}</value>
-  </data>
-  <data name="CheckinCloud_AlreadyCheckedIn" xml:space="preserve">
-    <value>आज पहले ही चेक-इन हो चुका है या सीमा पूर्ण हो गई है</value>
-  </data>
-  <data name="CheckinCloud_PlayCardStatus" xml:space="preserve">
-    <value>प्ले कार्ड स्थिति: {0}, MiYou कॉइन: {1}</value>
-  </data>
-  <data name="CheckinCloud_Exception" xml:space="preserve">
-    <value>अपवाद: {0}</value>
-  </data>
-  <data name="CheckinCloud_HoursMinutes" xml:space="preserve">
-    <value>{0}घं{1}मि</value>
-  </data>
-  <data name="CheckinCloud_HoursOnly" xml:space="preserve">
-    <value>{0}घं</value>
-  </data>
-  <data name="CheckinCloud_MinutesOnly" xml:space="preserve">
-    <value>{0}मि</value>
-  </data>
-  <data name="CheckinCommunity_Title" xml:space="preserve">
-    <value>कम्युनिटी चेक-इन</value>
-  </data>
-  <data name="CheckinCommunity_GetTaskFailed" xml:space="preserve">
-    <value>कार्य स्थिति प्राप्त करने में विफल। कृपया अपनी कुकी जाँचें।</value>
-  </data>
-  <data name="CheckinCommunity_TodayDone" xml:space="preserve">
-    <value>आज पूर्ण ({0} MiYou कॉइन)</value>
-  </data>
-  <data name="CheckinCommunity_SignDoneSkipped" xml:space="preserve">
-    <value>कम्युनिटी साइन-इन पहले ही हो चुका है, छोड़ा गया</value>
-  </data>
-  <data name="CheckinCommunity_GetPostsFailed" xml:space="preserve">
-    <value>पोस्ट सूची प्राप्त करने में विफल। पढ़ना/पसंद/साझा नहीं कर सकते।</value>
-  </data>
-  <data name="CheckinCommunity_ReadDoneSkipped" xml:space="preserve">
-    <value>पढ़ना पहले ही हो चुका है, छोड़ा गया</value>
-  </data>
-  <data name="CheckinCommunity_LikeDoneSkipped" xml:space="preserve">
-    <value>पसंद पहले ही हो चुकी है, छोड़ा गया</value>
-  </data>
-  <data name="CheckinCommunity_ShareDoneSkipped" xml:space="preserve">
-    <value>साझा पहले ही हो चुका है, छोड़ा गया</value>
-  </data>
-  <data name="CheckinCommunity_GainedCoins" xml:space="preserve">
-    <value>{0} MiYou कॉइन प्राप्त हुए (वर्तमान {1})</value>
-  </data>
-  <data name="CheckinCommunity_CurrentCoins" xml:space="preserve">
-    <value>{0} MiYou कॉइन</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignRequestFailed" xml:space="preserve">
-    <value>जेनशिन कम्युनिटी साइन-इन: अनुरोध विफल</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignSuccess" xml:space="preserve">
-    <value>जेनशिन कम्युनिटी साइन-इन सफल</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignCaptcha" xml:space="preserve">
-    <value>जेनशिन कम्युनिटी साइन-इन: CAPTCHA ट्रिगर हुआ, छोड़ा गया</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignFailed" xml:space="preserve">
-    <value>जेनशिन कम्युनिटी साइन-इन विफल: {0}</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignException" xml:space="preserve">
-    <value>जेनशिन कम्युनिटी साइन-इन अपवाद: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadSuccess" xml:space="preserve">
-    <value>पढ़ना सफल: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadFailed" xml:space="preserve">
-    <value>पढ़ना विफल: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadException" xml:space="preserve">
-    <value>पढ़ने का अपवाद: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_LikeSuccess" xml:space="preserve">
-    <value>पसंद सफल: {0}</value>
-  </data>
-  <data name="CheckinCommunity_LikeFailed" xml:space="preserve">
-    <value>पसंद विफल: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_LikeException" xml:space="preserve">
-    <value>पसंद का अपवाद: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_ShareSuccess" xml:space="preserve">
-    <value>साझा सफल: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ShareFailed" xml:space="preserve">
-    <value>साझा विफल: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_ShareException" xml:space="preserve">
-    <value>साझा करने का अपवाद: {0} ({1})</value>
-  </data>
-  <data name="CheckinCommunity_Exception" xml:space="preserve">
-    <value>अपवाद: {0}</value>
-  </data>
-  <data name="Checkin_NoBoundAccount" xml:space="preserve">
-    <value>कोई लिंक किया गया खाता नहीं मिला</value>
-  </data>
-  <data name="Checkin_Reason" xml:space="preserve">
-    <value>, कारण: {0}</value>
-  </data>
-  <data name="Checkin_Detail" xml:space="preserve">
-    <value>, विवरण: {0}</value>
-  </data>
-  <data name="Checkin_GetInfoFailed" xml:space="preserve">
-    <value>चेक-इन जानकारी प्राप्त करने में विफल</value>
-  </data>
-  <data name="Checkin_FirstBindWarning" xml:space="preserve">
-    <value>पहली बार लिंक किया गया है। कृपया पहले एक बार मैन्युअल रूप से चेक-इन करें।</value>
-  </data>
-  <data name="Checkin_AlreadySignedToday" xml:space="preserve">
-    <value>आज पहले ही चेक-इन हो चुका है</value>
-  </data>
-  <data name="Checkin_TodayReward" xml:space="preserve">
-    <value>आज का पुरस्कार {0} है</value>
-  </data>
-  <data name="Checkin_SignRequestFailed" xml:space="preserve">
-    <value>यह चेक-इन अनुरोध विफल रहा</value>
-  </data>
-  <data name="Checkin_SignRateLimited" xml:space="preserve">
-    <value>चेक-इन विफल, HTTP 429 दर सीमित</value>
-  </data>
-  <data name="Checkin_ParseResultFailed" xml:space="preserve">
-    <value>चेक-इन परिणाम पार्स करने में विफल</value>
-  </data>
-  <data name="Checkin_SignSuccess" xml:space="preserve">
-    <value>चेक-इन सफल</value>
-  </data>
-  <data name="Checkin_SignFailedApi" xml:space="preserve">
-    <value>चेक-इन विफल, API कहता है: {0}</value>
-  </data>
-  <data name="Checkin_SignedDays" xml:space="preserve">
-    <value>{0} दिनों से साइन इन है</value>
-  </data>
-  <data name="Checkin_RewardIs" xml:space="preserve">
-    <value>पुरस्कार {0} है</value>
-  </data>
-  <data name="Checkin_NoAccountToSign" xml:space="preserve">
-    <value>चेक-इन के लिए कोई खाता उपलब्ध नहीं</value>
-  </data>
-  <data name="Checkin_ParseAccountListFailed" xml:space="preserve">
-    <value>खाता सूची पार्स करने में विफल</value>
-  </data>
-  <data name="Checkin_GetAccountListException" xml:space="preserve">
-    <value>खाता सूची प्राप्त करने का अपवाद: {0}</value>
-  </data>
-  <data name="Checkin_ParseSignStatusFailed" xml:space="preserve">
-    <value>साइन-इन स्थिति पार्स करने में विफल</value>
-  </data>
-  <data name="Checkin_RequestSignStatusException" xml:space="preserve">
-    <value>साइन-इन स्थिति अनुरोध अपवाद: {0}</value>
-  </data>
-  <data name="Checkin_ParseResponseDataFailed" xml:space="preserve">
-    <value>खाता सूची प्रतिक्रिया डेटा पार्स करने में विफल</value>
-  </data>
-  <data name="Checkin_NetworkRequestException" xml:space="preserve">
-    <value>नेटवर्क अनुरोध अपवाद: {0}</value>
-  </data>
-  <data name="Checkin_GetCalendarException" xml:space="preserve">
-    <value>पुरस्कार कैलेंडर प्राप्त करने का अपवाद: {0}</value>
-  </data>
-  <data name="Checkin_AllAccountsSuccess" xml:space="preserve">
-    <value>चेक-इन पूर्ण। सभी {0} खाते सफल रहे।</value>
-  </data>
-  <data name="Checkin_PartialSuccess" xml:space="preserve">
-    <value>चेक-इन पूर्ण। {0} सफल, {1} विफल।</value>
-  </data>
-  <data name="Checkin_AllFailed" xml:space="preserve">
-    <value>चेक-इन विफल। {0} खातों में त्रुटियाँ थीं।</value>
-  </data>
-  <data name="Checkin_AllDisabled" xml:space="preserve">
-    <value>सभी खाते अक्षम हैं</value>
-  </data>
-  <data name="Checkin_AccountNotFound" xml:space="preserve">
-    <value>वर्तमान खाता नहीं मिला</value>
-  </data>
-  <data name="Checkin_AllDone" xml:space="preserve">
-    <value>सब पूर्ण</value>
-  </data>
-  <data name="Checkin_CountFailed" xml:space="preserve">
-    <value>{0} विफल</value>
-  </data>
-  <data name="Checkin_AccountsSuccess" xml:space="preserve">
-    <value>{0} खाता/खाते सफल</value>
-  </data>
-  <data name="Checkin_AccountsFailed" xml:space="preserve">
-    <value>{0} विफल</value>
-  </data>
-  <data name="Checkin_GameCheckin" xml:space="preserve">
-    <value>गेम चेक-इन</value>
-  </data>
-  <data name="Checkin_CloudGameCheckin" xml:space="preserve">
-    <value>क्लाउड गेम चेक-इन</value>
-  </data>
-  <data name="Checkin_CommunityCheckin" xml:space="preserve">
-    <value>कम्युनिटी चेक-इन</value>
-  </data>
-  <data name="Checkin_OSAccountSkipped" xml:space="preserve">
-    <value>ग्लोबल (OS) खाता छोड़ा गया</value>
-  </data>
-  <data name="Checkin_NoCloudCredential" xml:space="preserve">
-    <value>कोई क्लाउड गेम क्रेडेंशियल कॉन्फ़िगर नहीं</value>
-  </data>
-  <data name="Checkin_NotConfiguredCredential" xml:space="preserve">
-    <value>क्रेडेंशियल कॉन्फ़िगर नहीं है</value>
-  </data>
-  <data name="Checkin_ConsecutiveDays" xml:space="preserve">
-    <value>{0} लगातार दिन | पुरस्कार: {1}</value>
-  </data>
-  <data name="Checkin_SuccessFailCount" xml:space="preserve">
-    <value>{0} सफल, {1} विफल</value>
-  </data>
-  <data name="Checkin_GetStatusFailed" xml:space="preserve">
-    <value>स्थिति प्राप्त करने में विफल</value>
-  </data>
-  <data name="Checkin_SignedToday" xml:space="preserve">
-    <value>आज साइन इन किया</value>
-  </data>
-  <data name="Checkin_UnsignedToday" xml:space="preserve">
-    <value>आज साइन इन नहीं किया</value>
-  </data>
-  <data name="Checkin_NotEnabled" xml:space="preserve">
-    <value>चेक-इन सुविधा सक्षम नहीं</value>
-  </data>
-  <data name="Checkin_NotDetected" xml:space="preserve">
-    <value>कोई बाइंडिंग नहीं मिली</value>
-  </data>
-  <data name="Checkin_NotDetectedAccount" xml:space="preserve">
-    <value>कोई खाता नहीं मिला</value>
-  </data>
-  <data name="Checkin_FeatureNotEnabled" xml:space="preserve">
-    <value>सुविधा सक्षम नहीं</value>
-  </data>
-  <data name="Checkin_EnableInConfig" xml:space="preserve">
-    <value>config.json में Enable=true सेट करें</value>
-  </data>
-  <data name="Checkin_DefaultUser" xml:space="preserve">
-    <value>उपयोगकर्ता{0}</value>
-  </data>
-  <data name="Checkin_GameCheckinProgress" xml:space="preserve">
-    <value>गेम में चेक-इन हो रहा है...</value>
-  </data>
-  <data name="Checkin_OSAccountSkippedCommunity" xml:space="preserve">
-    <value>ग्लोबल (OS) खाते ने कम्युनिटी चेक-इन छोड़ा</value>
-  </data>
-  <data name="Checkin_CommunityCheckinProgress" xml:space="preserve">
-    <value>कम्युनिटी में चेक-इन हो रहा है...</value>
-  </data>
-  <data name="Checkin_CloudGameCheckinProgress" xml:space="preserve">
-    <value>क्लाउड गेम में चेक-इन हो रहा है...</value>
-  </data>
-  <data name="CheckinGame_Exception" xml:space="preserve">
-    <value>अपवाद: {0}</value>
-  </data>
   <data name="Token_InvalidCookie" xml:space="preserve">
     <value>कोई मान्य कुकी प्रदान नहीं की गई</value>
   </data>
@@ -4135,33 +3591,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Token_RefreshException" xml:space="preserve">
     <value>कुकी रीफ़्रेश के दौरान एक अपवाद हुआ: {0}</value>
-  </data>
-  <data name="RedeemCode_Expired" xml:space="preserve">
-    <value>समाप्त हो गया</value>
-  </data>
-  <data name="RedeemCode_ExpiringToday" xml:space="preserve">
-    <value>आज समाप्त होगा</value>
-  </data>
-  <data name="RedeemCode_HoursLeft" xml:space="preserve">
-    <value>{0} घंटे शेष</value>
-  </data>
-  <data name="RedeemCode_DaysLeft" xml:space="preserve">
-    <value>{0} दिन शेष</value>
-  </data>
-  <data name="RedeemCode_MoreEvents" xml:space="preserve">
-    <value>...और {0} और इवेंट</value>
-  </data>
-  <data name="RedeemCode_NewPublished" xml:space="preserve">
-    <value>नया रिडीम कोड प्रकाशित</value>
-  </data>
-  <data name="RedeemCode_NewContent" xml:space="preserve">
-    <value>नया रिडीम कोड इवेंट मिला:\n{0}\nकृपया तुरंत गेम में रिडीम करें!</value>
-  </data>
-  <data name="RedeemCode_ExpiringTitle" xml:space="preserve">
-    <value>रिडीम कोड जल्द समाप्त होगा</value>
-  </data>
-  <data name="RedeemCode_ExpiringContent" xml:space="preserve">
-    <value>इवेंट {0} में उपलब्ध कोड हैं:\n{1}\nकृपया उन्हें जितनी जल्दी हो सके गेम में उपयोग करें। वे आज के बाद समाप्त हो जाएँगे!</value>
   </data>
   <data name="HashCheck_Failed" xml:space="preserve">
     <value>सत्यापन विफल</value>
@@ -4501,18 +3930,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="UserInfo_FeatureRemoved" xml:space="preserve">
     <value>सुविधा हटाई गई</value>
-  </data>
-  <data name="Hoyolab_AsiaServer" xml:space="preserve">
-    <value>एशिया सर्वर</value>
-  </data>
-  <data name="Hoyolab_USAServer" xml:space="preserve">
-    <value>अमेरिका सर्वर</value>
-  </data>
-  <data name="Hoyolab_EuroServer" xml:space="preserve">
-    <value>यूरोप सर्वर</value>
-  </data>
-  <data name="Hoyolab_CHTServer" xml:space="preserve">
-    <value>TW/HK/MO सर्वर</value>
   </data>
   <data name="FilePicker_MainWindowNull" xml:space="preserve">
     <value>मुख्य विंडो मौजूद नहीं है, फ़ाइल पिकर नहीं खोल सकते</value>
@@ -5445,45 +4862,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Backpack_ErrDllMissing" xml:space="preserve">
     <value>बैकपैक सिंक्रोनाइज़ेशन मॉड्यूल modules/backpack.dll गायब है।</value>
   </data>
-  <data name="Checkin_PartialFailed" xml:space="preserve">
-    <value>चेक-इन आंशिक रूप से विफल</value>
-  </data>
-  <data name="Checkin_SignNow" xml:space="preserve">
-    <value>अभी चेक-इन करें</value>
-  </data>
-  <data name="Checkin_LoadingStatus" xml:space="preserve">
-    <value>स्थिति लोड हो रही है...</value>
-  </data>
-  <data name="Checkin_Executing" xml:space="preserve">
-    <value>चेक-इन हो रहा है...</value>
-  </data>
-  <data name="Checkin_NotLoggedIn" xml:space="preserve">
-    <value>लॉगिन नहीं है</value>
-  </data>
-  <data name="Checkin_Complete" xml:space="preserve">
-    <value>चेक-इन पूर्ण</value>
-  </data>
-  <data name="Checkin_CredentialFailed" xml:space="preserve">
-    <value>क्रेडेंशियल लोड विफल</value>
-  </data>
-  <data name="Checkin_ExecuteFailed" xml:space="preserve">
-    <value>निष्पादन विफल</value>
-  </data>
-  <data name="Checkin_CredentialUnavailable" xml:space="preserve">
-    <value>क्रेडेंशियल प्राप्त करने में असमर्थ</value>
-  </data>
-  <data name="Checkin_LoadFailed" xml:space="preserve">
-    <value>लोड विफल</value>
-  </data>
-  <data name="Checkin_PleaseLogin" xml:space="preserve">
-    <value>कृपया पहले लॉगिन करें</value>
-  </data>
-  <data name="Checkin_CheckingIn" xml:space="preserve">
-    <value>चेक-इन हो रहा है...</value>
-  </data>
-  <data name="Checkin_AccountLabel" xml:space="preserve">
-    <value>खाता: {0}</value>
-  </data>
   <data name="RemoveCloudCredentialTooltip" xml:space="preserve">
     <value>क्लाउड गेमिंग क्रेडेंशियल हटाएँ</value>
   </data>
@@ -6394,9 +5772,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="PluginSignature_DialogTitle" xml:space="preserve">
     <value>प्लगइन हस्ताक्षर परिणाम</value>
   </data>
-  <data name="PluginSignature_Checking" xml:space="preserve">
-    <value>प्लगइन हस्ताक्षर सत्यापित हो रहे हैं...</value>
-  </data>
   <data name="PluginSignature_NoPlugins" xml:space="preserve">
     <value>Plugins फ़ोल्डर में कोई प्लगइन DLL नहीं मिली।</value>
   </data>
@@ -6922,23 +6297,11 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Restart_FailedMessage" xml:space="preserve">
     <value>स्वचालित पुनः आरंभ विफल रहा। आपकी सेटिंग्स सहेज ली गई हैं; परिवर्तनों को लागू करने के लिए कृपया ऐप को मैन्युअल रूप से बंद करें और फिर से खोलें।</value>
   </data>
-  <data name="Checkin_ConfiguringAccount" xml:space="preserve">
-    <value>कॉन्फ़िगर किया जा रहा है: {0} ({1})</value>
-  </data>
-  <data name="Checkin_SelectAccount" xml:space="preserve">
-    <value>चेक-इन विकल्प कॉन्फ़िगर करने के लिए नीचे दिए गए खाते का चयन करें</value>
-  </data>
-  <data name="Checkin_AccountListCaption" xml:space="preserve">
-    <value>बैच चेक-इन में शामिल करने के लिए खातों को चिह्नित करें, विकल्प संपादित करने के लिए खाता चुनें</value>
-  </data>
   <data name="Label_ShortcutName" xml:space="preserve">
     <value>शॉर्टकट नाम</value>
   </data>
   <data name="Placeholder_ShortcutName" xml:space="preserve">
     <value>कस्टम नाम (.lnk के बिना, डिफ़ॉल्ट के लिए खाली छोड़ें)</value>
-  </data>
-  <data name="LoginQR_HoYoLABWeb" xml:space="preserve">
-    <value>HoYoLAB वेब लॉगिन</value>
   </data>
   <data name="DownloadWindow_ShowDetailLog" xml:space="preserve">
     <value>विस्तृत लॉग दिखाएँ</value>
@@ -7045,18 +6408,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   <data name="GachaAnalysis_CacheReadFailed" xml:space="preserve">
     <value>गेम से प्रार्थना लिंक पढ़ने में असमर्थ। कृपया प्रार्थना इतिहास को फिर से खोलें और पुनः प्रयास करें।</value>
   </data>
-  <data name="Checkin_UnsupportedGame" xml:space="preserve">
-    <value>इस गेम के लिए दैनिक पुरस्कार चेक-इन कॉन्फ़िगर नहीं है</value>
-  </data>
-  <data name="Checkin_LoginExpired" xml:space="preserve">
-    <value>लॉगिन क्रेडेंशियल समाप्त हो गए हैं और रीफ़्रेश नहीं हो सके। कृपया चेक-इन करने से पहले Miyoushe में पुनः लॉग इन करें</value>
-  </data>
-  <data name="Checkin_GameCaptcha" xml:space="preserve">
-    <value>चेक-इन के लिए सुरक्षा सत्यापन आवश्यक है; कृपया Miyoushe के आधिकारिक पृष्ठ पर सत्यापन पूरा करें</value>
-  </data>
-  <data name="Checkin_SignNotConfirmed" xml:space="preserve">
-    <value>चेक-इन स्थिति की पुष्टि नहीं हुई है, कृपया बाद में पुनः प्रयास करें</value>
-  </data>
   <data name="ServerBili" xml:space="preserve">
     <value>Bilibili सर्वर</value>
   </data>
@@ -7068,228 +6419,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   </data>
   <data name="DeviceInfo_SeedTimeInvalid" xml:space="preserve">
     <value>seed_time एक मान्य Unix मिलीसेकंड टाइमस्टैम्प होना चाहिए</value>
-  </data>
-  <data name="Miyoushe_Title" xml:space="preserve">
-    <value>Miyoushe</value>
-  </data>
-  <data name="Miyoushe_CardHint" xml:space="preserve">
-    <value>आधिकारिक समाचार, कम्युनिटी पोस्ट और फ़ॉलो किए गए रचनाकारों को ब्राउज़ करें</value>
-  </data>
-  <data name="Miyoushe_Explore" xml:space="preserve">
-    <value>एक्सप्लोर करें</value>
-  </data>
-  <data name="Miyoushe_Forum" xml:space="preserve">
-    <value>कम्युनिटी</value>
-  </data>
-  <data name="Miyoushe_News" xml:space="preserve">
-    <value>आधिकारिक समाचार</value>
-  </data>
-  <data name="Miyoushe_Following" xml:space="preserve">
-    <value>फ़ॉलो किए गए</value>
-  </data>
-  <data name="Miyoushe_Favorites" xml:space="preserve">
-    <value>Miyoushe पसंदीदा</value>
-  </data>
-  <data name="Miyoushe_Library" xml:space="preserve">
-    <value>मेरी लाइब्रेरी</value>
-  </data>
-  <data name="Miyoushe_Bookmarks" xml:space="preserve">
-    <value>स्थानीय बुकमार्क</value>
-  </data>
-  <data name="Miyoushe_History" xml:space="preserve">
-    <value>इतिहास</value>
-  </data>
-  <data name="Miyoushe_MyProfile" xml:space="preserve">
-    <value>मेरी प्रोफ़ाइल</value>
-  </data>
-  <data name="Miyoushe_User" xml:space="preserve">
-    <value>लेखक प्रोफ़ाइल</value>
-  </data>
-  <data name="Miyoushe_Topic" xml:space="preserve">
-    <value>विषय (Topic)</value>
-  </data>
-  <data name="Miyoushe_Collection" xml:space="preserve">
-    <value>संग्रह (Collection)</value>
-  </data>
-  <data name="Miyoushe_Search" xml:space="preserve">
-    <value>खोज परिणाम</value>
-  </data>
-  <data name="Miyoushe_SearchHint" xml:space="preserve">
-    <value>पोस्ट खोजें, या पोस्ट ID / Miyoushe लिंक पेस्ट करें</value>
-  </data>
-  <data name="Miyoushe_Guest" xml:space="preserve">
-    <value>अतिथि (Guest)</value>
-  </data>
-  <data name="Miyoushe_GuestHint" xml:space="preserve">
-    <value>सार्वजनिक पोस्ट अतिथि के रूप में उपलब्ध हैं। अपने फ़ीड और पसंदीदा के लिए लॉन्चर में एक चीनी सर्वर खाता चुनें।</value>
-  </data>
-  <data name="Miyoushe_AccountHint" xml:space="preserve">
-    <value>स्विच करना केवल इस विंडो पर लागू होता है</value>
-  </data>
-  <data name="Miyoushe_LoginHint" xml:space="preserve">
-    <value>लॉन्चर के खाता प्रबंधक में एक चीनी सर्वर खाते में लॉग इन करें, फिर उसे यहाँ चुनें। यदि सत्र समाप्त हो गया है तो पुनः लॉग इन करें।</value>
-  </data>
-  <data name="Miyoushe_IdentityError" xml:space="preserve">
-    <value>खाते की डिवाइस पहचान अनुपलब्ध है। अतिथि मोड पर स्विच किया गया। खाता प्रबंधन में पुनः साइन इन करें और पुनः प्रयास करें।</value>
-  </data>
-  <data name="Miyoushe_Refresh" xml:space="preserve">
-    <value>रीफ़्रेश करें</value>
-  </data>
-  <data name="Miyoushe_RefreshHint" xml:space="preserve">
-    <value>वर्तमान पृष्ठ को रीफ़्रेश करें (F5)</value>
-  </data>
-  <data name="Miyoushe_Refreshed" xml:space="preserve">
-    <value>रीफ़्रेश किया गया ({0})</value>
-  </data>
-  <data name="Miyoushe_Empty" xml:space="preserve">
-    <value>प्रदर्शित करने के लिए कोई पोस्ट नहीं है</value>
-  </data>
-  <data name="Miyoushe_More" xml:space="preserve">
-    <value>और लोड करें</value>
-  </data>
-  <data name="Miyoushe_SelectPost" xml:space="preserve">
-    <value>पढ़ना शुरू करने के लिए कोई पोस्ट चुनें</value>
-  </data>
-  <data name="Miyoushe_Save" xml:space="preserve">
-    <value>स्थानीय रूप से सहेजें</value>
-  </data>
-  <data name="Miyoushe_CopyLink" xml:space="preserve">
-    <value>लिंक कॉपी करें</value>
-  </data>
-  <data name="Miyoushe_Original" xml:space="preserve">
-    <value>मूल पोस्ट खोलें</value>
-  </data>
-  <data name="Miyoushe_Article" xml:space="preserve">
-    <value>लेख</value>
-  </data>
-  <data name="Miyoushe_Comments" xml:space="preserve">
-    <value>टिप्पणियाँ</value>
-  </data>
-  <data name="Miyoushe_HotReplies" xml:space="preserve">
-    <value>शीर्ष टिप्पणियाँ</value>
-  </data>
-  <data name="Miyoushe_LatestReplies" xml:space="preserve">
-    <value>नवीनतम टिप्पणियाँ</value>
-  </data>
-  <data name="Miyoushe_OldestReplies" xml:space="preserve">
-    <value>सबसे पुरानी टिप्पणियाँ</value>
-  </data>
-  <data name="Miyoushe_OnlyAuthor" xml:space="preserve">
-    <value>केवल लेखक</value>
-  </data>
-  <data name="Miyoushe_Hot" xml:space="preserve">
-    <value>लोकप्रिय</value>
-  </data>
-  <data name="Miyoushe_Latest" xml:space="preserve">
-    <value>नवीनतम पोस्ट</value>
-  </data>
-  <data name="Miyoushe_Featured" xml:space="preserve">
-    <value>चुनिंदा</value>
-  </data>
-  <data name="Miyoushe_Notices" xml:space="preserve">
-    <value>नोटिस</value>
-  </data>
-  <data name="Miyoushe_Events" xml:space="preserve">
-    <value>इवेंट्स</value>
-  </data>
-  <data name="Miyoushe_NoComments" xml:space="preserve">
-    <value>अभी तक कोई टिप्पणी नहीं है</value>
-  </data>
-  <data name="Miyoushe_SubReplies" xml:space="preserve">
-    <value>{0} जवाब देखें</value>
-  </data>
-  <data name="Miyoushe_Close" xml:space="preserve">
-    <value>बंद करें</value>
-  </data>
-  <data name="Miyoushe_Image" xml:space="preserve">
-    <value>छवि देखें</value>
-  </data>
-  <data name="Miyoushe_OpenImage" xml:space="preserve">
-    <value>मूल छवि खोलें</value>
-  </data>
-  <data name="Miyoushe_LinkCopied" xml:space="preserve">
-    <value>पोस्ट लिंक कॉपी कर लिया गया</value>
-  </data>
-  <data name="Miyoushe_SearchTooLong" xml:space="preserve">
-    <value>खोज टेक्स्ट अधिकतम 200 वर्णों का होना चाहिए</value>
-  </data>
-  <data name="Miyoushe_Retry" xml:space="preserve">
-    <value>पुनः प्रयास करें</value>
-  </data>
-  <data name="Miyoushe_Timeout" xml:space="preserve">
-    <value>अनुरोध का समय समाप्त (टाइम आउट) हो गया। कृपया पुनः प्रयास करें।</value>
-  </data>
-  <data name="Miyoushe_Verify" xml:space="preserve">
-    <value>सुरक्षा सत्यापन पूरा करें</value>
-  </data>
-  <data name="Miyoushe_RiskHint" xml:space="preserve">
-    <value>Miyoushe को सुरक्षा सत्यापन की आवश्यकता है। अनुरोध रोक दिए गए हैं। अंतिम कार्रवाई पुनः आज़माने के लिए आधिकारिक कैप्चा पूरा करें।</value>
-  </data>
-  <data name="Miyoushe_VerifyHint" xml:space="preserve">
-    <value>कृपया आधिकारिक Miyoushe कैप्चा पूरा करें। सत्यापन रद्द करने के लिए यह विंडो बंद करें।</value>
-  </data>
-  <data name="Miyoushe_VerifyLoadError" xml:space="preserve">
-    <value>कैप्चा लोड करने में विफल रहा। अपना कनेक्शन जाँचें और पुनः प्रयास करें, या आधिकारिक Miyoushe वेबसाइट पर सत्यापित करें।</value>
-  </data>
-  <data name="Miyoushe_VerifyCancelled" xml:space="preserve">
-    <value>सत्यापन रद्द कर दिया गया। अनुरोध रुके हुए हैं। पुनः सत्यापित करने के लिए 'पुनः प्रयास करें' पर क्लिक करें।</value>
-  </data>
-  <data name="Miyoushe_LibraryError" xml:space="preserve">
-    <value>स्थानीय बुकमार्क या इतिहास नहीं पढ़ा जा सका। मौजूदा फ़ाइल सुरक्षित रखी गई है।</value>
-  </data>
-  <data name="Miyoushe_Back" xml:space="preserve">
-    <value>वापस जाएँ</value>
-  </data>
-  <data name="Miyoushe_RightComments" xml:space="preserve">
-    <value>साइड टिप्पणियाँ</value>
-  </data>
-  <data name="Miyoushe_CommentsLayoutHint" xml:space="preserve">
-    <value>टिप्पणियों को दाईं साइडबार में दिखाएं; पोस्ट के नीचे रखने के लिए बंद करें</value>
-  </data>
-  <data name="Miyoushe_LoadingComments" xml:space="preserve">
-    <value>टिप्पणियाँ लोड हो रही हैं…</value>
-  </data>
-  <data name="Miyoushe_CommentsUnavailable" xml:space="preserve">
-    <value>टिप्पणियाँ उपलब्ध नहीं हैं। पुनः प्रयास करने के लिए ऊपर दिए गए संदेश का उपयोग करें।</value>
-  </data>
-  <data name="Miyoushe_Like" xml:space="preserve">
-    <value>लाइक करें</value>
-  </data>
-  <data name="Miyoushe_Liked" xml:space="preserve">
-    <value>लाइक किया गया</value>
-  </data>
-  <data name="Miyoushe_PublishComment" xml:space="preserve">
-    <value>टिप्पणी करें</value>
-  </data>
-  <data name="Miyoushe_Reply" xml:space="preserve">
-    <value>उत्तर दें</value>
-  </data>
-  <data name="Miyoushe_ReplyTo" xml:space="preserve">
-    <value>@{0} को उत्तर दें</value>
-  </data>
-  <data name="Miyoushe_CommentHint" xml:space="preserve">
-    <value>एक टिप्पणी लिखें (अधिकतम 1000 वर्ण)</value>
-  </data>
-  <data name="Miyoushe_SendComment" xml:space="preserve">
-    <value>Miyoushe पर प्रकाशित करें</value>
-  </data>
-  <data name="Miyoushe_Cancel" xml:space="preserve">
-    <value>रद्द करें</value>
-  </data>
-  <data name="Miyoushe_VerifyAndSend" xml:space="preserve">
-    <value>सत्यापित करें और प्रकाशित करें</value>
-  </data>
-  <data name="Miyoushe_Resubmit" xml:space="preserve">
-    <value>पुनः प्रकाशित करें</value>
-  </data>
-  <data name="Miyoushe_CommentSent" xml:space="preserve">
-    <value>टिप्पणी सबमिट कर दी गई; नवीनतम टिप्पणियाँ दिखाई जा रही हैं</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertain" xml:space="preserve">
-    <value>सबमिशन की पुष्टि नहीं की जा सकी। आपका ड्राफ़्ट सुरक्षित है। दोबारा प्रकाशित करने से पहले मूल पोस्ट की जाँच करें।</value>
-  </data>
-  <data name="Miyoushe_CommentRiskHint" xml:space="preserve">
-    <value>Miyoushe को सुरक्षा सत्यापन की आवश्यकता है। आधिकारिक कैप्चा पूरा करने और यह टिप्पणी सबमिट करने के लिए 'सत्यापित करें और प्रकाशित करें' चुनें।</value>
   </data>
   <data name="ModTrust_Title" xml:space="preserve">
     <value>कोड साइनिंग ट्रस्ट (FufuLauncher CA)</value>
@@ -7394,7 +6523,7 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
     <value>पहुँच अस्वीकृत</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>इस डिवाइस को Astra Launcher का उपयोग करने से ब्लॉक कर दिया गया है।{0}{0}UID: {1}{0}कारण: {2}{0}{0}यदि आपको लगता है कि यह एक गलती है, तो आप यहाँ अपील दर्ज कर सकते हैं (यदि UID "-" दिखाई देता है, तो इसे फ़ॉर्म में खाली छोड़ दें):{0}{3}{0}{0}क्या अपील पृष्ठ अभी खोलें? 'नहीं' चुनने पर लॉन्चर बंद हो जाएगा।</value>
+    <value>इस डिवाइस को Astra Launcher का उपयोग करने से ब्लॉक कर दिया गया है।{0}{0}UID: {1}{0}कारण: {2}{0}{0}यदि आपको लगता है कि यह एक गलती है, तो आप यहाँ अपील दर्ज कर सकते हैं (यदि UID "-" दिखाई देता है, तो इसे फ़ॉर्म में खाली छोड़ दें):{0}{3}</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>सर्वर द्वारा पहुँच निरस्त कर दी गई</value>
@@ -7443,153 +6572,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   </data>
   <data name="GameRole_WorldTree" xml:space="preserve">
     <value>Irminsul</value>
-  </data>
-  <data name="MiyousheQr_Title" xml:space="preserve">
-    <value>स्क्रीन QR स्कैनर</value>
-  </data>
-  <data name="MiyousheQr_Instructions" xml:space="preserve">
-    <value>'एक बार स्कैन करें' चयनित क्षेत्र को केवल एक बार पढ़ता है। 'निरंतर स्कैन' चयनित क्षेत्र में नए QR कोड पर नज़र रखता है। पहचान होने पर आपके वर्तमान Miyoushe खाते से लॉगिन की पुष्टि होगी। चयन रद्द करने के लिए Esc दबाएँ या राइट-क्लिक करें।</value>
-  </data>
-  <data name="MiyousheQr_CurrentAccount" xml:space="preserve">
-    <value>वर्तमान Miyoushe खाता</value>
-  </data>
-  <data name="MiyousheQr_Target" xml:space="preserve">
-    <value>लॉगिन लक्ष्य</value>
-  </data>
-  <data name="MiyousheQr_ConfirmHint" xml:space="preserve">
-    <value>पुष्टि करने पर, यह कोड प्रदर्शित करने वाला डिवाइस उपरोक्त खाते में लॉग इन हो जाएगा।</value>
-  </data>
-  <data name="MiyousheQr_Capture" xml:space="preserve">
-    <value>एक बार स्कैन करें</value>
-  </data>
-  <data name="MiyousheQr_Confirm" xml:space="preserve">
-    <value>लॉगिन की पुष्टि करें</value>
-  </data>
-  <data name="MiyousheQr_SelectionHint" xml:space="preserve">
-    <value>QR कोड चुनने के लिए खींचें · रद्द करने के लिए Esc या दायाँ क्लिक करें</value>
-  </data>
-  <data name="MiyousheQr_Genshin" xml:space="preserve">
-    <value>Genshin Impact</value>
-  </data>
-  <data name="MiyousheQr_StarRail" xml:space="preserve">
-    <value>Honkai: Star Rail</value>
-  </data>
-  <data name="MiyousheQr_Zzz" xml:space="preserve">
-    <value>Zenless Zone Zero</value>
-  </data>
-  <data name="MiyousheQr_Honkai3" xml:space="preserve">
-    <value>Honkai Impact 3rd</value>
-  </data>
-  <data name="MiyousheQr_PetitPlanet" xml:space="preserve">
-    <value>Petit Planet</value>
-  </data>
-  <data name="MiyousheQr_Passport" xml:space="preserve">
-    <value>miHoYo खाता</value>
-  </data>
-  <data name="MiyousheQr_NoAccount" xml:space="preserve">
-    <value>कृपया पहले लॉन्चर में Miyoushe में लॉग इन करें।</value>
-  </data>
-  <data name="MiyousheQr_CnOnly" xml:space="preserve">
-    <value>स्कैन करने से पहले चीनी Miyoushe खाते पर स्विच करें।</value>
-  </data>
-  <data name="MiyousheQr_CredentialsMissing" xml:space="preserve">
-    <value>इस खाते में स्कैनिंग के लिए आवश्यक क्रेडेंशियल्स की कमी है। Miyoushe ऐप का उपयोग करके लॉन्चर में दोबारा लॉग इन करें।</value>
-  </data>
-  <data name="MiyousheQr_AccountChanged" xml:space="preserve">
-    <value>वर्तमान Miyoushe खाता बदल गया है। कृपया QR कोड का पुनः चयन करें।</value>
-  </data>
-  <data name="MiyousheQr_Expired" xml:space="preserve">
-    <value>यह QR कोड समाप्त हो गया है। इसे लक्षित डिवाइस पर रीफ़्रेश करें और फिर से चुनें।</value>
-  </data>
-  <data name="MiyousheQr_Unsupported" xml:space="preserve">
-    <value>असमर्थित लॉगिन QR कोड। चीनी miHoYo खाता, Genshin, Star Rail, ZZZ, Honkai Impact 3rd और Petit Planet लॉगिन कोड समर्थित हैं।</value>
-  </data>
-  <data name="MiyousheQr_NotFound" xml:space="preserve">
-    <value>कोई QR कोड नहीं मिला। चारों ओर थोड़ी खाली जगह छोड़ते हुए पूरे कोड का चयन करें।</value>
-  </data>
-  <data name="MiyousheQr_Multiple" xml:space="preserve">
-    <value>एकाधिक QR कोड मिले। किसी एक को चुनने के लिए हरे क्षेत्र पर क्लिक करें। रद्द करने के लिए Esc दबाएं या राइट-क्लिक करें।</value>
-  </data>
-  <data name="MiyousheQr_Cancelled" xml:space="preserve">
-    <value>चयन रद्द किया गया।</value>
-  </data>
-  <data name="MiyousheQr_Recognizing" xml:space="preserve">
-    <value>QR कोड पढ़ा जा रहा है…</value>
-  </data>
-  <data name="MiyousheQr_Ready" xml:space="preserve">
-    <value>QR कोड पहचाना गया। खाते और लक्ष्य की जाँच करें, फिर पुष्टि करें।</value>
-  </data>
-  <data name="MiyousheQr_Confirming" xml:space="preserve">
-    <value>लॉगिन की पुष्टि की जा रही है…</value>
-  </data>
-  <data name="MiyousheQr_Success" xml:space="preserve">
-    <value>लॉगिन की पुष्टि हो गई। लक्षित डिवाइस की जाँच करें।</value>
-  </data>
-  <data name="MiyousheQr_ResultUnknown" xml:space="preserve">
-    <value>लॉगिन परिणाम अनिश्चित है। पहले लक्षित डिवाइस की जाँच करें। यदि लॉग इन नहीं हुआ है, तो QR कोड रीफ़्रेश करें और इसे दोबारा चुनें।</value>
-  </data>
-  <data name="MiyousheQr_CaptureFailed" xml:space="preserve">
-    <value>स्क्रीन चयन या QR पढ़ना विफल रहा। पुनः प्रयास करें।</value>
-  </data>
-  <data name="MiyousheQr_HttpError" xml:space="preserve">
-    <value>स्कैन सेवा तक नहीं पहुँचा जा सका। QR कोड रीफ़्रेश करें और पुनः प्रयास करें।</value>
-  </data>
-  <data name="MiyousheQr_ResponseError" xml:space="preserve">
-    <value>स्कैन सेवा ने एक अप्रत्याशित प्रतिक्रिया लौटाई। QR कोड रीफ़्रेश करें और पुनः प्रयास करें।</value>
-  </data>
-  <data name="MiyousheQr_Rejected" xml:space="preserve">
-    <value>स्कैन अनुरोध अस्वीकार कर दिया गया। QR कोड समाप्त हो गया हो सकता है या क्रेडेंशियल अमान्य हो गए हैं। QR कोड रीफ़्रेश करें, या यदि फिर भी विफल रहे तो Miyoushe में दोबारा लॉग इन करें।</value>
-  </data>
-  <data name="MiyousheQr_Continuous" xml:space="preserve">
-    <value>निरंतर स्कैन</value>
-  </data>
-  <data name="MiyousheQr_Stop" xml:space="preserve">
-    <value>स्कैनिंग रोकें</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirm" xml:space="preserve">
-    <value>लॉगिन की स्वतः पुष्टि करें</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirmHint" xml:space="preserve">
-    <value>स्कैन करने से पहले चुनें ताकि आपके वर्तमान Miyoushe खाते से नए समर्थित QR कोड की तुरंत पुष्टि की जा सके।</value>
-  </data>
-  <data name="MiyousheQr_Scanning" xml:space="preserve">
-    <value>नए QR कोड की प्रतीक्षा की जा रही है। {0} लॉगिन की पुष्टि हुई। समाप्त करने के लिए 'स्कैनिंग रोकें' पर क्लिक करें।</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLogin" xml:space="preserve">
-    <value>लॉगिन के बाद स्कैनिंग रोकें</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLoginHint" xml:space="preserve">
-    <value>सफल लॉगिन के बाद निरंतर स्कैनिंग रोकें और इसकी रूपरेखा हटा दें। आगामी QR कोड स्कैन करना जारी रखने के लिए अनचेक करें।</value>
-  </data>
-  <data name="MiyousheQr_Stopped" xml:space="preserve">
-    <value>स्कैनिंग रोक दी गई।</value>
-  </data>
-  <data name="MiyousheQr_RegionUnavailable" xml:space="preserve">
-    <value>चयनित क्षेत्र अनुपलब्ध है। QR क्षेत्र का पुनः चयन करें।</value>
-  </data>
-  <data name="MiyousheQr_SessionLimit" xml:space="preserve">
-    <value>निरंतर स्कैन सत्र अपनी सीमा तक पहुँच गया। एक नया सत्र प्रारंभ करें।</value>
-  </data>
-  <data name="Checkin_Game_hkrpg_cn" xml:space="preserve">
-    <value>Honkai: Star Rail</value>
-  </data>
-  <data name="Checkin_Game_nap_cn" xml:space="preserve">
-    <value>Zenless Zone Zero</value>
-  </data>
-  <data name="Checkin_Game_bh3_cn" xml:space="preserve">
-    <value>Honkai Impact 3rd</value>
-  </data>
-  <data name="Checkin_Game_bh2_cn" xml:space="preserve">
-    <value>Houkai Gakuen 2</value>
-  </data>
-  <data name="Checkin_Game_nxx_cn" xml:space="preserve">
-    <value>Tears of Themis</value>
-  </data>
-  <data name="Checkin_Game_hyg_cn" xml:space="preserve">
-    <value>Petit Planet</value>
-  </data>
-  <data name="Checkin_RequestTooFrequent" xml:space="preserve">
-    <value>अनुरोध बहुत बार किए जा रहे हैं। कृपया बाद में पुनः प्रयास करें।</value>
   </data>
   <data name="Plugin_ResinRewardDisable_Title" xml:space="preserve">
     <value>पुरस्कार दावा विधि अक्षम करें</value>
@@ -7687,9 +6669,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   </data>
   <data name="Account_Server_Global" xml:space="preserve">
     <value>ग्लोबल सर्वर</value>
-  </data>
-  <data name="Account_LoginMiyoushe" xml:space="preserve">
-    <value>लॉग इन करें (Miyoushe / HoYoLAB)</value>
   </data>
   <data name="PluginSettings_ParsePresetFailedDetail_Format" xml:space="preserve">
     <value>प्रीसेट फ़ाइल पार्स करने में असमर्थ
@@ -7935,9 +6914,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   <data name="Gacha_UnknownFourStar" xml:space="preserve">
     <value>अज्ञात 4-स्टार</value>
   </data>
-  <data name="Main_GenshinCheckinDone" xml:space="preserve">
-    <value>जेनशिन इम्पैक्ट दैनिक चेक-इन पूरा हुआ</value>
-  </data>
   <data name="PluginStore_LuaTestFailed_Format" xml:space="preserve">
     <value>Lua स्क्रिप्ट परीक्षण विफल: {0}</value>
   </data>
@@ -8100,9 +7076,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   </data>
   <data name="Genshin_RoleMismatch" xml:space="preserve">
     <value>प्राप्त पात्र वर्तमान चयन से मेल नहीं खाता; प्रदर्शन रोका गया।</value>
-  </data>
-  <data name="Main_GenshinCheckinTitle" xml:space="preserve">
-    <value>जेनशिन चेक-इन</value>
   </data>
   <data name="PluginSettings_PresetSwitchedTitle" xml:space="preserve">
     <value>प्रीसेट बदल दिया गया है</value>
@@ -8455,9 +7428,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   <data name="Gacha_ImportCancelledExistingUnchanged" xml:space="preserve">
     <value>आयात रद्द; मौजूदा डेटा अपरिवर्तित।</value>
   </data>
-  <data name="Gacha_FetchDoneCheckingImages_Format" xml:space="preserve">
-    <value>प्राप्ति पूर्ण, UID {0}, कुल {1} रिकॉर्ड, चित्र जांचे जा रहे हैं...</value>
-  </data>
   <data name="Gacha_AuthCode1002" xml:space="preserve">
     <value>HoYoLAB ने पैरामीटर अस्वीकार कर दिए (कोड 1002)। 'गेम से प्राप्त करें' आज़माएं।</value>
   </data>
@@ -8554,9 +7524,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   <data name="Plugin_RenameSuccess" xml:space="preserve">
     <value>सफलतापूर्वक नाम बदला गया</value>
   </data>
-  <data name="Main_CheckinStateLoading" xml:space="preserve">
-    <value>गेम चेक-इन स्थिति लोड हो रही है</value>
-  </data>
   <data name="Main_PresetSwitchFailed" xml:space="preserve">
     <value>प्रीसेट बदलना विफल</value>
   </data>
@@ -8612,9 +7579,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   <data name="GenshinData_WaitingForData" xml:space="preserve">
     <value>डेटा लोड होने की प्रतीक्षा कर रहा है...</value>
   </data>
-  <data name="GenshinData_ConnectingMiyoushe" xml:space="preserve">
-    <value>Miyoushe से कनेक्ट हो रहा है...</value>
-  </data>
   <data name="GenshinData_LoginRequired" xml:space="preserve">
     <value>खाता लॉगिन आवश्यक है</value>
   </data>
@@ -8662,9 +7626,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   </data>
   <data name="Account_MenuTitle" xml:space="preserve">
     <value>खाता</value>
-  </data>
-  <data name="Account_Flyout_CommunityUid" xml:space="preserve">
-    <value>समुदाय UID</value>
   </data>
   <data name="Account_Flyout_GameUid" xml:space="preserve">
     <value>गेम UID</value>
@@ -8807,9 +7768,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   <data name="PluginGameVersion_CardMalformed" xml:space="preserve">
     <value>संस्करण आवश्यकता अमान्य</value>
   </data>
-  <data name="TrayCheckin" xml:space="preserve">
-    <value>चेक-इन</value>
-  </data>
   <data name="TranslatePluginContentTitle" xml:space="preserve">
     <value>प्लगइन सामग्री का अनुवाद करें</value>
   </data>
@@ -8848,963 +7806,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   </data>
   <data name="Settings_Telemetry_Caption" xml:space="preserve">
     <value>सांख्यिकी और समस्या निवारण के लिए उपयोग जानकारी भेजें</value>
-  </data>
-  <data name="CloudSync_AccountBtn" xml:space="preserve">
-    <value>क्लाउड संग्रह</value>
-  </data>
-  <data name="CloudSync_AccountFullBtn" xml:space="preserve">
-    <value>Astra Launcher क्लाउड संग्रह</value>
-  </data>
-  <data name="CloudSync_AccountSectionSubtitle" xml:space="preserve">
-    <value>लिंक किया गया ईमेल, सुरक्षा स्थिति और विकल्प देखें</value>
-  </data>
-  <data name="CloudSync_AccountSectionTitle" xml:space="preserve">
-    <value>खाता विवरण</value>
-  </data>
-  <data name="CloudSync_AchievementBtn" xml:space="preserve">
-    <value>क्लाउड संग्रह</value>
-  </data>
-  <data name="CloudSync_AchievementConfirmOverwriteMsg" xml:space="preserve">
-    <value>क्या वर्तमान डेटा से "{0}" को ओवरराइट करें?</value>
-  </data>
-  <data name="CloudSync_AchievementCurrentProfile" xml:space="preserve">
-    <value>वर्तमान स्थानीय प्रोफ़ाइल: {0} (एक ही खाते के लिए एकाधिक संग्रह या अलग-अलग खातों के नाम से अपलोड समर्थित हैं)</value>
-  </data>
-  <data name="CloudSync_AchievementEmptyCloud" xml:space="preserve">
-    <value>क्लाउड में कोई उपलब्धि संग्रह नहीं है।</value>
-  </data>
-  <data name="CloudSync_AchievementImportBtn" xml:space="preserve">
-    <value>आयात</value>
-  </data>
-  <data name="CloudSync_AchievementImportedMsg" xml:space="preserve">
-    <value>"{0}" से {1} उपलब्धियां अपडेट हुईं।</value>
-  </data>
-  <data name="CloudSync_AchievementImportFailedTitle" xml:space="preserve">
-    <value>आयात विफल</value>
-  </data>
-  <data name="CloudSync_AchievementImportSuccessTitle" xml:space="preserve">
-    <value>आयात सफल</value>
-  </data>
-  <data name="CloudSync_AchievementInvalidFormatMsg" xml:space="preserve">
-    <value>अमान्य संग्रह प्रारूप।</value>
-  </data>
-  <data name="CloudSync_AchievementListSummary" xml:space="preserve">
-    <value>{0} उपलब्धियां · {1}/{2} कुल · {3}/{4}</value>
-  </data>
-  <data name="CloudSync_AchievementNotSignedInMsg" xml:space="preserve">
-    <value>कृपया पहले Astra Launcher क्लाउड में साइन इन करें।</value>
-  </data>
-  <data name="CloudSync_AchievementStatusSyncedFormat" xml:space="preserve">
-    <value>"{0}" से {1} उपलब्धियां सिंक हुईं</value>
-  </data>
-  <data name="CloudSync_AchievementTitle" xml:space="preserve">
-    <value>उपलब्धियां · Astra Launcher क्लाउड संग्रह</value>
-  </data>
-  <data name="CloudSync_AchievementTooltip" xml:space="preserve">
-    <value>Astra Launcher क्लाउड उपलब्धि संग्रह प्रबंधित करें (अपलोड / आयात / ओवरराइट / हटाएँ)</value>
-  </data>
-  <data name="CloudSync_AchievementUploadBtn" xml:space="preserve">
-    <value>वर्तमान उपलब्धियां अपलोड करें</value>
-  </data>
-  <data name="CloudSync_ActionSuccessTitleFormat" xml:space="preserve">
-    <value>{0} सफल</value>
-  </data>
-  <data name="CloudSync_ActivateBtn" xml:space="preserve">
-    <value>रिडीम करें</value>
-  </data>
-  <data name="CloudSync_ActivateFailedTitle" xml:space="preserve">
-    <value>रिडीम विफल</value>
-  </data>
-  <data name="CloudSync_ActivatePromptEmpty" xml:space="preserve">
-    <value>कृपया सक्रियण कोड दर्ज करें।</value>
-  </data>
-  <data name="CloudSync_ActivationPlaceholder" xml:space="preserve">
-    <value>कोड दर्ज करें</value>
-  </data>
-  <data name="CloudSync_ArchiveNameHeader" xml:space="preserve">
-    <value>संग्रह नाम</value>
-  </data>
-  <data name="CloudSync_ArchiveNamePlaceholder" xml:space="preserve">
-    <value>केवल अक्षर, अंक, _, -, .</value>
-  </data>
-  <data name="CloudSync_ArchivesDefaultSubtitle" xml:space="preserve">
-    <value>क्लाउड संग्रह प्रबंधित करने के लिए साइन इन करें</value>
-  </data>
-  <data name="CloudSync_ArchivesEmpty" xml:space="preserve">
-    <value>कोई क्लाउड संग्रह नहीं मिला।</value>
-  </data>
-  <data name="CloudSync_ArchivesFilteredEmpty" xml:space="preserve">
-    <value>इस फ़िल्टर के लिए कोई क्लाउड संग्रह नहीं मिला।</value>
-  </data>
-  <data name="CloudSync_ArchivesLoadFailedTitle" xml:space="preserve">
-    <value>लोड विफल</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedEmpty" xml:space="preserve">
-    <value>खाता लॉक है। अनलॉक करने के लिए कृपया «खाता और सुरक्षा» में जाकर ईमेल सत्यापन पूरा करें।</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedHint" xml:space="preserve">
-    <value>खाता लॉक है; संग्रह एक्सेस अक्षम है</value>
-  </data>
-  <data name="CloudSync_ArchivesSignInEmpty" xml:space="preserve">
-    <value>देखने के लिए कृपया साइन इन करें।</value>
-  </data>
-  <data name="CloudSync_ArchivesSubtitle" xml:space="preserve">
-    <value>सहेजे गए क्लाउड संग्रह देखें, सहेजें, नाम बदलें, ओवरराइट करें या हटाएं</value>
-  </data>
-  <data name="CloudSync_ArchivesSummary" xml:space="preserve">
-    <value>{0} / {1} संग्रह · {2} / {3} उपयोग</value>
-  </data>
-  <data name="CloudSync_ArchivesTitle" xml:space="preserve">
-    <value>क्लाउड संग्रह सूची</value>
-  </data>
-  <data name="CloudSync_AuthSubtitle" xml:space="preserve">
-    <value>सभी डिवाइस पर अपनी उपलब्धियों और विश इतिहास का सुरक्षित बैकअप लें।</value>
-  </data>
-  <data name="CloudSync_AuthTitle" xml:space="preserve">
-    <value>Astra Launcher क्लाउड में साइन इन या पंजीकरण करें</value>
-  </data>
-  <data name="CloudSync_AutoLoginDesc" xml:space="preserve">
-    <value>इस डिवाइस पर साइन-इन स्थिति सुरक्षित है</value>
-  </data>
-  <data name="CloudSync_BtnDelete" xml:space="preserve">
-    <value>हटाएं</value>
-  </data>
-  <data name="CloudSync_BtnExportSave" xml:space="preserve">
-    <value>सहेजें</value>
-  </data>
-  <data name="CloudSync_BtnMergeToLocal" xml:space="preserve">
-    <value>मर्ज करें</value>
-  </data>
-  <data name="CloudSync_BtnOverwrite" xml:space="preserve">
-    <value>ओवरराइट</value>
-  </data>
-  <data name="CloudSync_BtnRename" xml:space="preserve">
-    <value>नाम बदलें</value>
-  </data>
-  <data name="CloudSync_BusyWaitMsg" xml:space="preserve">
-    <value>अन्य कार्य प्रगति पर है। कृपया प्रतीक्षा करें।</value>
-  </data>
-  <data name="CloudSync_CancelBtn" xml:space="preserve">
-    <value>रद्द करें</value>
-  </data>
-  <data name="CloudSync_CannotOperateTitle" xml:space="preserve">
-    <value>उपलब्ध नहीं</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpened" xml:space="preserve">
-    <value>सत्यापन पृष्ठ ब्राउज़र में खुला है। पूरा होने की प्रतीक्षा है...</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpenFailed" xml:space="preserve">
-    <value>सिस्टम ब्राउज़र खोलने में असमर्थ।</value>
-  </data>
-  <data name="CloudSync_CaptchaHint" xml:space="preserve">
-    <value>कृपया नीचे दिया गया सत्यापन पूरा करें। पूरा होने पर विंडो अपने आप बंद हो जाएगी।</value>
-  </data>
-  <data name="CloudSync_CaptchaLoadError" xml:space="preserve">
-    <value>पृष्ठ लोड नहीं हो सका। जारी रखने के लिए ब्राउज़र में खोलें चुनें।</value>
-  </data>
-  <data name="CloudSync_CaptchaOpenBrowser" xml:space="preserve">
-    <value>ब्राउज़र में खोलें</value>
-  </data>
-  <data name="CloudSync_CaptchaSubmitting" xml:space="preserve">
-    <value>सत्यापन परिणाम की पुष्टि हो रही है...</value>
-  </data>
-  <data name="CloudSync_CaptchaTitle" xml:space="preserve">
-    <value>सुरक्षा सत्यापन</value>
-  </data>
-  <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>सुरक्षा सत्यापन - Astra Launcher</value>
-  </data>
-  <data name="CloudSync_CloseBtn" xml:space="preserve">
-    <value>बंद करें</value>
-  </data>
-  <data name="CloudSync_ConfirmBtn" xml:space="preserve">
-    <value>पुष्टि करें</value>
-  </data>
-  <data name="CloudSync_ConfirmLockBtn" xml:space="preserve">
-    <value>लॉक करें</value>
-  </data>
-  <data name="CloudSync_ConfirmNewPasswordHeader" xml:space="preserve">
-    <value>नए पासवर्ड की पुष्टि करें</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteBtn" xml:space="preserve">
-    <value>ओवरराइट करें</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteDiskMsg" xml:space="preserve">
-    <value>क्या "{0}" से "{1}" को ओवरराइट करें?</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteTitle" xml:space="preserve">
-    <value>ओवरराइट की पुष्टि करें</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordHeader" xml:space="preserve">
-    <value>पासवर्ड की पुष्टि करें</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordPlaceholder" xml:space="preserve">
-    <value>पासवर्ड पुनः दर्ज करें</value>
-  </data>
-  <data name="CloudSync_ConfirmUnlockBtn" xml:space="preserve">
-    <value>अनलॉक करें</value>
-  </data>
-  <data name="CloudSync_ContactTip" xml:space="preserve">
-    <value>यदि कोई समस्या हो, तो कृपया dev@fufu.skin पर संपर्क करें</value>
-  </data>
-  <data name="CloudSync_CycleChallengeBtn" xml:space="preserve">
-    <value>क्लाउड सिंक</value>
-  </data>
-  <data name="CloudSync_CycleChallengeConfirmOverwriteMsg" xml:space="preserve">
-    <value>क्या चयनित स्थानीय चुनौती रिकॉर्ड से क्लाउड आर्काइव "{0}" को ओवरराइट करें?</value>
-  </data>
-  <data name="CloudSync_CycleChallengeEmptyCloud" xml:space="preserve">
-    <value>क्लाउड में कोई आवधिक चुनौती आर्काइव नहीं है। अपलोड करने के लिए ऊपर नाम दर्ज करें।</value>
-  </data>
-  <data name="CloudSync_CycleChallengeListSummary" xml:space="preserve">
-    <value>चुनौती आर्काइव {0} · कुल {1}/{2} · उपयोग {3}/{4}</value>
-  </data>
-  <data name="CloudSync_CycleChallengeLocalSummaryFormat" xml:space="preserve">
-    <value>स्थानीय: {0} UID · {1} रिकॉर्ड (Abyss {2} / Theater {3} / Stygian {4})</value>
-  </data>
-  <data name="CloudSync_CycleChallengeManageTooltip" xml:space="preserve">
-    <value>आवधिक चुनौती क्लाउड संग्रह प्रबंधित करें (स्पाइरल एबिस / इमेजिनैरियम थिएटर / स्टिजियन ऑनस्लॉट)</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeFailedTitle" xml:space="preserve">
-    <value>चुनौती डेटा सिंक विफल रहा</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeImportBtn" xml:space="preserve">
-    <value>मर्ज और आयात करें</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSuccessTitle" xml:space="preserve">
-    <value>चुनौती डेटा सफलतापूर्वक सिंक हुआ</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSummaryFormat" xml:space="preserve">
-    <value>"{0}" सिंक हुआ: +{1} नए चक्र, {2} बेहतर हुए, {3} स्थानीय सुरक्षित (कुल {4} रिकॉर्ड)।</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeTip" xml:space="preserve">
-    <value>डाउनलोड करने पर डेटा केवल जुड़ता या बेहतर होता है: छूटे हुए चक्र जोड़े जाते हैं, स्थानीय रिकॉर्ड सुरक्षित रहते हैं, और डुप्लिकेट चक्र केवल बेहतर स्कोर या तेज़ समय होने पर अपडेट होते हैं।</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNoLocalData" xml:space="preserve">
-    <value>चयनित दायरे के लिए कोई स्थानीय आवधिक चुनौती रिकॉर्ड नहीं मिला।</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNotSignedInMsg" xml:space="preserve">
-    <value>आवधिक चुनौती डेटा अपलोड या सिंक करने से पहले कृपया Astra Launcher क्लाउड आर्काइव में साइन इन करें।</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceAllUids" xml:space="preserve">
-    <value>सभी UID ({0} रिकॉर्ड)</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceHeader" xml:space="preserve">
-    <value>अपलोड डेटा दायरा</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceSingleUid" xml:space="preserve">
-    <value>UID {0} (एबिस {1} / थिएटर {2} / स्टिजियन {3})</value>
-  </data>
-  <data name="CloudSync_CycleChallengeTitle" xml:space="preserve">
-    <value>आवधिक चुनौती · Astra Launcher क्लाउड आर्काइव</value>
-  </data>
-  <data name="CloudSync_CycleChallengeUploadBtn" xml:space="preserve">
-    <value>चयनित चुनौती डेटा क्लाउड पर अपलोड करें</value>
-  </data>
-  <data name="CloudSync_DeleteAccountBtn" xml:space="preserve">
-    <value>खाता और डेटा हटाएं</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneDetail" xml:space="preserve">
-    <value>आपका खाता और सारा क्लाउड डेटा हटा दिया गया है।</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneTitle" xml:space="preserve">
-    <value>खाता हटाया गया</value>
-  </data>
-  <data name="CloudSync_DeleteAccountTitle" xml:space="preserve">
-    <value>खाता स्थायी रूप से हटाएं</value>
-  </data>
-  <data name="CloudSync_DeleteAccountWarning" xml:space="preserve">
-    <value>चेतावनी: खाता हटाने से सभी क्लाउड संग्रह और खाता विवरण स्थायी रूप से मिट जाएंगे!</value>
-  </data>
-  <data name="CloudSync_DeleteAllBtn" xml:space="preserve">
-    <value>सभी क्लाउड डेटा मिटाएं</value>
-  </data>
-  <data name="CloudSync_DeleteAllConfirmBtn" xml:space="preserve">
-    <value>सब हटाएं</value>
-  </data>
-  <data name="CloudSync_DeleteAllFailedTitle" xml:space="preserve">
-    <value>हटाना विफल</value>
-  </data>
-  <data name="CloudSync_DeleteAllMsg" xml:space="preserve">
-    <value>क्या क्लाउड में मौजूद सभी उपलब्धि और विश संग्रह मिटा दें? आपका खाता सुरक्षित रहेगा, लेकिन सभी क्लाउड फ़ाइलें स्थायी रूप से हटा दी जाएँगी!</value>
-  </data>
-  <data name="CloudSync_DeleteAllSuccessTitle" xml:space="preserve">
-    <value>साफ़ हो गया</value>
-  </data>
-  <data name="CloudSync_DeleteAllTitle" xml:space="preserve">
-    <value>सभी क्लाउड डेटा मिटाएं</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveMsg" xml:space="preserve">
-    <value>क्या संग्रह "{0}" को स्थायी रूप से हटाएं?</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveTitle" xml:space="preserve">
-    <value>संग्रह हटाएं</value>
-  </data>
-  <data name="CloudSync_DeleteConfirmBtn" xml:space="preserve">
-    <value>हटाएं</value>
-  </data>
-  <data name="CloudSync_DeleteFailedTitle" xml:space="preserve">
-    <value>हटाने में विफल</value>
-  </data>
-  <data name="CloudSync_DeleteSuccessTitle" xml:space="preserve">
-    <value>हटाया गया</value>
-  </data>
-  <data name="CloudSync_DownloadFailedTitle" xml:space="preserve">
-    <value>डाउनलोड विफल</value>
-  </data>
-  <data name="CloudSync_DurationHoursMinsFormat" xml:space="preserve">
-    <value>{0} घंटे {1} मिनट</value>
-  </data>
-  <data name="CloudSync_DurationMinsSecsFormat" xml:space="preserve">
-    <value>{0} मिनट {1} सेकंड</value>
-  </data>
-  <data name="CloudSync_DurationSecsFormat" xml:space="preserve">
-    <value>{0} सेकंड</value>
-  </data>
-  <data name="CloudSync_EmailHeader" xml:space="preserve">
-    <value>ईमेल पता</value>
-  </data>
-  <data name="CloudSync_EmailOtpSentDetail" xml:space="preserve">
-    <value>{0} पर कोड भेजा गया है। यह 10 मिनट तक मान्य है।</value>
-  </data>
-  <data name="CloudSync_EmailPlaceholder" xml:space="preserve">
-    <value>अपना ईमेल पता दर्ज करें</value>
-  </data>
-  <data name="CloudSync_ErrAccountNotFound" xml:space="preserve">
-    <value>खाता नहीं मिला।</value>
-  </data>
-  <data name="CloudSync_ErrActivationDisabled" xml:space="preserve">
-    <value>कोड रिडीम सुविधा वर्तमान में बंद है।</value>
-  </data>
-  <data name="CloudSync_ErrActivationExhausted" xml:space="preserve">
-    <value>इस कोड की सीमा समाप्त हो गई है।</value>
-  </data>
-  <data name="CloudSync_ErrActivationInvalid" xml:space="preserve">
-    <value>अमान्य सक्रियण कोड।</value>
-  </data>
-  <data name="CloudSync_ErrActivationRedeemed" xml:space="preserve">
-    <value>यह कोड पहले ही उपयोग हो चुका है।</value>
-  </data>
-  <data name="CloudSync_ErrArchiveExists" xml:space="preserve">
-    <value>इस नाम का संग्रह पहले से मौजूद है। इसे बदलने के लिए «नाम पहले से मौजूद होने पर ओवरराइट करें» विकल्प सक्षम करें।</value>
-  </data>
-  <data name="CloudSync_ErrArchiveNotFound" xml:space="preserve">
-    <value>लक्षित क्लाउड संग्रह नहीं मिला। कृपया सूची रीफ़्रेश करें और पुनः प्रयास करें।</value>
-  </data>
-  <data name="CloudSync_ErrAuthRequired" xml:space="preserve">
-    <value>सत्र समाप्त हो गया। पुनः साइन इन करें।</value>
-  </data>
-  <data name="CloudSync_ErrCaptchaFailed" xml:space="preserve">
-    <value>सत्यापन विफल या समाप्त। पुनः प्रयास करें।</value>
-  </data>
-  <data name="CloudSync_ErrEmailRegistered" xml:space="preserve">
-    <value>यह ईमेल पहले से पंजीकृत है।</value>
-  </data>
-  <data name="CloudSync_ErrEnterCodeFirst" xml:space="preserve">
-    <value>पहले ईमेल सत्यापन कोड दर्ज करें।</value>
-  </data>
-  <data name="CloudSync_ErrFileLimit" xml:space="preserve">
-    <value>फ़ाइल संख्या सीमा पूरी हो गई है।</value>
-  </data>
-  <data name="CloudSync_ErrGeneric" xml:space="preserve">
-    <value>अनुरोध विफल रहा। नेटवर्क जांचें और पुनः प्रयास करें।</value>
-  </data>
-  <data name="CloudSync_ErrInvalidCredentials" xml:space="preserve">
-    <value>गलत ईमेल या पासवर्ड।</value>
-  </data>
-  <data name="CloudSync_ErrInvalidEmail" xml:space="preserve">
-    <value>मान्य ईमेल पता दर्ज करें।</value>
-  </data>
-  <data name="CloudSync_ErrInvalidFormat" xml:space="preserve">
-    <value>संग्रह फ़ाइल सत्यापन विफल रहा। कृपया सुनिश्चित करें कि फ़ाइल प्रारूप पूर्ण और मान्य है।</value>
-  </data>
-  <data name="CloudSync_ErrInvalidSlot" xml:space="preserve">
-    <value>संग्रह नाम में केवल 1-64 अंग्रेज़ी अक्षर, अंक, _, - या . हो सकते हैं; यह अक्षर या अंक से शुरू होना चाहिए, बिंदु (.) से समाप्त नहीं होना चाहिए और इसमें लगातार दो बिंदु नहीं होने चाहिए।</value>
-  </data>
-  <data name="CloudSync_ErrLocked" xml:space="preserve">
-    <value>यह खाता लॉक है और क्लाउड संग्रह देखे या बदले नहीं जा सकते। कृपया «क्लाउड संग्रह → खाता और सुरक्षा» में ईमेल सत्यापन द्वारा अनलॉक करें।</value>
-  </data>
-  <data name="CloudSync_ErrOtpAttempts" xml:space="preserve">
-    <value>अधिक गलत प्रयास। नया कोड मांगें।</value>
-  </data>
-  <data name="CloudSync_ErrOtpCooldown" xml:space="preserve">
-    <value>कृपया थोड़ी प्रतीक्षा करें।</value>
-  </data>
-  <data name="CloudSync_ErrOtpExpired" xml:space="preserve">
-    <value>सत्यापन कोड समाप्त हो गया।</value>
-  </data>
-  <data name="CloudSync_ErrOtpInvalid" xml:space="preserve">
-    <value>गलत सत्यापन कोड।</value>
-  </data>
-  <data name="CloudSync_ErrPasswordLength" xml:space="preserve">
-    <value>पासवर्ड 8-128 अक्षरों का होना चाहिए।</value>
-  </data>
-  <data name="CloudSync_ErrPasswordMismatch" xml:space="preserve">
-    <value>पासवर्ड मेल नहीं खाते।</value>
-  </data>
-  <data name="CloudSync_ErrPayloadTooLarge" xml:space="preserve">
-    <value>डेटा का आकार अनुमत सीमा से अधिक है।</value>
-  </data>
-  <data name="CloudSync_ErrQuotaExceeded" xml:space="preserve">
-    <value>दैनिक सीमा समाप्त हो गई है। कल पुनः प्रयास करें।</value>
-  </data>
-  <data name="CloudSync_ErrRateLimited" xml:space="preserve">
-    <value>बहुत अधिक अनुरोध। थोड़ी देर बाद प्रयास करें।</value>
-  </data>
-  <data name="CloudSync_ErrServiceUnavailable" xml:space="preserve">
-    <value>क्लाउड सेवा अस्थायी रूप से अनुपलब्ध है। थोड़ी देर बाद प्रयास करें।</value>
-  </data>
-  <data name="CloudSync_ErrStorageLimit" xml:space="preserve">
-    <value>क्लाउड स्टोरेज पर्याप्त नहीं है।</value>
-  </data>
-  <data name="CloudSync_ErrUnsupportedDataType" xml:space="preserve">
-    <value>असमर्थित संग्रह डेटा प्रकार।</value>
-  </data>
-  <data name="CloudSync_FileFilterJson" xml:space="preserve">
-    <value>संग्रह फ़ाइलें</value>
-  </data>
-  <data name="CloudSync_FilterAll" xml:space="preserve">
-    <value>सभी प्रकार</value>
-  </data>
-  <data name="CloudSync_FilterChallenge" xml:space="preserve">
-    <value>आवधिक चुनौती</value>
-  </data>
-  <data name="CloudSync_FilterPlayTime" xml:space="preserve">
-    <value>खेलने का समय</value>
-  </data>
-  <data name="CloudSync_FilterUiaf" xml:space="preserve">
-    <value>उपलब्धियां</value>
-  </data>
-  <data name="CloudSync_FilterUigf" xml:space="preserve">
-    <value>विश रिकॉर्ड</value>
-  </data>
-  <data name="CloudSync_GachaAllUidsOption" xml:space="preserve">
-    <value>सभी स्थानीय खाते ({0} UID)</value>
-  </data>
-  <data name="CloudSync_GachaConfirmOverwriteMsg" xml:space="preserve">
-    <value>क्या चयनित डेटा से "{0}" को ओवरराइट करें?</value>
-  </data>
-  <data name="CloudSync_GachaEmptyCloud" xml:space="preserve">
-    <value>क्लाउड में कोई विश संग्रह नहीं है।</value>
-  </data>
-  <data name="CloudSync_GachaEmptyDesc" xml:space="preserve">
-    <value>मल्टी-खाता विश संग्रह सिंक करें</value>
-  </data>
-  <data name="CloudSync_GachaEmptyTitle" xml:space="preserve">
-    <value>क्लाउड से पुनर्स्थापित / प्रबंधित करें</value>
-  </data>
-  <data name="CloudSync_GachaExportErrorTitle" xml:space="preserve">
-    <value>निर्यात विफल</value>
-  </data>
-  <data name="CloudSync_GachaImportBtn" xml:space="preserve">
-    <value>पुनर्स्थापित</value>
-  </data>
-  <data name="CloudSync_GachaImportedMsg" xml:space="preserve">
-    <value>"{0}" से {1} खाते ({2} रिकॉर्ड) आयात किए गए।</value>
-  </data>
-  <data name="CloudSync_GachaListSummary" xml:space="preserve">
-    <value>{0} विश · {1}/{2} कुल · {3}/{4}</value>
-  </data>
-  <data name="CloudSync_GachaNoLocalDataHint" xml:space="preserve">
-    <value>स्थानीय विश डेटा नहीं है। आप नीचे से पुनर्स्थापित कर सकते हैं।</value>
-  </data>
-  <data name="CloudSync_GachaNoRecordsSelected" xml:space="preserve">
-    <value>चयनित खाते में कोई मान्य विश रिकॉर्ड नहीं है।</value>
-  </data>
-  <data name="CloudSync_GachaNotSignedInMsg" xml:space="preserve">
-    <value>कृपया पहले Astra Launcher क्लाउड में साइन इन करें।</value>
-  </data>
-  <data name="CloudSync_GachaSourceHeader" xml:space="preserve">
-    <value>अपलोड करने हेतु स्थानीय खाता चुनें</value>
-  </data>
-  <data name="CloudSync_GachaTitle" xml:space="preserve">
-    <value>विश विश्लेषण · Astra Launcher क्लाउड संग्रह</value>
-  </data>
-  <data name="CloudSync_GachaToolbarBtn" xml:space="preserve">
-    <value>क्लाउड संग्रह</value>
-  </data>
-  <data name="CloudSync_GachaUidOptionFormat" xml:space="preserve">
-    <value>UID {0} ({1} रिकॉर्ड)</value>
-  </data>
-  <data name="CloudSync_GachaUploadBtn" xml:space="preserve">
-    <value>चयनित रिकॉर्ड अपलोड करें</value>
-  </data>
-  <data name="CloudSync_GotoUnlockBtn" xml:space="preserve">
-    <value>अनलॉक करें</value>
-  </data>
-  <data name="CloudSync_HintTitle" xml:space="preserve">
-    <value>सूचना</value>
-  </data>
-  <data name="CloudSync_InputCurrentPwd" xml:space="preserve">
-    <value>पुष्टि के लिए वर्तमान पासवर्ड दर्ज करें</value>
-  </data>
-  <data name="CloudSync_InputOtpRequired" xml:space="preserve">
-    <value>कृपया ईमेल सत्यापन कोड दर्ज करें।</value>
-  </data>
-  <data name="CloudSync_LabelAutoLogin" xml:space="preserve">
-    <value>ऑटो साइन-इन</value>
-  </data>
-  <data name="CloudSync_LabelEmail" xml:space="preserve">
-    <value>ईमेल</value>
-  </data>
-  <data name="CloudSync_LabelLockedAt" xml:space="preserve">
-    <value>लॉक समय</value>
-  </data>
-  <data name="CloudSync_LabelStatus" xml:space="preserve">
-    <value>स्थिति</value>
-  </data>
-  <data name="CloudSync_LoadingArchivesText" xml:space="preserve">
-    <value>क्लाउड संग्रह लोड हो रहे हैं...</value>
-  </data>
-  <data name="CloudSync_LockAccountBtn" xml:space="preserve">
-    <value>खाता लॉक करें (ईमेल सत्यापन)</value>
-  </data>
-  <data name="CloudSync_LockBlockedDelete" xml:space="preserve">
-    <value>लॉक किया गया खाता नहीं हटाया जा सकता। पहले अनलॉक करें।</value>
-  </data>
-  <data name="CloudSync_LockDesc" xml:space="preserve">
-    <value>ईमेल सत्यापन द्वारा अनलॉक करने तक क्लाउड डेटा का उपयोग बंद रहेगा।</value>
-  </data>
-  <data name="CloudSync_LockedBannerDetail" xml:space="preserve">
-    <value>लॉक रहते समय कोटा या संग्रह नहीं देखा जा सकता। खाता और सुरक्षा से अनलॉक करें।</value>
-  </data>
-  <data name="CloudSync_LockedBannerTitle" xml:space="preserve">
-    <value>खाता लॉक है</value>
-  </data>
-  <data name="CloudSync_LockHint" xml:space="preserve">
-    <value>नोट: लॉक रहने तक क्लाउड संग्रह देखना, अपलोड करना, हटाना या खाता बंद करना प्रतिबंधित रहेगा।</value>
-  </data>
-  <data name="CloudSync_LockTitle" xml:space="preserve">
-    <value>खाता लॉक करें</value>
-  </data>
-  <data name="CloudSync_LoginFailedTitle" xml:space="preserve">
-    <value>साइन-इन विफल</value>
-  </data>
-  <data name="CloudSync_LogoutBtn" xml:space="preserve">
-    <value>साइन आउट</value>
-  </data>
-  <data name="CloudSync_LogoutConfirmText" xml:space="preserve">
-    <value>क्या आप इस डिवाइस से Astra Launcher क्लाउड खाते से साइन आउट करना चाहते हैं?</value>
-  </data>
-  <data name="CloudSync_LogoutRevokeAllCheck" xml:space="preserve">
-    <value>अन्य सभी डिवाइस से भी साइन आउट करें</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessDetail" xml:space="preserve">
-    <value>स्थानीय सत्र हटा दिया गया।</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessTitle" xml:space="preserve">
-    <value>साइन आउट</value>
-  </data>
-  <data name="CloudSync_ModeLogin" xml:space="preserve">
-    <value>साइन इन</value>
-  </data>
-  <data name="CloudSync_ModeRegister" xml:space="preserve">
-    <value>पंजीकरण</value>
-  </data>
-  <data name="CloudSync_ModeReset" xml:space="preserve">
-    <value>पासवर्ड रीसेट</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccess" xml:space="preserve">
-    <value>रिडीम सफल</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccessDetail" xml:space="preserve">
-    <value>कोटा अपग्रेड सक्रिय हो गया।</value>
-  </data>
-  <data name="CloudSync_MsgCancelled" xml:space="preserve">
-    <value>रद्द किया गया</value>
-  </data>
-  <data name="CloudSync_MsgCaptchaCancelled" xml:space="preserve">
-    <value>सत्यापन रद्द किया गया।</value>
-  </data>
-  <data name="CloudSync_MsgDeleteAllSuccess" xml:space="preserve">
-    <value>{0} क्लाउड संग्रह हटाए गए।</value>
-  </data>
-  <data name="CloudSync_MsgDeleteSuccess" xml:space="preserve">
-    <value>संग्रह "{0}" हटाया गया।</value>
-  </data>
-  <data name="CloudSync_MsgLockedSuccess" xml:space="preserve">
-    <value>आपका खाता अब लॉक है।</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedDetail" xml:space="preserve">
-    <value>साइन इन हुआ, परंतु खाता लॉक है। अनलॉक करें।</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedTitle" xml:space="preserve">
-    <value>साइन इन (खाता लॉक)</value>
-  </data>
-  <data name="CloudSync_MsgLoginRequiredFirst" xml:space="preserve">
-    <value>कृपया पहले साइन इन करें।</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccess" xml:space="preserve">
-    <value>साइन इन सफल</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccessDetail" xml:space="preserve">
-    <value>सफलतापूर्वक साइन इन हो गया।</value>
-  </data>
-  <data name="CloudSync_MsgOverwritten" xml:space="preserve">
-    <value>संग्रह "{0}" ओवरराइट हुआ।</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccess" xml:space="preserve">
-    <value>खाता बन गया</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccessDetail" xml:space="preserve">
-    <value>पंजीकरण पूर्ण हुआ और साइन इन हो गया।</value>
-  </data>
-  <data name="CloudSync_MsgRenameSuccess" xml:space="preserve">
-    <value>"{0}" नाम रखा गया।</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccess" xml:space="preserve">
-    <value>पासवर्ड रीसेट</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccessDetail" xml:space="preserve">
-    <value>पासवर्ड अपडेट हो गया। नए पासवर्ड से साइन इन करें।</value>
-  </data>
-  <data name="CloudSync_MsgUnlockedSuccess" xml:space="preserve">
-    <value>खाता अनलॉक हो गया है। क्लाउड संग्रह की सभी सुविधाएँ बहाल हो गई हैं।</value>
-  </data>
-  <data name="CloudSync_MsgUploadedNew" xml:space="preserve">
-    <value>संग्रह "{0}" अपलोड हुआ।</value>
-  </data>
-  <data name="CloudSync_MsgUploadFailedTitle" xml:space="preserve">
-    <value>अपलोड विफल</value>
-  </data>
-  <data name="CloudSync_MsgUploadSuccess" xml:space="preserve">
-    <value>अपलोड सफल</value>
-  </data>
-  <data name="CloudSync_NavAccount" xml:space="preserve">
-    <value>खाता और सुरक्षा</value>
-  </data>
-  <data name="CloudSync_NavArchives" xml:space="preserve">
-    <value>क्लाउड संग्रह</value>
-  </data>
-  <data name="CloudSync_NavQuota" xml:space="preserve">
-    <value>कोटा और अपग्रेड</value>
-  </data>
-  <data name="CloudSync_NotLockedText" xml:space="preserve">
-    <value>लॉक नहीं है</value>
-  </data>
-  <data name="CloudSync_NotLoggedInShort" xml:space="preserve">
-    <value>लॉग आउट</value>
-  </data>
-  <data name="CloudSync_NotSignedInDialogTitle" xml:space="preserve">
-    <value>Astra Launcher क्लाउड में साइन इन नहीं</value>
-  </data>
-  <data name="CloudSync_OpenBtn" xml:space="preserve">
-    <value>खोलें</value>
-  </data>
-  <data name="CloudSync_OpenCenterBtn" xml:space="preserve">
-    <value>क्लाउड केंद्र खोलें</value>
-  </data>
-  <data name="CloudSync_OpenFileFailedTitle" xml:space="preserve">
-    <value>फ़ाइल खोलने में विफल</value>
-  </data>
-  <data name="CloudSync_OtpHeader" xml:space="preserve">
-    <value>ईमेल सत्यापन कोड</value>
-  </data>
-  <data name="CloudSync_OtpPlaceholder" xml:space="preserve">
-    <value>6 अंकों का कोड दर्ज करें</value>
-  </data>
-  <data name="CloudSync_OtpSendingBtn" xml:space="preserve">
-    <value>भेजा जा रहा है…</value>
-  </data>
-  <data name="CloudSync_OtpResendIn" xml:space="preserve">
-    <value>{0} सेकंड में फिर भेजें</value>
-  </data>
-  <data name="CloudSync_OtpSentTitle" xml:space="preserve">
-    <value>कोड भेजा गया</value>
-  </data>
-  <data name="CloudSync_OverwriteExistingCheck" xml:space="preserve">
-    <value>नाम पहले से मौजूद होने पर ओवरराइट करें</value>
-  </data>
-  <data name="CloudSync_OverwriteFailedTitle" xml:space="preserve">
-    <value>ओवरराइट विफल</value>
-  </data>
-  <data name="CloudSync_OverwriteSuccessTitle" xml:space="preserve">
-    <value>ओवरराइट सफल</value>
-  </data>
-  <data name="CloudSync_PasswordHeader" xml:space="preserve">
-    <value>पासवर्ड</value>
-  </data>
-  <data name="CloudSync_PasswordNewHeader" xml:space="preserve">
-    <value>नया पासवर्ड</value>
-  </data>
-  <data name="CloudSync_PasswordPlaceholder" xml:space="preserve">
-    <value>8-128 अक्षरों का पासवर्ड दर्ज करें</value>
-  </data>
-  <data name="CloudSync_ShowPassword" xml:space="preserve">
-    <value>पासवर्ड दिखाएँ</value>
-  </data>
-  <data name="CloudSync_HidePassword" xml:space="preserve">
-    <value>पासवर्ड छिपाएँ</value>
-  </data>
-  <data name="CloudSync_PasswordRequired" xml:space="preserve">
-    <value>कृपया अपना पासवर्ड दर्ज करें।</value>
-  </data>
-  <data name="CloudSync_PasswordSetHeader" xml:space="preserve">
-    <value>पासवर्ड सेट करें</value>
-  </data>
-  <data name="CloudSync_PlayTimeConfirmOverwriteMsg" xml:space="preserve">
-    <value>क्या आप वर्तमान स्थानीय प्लेटाइम डेटा से क्लाउड संग्रह "{0}" को ओवरराइट करना चाहते हैं?</value>
-  </data>
-  <data name="CloudSync_PlayTimeEmptyCloud" xml:space="preserve">
-    <value>क्लाउड में अभी कोई प्लेटाइम संग्रह नहीं है। ऊपर नाम दर्ज करें और अपना वर्तमान रिकॉर्ड अपलोड करें।</value>
-  </data>
-  <data name="CloudSync_PlayTimeListSummary" xml:space="preserve">
-    <value>{0} प्लेटाइम संग्रह · कुल {1}/{2} · {3}/{4}</value>
-  </data>
-  <data name="CloudSync_PlayTimeLocalSummaryFormat" xml:space="preserve">
-    <value>स्थानीय रिकॉर्ड: {0} दिन · कुल {1} ({2} खंड)</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedAddedFormat" xml:space="preserve">
-    <value>"{0}" से +{1} जोड़ा गया। कुल समय: {2}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedNoGainFormat" xml:space="preserve">
-    <value>"{0}" सत्यापित: कोई नया समय नहीं जुड़ा (अवधि ओवरलैप है या स्थानीय डेटा से अधिक नहीं है)। कुल: {1}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedOverlapFormat" xml:space="preserve">
-    <value>"{0}" से +{1} जोड़ा गया ({2} ओवरलैपिंग समय स्वतः हटाया गया)। कुल: {3}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeFailedTitle" xml:space="preserve">
-    <value>प्लेटाइम मर्ज विफल</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeImportBtn" xml:space="preserve">
-    <value>मर्ज और आयात करें</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeSuccessTitle" xml:space="preserve">
-    <value>प्लेटाइम मर्ज पूर्ण</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeTip" xml:space="preserve">
-    <value>डाउनलोड करने पर स्थानीय रिकॉर्ड में समय जुड़ता है: मौजूदा समय कभी कम नहीं होता और दोहराई गई समय अवधि स्वतः हटा दी जाती है।</value>
-  </data>
-  <data name="CloudSync_PlayTimeNotSignedInMsg" xml:space="preserve">
-    <value>प्लेटाइम रिकॉर्ड अपलोड या सिंक करने के लिए कृपया पहले Astra Launcher क्लाउड संग्रह में साइन इन करें।</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncBtn" xml:space="preserve">
-    <value>क्लाउड सिंक</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncTooltip" xml:space="preserve">
-    <value>क्लाउड प्लेटाइम संग्रह अपलोड या संयोजी रूप से मर्ज करें</value>
-  </data>
-  <data name="CloudSync_PlayTimeTitle" xml:space="preserve">
-    <value>खेलने का समय · Astra Launcher क्लाउड संग्रह</value>
-  </data>
-  <data name="CloudSync_PlayTimeUploadBtn" xml:space="preserve">
-    <value>वर्तमान प्लेटाइम अपलोड करें</value>
-  </data>
-  <data name="CloudSync_QuotaDefaultSubtitle" xml:space="preserve">
-    <value>वर्तमान स्टोरेज और उपयोग देखने के लिए रीफ़्रेश करें</value>
-  </data>
-  <data name="CloudSync_QuotaDeletesLabel" xml:space="preserve">
-    <value>दैनिक विलोपन</value>
-  </data>
-  <data name="CloudSync_QuotaFailedTitle" xml:space="preserve">
-    <value>कोटा लोड विफल</value>
-  </data>
-  <data name="CloudSync_QuotaFilesLabel" xml:space="preserve">
-    <value>फ़ाइलें</value>
-  </data>
-  <data name="CloudSync_QuotaFilesValue" xml:space="preserve">
-    <value>{0} / {1} फ़ाइलें (शेष {2})</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadyLocked" xml:space="preserve">
-    <value>खाता लॉक है। कोटा देखने के लिए पहले अनलॉक करें।</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadySignIn" xml:space="preserve">
-    <value>कृपया पहले खाता और सुरक्षा टैब में साइन इन करें।</value>
-  </data>
-  <data name="CloudSync_QuotaOpsLabel" xml:space="preserve">
-    <value>दैनिक ऑपरेशन</value>
-  </data>
-  <data name="CloudSync_QuotaRefreshBtn" xml:space="preserve">
-    <value>रीफ़्रेश</value>
-  </data>
-  <data name="CloudSync_QuotaResetInfo" xml:space="preserve">
-    <value>दिनांक: {0} · अगला रीसेट: {1}</value>
-  </data>
-  <data name="CloudSync_QuotaStorageLabel" xml:space="preserve">
-    <value>क्लाउड स्टोरेज</value>
-  </data>
-  <data name="CloudSync_QuotaStorageValue" xml:space="preserve">
-    <value>{0} / {1} (शेष {2})</value>
-  </data>
-  <data name="CloudSync_QuotaTitle" xml:space="preserve">
-    <value>क्लाउड स्टोरेज व दैनिक कोटा</value>
-  </data>
-  <data name="CloudSync_QuotaUploadsLabel" xml:space="preserve">
-    <value>दैनिक अपलोड</value>
-  </data>
-  <data name="CloudSync_QuotaUsedRemaining" xml:space="preserve">
-    <value>{0} / {1} उपयोग (शेष {2})</value>
-  </data>
-  <data name="CloudSync_ReadFileFailedTitle" xml:space="preserve">
-    <value>फ़ाइल पढ़ने में विफल</value>
-  </data>
-  <data name="CloudSync_RefreshBtn" xml:space="preserve">
-    <value>रीफ़्रेश</value>
-  </data>
-  <data name="CloudSync_RefreshDoneTitle" xml:space="preserve">
-    <value>रीफ़्रेश हुआ</value>
-  </data>
-  <data name="CloudSync_RefreshFailedTitle" xml:space="preserve">
-    <value>रीफ़्रेश विफल</value>
-  </data>
-  <data name="CloudSync_RefreshListBtn" xml:space="preserve">
-    <value>रीफ़्रेश</value>
-  </data>
-  <data name="CloudSync_RefreshStatusBtn" xml:space="preserve">
-    <value>रीफ़्रेश</value>
-  </data>
-  <data name="CloudSync_RefreshStatusResultFormat" xml:space="preserve">
-    <value>खाता स्थिति: {0}।</value>
-  </data>
-  <data name="CloudSync_RegisterFailedTitle" xml:space="preserve">
-    <value>पंजीकरण विफल</value>
-  </data>
-  <data name="CloudSync_RenameConfirmBtn" xml:space="preserve">
-    <value>नाम बदलें</value>
-  </data>
-  <data name="CloudSync_RenameFailedTitle" xml:space="preserve">
-    <value>नाम बदलना विफल</value>
-  </data>
-  <data name="CloudSync_RenameNewHeader" xml:space="preserve">
-    <value>नया नाम</value>
-  </data>
-  <data name="CloudSync_RenameOldName" xml:space="preserve">
-    <value>वर्तमान नाम: {0}</value>
-  </data>
-  <data name="CloudSync_RenameOverwriteCheck" xml:space="preserve">
-    <value>लक्ष्य नाम मौजूद होने पर बदलें</value>
-  </data>
-  <data name="CloudSync_RenameSuccessTitle" xml:space="preserve">
-    <value>नाम बदला गया</value>
-  </data>
-  <data name="CloudSync_RenameTitle" xml:space="preserve">
-    <value>संग्रह नाम बदलें</value>
-  </data>
-  <data name="CloudSync_ResetFailedTitle" xml:space="preserve">
-    <value>रीसेट विफल</value>
-  </data>
-  <data name="CloudSync_SaveFileFailedTitle" xml:space="preserve">
-    <value>फ़ाइल सहेजने में विफल</value>
-  </data>
-  <data name="CloudSync_SaveSuccessDetail" xml:space="preserve">
-    <value>संग्रह "{0}" को {1} पर सहेजा गया।</value>
-  </data>
-  <data name="CloudSync_SaveSuccessTitle" xml:space="preserve">
-    <value>सहेजा गया</value>
-  </data>
-  <data name="CloudSync_SecurityActionsTitle" xml:space="preserve">
-    <value>सुरक्षा और खाता</value>
-  </data>
-  <data name="CloudSync_SelectedFileFormat" xml:space="preserve">
-    <value>चयनित: {0}</value>
-  </data>
-  <data name="CloudSync_SendFailedTitle" xml:space="preserve">
-    <value>भेजने में विफल</value>
-  </data>
-  <data name="CloudSync_SendingEmail" xml:space="preserve">
-    <value>सत्यापन ईमेल भेजा जा रहा है...</value>
-  </data>
-  <data name="CloudSync_SendOtpBtn" xml:space="preserve">
-    <value>कोड भेजें</value>
-  </data>
-  <data name="CloudSync_SessionExpiredTitle" xml:space="preserve">
-    <value>सत्र समाप्त</value>
-  </data>
-  <data name="CloudSync_SettingsCaption" xml:space="preserve">
-    <value>क्लाउड खाता, स्टोरेज व दैनिक कोटा प्रबंधित करें और उपलब्धियों व विश डेटा को सिंक करें</value>
-  </data>
-  <data name="CloudSync_SettingsTitle" xml:space="preserve">
-    <value>Astra Launcher क्लाउड संग्रह</value>
-  </data>
-  <data name="CloudSync_SizeSummaryFormat" xml:space="preserve">
-    <value>{0} (मूल {1})</value>
-  </data>
-  <data name="CloudSync_StartUploadBtn" xml:space="preserve">
-    <value>अपलोड करें</value>
-  </data>
-  <data name="CloudSync_StatusLocked" xml:space="preserve">
-    <value>लॉक किया गया</value>
-  </data>
-  <data name="CloudSync_StatusNormal" xml:space="preserve">
-    <value>सामान्य</value>
-  </data>
-  <data name="CloudSync_StatusSuffixLocked" xml:space="preserve">
-    <value>{0} · लॉक</value>
-  </data>
-  <data name="CloudSync_StatusSuffixNormal" xml:space="preserve">
-    <value>{0} · सामान्य</value>
-  </data>
-  <data name="CloudSync_SubmitLogin" xml:space="preserve">
-    <value>साइन इन करें</value>
-  </data>
-  <data name="CloudSync_SubmitRegister" xml:space="preserve">
-    <value>पंजीकरण व साइन इन</value>
-  </data>
-  <data name="CloudSync_SubmitReset" xml:space="preserve">
-    <value>पासवर्ड रीसेट करें</value>
-  </data>
-  <data name="CloudSync_TypeBadgeChallenge" xml:space="preserve">
-    <value>आवधिक चुनौती</value>
-  </data>
-  <data name="CloudSync_TypeBadgePlayTime" xml:space="preserve">
-    <value>खेलने का समय</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUiaf" xml:space="preserve">
-    <value>उपलब्धियां</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUigf" xml:space="preserve">
-    <value>विश</value>
-  </data>
-  <data name="CloudSync_UnlockAccountBtn" xml:space="preserve">
-    <value>खाता अनलॉक करें (ईमेल सत्यापन)</value>
-  </data>
-  <data name="CloudSync_UnlockDesc" xml:space="preserve">
-    <value>पहुंच बहाल करने के लिए ईमेल सत्यापन पूरा करें।</value>
-  </data>
-  <data name="CloudSync_UnlockTitle" xml:space="preserve">
-    <value>खाता अनलॉक करें</value>
-  </data>
-  <data name="CloudSync_UpgradeActiveFormat" xml:space="preserve">
-    <value>सक्रिय अवधि: {0}{1}</value>
-  </data>
-  <data name="CloudSync_UpgradeDeltaFormat" xml:space="preserve">
-    <value> (स्पेस +{0}, फ़ाइलें +{1}, अपलोड +{2}, हटाएं +{3}, ऑप्स +{4})</value>
-  </data>
-  <data name="CloudSync_UpgradeDisclaimer" xml:space="preserve">
-    <value>रिडीम कोड केवल डेवलपर डीबगिंग के लिए हैं और इन्हें खरीदा नहीं जा सकता।</value>
-  </data>
-  <data name="CloudSync_UpgradeInactive" xml:space="preserve">
-    <value>कोई सक्रिय अपग्रेड नहीं है। सीमा बढ़ाने के लिए सक्रियण कोड उपयोग करें।</value>
-  </data>
-  <data name="CloudSync_UpgradeTitle" xml:space="preserve">
-    <value>कोटा अपग्रेड कोड</value>
-  </data>
-  <data name="CloudSync_UploadDataTypeHeader" xml:space="preserve">
-    <value>डेटा प्रकार</value>
-  </data>
-  <data name="CloudSync_UploadFileDialogTitle" xml:space="preserve">
-    <value>स्थानीय संग्रह अपलोड</value>
-  </data>
-  <data name="CloudSync_UploadLocalBtn" xml:space="preserve">
-    <value>स्थानीय फ़ाइल अपलोड</value>
-  </data>
-  <data name="CloudSync_UploadTypeChallengeOption" xml:space="preserve">
-    <value>आवधिक चुनौती रिकॉर्ड</value>
-  </data>
-  <data name="CloudSync_UploadTypePlayTimeOption" xml:space="preserve">
-    <value>प्लेटाइम रिकॉर्ड</value>
-  </data>
-  <data name="CloudSync_UploadTypeUiafOption" xml:space="preserve">
-    <value>उपलब्धियां</value>
-  </data>
-  <data name="CloudSync_UploadTypeUigfOption" xml:space="preserve">
-    <value>विश रिकॉर्ड</value>
-  </data>
-  <data name="CloudSync_WindowTitle" xml:space="preserve">
-    <value>Astra Launcher क्लाउड संग्रह</value>
-  </data>
-  <data name="CloudSync_NavHutao" xml:space="preserve">
-    <value>Hutao Cloud</value>
   </data>
   <data name="HutaoSync_SectionTitle" xml:space="preserve">
     <value>Hutao Cloud</value>
@@ -10144,96 +8145,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   </data>
   <data name="HutaoSync_ErrSelectChallengeFirst" xml:space="preserve">
     <value>कृपया अपलोड करने के लिए कम से कम एक चुनौती रिकॉर्ड चुनें</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentDefault" xml:space="preserve">
-    <value>वर्तमान सक्रिय उपलब्धि प्रोफ़ाइल</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentNamedFormat" xml:space="preserve">
-    <value>वर्तमान सक्रिय प्रोफ़ाइल ({0})</value>
-  </data>
-  <data name="CloudSync_UiafTargetNamedFormat" xml:space="preserve">
-    <value>स्थानीय बैकअप प्रोफ़ाइल: {0}</value>
-  </data>
-  <data name="CloudSync_UiafTargetNewProfile" xml:space="preserve">
-    <value>नई स्थानीय उपलब्धि प्रोफ़ाइल बनाएँ...</value>
-  </data>
-  <data name="CloudSync_UiafDefaultProfileName" xml:space="preserve">
-    <value>डिफ़ॉल्ट प्रोफ़ाइल</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileEmptyErr" xml:space="preserve">
-    <value>कृपया नई उपलब्धि प्रोफ़ाइल के लिए नाम दर्ज करें</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileExistsErr" xml:space="preserve">
-    <value>इस नाम की उपलब्धि प्रोफ़ाइल पहले से मौजूद है</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailed" xml:space="preserve">
-    <value>उपलब्धि संग्रह आयात करने में विफल। कृपया संग्रह डेटा जाँचें।</value>
-  </data>
-  <data name="CloudSync_UiafImportDialogTitle" xml:space="preserve">
-    <value>सॉफ़्टवेयर में उपलब्धि संग्रह आयात करें</value>
-  </data>
-  <data name="CloudSync_UiafImportSummaryFormat" xml:space="preserve">
-    <value>इस क्लाउड संग्रह में {0} उपलब्धि रिकॉर्ड ({1} पूर्ण) हैं। चुनें कि किस स्थानीय उपलब्धि प्रोफ़ाइल में आयात करना है:</value>
-  </data>
-  <data name="CloudSync_UiafTargetHeader" xml:space="preserve">
-    <value>लक्ष्य प्रोफ़ाइल</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileHeader" xml:space="preserve">
-    <value>नई प्रोफ़ाइल का नाम</value>
-  </data>
-  <data name="CloudSync_UiafNewProfilePlaceholder" xml:space="preserve">
-    <value>नई स्थानीय प्रोफ़ाइल का नाम दर्ज करें</value>
-  </data>
-  <data name="CloudSync_UiafImportTip" xml:space="preserve">
-    <value>मर्ज करने पर मौजूदा पूर्ण उपलब्धियों को ओवरराइट किए बिना उच्च प्रगति और पूर्ण उपलब्धियाँ सुरक्षित रहती हैं।</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessTitle" xml:space="preserve">
-    <value>उपलब्धियाँ आयात हो गईं</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessFormat" xml:space="preserve">
-    <value>क्लाउड संग्रह '{0}' को स्थानीय प्रोफ़ाइल '{1}' में आयात किया गया और {2} उपलब्धि(याँ) अपडेट की गईं।</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailedTitle" xml:space="preserve">
-    <value>उपलब्धि आयात विफल</value>
-  </data>
-  <data name="CloudSync_UigfImportDialogTitle" xml:space="preserve">
-    <value>सॉफ़्टवेयर में विश संग्रह आयात करें</value>
-  </data>
-  <data name="CloudSync_UigfImportSummary" xml:space="preserve">
-    <value>अपने स्थानीय विश इतिहास में आयात करने के लिए पात्र UID चुनें:</value>
-  </data>
-  <data name="CloudSync_UigfImportTip" xml:space="preserve">
-    <value>आपके मौजूदा स्थानीय विश इतिहास को खोए बिना रिकॉर्ड ID के अनुसार साफ-सुथरे ढंग से मर्ज किए जाएँगे।</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessTitle" xml:space="preserve">
-    <value>विश इतिहास आयात हो गया</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessFormat" xml:space="preserve">
-    <value>संग्रह '{0}' से {1} पात्र(ों) ({2} रिकॉर्ड संसाधित, सक्रिय UID {3}) को स्थानीय विश इतिहास में मर्ज किया गया।</value>
-  </data>
-  <data name="CloudSync_UigfMergeFailedTitle" xml:space="preserve">
-    <value>विश इतिहास आयात विफल</value>
-  </data>
-  <data name="CloudSync_ImportConfirmBtn" xml:space="preserve">
-    <value>आयात करें</value>
-  </data>
-  <data name="CloudSync_AccountHutaoTitle" xml:space="preserve">
-    <value>Hutao Cloud खाता</value>
-  </data>
-  <data name="CloudSync_AccountHutaoDesc" xml:space="preserve">
-    <value>यहाँ अपने Hutao Cloud खाते में साइन इन और प्रबंधन करें। क्लाउड संग्रहों में सहेजने या उनसे अपलोड करने के लिए अभी भी Astra Launcher क्लाउड सिंक खाते में साइन इन और अनलॉक करना आवश्यक है।</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedOut" xml:space="preserve">
-    <value>Hutao Cloud में साइन इन नहीं है</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedInFormat" xml:space="preserve">
-    <value>साइन इन खाता: {0}</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignInBtn" xml:space="preserve">
-    <value>साइन इन करें</value>
-  </data>
-  <data name="CloudSync_AccountHutaoManageBtn" xml:space="preserve">
-    <value>प्रबंधित करें</value>
   </data>
   <data name="HutaoSync_SubTabAccount" xml:space="preserve">
     <value>Hutao खाता</value>
@@ -11131,262 +9042,11 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   <data name="CloudCredential_RemoveFailed" xml:space="preserve">
     <value>क्रेडेंशियल हटाने में असमर्थ। कृपया पुनः प्रयास करें।</value>
   </data>
-  <data name="Checkin_MoveFailed" xml:space="preserve">
-    <value>चेक-इन क्रम सहेजने में असमर्थ</value>
-  </data>
-  <data name="Checkin_MoveFailedMessage" xml:space="preserve">
-    <value>नया चेक-इन क्रम सहेजा नहीं जा सका। पिछला क्रम पुनर्स्थापित कर दिया गया है।</value>
-  </data>
   <data name="PluginInstallWindowTitle" xml:space="preserve">
     <value>प्लगइन इंस्टॉलेशन</value>
   </data>
   <data name="PluginInstallWindowUninstallTitle" xml:space="preserve">
     <value>प्लगइन अनइंस्टॉलेशन</value>
-  </data>
-  <data name="MiyousheShop_Title" xml:space="preserve">
-    <value>रिडेम्पशन सेंटर</value>
-  </data>
-  <data name="MiyousheShop_GameFilter" xml:space="preserve">
-    <value>आइटम श्रेणी</value>
-  </data>
-  <data name="MiyousheShop_ResizeDetails" xml:space="preserve">
-    <value>आइटम विवरण फलक का आकार बदलें</value>
-  </data>
-  <data name="MiyousheShop_SelectGoods" xml:space="preserve">
-    <value>विवरण देखने के लिए कोई आइटम चुनें</value>
-  </data>
-  <data name="MiyousheShop_Notes" xml:space="preserve">
-    <value>रिडेम्पशन सीमाएँ और विवरण</value>
-  </data>
-  <data name="MiyousheShop_OfficialGoods" xml:space="preserve">
-    <value>आधिकारिक स्टोर में देखें</value>
-  </data>
-  <data name="MiyousheShop_OfficialHistory" xml:space="preserve">
-    <value>आधिकारिक रिडेम्पशन इतिहास देखें</value>
-  </data>
-  <data name="MiyousheShop_EmptyGoods" xml:space="preserve">
-    <value>इस श्रेणी में कोई आइटम नहीं है।</value>
-  </data>
-  <data name="MiyousheShop_Price" xml:space="preserve">
-    <value>{0:N0} Miyou कॉइन</value>
-  </data>
-  <data name="MiyousheShop_CoinUnit" xml:space="preserve">
-    <value>Miyou कॉइन</value>
-  </data>
-  <data name="MiyousheShop_Upcoming" xml:space="preserve">
-    <value>जल्द आ रहा है</value>
-  </data>
-  <data name="MiyousheShop_Unlimited" xml:space="preserve">
-    <value>असीमित स्टॉक</value>
-  </data>
-  <data name="MiyousheShop_Stock" xml:space="preserve">
-    <value>{0:N0} स्टॉक में</value>
-  </data>
-  <data name="MiyousheShop_SoldOut" xml:space="preserve">
-    <value>स्टॉक समाप्त</value>
-  </data>
-  <data name="MiyousheShop_Unavailable" xml:space="preserve">
-    <value>अनुपलब्ध</value>
-  </data>
-  <data name="MiyousheShop_BeijingTime" xml:space="preserve">
-    <value>{0:yyyy-MM-dd HH:mm:ss} बीजिंग समय</value>
-  </data>
-  <data name="MiyousheShop_CatalogOpening" xml:space="preserve">
-    <value>खुलने का समय {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_CatalogRestock" xml:space="preserve">
-    <value>पुनः स्टॉक {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_StartTime" xml:space="preserve">
-    <value>बिक्री प्रारंभ · बीजिंग समय</value>
-  </data>
-  <data name="MiyousheShop_NextBatchTime" xml:space="preserve">
-    <value>अगला बैच · बीजिंग समय</value>
-  </data>
-  <data name="MiyousheShop_EndTime" xml:space="preserve">
-    <value>बिक्री समाप्त · बीजिंग समय</value>
-  </data>
-  <data name="MiyousheShop_NextBatchQuantity" xml:space="preserve">
-    <value>अगले बैच में {0:N0} आइटम</value>
-  </data>
-  <data name="MiyousheShop_Countdown" xml:space="preserve">
-    <value>{0} दिन {1:00}:{2:00}:{3:00} में शुरू</value>
-  </data>
-  <data name="MiyousheShop_Schedule" xml:space="preserve">
-    <value>बिक्री शुरू होते ही रिडीम करें</value>
-  </data>
-  <data name="MiyousheShop_Scheduled" xml:space="preserve">
-    <value>रिडेम्पशन योजना जोड़ी गई</value>
-  </data>
-  <data name="MiyousheShop_Remove" xml:space="preserve">
-    <value>हटाएँ</value>
-  </data>
-  <data name="MiyousheShop_Notification" xml:space="preserve">
-    <value>Miyou कॉइन रिडेम्पशन</value>
-  </data>
-  <data name="MiyousheShop_LoadError" xml:space="preserve">
-    <value>आइटम लोड नहीं हो सके। पुनः प्रयास करने के लिए रिफ़्रेश करें।</value>
-  </data>
-  <data name="MiyousheShop_DetailError" xml:space="preserve">
-    <value>आइटम विवरण लोड नहीं हो सका। पुनः प्रयास करने के लिए रिफ़्रेश करें।</value>
-  </data>
-  <data name="MiyousheShop_OpenError" xml:space="preserve">
-    <value>आधिकारिक स्टोर खोला नहीं जा सका। कृपया Miyoushe ऐप में रिडेम्पशन सेंटर खोलें।</value>
-  </data>
-  <data name="MiyousheShop_Plans" xml:space="preserve">
-    <value>रिडेम्पशन योजनाएँ</value>
-  </data>
-  <data name="MiyousheShop_BackToGoods" xml:space="preserve">
-    <value>आइटम पर वापस जाएँ</value>
-  </data>
-  <data name="MiyousheShop_CommunityGame" xml:space="preserve">
-    <value>समुदाय अनुभाग</value>
-  </data>
-  <data name="MiyousheShop_AllGoods" xml:space="preserve">
-    <value>सभी आइटम</value>
-  </data>
-  <data name="MiyousheShop_ExchangeNow" xml:space="preserve">
-    <value>अभी रिडीम करें</value>
-  </data>
-  <data name="MiyousheShop_PlanHint" xml:space="preserve">
-    <value>निर्धारित योजनाएँ बिक्री शुरू होने पर 1 आइटम के लिए अनुरोध सबमिट करती हैं। कृपया Astra Launcher को चालू रखें या सिस्टम ट्रे में रहने दें।</value>
-  </data>
-  <data name="MiyousheShop_EmptyPlans" xml:space="preserve">
-    <value>कोई रिडेम्पशन योजना नहीं है।</value>
-  </data>
-  <data name="MiyousheShop_PlanPending" xml:space="preserve">
-    <value>निर्धारित</value>
-  </data>
-  <data name="MiyousheShop_PlanSubmitting" xml:space="preserve">
-    <value>सबमिट किया जा रहा है</value>
-  </data>
-  <data name="MiyousheShop_PlanSucceeded" xml:space="preserve">
-    <value>रिडीम हो गया</value>
-  </data>
-  <data name="MiyousheShop_PlanFailed" xml:space="preserve">
-    <value>रिडेम्पशन विफल</value>
-  </data>
-  <data name="MiyousheShop_PlanVerification" xml:space="preserve">
-    <value>सत्यापन आवश्यक है</value>
-  </data>
-  <data name="MiyousheShop_PlanUnknown" xml:space="preserve">
-    <value>परिणाम अज्ञात है। अपना आधिकारिक रिडेम्पशन इतिहास जाँचें।</value>
-  </data>
-  <data name="MiyousheShop_PlanMissed" xml:space="preserve">
-    <value>छूट गया</value>
-  </data>
-  <data name="MiyousheShop_PlanReviewed" xml:space="preserve">
-    <value>समीक्षित</value>
-  </data>
-  <data name="MiyousheShop_Target" xml:space="preserve">
-    <value>प्राप्तकर्ता</value>
-  </data>
-  <data name="MiyousheShop_Confirm" xml:space="preserve">
-    <value>पुष्टि करें</value>
-  </data>
-  <data name="MiyousheShop_Cancel" xml:space="preserve">
-    <value>रद्द करें</value>
-  </data>
-  <data name="MiyousheShop_ConfirmItem" xml:space="preserve">
-    <value>आइटम: {0} × 1
-लागत: {1}
-खाता: {2}</value>
-  </data>
-  <data name="MiyousheShop_ConfirmScheduled" xml:space="preserve">
-    <value>रिडेम्पशन {0:yyyy-MM-dd HH:mm:ss} बीजिंग समय पर स्वचालित रूप से सबमिट किया जाएगा।</value>
-  </data>
-  <data name="MiyousheShop_ConfirmImmediate" xml:space="preserve">
-    <value>Miyoushe को यह रिडेम्पशन सबमिट करने की पुष्टि करें।</value>
-  </data>
-  <data name="MiyousheShop_LoginRequired" xml:space="preserve">
-    <value>एक साइन-इन किया हुआ मुख्यभूमि चीन Miyoushe खाता चुनें, या पुनः साइन इन करें।</value>
-  </data>
-  <data name="MiyousheShop_Unsupported" xml:space="preserve">
-    <value>इस आइटम को आधिकारिक स्टोर में रिडीम करें।</value>
-  </data>
-  <data name="MiyousheShop_NoTarget" xml:space="preserve">
-    <value>कोई लिंक किया गया पात्र या डिलीवरी पता नहीं मिला। Miyoushe में जाँचें और पुनः प्रयास करें।</value>
-  </data>
-  <data name="MiyousheShop_LimitReached" xml:space="preserve">
-    <value>यह खाता इस आइटम की रिडेम्पशन सीमा तक पहुँच गया है।</value>
-  </data>
-  <data name="MiyousheShop_LimitReachedLabel" xml:space="preserve">
-    <value>रिडेम्पशन सीमा समाप्त</value>
-  </data>
-  <data name="MiyousheShop_RateLimited" xml:space="preserve">
-    <value>स्टोर द्वारा अनुरोधों की दर सीमित की जा रही है।</value>
-  </data>
-  <data name="MiyousheShop_ManualVerification" xml:space="preserve">
-    <value>आधिकारिक स्टोर में सत्यापन पूरा करें।</value>
-  </data>
-  <data name="MiyousheShop_PrepareError" xml:space="preserve">
-    <value>रिडेम्पशन तैयार नहीं किया जा सका। अपना साइन-इन और नेटवर्क जाँचें।</value>
-  </data>
-  <data name="MiyousheShop_SaleChanged" xml:space="preserve">
-    <value>आइटम की उपलब्धता या बिक्री का समय बदल गया है। जाँचने के लिए रिफ़्रेश करें।</value>
-  </data>
-  <data name="MiyousheShop_Conflict" xml:space="preserve">
-    <value>योजना पहले से मौजूद है, बिक्री समाप्त हो चुकी है, या किसी रिडेम्पशन की समीक्षा आवश्यक है।</value>
-  </data>
-  <data name="MiyousheShop_PlanError" xml:space="preserve">
-    <value>रिडेम्पशन योजनाओं को पढ़ा या सहेजा नहीं जा सका।</value>
-  </data>
-  <data name="MiyousheShop_Resolve" xml:space="preserve">
-    <value>समीक्षित चिह्नित करें</value>
-  </data>
-  <data name="MiyousheShop_ResolveHint" xml:space="preserve">
-    <value>कृपया पहले अपना आधिकारिक Miyoushe रिडेम्पशन इतिहास और Miyou कॉइन कटौती जाँचें। पुष्टि करने पर इस आइटम के लिए सबमिशन प्रतिबंध हट जाएगा।</value>
-  </data>
-  <data name="MiyoushePendant_Open" xml:space="preserve">
-    <value>अवतार फ़्रेम बदलें</value>
-  </data>
-  <data name="MiyoushePendant_Hint" xml:space="preserve">
-    <value>पूर्वावलोकन करने के लिए एक फ़्रेम चुनें। आपके पास मौजूद फ़्रेम सीधे लगाए जा सकते हैं।</value>
-  </data>
-  <data name="MiyoushePendant_OwnedOnly" xml:space="preserve">
-    <value>केवल स्वामित्व वाले</value>
-  </data>
-  <data name="MiyoushePendant_Select" xml:space="preserve">
-    <value>पूर्वावलोकन के लिए एक अवतार फ़्रेम चुनें</value>
-  </data>
-  <data name="MiyoushePendant_Equip" xml:space="preserve">
-    <value>यह फ़्रेम उपयोग करें</value>
-  </data>
-  <data name="MiyoushePendant_Equipped" xml:space="preserve">
-    <value>उपयोग में</value>
-  </data>
-  <data name="MiyoushePendant_Remove" xml:space="preserve">
-    <value>अवतार फ़्रेम हटाएँ</value>
-  </data>
-  <data name="MiyoushePendant_Author" xml:space="preserve">
-    <value>निर्माता: {0}</value>
-  </data>
-  <data name="MiyoushePendant_Remain" xml:space="preserve">
-    <value>{0} दिन {1} घंटे शेष</value>
-  </data>
-  <data name="MiyoushePendant_Expired" xml:space="preserve">
-    <value>अवधि समाप्त</value>
-  </data>
-  <data name="MiyoushePendant_NotOwned" xml:space="preserve">
-    <value>स्वामित्व में नहीं</value>
-  </data>
-  <data name="MiyoushePendant_Updated" xml:space="preserve">
-    <value>अवतार फ़्रेम अपडेट हो गया</value>
-  </data>
-  <data name="MiyoushePendant_Removed" xml:space="preserve">
-    <value>अवतार फ़्रेम हटा दिया गया</value>
-  </data>
-  <data name="MiyoushePendant_LoginRequired" xml:space="preserve">
-    <value>कृपया पहले एक साइन-इन किया हुआ Miyoushe खाता चुनें</value>
-  </data>
-  <data name="MiyoushePendant_LoadError" xml:space="preserve">
-    <value>अवतार फ़्रेम लोड करने में विफल। बाद में पुनः प्रयास करें।</value>
-  </data>
-  <data name="MiyoushePendant_UpdateError" xml:space="preserve">
-    <value>अवतार फ़्रेम अपडेट करने में विफल। बाद में पुनः प्रयास करें।</value>
-  </data>
-  <data name="MiyoushePendant_Empty" xml:space="preserve">
-    <value>कोई अवतार फ़्रेम उपलब्ध नहीं है।</value>
   </data>
   <data name="Settings_SslCheck_Title" xml:space="preserve">
     <value>SSL प्रमाणपत्र जाँच</value>
@@ -11399,12 +9059,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   </data>
   <data name="SslCheck_DialogTitle" xml:space="preserve">
     <value>SSL प्रमाणपत्र सत्यापन</value>
-  </data>
-  <data name="SslCheck_CheckingInitial" xml:space="preserve">
-    <value>डोमेन के अनुसार HTTPS एंडपॉइंट एकत्रित और समूहीकृत किए जा रहे हैं...</value>
-  </data>
-  <data name="SslCheck_CheckingProgress" xml:space="preserve">
-    <value>अद्वितीय डोमेन हल और सत्यापित किए जा रहे हैं ({0}/{1}): {2}</value>
   </data>
   <data name="SslCheck_NoEndpoints" xml:space="preserve">
     <value>कोई मान्य HTTPS डोमेन नहीं मिला।</value>
@@ -11602,9 +9256,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   </data>
   <data name="Account_InvalidLoginRelogin" xml:space="preserve">
     <value>अमान्य लॉगिन जानकारी। कृपया अपने समुदाय खाते में पुनः लॉग इन करें।</value>
-  </data>
-  <data name="Account_MissingHoyolabUidCookie" xml:space="preserve">
-    <value>Cookie में HoYoLAB UID मौजूद नहीं है</value>
   </data>
   <data name="Account_Removed" xml:space="preserve">
     <value>समुदाय खाता हटा दिया गया है।</value>
@@ -11883,12 +9534,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   <data name="Cache_EmptyDownloadedFile" xml:space="preserve">
     <value>डाउनलोड की गई कैश फ़ाइल खाली है।</value>
   </data>
-  <data name="Checkin_Game_hk4e_cn" xml:space="preserve">
-    <value>Genshin Impact</value>
-  </data>
-  <data name="CheckinCalendar_MonthTitle_Format" xml:space="preserve">
-    <value>माह {0} चेक-इन पुरस्कार कैलेंडर</value>
-  </data>
   <data name="CloudCredential_AddUidCapturedTitle_Format" xml:space="preserve">
     <value>क्लाउड गेमिंग क्रेडेंशियल जोड़ें - {0} (कैप्चर किया गया)</value>
   </data>
@@ -11924,18 +9569,6 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   </data>
   <data name="Common_Warning" xml:space="preserve">
     <value>चेतावनी</value>
-  </data>
-  <data name="CommunityPage_AccountNickname_Format" xml:space="preserve">
-    <value>खाता उपनाम: {0}</value>
-  </data>
-  <data name="CommunityPage_WelcomeDesc" xml:space="preserve">
-    <value>यह फ़ोरम CodeCubist और Vanilla द्वारा संयुक्त रूप से शुरू किया गया है और Astra Launcher के माध्यम से होस्ट किया जाता है।
-
-QQ चैनलों या Miyoushe से अलग, इसका उद्देश्य उनकी जगह लेना नहीं है—इसका लक्ष्य खिलाड़ियों के लिए सामग्री साझा करना और जल्दी उत्तर पाना आसान बनाना है। समुदाय के नियमों का पालन करते हुए आप यहाँ गेम से जुड़ी सामग्री पोस्ट कर सकते हैं, लॉन्चर के बारे में कोई भी प्रश्न पूछ सकते हैं, या अपने दैनिक जीवन के अनुभव साझा कर सकते हैं।
-
-हम यहाँ सॉफ़्टवेयर अपडेट की सूचनाएँ भी प्रकाशित करते हैं, और आप सीधे हमारे डेवलपर्स से संवाद कर सकते हैं।
-
-वर्तमान में यह वेबसाइट परीक्षण संचालन में है; यदि प्रदर्शन अच्छा रहा, तो हम इसे औपचारिक रूप से पुनर्निर्मित कर लॉन्च करेंगे।</value>
   </data>
   <data name="ControlPanel_SecurityTipTitle" xml:space="preserve">
     <value>सुरक्षा सूचना</value>
@@ -12380,9 +10013,6 @@ QQ चैनलों या Miyoushe से अलग, इसका उद्�
   <data name="HighCpuUsage_SampleUsage_Format" xml:space="preserve">
     <value>नवीनतम सैंपल किया गया CPU उपयोग: {0:F1}%</value>
   </data>
-  <data name="HoyolabCheckin_Title" xml:space="preserve">
-    <value>HoYoLAB स्वचालित चेक-इन</value>
-  </data>
   <data name="Inventory_ApiRequestFailed" xml:space="preserve">
     <value>इन्वेंटरी API अनुरोध विफल। इस पात्र के लिए लॉगिन और प्राधिकरण स्थिति जाँचें।</value>
   </data>
@@ -12397,9 +10027,6 @@ QQ चैनलों या Miyoushe से अलग, इसका उद्�
   </data>
   <data name="Inventory_LoginRequired" xml:space="preserve">
     <value>कृपया पहले किसी Miyoushe खाते में लॉग इन करें</value>
-  </data>
-  <data name="Inventory_RequestingMiyoushe" xml:space="preserve">
-    <value>Miyoushe से अनुरोध किया जा रहा है...</value>
   </data>
   <data name="Inventory_SyncFailed_Format" xml:space="preserve">
     <value>सिंक विफल: {0}</value>
@@ -12518,12 +10145,6 @@ QQ चैनलों या Miyoushe से अलग, इसका उद्�
   <data name="LoginQR_ScanRejected" xml:space="preserve">
     <value>स्कैन अनुरोध अस्वीकार कर दिया गया</value>
   </data>
-  <data name="LoginQR_ScanWithMiyoushe" xml:space="preserve">
-    <value>Miyoushe ऐप से QR कोड स्कैन करें</value>
-  </data>
-  <data name="LoginQR_ScanWithMiyousheOrGame" xml:space="preserve">
-    <value>Miyoushe या गेम के भीतर से QR कोड स्कैन करें</value>
-  </data>
   <data name="LoginQR_SendCaptchaException_Format" xml:space="preserve">
     <value>भेजने में त्रुटि: {0}</value>
   </data>
@@ -12550,63 +10171,6 @@ QQ चैनलों या Miyoushe से अलग, इसका उद्�
   </data>
   <data name="MapPage_TopMostOn" xml:space="preserve">
     <value>हमेशा शीर्ष पर (चालू)</value>
-  </data>
-  <data name="Miyoushe_CommentLengthLimit" xml:space="preserve">
-    <value>टिप्पणी 1 से 1000 वर्णों की होनी चाहिए</value>
-  </data>
-  <data name="Miyoushe_DeviceIdentityIncomplete" xml:space="preserve">
-    <value>Miyoushe खाते की डिवाइस पहचान अधूरी है</value>
-  </data>
-  <data name="Miyoushe_InteractiveFallback" xml:space="preserve">
-    <value>[इंटरैक्टिव सामग्री: मूल पोस्ट में देखें]</value>
-  </data>
-  <data name="Miyoushe_InvalidId" xml:space="preserve">
-    <value>अमान्य Miyoushe ID</value>
-  </data>
-  <data name="Miyoushe_LibraryLoadFailedIO" xml:space="preserve">
-    <value>स्थानीय पसंदीदा फ़ाइल पढ़ने में विफल (मूल फ़ाइल सुरक्षित है)। इसे सुधारें और विंडो पुनः खोलें।</value>
-  </data>
-  <data name="Miyoushe_LoginCnAccountFirst" xml:space="preserve">
-    <value>पहले खाता सेटिंग्स में एक मुख्यभूमि चीन Miyoushe खाते में साइन इन करें, फिर उसे चुनें</value>
-  </data>
-  <data name="Miyoushe_NoPendingVerify" xml:space="preserve">
-    <value>कोई लंबित सत्यापन नहीं</value>
-  </data>
-  <data name="Miyoushe_PostUnavailable" xml:space="preserve">
-    <value>पोस्ट सामग्री अनुपलब्ध है</value>
-  </data>
-  <data name="Miyoushe_RateLimitedManual" xml:space="preserve">
-    <value>दर सीमित की गई। कृपया बाद में मैन्युअल रूप से पुनः प्रयास करें।</value>
-  </data>
-  <data name="Miyoushe_RateLimitedWait_Format" xml:space="preserve">
-    <value>दर सीमित की गई। पुनः प्रयास करने से पहले {0} सेकंड प्रतीक्षा करें।</value>
-  </data>
-  <data name="Miyoushe_ReloginRequired" xml:space="preserve">
-    <value>कृपया अपने Miyoushe खाते में पुनः लॉग इन करें</value>
-  </data>
-  <data name="Miyoushe_ResponseTooLarge" xml:space="preserve">
-    <value>प्रतिक्रिया पेलोड बहुत बड़ा है</value>
-  </data>
-  <data name="Miyoushe_SecurityVerifyRequired" xml:space="preserve">
-    <value>Miyoushe को सुरक्षा सत्यापन की आवश्यकता है</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertainIO" xml:space="preserve">
-    <value>टिप्पणी सबमिशन परिणाम अनिश्चित है। दोहरे उत्तरों से बचने के लिए पहले मूल पोस्ट जाँचें।</value>
-  </data>
-  <data name="Miyoushe_UnrecognizedResponse" xml:space="preserve">
-    <value>Miyoushe ने एक अपरिचित प्रतिक्रिया लौटाई</value>
-  </data>
-  <data name="Miyoushe_VerifyFailedRetry" xml:space="preserve">
-    <value>सत्यापन विफल। कृपया पुनः प्रयास करें।</value>
-  </data>
-  <data name="Miyoushe_VerifyNoCaptchaProvided" xml:space="preserve">
-    <value>सेवा ने कोई मान्य CAPTCHA प्रदान नहीं किया। आधिकारिक Miyoushe पृष्ठ पर सत्यापन पूरा करें।</value>
-  </data>
-  <data name="Miyoushe_VerifyParamsIncomplete" xml:space="preserve">
-    <value>सत्यापन पैरामीटर अधूरे हैं। आधिकारिक Miyoushe पृष्ठ पर सत्यापन पूरा करें।</value>
-  </data>
-  <data name="Miyoushe_VoteInteractiveFallback" xml:space="preserve">
-    <value>[मतदान: मूल पोस्ट में भाग लें]</value>
   </data>
   <data name="ModTrust_AdminRequiredInstall" xml:space="preserve">
     <value>प्रमाणपत्र इंस्टॉल करने के लिए व्यवस्थापक विशेषाधिकार आवश्यक हैं</value>
@@ -12748,9 +10312,6 @@ QQ चैनलों या Miyoushe से अलग, इसका उद्�
   </data>
   <data name="ModTrust_Policy_AnyEku" xml:space="preserve">
     <value>प्रमाणपत्र में anyExtendedKeyUsage शामिल है</value>
-  </data>
-  <data name="ModTrust_Policy_CabForumOid_Format" xml:space="preserve">
-    <value>प्रमाणपत्र में CA/Browser Forum नीति OID ({0}, EV नीतियों सहित) शामिल है</value>
   </data>
   <data name="ModTrust_Policy_IsCa" xml:space="preserve">
     <value>हस्ताक्षरकर्ता प्रमाणपत्र एक CA प्रमाणपत्र है</value>
@@ -12937,9 +10498,6 @@ QQ चैनलों या Miyoushe से अलग, इसका उद्�
   </data>
   <data name="ServiceOverview_Title" xml:space="preserve">
     <value>सेवा स्थिति अवलोकन</value>
-  </data>
-  <data name="Settings_CloudCheckinNoteDesc" xml:space="preserve">
-    <value>क्लाउड गेमिंग चेक-इन के लिए खाते के क्लाउड गेमिंग क्रेडेंशियल आवश्यक हैं; अन्यथा इसे छोड़ दिया जाएगा।</value>
   </data>
   <data name="Settings_CpuWarningDisabledDesc" xml:space="preserve">
     <value>अक्षम होने पर, लंबे समय तक उच्च CPU उपयोग के दौरान लॉन्चर अब आपको सचेत नहीं करेगा। यदि आपको अटकने (स्टटरिंग), अधिक गर्म होने या बैटरी जल्दी समाप्त होने की समस्या हो, तो कृपया निगरानी करें और समस्या की रिपोर्ट करें।</value>

@@ -265,9 +265,6 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
   <data name="SectionStartupSound" xml:space="preserve">
     <value>起動音</value>
   </data>
-  <data name="SectionCheckinSettings" xml:space="preserve">
-    <value>チェックイン設定</value>
-  </data>
   <data name="SectionAdvancedOptions" xml:space="preserve">
     <value>詳細オプション</value>
   </data>
@@ -361,9 +358,6 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
   <data name="HideGameNewsCard" xml:space="preserve">
     <value>お知らせカードを非表示</value>
   </data>
-  <data name="HideCheckinCard" xml:space="preserve">
-    <value>チェックインカードを非表示</value>
-  </data>
   <data name="ShowPresetCard" xml:space="preserve">
     <value>クイックプリセットを表示</value>
   </data>
@@ -393,9 +387,6 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
   </data>
   <data name="WidgetVideo" xml:space="preserve">
     <value>動画ライブラリを表示</value>
-  </data>
-  <data name="WidgetBBS" xml:space="preserve">
-    <value>戦績情報を表示</value>
   </data>
   <data name="LaunchButtonBgColorTitle" xml:space="preserve">
     <value>起動ボタン背景色</value>
@@ -480,9 +471,6 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
   </data>
   <data name="LaunchBtnTextColorTitle" xml:space="preserve">
     <value>起動ボタンの文字色と不透明度</value>
-  </data>
-  <data name="CheckinTextColorTitle" xml:space="preserve">
-    <value>チェックイン文字色と不透明度</value>
   </data>
   <data name="AppLangTitle" xml:space="preserve">
     <value>表示言語</value>
@@ -754,18 +742,6 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
   <data name="ClearAudioFile" xml:space="preserve">
     <value>音声ファイルをクリア</value>
   </data>
-  <data name="GameCheckin" xml:space="preserve">
-    <value>ゲームチェックイン</value>
-  </data>
-  <data name="GameCheckinCaption" xml:space="preserve">
-    <value>Miyoushe のデイリーログイン報酬（原石、モラなど）を受け取ります。下で同時にチェックインする他のゲームを選択できます</value>
-  </data>
-  <data name="CommunityCheckin" xml:space="preserve">
-    <value>コミュニティチェックイン</value>
-  </data>
-  <data name="CommunityCheckinCaption" xml:space="preserve">
-    <value>Miyoushe の原神コミュニティでチェックインして米遊コインを獲得</value>
-  </data>
   <data name="Like" xml:space="preserve">
     <value>いいね</value>
   </data>
@@ -774,24 +750,6 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
   </data>
   <data name="Share" xml:space="preserve">
     <value>共有</value>
-  </data>
-  <data name="CloudGameCheckin" xml:space="preserve">
-    <value>クラウドゲームチェックイン</value>
-  </data>
-  <data name="CloudGameCheckinCaption" xml:space="preserve">
-    <value>クラウドゲームチェックイン報酬。アカウントリストで認証情報を追加してください。</value>
-  </data>
-  <data name="AutoCheckinOnLaunch" xml:space="preserve">
-    <value>起動時に自動チェックイン</value>
-  </data>
-  <data name="AutoCheckinCaption" xml:space="preserve">
-    <value>起動時に未チェックインの場合自動実行</value>
-  </data>
-  <data name="BatchCheckin" xml:space="preserve">
-    <value>一括チェックイン</value>
-  </data>
-  <data name="BatchCheckinCaption" xml:space="preserve">
-    <value>チェックした全アカウントで実行。オフの場合は現在のアカウントのみ。</value>
   </data>
   <data name="AccountListTitle" xml:space="preserve">
     <value>アカウントリスト</value>
@@ -1243,14 +1201,8 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
   <data name="LatestVersionLabel" xml:space="preserve">
     <value>最新バージョン</value>
   </data>
-  <data name="CheckingEllipsis" xml:space="preserve">
-    <value>確認中...</value>
-  </data>
   <data name="PreDownloadLabel" xml:space="preserve">
     <value>事前ダウンロード</value>
-  </data>
-  <data name="LatestRedeemCodesTitle" xml:space="preserve">
-    <value>最新コード</value>
   </data>
   <data name="CopyBtn" xml:space="preserve">
     <value>コピー</value>
@@ -1384,9 +1336,6 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
   </data>
   <data name="Err_FpsMonitorNeedsAdmin" xml:space="preserve">
     <value>FPSモニターを有効にできませんでした。この機能には管理者権限での実行が必要です。</value>
-  </data>
-  <data name="Msg_NoNewRedeemCodes" xml:space="preserve">
-    <value>現在新しいコードはありません</value>
   </data>
   <data name="Err_FetchFailedCheckNetwork" xml:space="preserve">
     <value>取得に失敗しました。ネットワーク接続を確認してください。</value>
@@ -1596,9 +1545,6 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
   <data name="NavSettings" xml:space="preserve">
     <value>設定</value>
   </data>
-  <data name="NavCommunity" xml:space="preserve">
-    <value>コミュニティ</value>
-  </data>
   <data name="TrayRestartAsAdministrator" xml:space="preserve">
     <value>管理者として再起動</value>
   </data>
@@ -1607,9 +1553,6 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
   </data>
   <data name="TrayExit" xml:space="preserve">
     <value>終了</value>
-  </data>
-  <data name="SysStatusChecking" xml:space="preserve">
-    <value>ネットワーク状態を確認中...</value>
   </data>
   <data name="NotificationCenter" xml:space="preserve">
     <value>通知</value>
@@ -1661,18 +1604,6 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   <data name="HiddenFeatureMessage" xml:space="preserve">
     <value>この機能は非表示です。設定で再度有効にしてください。</value>
   </data>
-  <data name="RedeemCodeExpired" xml:space="preserve">
-    <value>コード期限切れ通知</value>
-  </data>
-  <data name="RedeemCodeToday" xml:space="preserve">
-    <value>本日のコード通知</value>
-  </data>
-  <data name="RedeemCodeNew" xml:space="preserve">
-    <value>新コード公開</value>
-  </data>
-  <data name="RedeemCodeExpiring" xml:space="preserve">
-    <value>コード期限切れ間近</value>
-  </data>
   <data name="HomeTab_Events" xml:space="preserve">
     <value>イベント</value>
   </data>
@@ -1682,14 +1613,8 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   <data name="HomeTab_News" xml:space="preserve">
     <value>ニュース</value>
   </data>
-  <data name="Home_CheckinCard" xml:space="preserve">
-    <value>チェックイン</value>
-  </data>
   <data name="Home_RefreshCookie" xml:space="preserve">
     <value>トークンを更新</value>
-  </data>
-  <data name="Home_GoToCheckinConfig" xml:space="preserve">
-    <value>チェックイン設定へ</value>
   </data>
   <data name="Home_RewardsCalendar" xml:space="preserve">
     <value>報酬カレンダー</value>
@@ -1745,9 +1670,6 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   <data name="Home_WidgetVideo" xml:space="preserve">
     <value>動画ライブラリ</value>
   </data>
-  <data name="Home_WidgetBBS" xml:space="preserve">
-    <value>戦績</value>
-  </data>
   <data name="Home_CalculatorTooltip" xml:space="preserve">
     <value>計算機：キャラクターと武器の育成に必要な素材を計算</value>
   </data>
@@ -1796,15 +1718,6 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   <data name="Home_CannotLoadCredentials" xml:space="preserve">
     <value>アカウント認証情報を読み込めません</value>
   </data>
-  <data name="Home_BBSSecurityTitle" xml:space="preserve">
-    <value>セキュリティ通知</value>
-  </data>
-  <data name="Home_BBSSecurityMessage" xml:space="preserve">
-    <value>戦績ページにアクセスすると、アカウントがリスクアカウントとして判定され、一部機能（自動化ツールや特定ページへのアクセスなど）が利用できなくなる可能性があります。続行しますか？</value>
-  </data>
-  <data name="Home_BBSConfirm" xml:space="preserve">
-    <value>確認</value>
-  </data>
   <data name="Home_ErrNoGamePath" xml:space="preserve">
     <value>有効なゲームパスが見つかりません。設定でゲームの場所を指定してください。</value>
   </data>
@@ -1849,9 +1762,6 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   </data>
   <data name="Home_VideoTooltip" xml:space="preserve">
     <value>動画ライブラリ: キャラクターデモやゲーム内カットシーンを閲覧</value>
-  </data>
-  <data name="Home_BBSTooltip" xml:space="preserve">
-    <value>戦績: 深境螺旋や幻想シアターなどの詳細戦績データを表示</value>
   </data>
   <data name="OtherPage_Title" xml:space="preserve">
     <value>その他の設定</value>
@@ -1964,9 +1874,6 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   <data name="Account_Login" xml:space="preserve">
     <value>ログイン</value>
   </data>
-  <data name="Account_DailyCheckin" xml:space="preserve">
-    <value>デイリーチェックイン</value>
-  </data>
   <data name="Account_SyncAvatarPendant" xml:space="preserve">
     <value>Miyoushe のアイコンフレームを同期</value>
   </data>
@@ -1996,9 +1903,6 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   </data>
   <data name="Account_Logout" xml:space="preserve">
     <value>ログアウト</value>
-  </data>
-  <data name="Account_CommunityFeed" xml:space="preserve">
-    <value>コミュニティフィード</value>
   </data>
   <data name="Account_Likes" xml:space="preserve">
     <value>いいね</value>
@@ -2048,18 +1952,6 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   <data name="Account_DeleteBtn" xml:space="preserve">
     <value>削除</value>
   </data>
-  <data name="Account_CheckingIn" xml:space="preserve">
-    <value>チェックイン中...</value>
-  </data>
-  <data name="Account_CheckinComplete" xml:space="preserve">
-    <value>チェックイン完了</value>
-  </data>
-  <data name="Account_CheckinFailed" xml:space="preserve">
-    <value>チェックイン失敗</value>
-  </data>
-  <data name="Account_CheckinException" xml:space="preserve">
-    <value>チェックインエラー</value>
-  </data>
   <data name="Account_LoginFailed" xml:space="preserve">
     <value>ログイン失敗</value>
   </data>
@@ -2084,14 +1976,8 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   <data name="LoginQR_Title" xml:space="preserve">
     <value>QRコードログイン</value>
   </data>
-  <data name="LoginQR_MiyousheQR" xml:space="preserve">
-    <value>Miyoushe アプリ QR ログイン</value>
-  </data>
   <data name="LoginQR_WebPassport" xml:space="preserve">
     <value>Webパスポートログイン</value>
-  </data>
-  <data name="LoginQR_HoYoLABWeb" xml:space="preserve">
-    <value>HoYoLAB Webログイン</value>
   </data>
   <data name="LoginQR_GameAppId" xml:space="preserve">
     <value>ゲームApp ID:</value>
@@ -2141,15 +2027,6 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   <data name="Panel_Resources" xml:space="preserve">
     <value>リソース管理</value>
   </data>
-  <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>プレイヤーフォーラム、交流、フィードバック</value>
-  </data>
-  <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>プレイヤーフォーラムで情報交換や質問ができます</value>
-  </data>
-  <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
-  </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>管理とリソース取得</value>
   </data>
@@ -2167,12 +2044,6 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   </data>
   <data name="LaunchBtn_Terminating" xml:space="preserve">
     <value>ゲーム終了中...</value>
-  </data>
-  <data name="Checkin_Signed" xml:space="preserve">
-    <value>チェックイン済</value>
-  </data>
-  <data name="Checkin_Unsigned" xml:space="preserve">
-    <value>未チェックイン</value>
   </data>
   <data name="LaunchErr_NoGamePath" xml:space="preserve">
     <value>ゲームパス未設定</value>
@@ -2197,15 +2068,6 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   </data>
   <data name="Announcement_OpenInEdge" xml:space="preserve">
     <value>Edge で開く</value>
-  </data>
-  <data name="CommunityPage_Back" xml:space="preserve">
-    <value>戻る</value>
-  </data>
-  <data name="CommunityPage_Forward" xml:space="preserve">
-    <value>進む</value>
-  </data>
-  <data name="CommunityPage_Refresh" xml:space="preserve">
-    <value>更新</value>
   </data>
   <data name="HelpPage_SearchPlaceholder" xml:space="preserve">
     <value>タイトル、ファイル名、内容を検索...</value>
@@ -2281,9 +2143,6 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   </data>
   <data name="BackgroundInit_PleaseWait" xml:space="preserve">
     <value>キャッシュに時間がかかる場合があります。お待ちください...</value>
-  </data>
-  <data name="CheckinCalendar_Title" xml:space="preserve">
-    <value>チェックイン報酬カレンダー</value>
   </data>
   <data name="CloudCredential_Title" xml:space="preserve">
     <value>クラウドゲーム認証情報</value>
@@ -2380,24 +2239,6 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   </data>
   <data name="DownloadWindow_Cancel" xml:space="preserve">
     <value>キャンセル</value>
-  </data>
-  <data name="BBSWindow_Title" xml:space="preserve">
-    <value>戦績</value>
-  </data>
-  <data name="BBSWindow_SwitchIdentity" xml:space="preserve">
-    <value>アカウント切替</value>
-  </data>
-  <data name="BBSWindow_EnterUrl" xml:space="preserve">
-    <value>URLを入力...</value>
-  </data>
-  <data name="BBSWindow_Go" xml:space="preserve">
-    <value>移動</value>
-  </data>
-  <data name="BBSWindow_Save" xml:space="preserve">
-    <value>保存</value>
-  </data>
-  <data name="BBSWindow_Copy" xml:space="preserve">
-    <value>コピー</value>
   </data>
   <data name="BrowserWindow_Title" xml:space="preserve">
     <value>ブラウザ</value>
@@ -3189,9 +3030,6 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   <data name="GachaAnalysis_GetRecords" xml:space="preserve">
     <value>祈願記録を取得</value>
   </data>
-  <data name="GachaAnalysis_GetViaMiyoushe" xml:space="preserve">
-    <value>Miyoushe アカウント経由</value>
-  </data>
   <data name="GachaAnalysis_GetViaUrl" xml:space="preserve">
     <value>URL から取得</value>
   </data>
@@ -3227,10 +3065,6 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
   </data>
   <data name="GachaAnalysis_ImportHint" xml:space="preserve">
     <value>祈願記録のインポート方法を選び、分析を開始</value>
-  </data>
-  <data name="GachaAnalysis_MiyousheDesc" xml:space="preserve">
-    <value>ログイン中の Miyoushe アカウントから
-記録を直接取得</value>
   </data>
   <data name="GachaAnalysis_Recommended" xml:space="preserve">
     <value>推奨</value>
@@ -3364,12 +3198,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Settings_ContinueVisit" xml:space="preserve">
     <value>続行</value>
   </data>
-  <data name="Settings_CommunityCheckinNote" xml:space="preserve">
-    <value>コミュニティチェックイン情報</value>
-  </data>
-  <data name="Settings_CloudCheckinNote" xml:space="preserve">
-    <value>クラウドゲームチェックイン情報</value>
-  </data>
   <data name="Settings_Notice" xml:space="preserve">
     <value>通知</value>
   </data>
@@ -3402,27 +3230,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="DownloadWindow_InitTask" xml:space="preserve">
     <value>タスク初期化中...</value>
-  </data>
-  <data name="CommunityPage_WelcomeTitle" xml:space="preserve">
-    <value>VanillaBBSへようこそ。以下をお読みください。</value>
-  </data>
-  <data name="CommunityPage_AuthTitle" xml:space="preserve">
-    <value>認証リクエスト</value>
-  </data>
-  <data name="CommunityPage_Agree" xml:space="preserve">
-    <value>同意</value>
-  </data>
-  <data name="CommunityPage_Deny" xml:space="preserve">
-    <value>拒否</value>
-  </data>
-  <data name="CommunityPage_Unknown" xml:space="preserve">
-    <value>不明</value>
-  </data>
-  <data name="CommunityPage_DataRequest" xml:space="preserve">
-    <value>現在のページが以下のデータへのアクセスを要求しています:</value>
-  </data>
-  <data name="CommunityPage_ConsentPrompt" xml:space="preserve">
-    <value>提供に同意しますか？</value>
   </data>
   <data name="AboutPage_FetchFailed" xml:space="preserve">
     <value>取得失敗</value>
@@ -3666,273 +3473,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Status_UnknownError" xml:space="preserve">
     <value>不明なエラー</value>
   </data>
-  <data name="CheckinCloud_Title" xml:space="preserve">
-    <value>クラウド原神チェックイン</value>
-  </data>
-  <data name="CheckinCloud_MissingCredential" xml:space="preserve">
-    <value>クラウドゲーム認証情報がありません（x-rpc-combo_token）</value>
-  </data>
-  <data name="CheckinCloud_TokenExpired" xml:space="preserve">
-    <value>トークン期限切れまたはアカウント制限</value>
-  </data>
-  <data name="CheckinCloud_GainedTime" xml:space="preserve">
-    <value>{0}分の無料時間を獲得</value>
-  </data>
-  <data name="CheckinCloud_CurrentFreeTime" xml:space="preserve">
-    <value>現在の無料時間: {0}</value>
-  </data>
-  <data name="CheckinCloud_AlreadyCheckedIn" xml:space="preserve">
-    <value>本日既にチェックイン済み、または制限に達しました</value>
-  </data>
-  <data name="CheckinCloud_PlayCardStatus" xml:space="preserve">
-    <value>プレイカード状態: {0}, コイン: {1}</value>
-  </data>
-  <data name="CheckinCloud_Exception" xml:space="preserve">
-    <value>例外: {0}</value>
-  </data>
-  <data name="CheckinCloud_HoursMinutes" xml:space="preserve">
-    <value>{0}時間{1}分</value>
-  </data>
-  <data name="CheckinCloud_HoursOnly" xml:space="preserve">
-    <value>{0}時間</value>
-  </data>
-  <data name="CheckinCloud_MinutesOnly" xml:space="preserve">
-    <value>{0}分</value>
-  </data>
-  <data name="CheckinCommunity_Title" xml:space="preserve">
-    <value>コミュニティチェックイン</value>
-  </data>
-  <data name="CheckinCommunity_GetTaskFailed" xml:space="preserve">
-    <value>タスク状態取得失敗。Cookieを確認してください。</value>
-  </data>
-  <data name="CheckinCommunity_TodayDone" xml:space="preserve">
-    <value>本日完了（{0}コイン）</value>
-  </data>
-  <data name="CheckinCommunity_SignDoneSkipped" xml:space="preserve">
-    <value>コミュニティチェックイン済み、スキップ</value>
-  </data>
-  <data name="CheckinCommunity_GetPostsFailed" xml:space="preserve">
-    <value>投稿リスト取得失敗。既読/いいね/共有を実行できません。</value>
-  </data>
-  <data name="CheckinCommunity_ReadDoneSkipped" xml:space="preserve">
-    <value>既読済み、スキップ</value>
-  </data>
-  <data name="CheckinCommunity_LikeDoneSkipped" xml:space="preserve">
-    <value>いいね済み、スキップ</value>
-  </data>
-  <data name="CheckinCommunity_ShareDoneSkipped" xml:space="preserve">
-    <value>共有済み、スキップ</value>
-  </data>
-  <data name="CheckinCommunity_GainedCoins" xml:space="preserve">
-    <value>{0}コイン獲得（現在 {1}）</value>
-  </data>
-  <data name="CheckinCommunity_CurrentCoins" xml:space="preserve">
-    <value>{0}コイン</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignRequestFailed" xml:space="preserve">
-    <value>コミュニティチェックイン: リクエスト失敗</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignSuccess" xml:space="preserve">
-    <value>コミュニティチェックイン成功</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignCaptcha" xml:space="preserve">
-    <value>コミュニティチェックイン: CAPTCHA発生、スキップ</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignFailed" xml:space="preserve">
-    <value>コミュニティチェックイン失敗: {0}</value>
-  </data>
-  <data name="CheckinCommunity_GenshinSignException" xml:space="preserve">
-    <value>コミュニティチェックイン例外: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadSuccess" xml:space="preserve">
-    <value>既読成功: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadFailed" xml:space="preserve">
-    <value>既読失敗: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ReadException" xml:space="preserve">
-    <value>既読例外: {0}（{1}）</value>
-  </data>
-  <data name="CheckinCommunity_LikeSuccess" xml:space="preserve">
-    <value>いいね成功: {0}</value>
-  </data>
-  <data name="CheckinCommunity_LikeFailed" xml:space="preserve">
-    <value>いいね失敗: {0}（{1}）</value>
-  </data>
-  <data name="CheckinCommunity_LikeException" xml:space="preserve">
-    <value>いいね例外: {0}（{1}）</value>
-  </data>
-  <data name="CheckinCommunity_ShareSuccess" xml:space="preserve">
-    <value>共有成功: {0}</value>
-  </data>
-  <data name="CheckinCommunity_ShareFailed" xml:space="preserve">
-    <value>共有失敗: {0}（{1}）</value>
-  </data>
-  <data name="CheckinCommunity_ShareException" xml:space="preserve">
-    <value>共有例外: {0}（{1}）</value>
-  </data>
-  <data name="CheckinCommunity_Exception" xml:space="preserve">
-    <value>例外: {0}</value>
-  </data>
-  <data name="Checkin_NoBoundAccount" xml:space="preserve">
-    <value>バインド済みアカウント未検出</value>
-  </data>
-  <data name="Checkin_Reason" xml:space="preserve">
-    <value>、理由: {0}</value>
-  </data>
-  <data name="Checkin_Detail" xml:space="preserve">
-    <value>、詳細: {0}</value>
-  </data>
-  <data name="Checkin_GetInfoFailed" xml:space="preserve">
-    <value> のチェックイン情報の取得に失敗しました</value>
-  </data>
-  <data name="Checkin_FirstBindWarning" xml:space="preserve">
-    <value> は初回連携のため、先に一度手動でチェックインしてください</value>
-  </data>
-  <data name="Checkin_AlreadySignedToday" xml:space="preserve">
-    <value> は本日すでにチェックイン済みです</value>
-  </data>
-  <data name="Checkin_TodayReward" xml:space="preserve">
-    <value>本日の報酬: {0}</value>
-  </data>
-  <data name="Checkin_SignRequestFailed" xml:space="preserve">
-    <value> のチェックインリクエストに失敗しました</value>
-  </data>
-  <data name="Checkin_SignRateLimited" xml:space="preserve">
-    <value> のチェックインに失敗しました（HTTP 429 レート制限）</value>
-  </data>
-  <data name="Checkin_ParseResultFailed" xml:space="preserve">
-    <value> のチェックイン結果の解析に失敗しました</value>
-  </data>
-  <data name="Checkin_SignSuccess" xml:space="preserve">
-    <value> のチェックインに成功しました</value>
-  </data>
-  <data name="Checkin_SignFailedApi" xml:space="preserve">
-    <value> のチェックインに失敗しました（API: {0}）</value>
-  </data>
-  <data name="Checkin_SignedDays" xml:space="preserve">
-    <value> は累計 {0} 日チェックイン済みです</value>
-  </data>
-  <data name="Checkin_RewardIs" xml:space="preserve">
-    <value>報酬: {0}</value>
-  </data>
-  <data name="Checkin_NoAccountToSign" xml:space="preserve">
-    <value>チェックイン可能なアカウントなし</value>
-  </data>
-  <data name="Checkin_ParseAccountListFailed" xml:space="preserve">
-    <value>アカウントリスト解析失敗</value>
-  </data>
-  <data name="Checkin_GetAccountListException" xml:space="preserve">
-    <value>アカウントリスト取得例外: {0}</value>
-  </data>
-  <data name="Checkin_ParseSignStatusFailed" xml:space="preserve">
-    <value>チェックイン状態解析失敗</value>
-  </data>
-  <data name="Checkin_RequestSignStatusException" xml:space="preserve">
-    <value>チェックイン状態リクエスト例外: {0}</value>
-  </data>
-  <data name="Checkin_ParseResponseDataFailed" xml:space="preserve">
-    <value>アカウントリスト応答データ解析失敗</value>
-  </data>
-  <data name="Checkin_NetworkRequestException" xml:space="preserve">
-    <value>ネットワークリクエスト例外: {0}</value>
-  </data>
-  <data name="Checkin_GetCalendarException" xml:space="preserve">
-    <value>報酬カレンダー取得例外: {0}</value>
-  </data>
-  <data name="Checkin_AllAccountsSuccess" xml:space="preserve">
-    <value>チェックイン完了。全{0}アカウント成功。</value>
-  </data>
-  <data name="Checkin_PartialSuccess" xml:space="preserve">
-    <value>チェックイン完了。{0}成功、{1}失敗。</value>
-  </data>
-  <data name="Checkin_AllFailed" xml:space="preserve">
-    <value>チェックイン失敗。{0}アカウントでエラー。</value>
-  </data>
-  <data name="Checkin_AllDisabled" xml:space="preserve">
-    <value>すべてのアカウントが無効</value>
-  </data>
-  <data name="Checkin_AccountNotFound" xml:space="preserve">
-    <value>現在のアカウントが見つかりません</value>
-  </data>
-  <data name="Checkin_AllDone" xml:space="preserve">
-    <value>すべて完了</value>
-  </data>
-  <data name="Checkin_CountFailed" xml:space="preserve">
-    <value>{0}件失敗</value>
-  </data>
-  <data name="Checkin_AccountsSuccess" xml:space="preserve">
-    <value>{0}アカウント成功</value>
-  </data>
-  <data name="Checkin_AccountsFailed" xml:space="preserve">
-    <value>{0}件失敗</value>
-  </data>
-  <data name="Checkin_GameCheckin" xml:space="preserve">
-    <value>ゲームチェックイン</value>
-  </data>
-  <data name="Checkin_CloudGameCheckin" xml:space="preserve">
-    <value>クラウドゲームチェックイン</value>
-  </data>
-  <data name="Checkin_CommunityCheckin" xml:space="preserve">
-    <value>コミュニティチェックイン</value>
-  </data>
-  <data name="Checkin_OSAccountSkipped" xml:space="preserve">
-    <value>OSアカウントスキップ</value>
-  </data>
-  <data name="Checkin_NoCloudCredential" xml:space="preserve">
-    <value>クラウドゲーム認証情報未設定</value>
-  </data>
-  <data name="Checkin_NotConfiguredCredential" xml:space="preserve">
-    <value>認証情報未設定</value>
-  </data>
-  <data name="Checkin_ConsecutiveDays" xml:space="preserve">
-    <value>{0}日連続 | 報酬: {1}</value>
-  </data>
-  <data name="Checkin_SuccessFailCount" xml:space="preserve">
-    <value>{0}成功、{1}失敗</value>
-  </data>
-  <data name="Checkin_GetStatusFailed" xml:space="preserve">
-    <value>状態取得失敗</value>
-  </data>
-  <data name="Checkin_SignedToday" xml:space="preserve">
-    <value>チェックイン済</value>
-  </data>
-  <data name="Checkin_UnsignedToday" xml:space="preserve">
-    <value>未チェックイン</value>
-  </data>
-  <data name="Checkin_NotEnabled" xml:space="preserve">
-    <value>チェックイン機能無効</value>
-  </data>
-  <data name="Checkin_NotDetected" xml:space="preserve">
-    <value>バインド未検出</value>
-  </data>
-  <data name="Checkin_NotDetectedAccount" xml:space="preserve">
-    <value>アカウント未検出</value>
-  </data>
-  <data name="Checkin_FeatureNotEnabled" xml:space="preserve">
-    <value>機能が有効化されていません</value>
-  </data>
-  <data name="Checkin_EnableInConfig" xml:space="preserve">
-    <value>config.jsonでEnable=trueに設定</value>
-  </data>
-  <data name="Checkin_DefaultUser" xml:space="preserve">
-    <value>ユーザー{0}</value>
-  </data>
-  <data name="Checkin_GameCheckinProgress" xml:space="preserve">
-    <value>ゲームチェックイン中...</value>
-  </data>
-  <data name="Checkin_OSAccountSkippedCommunity" xml:space="preserve">
-    <value>OSアカウント コミュニティチェックインスキップ</value>
-  </data>
-  <data name="Checkin_CommunityCheckinProgress" xml:space="preserve">
-    <value>コミュニティチェックイン中...</value>
-  </data>
-  <data name="Checkin_CloudGameCheckinProgress" xml:space="preserve">
-    <value>クラウドゲームチェックイン中...</value>
-  </data>
-  <data name="CheckinGame_Exception" xml:space="preserve">
-    <value>例外: {0}</value>
-  </data>
   <data name="Token_InvalidCookie" xml:space="preserve">
     <value>有効なCookieがありません</value>
   </data>
@@ -3971,33 +3511,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Token_RefreshException" xml:space="preserve">
     <value>Cookie更新中に例外発生: {0}</value>
-  </data>
-  <data name="RedeemCode_Expired" xml:space="preserve">
-    <value>期限切れ</value>
-  </data>
-  <data name="RedeemCode_ExpiringToday" xml:space="preserve">
-    <value>本日期限切れ</value>
-  </data>
-  <data name="RedeemCode_HoursLeft" xml:space="preserve">
-    <value>残り{0}時間</value>
-  </data>
-  <data name="RedeemCode_DaysLeft" xml:space="preserve">
-    <value>残り{0}日</value>
-  </data>
-  <data name="RedeemCode_MoreEvents" xml:space="preserve">
-    <value>...他{0}件</value>
-  </data>
-  <data name="RedeemCode_NewPublished" xml:space="preserve">
-    <value>新コード公開</value>
-  </data>
-  <data name="RedeemCode_NewContent" xml:space="preserve">
-    <value>新しいコード:\n{0}\nお早めにゲーム内で交換してください！</value>
-  </data>
-  <data name="RedeemCode_ExpiringTitle" xml:space="preserve">
-    <value>コード期限切れ間近</value>
-  </data>
-  <data name="RedeemCode_ExpiringContent" xml:space="preserve">
-    <value>イベント{0}に利用可能コード:\n{1}\nお早めにゲーム内でご使用ください。本日期限切れ！</value>
   </data>
   <data name="HashCheck_Failed" xml:space="preserve">
     <value>検証失敗</value>
@@ -4331,18 +3844,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="UserInfo_FeatureRemoved" xml:space="preserve">
     <value>機能削除済み</value>
-  </data>
-  <data name="Hoyolab_AsiaServer" xml:space="preserve">
-    <value>アジアサーバー</value>
-  </data>
-  <data name="Hoyolab_USAServer" xml:space="preserve">
-    <value>アメリカサーバー</value>
-  </data>
-  <data name="Hoyolab_EuroServer" xml:space="preserve">
-    <value>欧州サーバー</value>
-  </data>
-  <data name="Hoyolab_CHTServer" xml:space="preserve">
-    <value>TW/HK/MOサーバー</value>
   </data>
   <data name="FilePicker_MainWindowNull" xml:space="preserve">
     <value>メインウィンドウが存在しないため、ファイル選択を開けません</value>
@@ -4994,45 +4495,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="Backpack_ErrDllMissing" xml:space="preserve">
     <value>バッグ同期モジュール modules/backpack.dll が見つかりません。</value>
   </data>
-  <data name="Checkin_PartialFailed" xml:space="preserve">
-    <value>チェックイン一部失敗</value>
-  </data>
-  <data name="Checkin_SignNow" xml:space="preserve">
-    <value>チェックイン</value>
-  </data>
-  <data name="Checkin_LoadingStatus" xml:space="preserve">
-    <value>ステータスを読み込み中...</value>
-  </data>
-  <data name="Checkin_Executing" xml:space="preserve">
-    <value>チェックインを実行中...</value>
-  </data>
-  <data name="Checkin_NotLoggedIn" xml:space="preserve">
-    <value>未ログイン</value>
-  </data>
-  <data name="Checkin_Complete" xml:space="preserve">
-    <value>チェックイン完了</value>
-  </data>
-  <data name="Checkin_CredentialFailed" xml:space="preserve">
-    <value>認証情報の読み込み失敗</value>
-  </data>
-  <data name="Checkin_ExecuteFailed" xml:space="preserve">
-    <value>実行失敗</value>
-  </data>
-  <data name="Checkin_CredentialUnavailable" xml:space="preserve">
-    <value>認証情報を取得できません</value>
-  </data>
-  <data name="Checkin_LoadFailed" xml:space="preserve">
-    <value>読み込み失敗</value>
-  </data>
-  <data name="Checkin_PleaseLogin" xml:space="preserve">
-    <value>先にログインしてください</value>
-  </data>
-  <data name="Checkin_CheckingIn" xml:space="preserve">
-    <value>チェックイン中...</value>
-  </data>
-  <data name="Checkin_AccountLabel" xml:space="preserve">
-    <value>アカウント: {0}</value>
-  </data>
   <data name="NotificationPositionTitle" xml:space="preserve">
     <value>通知ポップアップの位置</value>
   </data>
@@ -5050,57 +4512,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="PositionBottomLeft" xml:space="preserve">
     <value>左下</value>
-  </data>
-  <data name="UsingHoyolabAccountTitle" xml:space="preserve">
-    <value>Miyoushe / HoYoLAB アカウントでゲームに直接ログイン</value>
-  </data>
-  <data name="UsingHoyolabAccountCaption" xml:space="preserve">
-    <value>ゲーム起動時に、現在選択中の Miyoushe または HoYoLAB アカウントで直接ゲームにログインします。ゲーム内で再度アカウント情報を入力する必要はありません。</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Title" xml:space="preserve">
-    <value>有効化できません</value>
-  </data>
-  <data name="HoyolabAccount_NoLoggedIn_Message" xml:space="preserve">
-    <value>先にアカウント設定で Miyoushe または HoYoLAB アカウントにログインしてください。</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Title" xml:space="preserve">
-    <value>アカウントのログイン期限が切れました</value>
-  </data>
-  <data name="HoyolabAccount_LoginExpired_Message" xml:space="preserve">
-    <value>この機能を使用するには、現在のアカウントを再ログインする必要があります。</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Title" xml:space="preserve">
-    <value>ゲームが選択されていません</value>
-  </data>
-  <data name="HoyolabAccount_NoGamePath_Message" xml:space="preserve">
-    <value>まずホーム画面でゲームのインストールディレクトリを選択してください。</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Title" xml:space="preserve">
-    <value>有効化しました</value>
-  </data>
-  <data name="HoyolabAccount_Enabled_Message" xml:space="preserve">
-    <value>次回ゲーム起動時から、Miyoushe / HoYoLAB アカウントで直接ゲームにログインします。アカウント情報を再度入力する必要はありません。</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Title" xml:space="preserve">
-    <value>有効化できません</value>
-  </data>
-  <data name="HoyolabAccount_EnableFailed_Message" xml:space="preserve">
-    <value>現在のアカウントでは一時的にこの機能を使用できません。アカウントのログイン状態を確認してから再試行してください。</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Title" xml:space="preserve">
-    <value>一時的に利用できません</value>
-  </data>
-  <data name="HoyolabAccount_TempUnavailable_Message" xml:space="preserve">
-    <value>ネットワークまたはサービスに異常があります。しばらくしてから再度お試しください。</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_Title" xml:space="preserve">
-    <value>アカウントとサーバーが一致しません</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_OverseaMsg" xml:space="preserve">
-    <value>現在選択中の HoYoLAB グローバルサーバーアカウントでは中国版ゲームを起動できません。対応する地域のアカウントに切り替えてください。</value>
-  </data>
-  <data name="HoyolabAccount_ServerMismatch_CnMsg" xml:space="preserve">
-    <value>現在選択中の Miyoushe 中国サーバーアカウントではグローバル版ゲームを起動できません。対応する地域のアカウントに切り替えてください。</value>
   </data>
   <data name="HelpPage_TranslateBtn" xml:space="preserve">
     <value>翻訳</value>
@@ -5900,9 +5311,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="PluginSignature_DialogTitle" xml:space="preserve">
     <value>プラグイン署名検証の結果</value>
   </data>
-  <data name="PluginSignature_Checking" xml:space="preserve">
-    <value>プラグイン署名を検証中...</value>
-  </data>
   <data name="PluginSignature_NoPlugins" xml:space="preserve">
     <value>Plugins フォルダー内にプラグイン DLL が見つかりませんでした。</value>
   </data>
@@ -6431,15 +5839,6 @@ UIGF v4.x/3.0/2.x</value>
   <data name="LangHi" xml:space="preserve">
     <value>ヒンディー語</value>
   </data>
-  <data name="Checkin_ConfiguringAccount" xml:space="preserve">
-    <value>設定中: {0}（{1}）</value>
-  </data>
-  <data name="Checkin_SelectAccount" xml:space="preserve">
-    <value>以下のアカウントを選択してチェックインオプションを設定してください</value>
-  </data>
-  <data name="Checkin_AccountListCaption" xml:space="preserve">
-    <value>一括チェックインに含めるアカウントにチェックを入れ、アカウントを選択して設定を編集します</value>
-  </data>
   <data name="Label_ShortcutName" xml:space="preserve">
     <value>ショートカット名</value>
   </data>
@@ -6523,42 +5922,6 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="LoginQR_UnknownEmail" xml:space="preserve">
     <value>不明なメールアドレス</value>
-  </data>
-  <data name="Checkin_ResignTitle" xml:space="preserve">
-    <value>補填チェックイン</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormat" xml:space="preserve">
-    <value>今月はあと {0} 回補填チェックインが可能で、補填カードの残りは {1} 枚です。補填チェックインを実行しますか？</value>
-  </data>
-  <data name="Checkin_ResignConfirmFormatCn" xml:space="preserve">
-    <value>今月はあと {0} 回補填チェックインが可能で、米遊コインを {1} 消費します。補填チェックインを実行しますか？</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoinCn" xml:space="preserve">
-    <value>米遊コインが不足しています</value>
-  </data>
-  <data name="Checkin_ResignSuccess" xml:space="preserve">
-    <value>補填チェックインに成功しました</value>
-  </data>
-  <data name="Checkin_ResignFailed" xml:space="preserve">
-    <value>補填チェックインに失敗しました [{0}] {1}</value>
-  </data>
-  <data name="Checkin_ResignLimitExceeded" xml:space="preserve">
-    <value>補填チェックインの回数上限に達しました</value>
-  </data>
-  <data name="Checkin_ResignNotSigned" xml:space="preserve">
-    <value>先に本日のチェックインを完了してください</value>
-  </data>
-  <data name="Checkin_ResignNoDate" xml:space="preserve">
-    <value>補填チェックイン可能な日付がありません</value>
-  </data>
-  <data name="Checkin_ResignInsufficientCoin" xml:space="preserve">
-    <value>補填カードが不足しています</value>
-  </data>
-  <data name="Checkin_ResignQueryFailed" xml:space="preserve">
-    <value>補填チェックイン資格の取得に失敗しました: {0}</value>
-  </data>
-  <data name="Checkin_ResignUnsupported" xml:space="preserve">
-    <value>現在のサーバーは補填チェックインに対応していません</value>
   </data>
   <data name="LaunchBtn_Launching" xml:space="preserve">
     <value>クリックして起動をキャンセル</value>
@@ -6788,18 +6151,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   </data>
   <data name="GachaAnalysis_CacheReadFailed" xml:space="preserve">
     <value>ゲーム内の祈願リンクを読み取れませんでした。祈願履歴を再度開いてから再試行してください。</value>
-  </data>
-  <data name="Checkin_UnsupportedGame" xml:space="preserve">
-    <value>このゲームにはデイリー報酬チェックインが設定されていません</value>
-  </data>
-  <data name="Checkin_LoginExpired" xml:space="preserve">
-    <value>ログイン情報の有効期限が切れ、自動更新に失敗しました。Miyoushe に再ログインしてからチェックインしてください</value>
-  </data>
-  <data name="Checkin_GameCaptcha" xml:space="preserve">
-    <value>チェックインにセキュリティ認証が必要です。Miyoushe 公式ページで認証を完了してください</value>
-  </data>
-  <data name="Checkin_SignNotConfirmed" xml:space="preserve">
-    <value>チェックイン状態を確認できませんでした。しばらく待ってから再試行してください</value>
   </data>
   <data name="Settings_ConfigSaveFailedPathHint" xml:space="preserve">
     <value>データベースパス: {0}。このディレクトリへの書き込み権限とディスクの空き容量を確認してください。</value>
@@ -7078,228 +6429,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   <data name="DeviceInfo_SeedTimeInvalid" xml:space="preserve">
     <value>seed_time は有効な Unix ミリ秒タイムスタンプである必要があります</value>
   </data>
-  <data name="Miyoushe_Title" xml:space="preserve">
-    <value>Miyoushe</value>
-  </data>
-  <data name="Miyoushe_CardHint" xml:space="preserve">
-    <value>公式情報、コミュニティの投稿、フォロー中の更新を閲覧します</value>
-  </data>
-  <data name="Miyoushe_Explore" xml:space="preserve">
-    <value>見つける</value>
-  </data>
-  <data name="Miyoushe_Forum" xml:space="preserve">
-    <value>コミュニティホーム</value>
-  </data>
-  <data name="Miyoushe_News" xml:space="preserve">
-    <value>公式ニュース</value>
-  </data>
-  <data name="Miyoushe_Following" xml:space="preserve">
-    <value>フォロー中</value>
-  </data>
-  <data name="Miyoushe_Favorites" xml:space="preserve">
-    <value>Miyoushe お気に入り</value>
-  </data>
-  <data name="Miyoushe_Library" xml:space="preserve">
-    <value>マイライブラリ</value>
-  </data>
-  <data name="Miyoushe_Bookmarks" xml:space="preserve">
-    <value>ローカルブックマーク</value>
-  </data>
-  <data name="Miyoushe_History" xml:space="preserve">
-    <value>閲覧履歴</value>
-  </data>
-  <data name="Miyoushe_MyProfile" xml:space="preserve">
-    <value>マイページ</value>
-  </data>
-  <data name="Miyoushe_User" xml:space="preserve">
-    <value>投稿者プロフィール</value>
-  </data>
-  <data name="Miyoushe_Topic" xml:space="preserve">
-    <value>トピック</value>
-  </data>
-  <data name="Miyoushe_Collection" xml:space="preserve">
-    <value>コレクション</value>
-  </data>
-  <data name="Miyoushe_Search" xml:space="preserve">
-    <value>検索結果</value>
-  </data>
-  <data name="Miyoushe_SearchHint" xml:space="preserve">
-    <value>投稿を検索、または投稿 ID / Miyoushe リンクを貼り付け</value>
-  </data>
-  <data name="Miyoushe_Guest" xml:space="preserve">
-    <value>ゲスト閲覧</value>
-  </data>
-  <data name="Miyoushe_GuestHint" xml:space="preserve">
-    <value>公開コンテンツはログインなしで閲覧できます。フィードやお気に入りの利用には、ランチャー内で中国サーバーのアカウントを選択してください。</value>
-  </data>
-  <data name="Miyoushe_AccountHint" xml:space="preserve">
-    <value>切り替えはこのウィンドウにのみ適用されます</value>
-  </data>
-  <data name="Miyoushe_LoginHint" xml:space="preserve">
-    <value>ランチャーのアカウント管理で Miyoushe 中国サーバーアカウントにログインし、ここでそのアカウントを選択してください。ログイン期限が切れた場合は再ログインしてください。</value>
-  </data>
-  <data name="Miyoushe_IdentityError" xml:space="preserve">
-    <value>アカウントのデバイスIDが無効なため、ゲストモードに切り替えました。アカウント管理で再ログインしてから再試行してください。</value>
-  </data>
-  <data name="Miyoushe_Refresh" xml:space="preserve">
-    <value>更新</value>
-  </data>
-  <data name="Miyoushe_RefreshHint" xml:space="preserve">
-    <value>現在のページを更新 (F5)</value>
-  </data>
-  <data name="Miyoushe_Refreshed" xml:space="preserve">
-    <value>更新しました（{0}）</value>
-  </data>
-  <data name="Miyoushe_Empty" xml:space="preserve">
-    <value>投稿がまだありません</value>
-  </data>
-  <data name="Miyoushe_More" xml:space="preserve">
-    <value>さらに読み込む</value>
-  </data>
-  <data name="Miyoushe_SelectPost" xml:space="preserve">
-    <value>投稿を選択して閲覧を開始</value>
-  </data>
-  <data name="Miyoushe_Save" xml:space="preserve">
-    <value>ローカルに保存</value>
-  </data>
-  <data name="Miyoushe_CopyLink" xml:space="preserve">
-    <value>リンクをコピー</value>
-  </data>
-  <data name="Miyoushe_Original" xml:space="preserve">
-    <value>元の投稿を開く</value>
-  </data>
-  <data name="Miyoushe_Article" xml:space="preserve">
-    <value>本文</value>
-  </data>
-  <data name="Miyoushe_Comments" xml:space="preserve">
-    <value>コメント</value>
-  </data>
-  <data name="Miyoushe_HotReplies" xml:space="preserve">
-    <value>人気コメント</value>
-  </data>
-  <data name="Miyoushe_LatestReplies" xml:space="preserve">
-    <value>最新コメント</value>
-  </data>
-  <data name="Miyoushe_OldestReplies" xml:space="preserve">
-    <value>古い順</value>
-  </data>
-  <data name="Miyoushe_OnlyAuthor" xml:space="preserve">
-    <value>投稿者のみ表示</value>
-  </data>
-  <data name="Miyoushe_Hot" xml:space="preserve">
-    <value>人気</value>
-  </data>
-  <data name="Miyoushe_Latest" xml:space="preserve">
-    <value>最新</value>
-  </data>
-  <data name="Miyoushe_Featured" xml:space="preserve">
-    <value>おすすめ</value>
-  </data>
-  <data name="Miyoushe_Notices" xml:space="preserve">
-    <value>お知らせ</value>
-  </data>
-  <data name="Miyoushe_Events" xml:space="preserve">
-    <value>イベント</value>
-  </data>
-  <data name="Miyoushe_NoComments" xml:space="preserve">
-    <value>コメントはまだありません</value>
-  </data>
-  <data name="Miyoushe_SubReplies" xml:space="preserve">
-    <value>{0} 件の返信を表示</value>
-  </data>
-  <data name="Miyoushe_Close" xml:space="preserve">
-    <value>閉じる</value>
-  </data>
-  <data name="Miyoushe_Image" xml:space="preserve">
-    <value>画像を表示</value>
-  </data>
-  <data name="Miyoushe_OpenImage" xml:space="preserve">
-    <value>元の画像を開く</value>
-  </data>
-  <data name="Miyoushe_LinkCopied" xml:space="preserve">
-    <value>投稿のリンクをコピーしました</value>
-  </data>
-  <data name="Miyoushe_SearchTooLong" xml:space="preserve">
-    <value>検索キーワードは最大200文字までです</value>
-  </data>
-  <data name="Miyoushe_Retry" xml:space="preserve">
-    <value>再試行</value>
-  </data>
-  <data name="Miyoushe_Timeout" xml:space="preserve">
-    <value>リクエストがタイムアウトしました。しばらく待ってから再試行してください</value>
-  </data>
-  <data name="Miyoushe_Verify" xml:space="preserve">
-    <value>セキュリティ認証を完了する</value>
-  </data>
-  <data name="Miyoushe_RiskHint" xml:space="preserve">
-    <value>Miyoushe によりセキュリティ認証が要求されたため、リクエストを一時停止しました。公式の CAPTCHA 認証を完了すると、直前の操作が再試行されます。</value>
-  </data>
-  <data name="Miyoushe_VerifyHint" xml:space="preserve">
-    <value>Miyoushe が提示する公式の認証を完了してください。このウィンドウを閉じると認証をキャンセルできます。</value>
-  </data>
-  <data name="Miyoushe_VerifyLoadError" xml:space="preserve">
-    <value>認証の読み込みに失敗しました。ネットワークを確認して再試行するか、Miyoushe 公式 Web サイトで認証を完了してください。</value>
-  </data>
-  <data name="Miyoushe_VerifyCancelled" xml:space="preserve">
-    <value>認証がキャンセルされました。閲覧リクエストは一時停止のままです。「再試行」をクリックすると再度認証できます。</value>
-  </data>
-  <data name="Miyoushe_LibraryError" xml:space="preserve">
-    <value>ローカルのお気に入りまたは履歴の読み込みに失敗しました。既存のファイルは保持されます。</value>
-  </data>
-  <data name="Miyoushe_Back" xml:space="preserve">
-    <value>前に戻る</value>
-  </data>
-  <data name="Miyoushe_RightComments" xml:space="preserve">
-    <value>サイドバーにコメントを表示</value>
-  </data>
-  <data name="Miyoushe_CommentsLayoutHint" xml:space="preserve">
-    <value>有効にするとコメントが右側のサイドバーに表示され、無効にすると本文の下に表示されます</value>
-  </data>
-  <data name="Miyoushe_LoadingComments" xml:space="preserve">
-    <value>コメントを読み込み中…</value>
-  </data>
-  <data name="Miyoushe_CommentsUnavailable" xml:space="preserve">
-    <value>コメントがまだ読み込まれていません。上のメッセージから再試行してください</value>
-  </data>
-  <data name="Miyoushe_Like" xml:space="preserve">
-    <value>いいね</value>
-  </data>
-  <data name="Miyoushe_Liked" xml:space="preserve">
-    <value>いいね済み</value>
-  </data>
-  <data name="Miyoushe_PublishComment" xml:space="preserve">
-    <value>コメント</value>
-  </data>
-  <data name="Miyoushe_Reply" xml:space="preserve">
-    <value>返信</value>
-  </data>
-  <data name="Miyoushe_ReplyTo" xml:space="preserve">
-    <value>@{0} に返信</value>
-  </data>
-  <data name="Miyoushe_CommentHint" xml:space="preserve">
-    <value>コメントを入力（最大1000文字）</value>
-  </data>
-  <data name="Miyoushe_SendComment" xml:space="preserve">
-    <value>Miyoushe に投稿</value>
-  </data>
-  <data name="Miyoushe_Cancel" xml:space="preserve">
-    <value>キャンセル</value>
-  </data>
-  <data name="Miyoushe_VerifyAndSend" xml:space="preserve">
-    <value>認証して投稿</value>
-  </data>
-  <data name="Miyoushe_Resubmit" xml:space="preserve">
-    <value>再投稿</value>
-  </data>
-  <data name="Miyoushe_CommentSent" xml:space="preserve">
-    <value>コメントを送信しました。最新コメントに切り替えました</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertain" xml:space="preserve">
-    <value>送信結果を確認できませんでした。下書きは保存されています。元の投稿を確認し、投稿されていないことを確認してから再度投稿してください。</value>
-  </data>
-  <data name="Miyoushe_CommentRiskHint" xml:space="preserve">
-    <value>Miyoushe によりセキュリティ認証が要求されています。「認証して投稿」を選択し、公式認証を完了してコメントを送信してください。</value>
-  </data>
   <data name="ModTrust_Title" xml:space="preserve">
     <value>コード署名信頼（FufuLauncher CA）</value>
   </data>
@@ -7405,7 +6534,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>アクセスが拒否されました</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>このデバイスはAstra Launcherの使用が禁止されています。{0}{0}UID: {1}{0}理由: {2}{0}{0}誤判定と思われる場合は、以下のアドレスから異議申し立てを提出できます（UIDが「-」と表示されている場合は未記入で構いません）:{0}{3}{0}{0}今すぐ異議申し立てページを開きますか？「いいえ」を選択するとランチャーを終了します。</value>
+    <value>このデバイスはAstra Launcherの使用が禁止されています。{0}{0}UID: {1}{0}理由: {2}{0}{0}誤判定と思われる場合は、以下のアドレスから異議申し立てを提出できます（UIDが「-」と表示されている場合は未記入で構いません）:{0}{3}</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>サーバーによりアクセスが取り消されました</value>
@@ -7454,153 +6583,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   </data>
   <data name="GameRole_WorldTree" xml:space="preserve">
     <value>世界樹</value>
-  </data>
-  <data name="MiyousheQr_Title" xml:space="preserve">
-    <value>画面QRコードスキャン</value>
-  </data>
-  <data name="MiyousheQr_Instructions" xml:space="preserve">
-    <value>「1回スキャン」は選択範囲を1度だけ読み取ります。「継続スキャン」は選択範囲内の新しい QR コードを繰り返し読み取ります。認識後、現在の Miyoushe アカウントを使用してログインします。Esc キーまたは右クリックで範囲選択をキャンセルできます。</value>
-  </data>
-  <data name="MiyousheQr_CurrentAccount" xml:space="preserve">
-    <value>現在の Miyoushe アカウント</value>
-  </data>
-  <data name="MiyousheQr_Target" xml:space="preserve">
-    <value>ログイン先</value>
-  </data>
-  <data name="MiyousheQr_ConfirmHint" xml:space="preserve">
-    <value>確認後、このQRコードを表示しているデバイスに上記のアカウントでログインします。</value>
-  </data>
-  <data name="MiyousheQr_Capture" xml:space="preserve">
-    <value>1回スキャン</value>
-  </data>
-  <data name="MiyousheQr_Confirm" xml:space="preserve">
-    <value>ログインを確認</value>
-  </data>
-  <data name="MiyousheQr_SelectionHint" xml:space="preserve">
-    <value>ドラッグしてQRコードを範囲選択 · Escまたは右クリックでキャンセル</value>
-  </data>
-  <data name="MiyousheQr_Genshin" xml:space="preserve">
-    <value>原神</value>
-  </data>
-  <data name="MiyousheQr_StarRail" xml:space="preserve">
-    <value>崩壊：スターレイル</value>
-  </data>
-  <data name="MiyousheQr_Zzz" xml:space="preserve">
-    <value>ゼンレスゾーンゼロ</value>
-  </data>
-  <data name="MiyousheQr_Honkai3" xml:space="preserve">
-    <value>崩壊3rd</value>
-  </data>
-  <data name="MiyousheQr_PetitPlanet" xml:space="preserve">
-    <value>プチプラネット</value>
-  </data>
-  <data name="MiyousheQr_Passport" xml:space="preserve">
-    <value>miHoYo通行証</value>
-  </data>
-  <data name="MiyousheQr_NoAccount" xml:space="preserve">
-    <value>先にランチャー内で Miyoushe アカウントにログインしてください。</value>
-  </data>
-  <data name="MiyousheQr_CnOnly" xml:space="preserve">
-    <value>Miyoushe 中国サーバーアカウントに切り替えてからスキャンしてください。</value>
-  </data>
-  <data name="MiyousheQr_CredentialsMissing" xml:space="preserve">
-    <value>現在のアカウントにはスキャンに必要な認証情報がありません。Miyoushe アプリを使用してランチャーに再ログイン（QR コードログイン）してください。</value>
-  </data>
-  <data name="MiyousheQr_AccountChanged" xml:space="preserve">
-    <value>現在の Miyoushe アカウントが変更されました。QR コードの範囲を再度選択してください。</value>
-  </data>
-  <data name="MiyousheQr_Expired" xml:space="preserve">
-    <value>QRコードの有効期限が切れました。対象のデバイスで更新してから再度範囲選択してください。</value>
-  </data>
-  <data name="MiyousheQr_Unsupported" xml:space="preserve">
-    <value>サポートされていないmiHoYoログインQRコードです。miHoYo通行証および原神、崩壊：スターレイル、ゼンレスゾーンゼロ、崩壊3rd、プチプラネット（中国サーバー）のログインQRコードに対応しています。</value>
-  </data>
-  <data name="MiyousheQr_NotFound" xml:space="preserve">
-    <value>選択範囲内にQRコードが見つかりませんでした。QRコード全体を囲み、周囲に少し余白を残して選択してください。</value>
-  </data>
-  <data name="MiyousheQr_Multiple" xml:space="preserve">
-    <value>複数のQRコードが検出されました。ログインに使用するQRコードをクリックして選択してください。</value>
-  </data>
-  <data name="MiyousheQr_Cancelled" xml:space="preserve">
-    <value>範囲選択をキャンセルしました。</value>
-  </data>
-  <data name="MiyousheQr_Recognizing" xml:space="preserve">
-    <value>QRコードを認識中…</value>
-  </data>
-  <data name="MiyousheQr_Ready" xml:space="preserve">
-    <value>QRコードを認識しました。アカウントとログイン先を確認の上、確定してください。</value>
-  </data>
-  <data name="MiyousheQr_Confirming" xml:space="preserve">
-    <value>ログインを確認中…</value>
-  </data>
-  <data name="MiyousheQr_Success" xml:space="preserve">
-    <value>ログインを確認しました。対象のデバイスをご確認ください。</value>
-  </data>
-  <data name="MiyousheQr_ResultUnknown" xml:space="preserve">
-    <value>ログイン結果を確認できませんでした。先に対象のデバイスをご確認ください。ログインできていない場合は、QRコードを更新してから再度選択してください。</value>
-  </data>
-  <data name="MiyousheQr_CaptureFailed" xml:space="preserve">
-    <value>画面の範囲選択またはQRコードの読み取りに失敗しました。再試行してください。</value>
-  </data>
-  <data name="MiyousheQr_HttpError" xml:space="preserve">
-    <value>QRスキャンサービスのネットワーク要求に失敗しました。QRコードを更新して再試行してください。</value>
-  </data>
-  <data name="MiyousheQr_ResponseError" xml:space="preserve">
-    <value>QRスキャンサービスから認識できない応答が返されました。QRコードを更新して再試行してください。</value>
-  </data>
-  <data name="MiyousheQr_Rejected" xml:space="preserve">
-    <value>スキャン要求が拒否されました。QR コードの有効期限切れ、または認証情報が無効の可能性があります。QR コードを更新してください。それでも失敗する場合は Miyoushe アカウントに再ログインしてください。</value>
-  </data>
-  <data name="MiyousheQr_Continuous" xml:space="preserve">
-    <value>継続スキャン</value>
-  </data>
-  <data name="MiyousheQr_Stop" xml:space="preserve">
-    <value>スキャン停止</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirm" xml:space="preserve">
-    <value>ログインを自動確認</value>
-  </data>
-  <data name="MiyousheQr_AutoConfirmHint" xml:space="preserve">
-    <value>スキャン前にチェックを入れると、対応する新しい QR コードを認識した際、現在の Miyoushe アカウントで即座にログインを確認します。</value>
-  </data>
-  <data name="MiyousheQr_Scanning" xml:space="preserve">
-    <value>選択範囲内の新しいQRコードを待機しています（確認済み: {0} 回）。「スキャン停止」をクリックして終了できます。</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLogin" xml:space="preserve">
-    <value>ログイン成功後にスキャンを停止</value>
-  </data>
-  <data name="MiyousheQr_StopAfterLoginHint" xml:space="preserve">
-    <value>チェックを入れると、ログイン成功時に継続スキャンを停止して選択範囲を解除します。チェックを外すと、続けて後続のQRコードをスキャンできます。</value>
-  </data>
-  <data name="MiyousheQr_Stopped" xml:space="preserve">
-    <value>スキャンを停止しました。</value>
-  </data>
-  <data name="MiyousheQr_RegionUnavailable" xml:space="preserve">
-    <value>選択範囲が無効になりました。QRコードの範囲を再度選択してください。</value>
-  </data>
-  <data name="MiyousheQr_SessionLimit" xml:space="preserve">
-    <value>継続スキャンの上限回数/時間に達しました。スキャンをやり直してください。</value>
-  </data>
-  <data name="Checkin_Game_hkrpg_cn" xml:space="preserve">
-    <value>崩壊：スターレイル</value>
-  </data>
-  <data name="Checkin_Game_nap_cn" xml:space="preserve">
-    <value>ゼンレスゾーンゼロ</value>
-  </data>
-  <data name="Checkin_Game_bh3_cn" xml:space="preserve">
-    <value>崩壊3rd</value>
-  </data>
-  <data name="Checkin_Game_bh2_cn" xml:space="preserve">
-    <value>崩壊学園</value>
-  </data>
-  <data name="Checkin_Game_nxx_cn" xml:space="preserve">
-    <value>未定事件簿</value>
-  </data>
-  <data name="Checkin_Game_hyg_cn" xml:space="preserve">
-    <value>プチプラネット</value>
-  </data>
-  <data name="Checkin_RequestTooFrequent" xml:space="preserve">
-    <value>リクエストが頻繁すぎます。しばらく待ってから再試行してください</value>
   </data>
   <data name="Plugin_ResinRewardDisable_Title" xml:space="preserve">
     <value>報酬受取方法の無効化</value>
@@ -7698,9 +6680,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   </data>
   <data name="Account_Server_Global" xml:space="preserve">
     <value>グローバルサーバー</value>
-  </data>
-  <data name="Account_LoginMiyoushe" xml:space="preserve">
-    <value>ログイン（Miyoushe / HoYoLAB）</value>
   </data>
   <data name="PluginSettings_ParsePresetFailedDetail_Format" xml:space="preserve">
     <value>プリセットファイルを解析できません
@@ -7946,9 +6925,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   <data name="Gacha_UnknownFourStar" xml:space="preserve">
     <value>不明な★4</value>
   </data>
-  <data name="Main_GenshinCheckinDone" xml:space="preserve">
-    <value>原神デイリーログインボーナス受け取り完了</value>
-  </data>
   <data name="PluginStore_LuaTestFailed_Format" xml:space="preserve">
     <value>Lua スクリプトテスト失敗: {0}</value>
   </data>
@@ -8111,9 +7087,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   </data>
   <data name="Genshin_RoleMismatch" xml:space="preserve">
     <value>取得したキャラクターが現在選択されているものと一致しません。表示を中止します。</value>
-  </data>
-  <data name="Main_GenshinCheckinTitle" xml:space="preserve">
-    <value>原神チェックイン</value>
   </data>
   <data name="PluginSettings_PresetSwitchedTitle" xml:space="preserve">
     <value>プリセットを切り替えました</value>
@@ -8466,9 +7439,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   <data name="Gacha_ImportCancelledExistingUnchanged" xml:space="preserve">
     <value>インポートがキャンセルされました。既存のデータは変更されていません。</value>
   </data>
-  <data name="Gacha_FetchDoneCheckingImages_Format" xml:space="preserve">
-    <value>取得完了、UID {0}（全 {1} 件）。画像リソースを確認中...</value>
-  </data>
   <data name="Gacha_AuthCode1002" xml:space="preserve">
     <value>Miyoushe が選択キャラクターの認証パラメータを拒否しました（コード 1002）。「ゲーム内から取得」をお試しください。</value>
   </data>
@@ -8565,9 +7535,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   <data name="Plugin_RenameSuccess" xml:space="preserve">
     <value>名前を変更しました</value>
   </data>
-  <data name="Main_CheckinStateLoading" xml:space="preserve">
-    <value>ゲームチェックイン状態を読み込み中</value>
-  </data>
   <data name="Main_PresetSwitchFailed" xml:space="preserve">
     <value>プリセットの切り替えに失敗しました</value>
   </data>
@@ -8623,9 +7590,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   <data name="GenshinData_WaitingForData" xml:space="preserve">
     <value>データの読み込みを待機しています...</value>
   </data>
-  <data name="GenshinData_ConnectingMiyoushe" xml:space="preserve">
-    <value>Miyoushe に接続しています...</value>
-  </data>
   <data name="GenshinData_LoginRequired" xml:space="preserve">
     <value>アカウントのログインが必要です</value>
   </data>
@@ -8673,9 +7637,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   </data>
   <data name="Account_MenuTitle" xml:space="preserve">
     <value>アカウント</value>
-  </data>
-  <data name="Account_Flyout_CommunityUid" xml:space="preserve">
-    <value>コミュニティ UID</value>
   </data>
   <data name="Account_Flyout_GameUid" xml:space="preserve">
     <value>ゲーム UID</value>
@@ -8818,9 +7779,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   <data name="PluginGameVersion_CardMalformed" xml:space="preserve">
     <value>バージョン指定が無効</value>
   </data>
-  <data name="TrayCheckin" xml:space="preserve">
-    <value>チェックイン</value>
-  </data>
   <data name="TranslatePluginContentTitle" xml:space="preserve">
     <value>プラグインの内容を翻訳</value>
   </data>
@@ -8859,963 +7817,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   </data>
   <data name="Settings_Telemetry_Caption" xml:space="preserve">
     <value>統計と問題調査のために利用状況を送信します</value>
-  </data>
-  <data name="CloudSync_AccountBtn" xml:space="preserve">
-    <value>クラウド管理</value>
-  </data>
-  <data name="CloudSync_AccountFullBtn" xml:space="preserve">
-    <value>Astra Launcher クラウドアーカイブ</value>
-  </data>
-  <data name="CloudSync_AccountSectionSubtitle" xml:space="preserve">
-    <value>登録メール、保護状態、およびセキュリティ設定を確認します</value>
-  </data>
-  <data name="CloudSync_AccountSectionTitle" xml:space="preserve">
-    <value>アカウント情報</value>
-  </data>
-  <data name="CloudSync_AchievementBtn" xml:space="preserve">
-    <value>クラウド管理</value>
-  </data>
-  <data name="CloudSync_AchievementConfirmOverwriteMsg" xml:space="preserve">
-    <value>現在のデータでクラウドの「{0}」を上書きしますか？</value>
-  </data>
-  <data name="CloudSync_AchievementCurrentProfile" xml:space="preserve">
-    <value>現在のプロファイル：{0}（1アカウント複数保存や複数アカウント保存に対応）</value>
-  </data>
-  <data name="CloudSync_AchievementEmptyCloud" xml:space="preserve">
-    <value>クラウドに保存されたデータがありません。</value>
-  </data>
-  <data name="CloudSync_AchievementImportBtn" xml:space="preserve">
-    <value>インポート</value>
-  </data>
-  <data name="CloudSync_AchievementImportedMsg" xml:space="preserve">
-    <value>「{0}」を取り込み、{1} 件のアチーブメントを更新しました。</value>
-  </data>
-  <data name="CloudSync_AchievementImportFailedTitle" xml:space="preserve">
-    <value>インポート失敗</value>
-  </data>
-  <data name="CloudSync_AchievementImportSuccessTitle" xml:space="preserve">
-    <value>インポート完了</value>
-  </data>
-  <data name="CloudSync_AchievementInvalidFormatMsg" xml:space="preserve">
-    <value>アーカイブのデータ形式が不正です。</value>
-  </data>
-  <data name="CloudSync_AchievementListSummary" xml:space="preserve">
-    <value>アチーブメント {0} 件 · 合計 {1}/{2} · 容量 {3}/{4}</value>
-  </data>
-  <data name="CloudSync_AchievementNotSignedInMsg" xml:space="preserve">
-    <value>先に Astra Launcher クラウドへログインしてください。</value>
-  </data>
-  <data name="CloudSync_AchievementStatusSyncedFormat" xml:space="preserve">
-    <value>「{0}」から {1} 件を同期しました</value>
-  </data>
-  <data name="CloudSync_AchievementTitle" xml:space="preserve">
-    <value>アチーブメント · Astra Launcher クラウドアーカイブ</value>
-  </data>
-  <data name="CloudSync_AchievementTooltip" xml:space="preserve">
-    <value>Astra Launcher クラウドのアチーブメントアーカイブを管理（アップロード / インポート / 上書き / 削除）</value>
-  </data>
-  <data name="CloudSync_AchievementUploadBtn" xml:space="preserve">
-    <value>現在の達成状況をアップロード</value>
-  </data>
-  <data name="CloudSync_ActionSuccessTitleFormat" xml:space="preserve">
-    <value>{0}完了</value>
-  </data>
-  <data name="CloudSync_ActivateBtn" xml:space="preserve">
-    <value>適用</value>
-  </data>
-  <data name="CloudSync_ActivateFailedTitle" xml:space="preserve">
-    <value>適用失敗</value>
-  </data>
-  <data name="CloudSync_ActivatePromptEmpty" xml:space="preserve">
-    <value>コードを入力してください。</value>
-  </data>
-  <data name="CloudSync_ActivationPlaceholder" xml:space="preserve">
-    <value>コードを入力</value>
-  </data>
-  <data name="CloudSync_ArchiveNameHeader" xml:space="preserve">
-    <value>アーカイブ名</value>
-  </data>
-  <data name="CloudSync_ArchiveNamePlaceholder" xml:space="preserve">
-    <value>英数字・_・-・. のみ</value>
-  </data>
-  <data name="CloudSync_ArchivesDefaultSubtitle" xml:space="preserve">
-    <value>ログイン後にクラウドアーカイブを管理できます</value>
-  </data>
-  <data name="CloudSync_ArchivesEmpty" xml:space="preserve">
-    <value>クラウドアーカイブはありません。</value>
-  </data>
-  <data name="CloudSync_ArchivesFilteredEmpty" xml:space="preserve">
-    <value>現在の条件に一致するクラウドアーカイブはありません。</value>
-  </data>
-  <data name="CloudSync_ArchivesLoadFailedTitle" xml:space="preserve">
-    <value>読み込み失敗</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedEmpty" xml:space="preserve">
-    <value>ロック中です。「アカウントとセキュリティ」から解除してください。</value>
-  </data>
-  <data name="CloudSync_ArchivesLockedHint" xml:space="preserve">
-    <value>アカウントがロック中のためアーカイブにアクセスできません</value>
-  </data>
-  <data name="CloudSync_ArchivesSignInEmpty" xml:space="preserve">
-    <value>アーカイブを表示するにはログインしてください。</value>
-  </data>
-  <data name="CloudSync_ArchivesSubtitle" xml:space="preserve">
-    <value>保存されたアーカイブの確認・保存・名前変更・上書き・削除を行います</value>
-  </data>
-  <data name="CloudSync_ArchivesSummary" xml:space="preserve">
-    <value>{0} / {1} 件 · {2} / {3} 使用中</value>
-  </data>
-  <data name="CloudSync_ArchivesTitle" xml:space="preserve">
-    <value>クラウドアーカイブ管理</value>
-  </data>
-  <data name="CloudSync_AuthSubtitle" xml:space="preserve">
-    <value>ログインすると、複数デバイス間でアチーブメントと祈願記録を安全にバックアップ・同期できます。</value>
-  </data>
-  <data name="CloudSync_AuthTitle" xml:space="preserve">
-    <value>Astra Launcher クラウドにログインまたは登録</value>
-  </data>
-  <data name="CloudSync_AutoLoginDesc" xml:space="preserve">
-    <value>この端末にログイン状態が安全に保存されています</value>
-  </data>
-  <data name="CloudSync_BtnDelete" xml:space="preserve">
-    <value>削除</value>
-  </data>
-  <data name="CloudSync_BtnExportSave" xml:space="preserve">
-    <value>保存</value>
-  </data>
-  <data name="CloudSync_BtnMergeToLocal" xml:space="preserve">
-    <value>統合</value>
-  </data>
-  <data name="CloudSync_BtnOverwrite" xml:space="preserve">
-    <value>上書き</value>
-  </data>
-  <data name="CloudSync_BtnRename" xml:space="preserve">
-    <value>名前変更</value>
-  </data>
-  <data name="CloudSync_BusyWaitMsg" xml:space="preserve">
-    <value>別の処理が実行中です。しばらくお待ちください。</value>
-  </data>
-  <data name="CloudSync_CancelBtn" xml:space="preserve">
-    <value>キャンセル</value>
-  </data>
-  <data name="CloudSync_CannotOperateTitle" xml:space="preserve">
-    <value>操作不可</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpened" xml:space="preserve">
-    <value>ブラウザで認証ページを開きました。完了まで待機しています...</value>
-  </data>
-  <data name="CloudSync_CaptchaBrowserOpenFailed" xml:space="preserve">
-    <value>システムブラウザを開けませんでした。</value>
-  </data>
-  <data name="CloudSync_CaptchaHint" xml:space="preserve">
-    <value>下の認証を完了してください。完了するとウィンドウは自動的に閉じます。</value>
-  </data>
-  <data name="CloudSync_CaptchaLoadError" xml:space="preserve">
-    <value>認証ページの読み込みに失敗しました。右側のボタンからブラウザで続行してください。</value>
-  </data>
-  <data name="CloudSync_CaptchaOpenBrowser" xml:space="preserve">
-    <value>ブラウザで開く</value>
-  </data>
-  <data name="CloudSync_CaptchaSubmitting" xml:space="preserve">
-    <value>認証結果を確認しています...</value>
-  </data>
-  <data name="CloudSync_CaptchaTitle" xml:space="preserve">
-    <value>セキュリティ認証</value>
-  </data>
-  <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>セキュリティ認証 - Astra Launcher</value>
-  </data>
-  <data name="CloudSync_CloseBtn" xml:space="preserve">
-    <value>閉じる</value>
-  </data>
-  <data name="CloudSync_ConfirmBtn" xml:space="preserve">
-    <value>確認</value>
-  </data>
-  <data name="CloudSync_ConfirmLockBtn" xml:space="preserve">
-    <value>ロックする</value>
-  </data>
-  <data name="CloudSync_ConfirmNewPasswordHeader" xml:space="preserve">
-    <value>新しいパスワード（確認）</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteBtn" xml:space="preserve">
-    <value>上書きする</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteDiskMsg" xml:space="preserve">
-    <value>「{0}」でクラウドの「{1}」を上書きしますか？</value>
-  </data>
-  <data name="CloudSync_ConfirmOverwriteTitle" xml:space="preserve">
-    <value>上書き確認</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordHeader" xml:space="preserve">
-    <value>パスワード（確認）</value>
-  </data>
-  <data name="CloudSync_ConfirmPasswordPlaceholder" xml:space="preserve">
-    <value>パスワードを再入力</value>
-  </data>
-  <data name="CloudSync_ConfirmUnlockBtn" xml:space="preserve">
-    <value>解除する</value>
-  </data>
-  <data name="CloudSync_ContactTip" xml:space="preserve">
-    <value>問題がある場合は、dev@fufu.skin までご連絡ください</value>
-  </data>
-  <data name="CloudSync_CycleChallengeBtn" xml:space="preserve">
-    <value>クラウド同期</value>
-  </data>
-  <data name="CloudSync_CycleChallengeConfirmOverwriteMsg" xml:space="preserve">
-    <value>選択中のローカル周期挑戦データでクラウドアーカイブ「{0}」を上書きしますか？</value>
-  </data>
-  <data name="CloudSync_CycleChallengeEmptyCloud" xml:space="preserve">
-    <value>クラウド上に周期挑戦アーカイブがありません。上で範囲と名前を指定してアップロードできます。</value>
-  </data>
-  <data name="CloudSync_CycleChallengeListSummary" xml:space="preserve">
-    <value>周期挑戦アーカイブ {0} 件 · 合計 {1}/{2} · 容量 {3}/{4}</value>
-  </data>
-  <data name="CloudSync_CycleChallengeLocalSummaryFormat" xml:space="preserve">
-    <value>ローカル統計：{0} 件の UID · 合計 {1} 件（深境螺旋 {2} / 幻想シアター {3} / 幽境の激戦 {4}）</value>
-  </data>
-  <data name="CloudSync_CycleChallengeManageTooltip" xml:space="preserve">
-    <value>周期挑戦クラウドアーカイブ管理（深境螺旋 / 幻想シアター / 幽境の激戦）</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeFailedTitle" xml:space="preserve">
-    <value>周期挑戦データの同期に失敗しました</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeImportBtn" xml:space="preserve">
-    <value>マージして取込</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSuccessTitle" xml:space="preserve">
-    <value>周期挑戦データの同期に成功しました</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeSummaryFormat" xml:space="preserve">
-    <value>「{0}」を同期しました：新規追加 {1} 件、記録更新 {2} 件、ローカル保持 {3} 件（合計 {4} 件）。</value>
-  </data>
-  <data name="CloudSync_CycleChallengeMergeTip" xml:space="preserve">
-    <value>ダウンロード時は加算マージのみを実行します：不足している期間のみ追加し、ローカル固有の記録はすべて保持します。同じ期間が重複する場合も、クラウド側の成績（星数・到達階層/幕・クリアタイム）が上回る場合のみ更新されます。</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNoLocalData" xml:space="preserve">
-    <value>選択した範囲にアップロード可能なローカル周期挑戦記録がありません。</value>
-  </data>
-  <data name="CloudSync_CycleChallengeNotSignedInMsg" xml:space="preserve">
-    <value>周期挑戦データのアップロードや同期を行う前に、Astra Launcherクラウドアーカイブへサインインしてください。</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceAllUids" xml:space="preserve">
-    <value>すべての UID（合計 {0} 件）</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceHeader" xml:space="preserve">
-    <value>アップロード対象範囲</value>
-  </data>
-  <data name="CloudSync_CycleChallengeSourceSingleUid" xml:space="preserve">
-    <value>UID {0}（深境螺旋 {1} / 幻想シアター {2} / 幽境の激戦 {3}）</value>
-  </data>
-  <data name="CloudSync_CycleChallengeTitle" xml:space="preserve">
-    <value>周期挑戦 · Astra Launcher クラウドアーカイブ</value>
-  </data>
-  <data name="CloudSync_CycleChallengeUploadBtn" xml:space="preserve">
-    <value>選択した周期挑戦記録をクラウドへアップロード</value>
-  </data>
-  <data name="CloudSync_DeleteAccountBtn" xml:space="preserve">
-    <value>アカウントとデータを削除</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneDetail" xml:space="preserve">
-    <value>アカウントとクラウドデータが完全に削除されました。</value>
-  </data>
-  <data name="CloudSync_DeleteAccountDoneTitle" xml:space="preserve">
-    <value>アカウント削除完了</value>
-  </data>
-  <data name="CloudSync_DeleteAccountTitle" xml:space="preserve">
-    <value>アカウントの完全削除</value>
-  </data>
-  <data name="CloudSync_DeleteAccountWarning" xml:space="preserve">
-    <value>警告：アカウントを削除すると、すべてのクラウドデータとアカウント情報が永久に消去され、復元できません。</value>
-  </data>
-  <data name="CloudSync_DeleteAllBtn" xml:space="preserve">
-    <value>全クラウドデータを消去</value>
-  </data>
-  <data name="CloudSync_DeleteAllConfirmBtn" xml:space="preserve">
-    <value>すべて消去</value>
-  </data>
-  <data name="CloudSync_DeleteAllFailedTitle" xml:space="preserve">
-    <value>消去失敗</value>
-  </data>
-  <data name="CloudSync_DeleteAllMsg" xml:space="preserve">
-    <value>現在のアカウントにあるクラウド上のアチーブメントと祈願アーカイブをすべて消去しますか？（アカウント自体は保持されますが、すべてのクラウドファイルが永久に削除されますのでご注意ください！）</value>
-  </data>
-  <data name="CloudSync_DeleteAllSuccessTitle" xml:space="preserve">
-    <value>消去完了</value>
-  </data>
-  <data name="CloudSync_DeleteAllTitle" xml:space="preserve">
-    <value>全クラウドデータの消去</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveMsg" xml:space="preserve">
-    <value>クラウド上の「{0}」を完全に削除しますか？</value>
-  </data>
-  <data name="CloudSync_DeleteArchiveTitle" xml:space="preserve">
-    <value>アーカイブ削除</value>
-  </data>
-  <data name="CloudSync_DeleteConfirmBtn" xml:space="preserve">
-    <value>削除</value>
-  </data>
-  <data name="CloudSync_DeleteFailedTitle" xml:space="preserve">
-    <value>削除失敗</value>
-  </data>
-  <data name="CloudSync_DeleteSuccessTitle" xml:space="preserve">
-    <value>削除完了</value>
-  </data>
-  <data name="CloudSync_DownloadFailedTitle" xml:space="preserve">
-    <value>ダウンロード失敗</value>
-  </data>
-  <data name="CloudSync_DurationHoursMinsFormat" xml:space="preserve">
-    <value>{0}時間{1}分</value>
-  </data>
-  <data name="CloudSync_DurationMinsSecsFormat" xml:space="preserve">
-    <value>{0}分{1}秒</value>
-  </data>
-  <data name="CloudSync_DurationSecsFormat" xml:space="preserve">
-    <value>{0}秒</value>
-  </data>
-  <data name="CloudSync_EmailHeader" xml:space="preserve">
-    <value>メールアドレス</value>
-  </data>
-  <data name="CloudSync_EmailOtpSentDetail" xml:space="preserve">
-    <value>認証コードを {0} に送信しました（10分間有効）。</value>
-  </data>
-  <data name="CloudSync_EmailPlaceholder" xml:space="preserve">
-    <value>メールアドレスを入力</value>
-  </data>
-  <data name="CloudSync_ErrAccountNotFound" xml:space="preserve">
-    <value>該当するアカウントが見つかりません。</value>
-  </data>
-  <data name="CloudSync_ErrActivationDisabled" xml:space="preserve">
-    <value>現在コードの適用機能は無効です。</value>
-  </data>
-  <data name="CloudSync_ErrActivationExhausted" xml:space="preserve">
-    <value>このコードの使用回数上限に達しました。</value>
-  </data>
-  <data name="CloudSync_ErrActivationInvalid" xml:space="preserve">
-    <value>コードが無効です。</value>
-  </data>
-  <data name="CloudSync_ErrActivationRedeemed" xml:space="preserve">
-    <value>このコードは既に適用済みです。</value>
-  </data>
-  <data name="CloudSync_ErrArchiveExists" xml:space="preserve">
-    <value>同名のアーカイブが既に存在します。上書きオプションを有効にしてください。</value>
-  </data>
-  <data name="CloudSync_ErrArchiveNotFound" xml:space="preserve">
-    <value>対象のアーカイブが見つかりません。</value>
-  </data>
-  <data name="CloudSync_ErrAuthRequired" xml:space="preserve">
-    <value>セッションの期限が切れました。再ログインしてください。</value>
-  </data>
-  <data name="CloudSync_ErrCaptchaFailed" xml:space="preserve">
-    <value>認証に失敗したか期限切れです。もう一度お試しください。</value>
-  </data>
-  <data name="CloudSync_ErrEmailRegistered" xml:space="preserve">
-    <value>このメールアドレスは既に登録されています。</value>
-  </data>
-  <data name="CloudSync_ErrEnterCodeFirst" xml:space="preserve">
-    <value>メール認証コードを入力してください。</value>
-  </data>
-  <data name="CloudSync_ErrFileLimit" xml:space="preserve">
-    <value>保存ファイル数の上限に達しています。不要なファイルを削除するか上書きしてください。</value>
-  </data>
-  <data name="CloudSync_ErrGeneric" xml:space="preserve">
-    <value>処理に失敗しました。通信環境を確認してやり直してください。</value>
-  </data>
-  <data name="CloudSync_ErrInvalidCredentials" xml:space="preserve">
-    <value>メールアドレスまたはパスワードが正しくありません。</value>
-  </data>
-  <data name="CloudSync_ErrInvalidEmail" xml:space="preserve">
-    <value>有効なメールアドレスを入力してください。</value>
-  </data>
-  <data name="CloudSync_ErrInvalidFormat" xml:space="preserve">
-    <value>データ形式の検証に失敗しました。ファイル内容を確認してください。</value>
-  </data>
-  <data name="CloudSync_ErrInvalidSlot" xml:space="preserve">
-    <value>アーカイブ名は1〜64文字の半角英数字・_・-・. のみ使用でき、先頭は英数字、末尾のピリオドおよび連続するピリオド（..）は使用できません。</value>
-  </data>
-  <data name="CloudSync_ErrLocked" xml:space="preserve">
-    <value>アカウントがロックされています。先にメール認証でロック解除してください。</value>
-  </data>
-  <data name="CloudSync_ErrOtpAttempts" xml:space="preserve">
-    <value>試行回数が上限を超えました。新しいコードを取得してください。</value>
-  </data>
-  <data name="CloudSync_ErrOtpCooldown" xml:space="preserve">
-    <value>操作が頻繁すぎます。しばらくしてからお試しください。</value>
-  </data>
-  <data name="CloudSync_ErrOtpExpired" xml:space="preserve">
-    <value>認証コードの有効期限が切れています。</value>
-  </data>
-  <data name="CloudSync_ErrOtpInvalid" xml:space="preserve">
-    <value>認証コードが正しくありません。</value>
-  </data>
-  <data name="CloudSync_ErrPasswordLength" xml:space="preserve">
-    <value>パスワードは8〜128文字で入力してください。</value>
-  </data>
-  <data name="CloudSync_ErrPasswordMismatch" xml:space="preserve">
-    <value>パスワードが一致しません。</value>
-  </data>
-  <data name="CloudSync_ErrPayloadTooLarge" xml:space="preserve">
-    <value>データサイズが許可された上限を超えています。</value>
-  </data>
-  <data name="CloudSync_ErrQuotaExceeded" xml:space="preserve">
-    <value>本日の上限に達しました。リセット後に再度お試しください。</value>
-  </data>
-  <data name="CloudSync_ErrRateLimited" xml:space="preserve">
-    <value>リクエストが頻繁すぎます。しばらくしてからお試しください。</value>
-  </data>
-  <data name="CloudSync_ErrServiceUnavailable" xml:space="preserve">
-    <value>クラウドサービスが一時的に利用できません。しばらくしてから再度お試しください。</value>
-  </data>
-  <data name="CloudSync_ErrStorageLimit" xml:space="preserve">
-    <value>クラウド容量が不足しています。古いアーカイブを削除するか容量を拡張してください。</value>
-  </data>
-  <data name="CloudSync_ErrUnsupportedDataType" xml:space="preserve">
-    <value>サポートされていないデータ種別です。</value>
-  </data>
-  <data name="CloudSync_FileFilterJson" xml:space="preserve">
-    <value>アーカイブファイル</value>
-  </data>
-  <data name="CloudSync_FilterAll" xml:space="preserve">
-    <value>すべて</value>
-  </data>
-  <data name="CloudSync_FilterChallenge" xml:space="preserve">
-    <value>周期挑戦</value>
-  </data>
-  <data name="CloudSync_FilterPlayTime" xml:space="preserve">
-    <value>プレイ時間</value>
-  </data>
-  <data name="CloudSync_FilterUiaf" xml:space="preserve">
-    <value>アチーブメント</value>
-  </data>
-  <data name="CloudSync_FilterUigf" xml:space="preserve">
-    <value>祈願履歴</value>
-  </data>
-  <data name="CloudSync_GachaAllUidsOption" xml:space="preserve">
-    <value>すべてのローカルUIDを統合（計 {0} 件）</value>
-  </data>
-  <data name="CloudSync_GachaConfirmOverwriteMsg" xml:space="preserve">
-    <value>選択したデータでクラウドの「{0}」を上書きしますか？</value>
-  </data>
-  <data name="CloudSync_GachaEmptyCloud" xml:space="preserve">
-    <value>クラウドに祈願アーカイブがありません。</value>
-  </data>
-  <data name="CloudSync_GachaEmptyDesc" xml:space="preserve">
-    <value>複数アカウントの祈願アーカイブを同期</value>
-  </data>
-  <data name="CloudSync_GachaEmptyTitle" xml:space="preserve">
-    <value>クラウドから復元 / 管理</value>
-  </data>
-  <data name="CloudSync_GachaExportErrorTitle" xml:space="preserve">
-    <value>エクスポート失敗</value>
-  </data>
-  <data name="CloudSync_GachaImportBtn" xml:space="preserve">
-    <value>復元</value>
-  </data>
-  <data name="CloudSync_GachaImportedMsg" xml:space="preserve">
-    <value>「{0}」から {1} アカウント・{2} 件を取り込みました。</value>
-  </data>
-  <data name="CloudSync_GachaListSummary" xml:space="preserve">
-    <value>祈願アーカイブ {0} 件 · 合計 {1}/{2} · 容量 {3}/{4}</value>
-  </data>
-  <data name="CloudSync_GachaNoLocalDataHint" xml:space="preserve">
-    <value>ローカル履歴がありません。下の一覧からクラウドデータを復元できます。</value>
-  </data>
-  <data name="CloudSync_GachaNoRecordsSelected" xml:space="preserve">
-    <value>有効な祈願履歴がありません。</value>
-  </data>
-  <data name="CloudSync_GachaNotSignedInMsg" xml:space="preserve">
-    <value>先に Astra Launcher クラウドへログインしてください。</value>
-  </data>
-  <data name="CloudSync_GachaSourceHeader" xml:space="preserve">
-    <value>アップロードするアカウント</value>
-  </data>
-  <data name="CloudSync_GachaTitle" xml:space="preserve">
-    <value>祈願分析 · Astra Launcher クラウドアーカイブ</value>
-  </data>
-  <data name="CloudSync_GachaToolbarBtn" xml:space="preserve">
-    <value>クラウド管理</value>
-  </data>
-  <data name="CloudSync_GachaUidOptionFormat" xml:space="preserve">
-    <value>UID {0}（{1} 件）</value>
-  </data>
-  <data name="CloudSync_GachaUploadBtn" xml:space="preserve">
-    <value>選択した履歴をアップロード</value>
-  </data>
-  <data name="CloudSync_GotoUnlockBtn" xml:space="preserve">
-    <value>解除へ進む</value>
-  </data>
-  <data name="CloudSync_HintTitle" xml:space="preserve">
-    <value>案内</value>
-  </data>
-  <data name="CloudSync_InputCurrentPwd" xml:space="preserve">
-    <value>確認のため現在のパスワードを入力</value>
-  </data>
-  <data name="CloudSync_InputOtpRequired" xml:space="preserve">
-    <value>メール認証コードを入力してください。</value>
-  </data>
-  <data name="CloudSync_LabelAutoLogin" xml:space="preserve">
-    <value>自動ログイン</value>
-  </data>
-  <data name="CloudSync_LabelEmail" xml:space="preserve">
-    <value>登録メール</value>
-  </data>
-  <data name="CloudSync_LabelLockedAt" xml:space="preserve">
-    <value>ロック日時</value>
-  </data>
-  <data name="CloudSync_LabelStatus" xml:space="preserve">
-    <value>状態</value>
-  </data>
-  <data name="CloudSync_LoadingArchivesText" xml:space="preserve">
-    <value>クラウドアーカイブを読み込み中...</value>
-  </data>
-  <data name="CloudSync_LockAccountBtn" xml:space="preserve">
-    <value>アカウントをロック（メール認証）</value>
-  </data>
-  <data name="CloudSync_LockBlockedDelete" xml:space="preserve">
-    <value>ロック中はアカウントを削除できません。先にロックを解除してください。</value>
-  </data>
-  <data name="CloudSync_LockDesc" xml:space="preserve">
-    <value>ロックするとメール認証による手動解除までクラウドデータへのアクセスとアカウント削除がブロックされます。</value>
-  </data>
-  <data name="CloudSync_LockedBannerDetail" xml:space="preserve">
-    <value>ロック中はクォータ確認やクラウド操作ができません。「アカウントとセキュリティ」から解除してください。</value>
-  </data>
-  <data name="CloudSync_LockedBannerTitle" xml:space="preserve">
-    <value>アカウントがロックされています</value>
-  </data>
-  <data name="CloudSync_LockHint" xml:space="preserve">
-    <value>ヒント：ロック中はクラウドデータの閲覧・アップロード・削除およびアカウント削除が制限されます。メール認証で手動解除すると復旧します。</value>
-  </data>
-  <data name="CloudSync_LockTitle" xml:space="preserve">
-    <value>アカウントをロック</value>
-  </data>
-  <data name="CloudSync_LoginFailedTitle" xml:space="preserve">
-    <value>ログイン失敗</value>
-  </data>
-  <data name="CloudSync_LogoutBtn" xml:space="preserve">
-    <value>ログアウト</value>
-  </data>
-  <data name="CloudSync_LogoutConfirmText" xml:space="preserve">
-    <value>現在の Astra Launcher クラウドアカウントからログアウトしますか？</value>
-  </data>
-  <data name="CloudSync_LogoutRevokeAllCheck" xml:space="preserve">
-    <value>他の端末のログイン状態も同時に無効化する</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessDetail" xml:space="preserve">
-    <value>ローカルのログイン状態を消去しました。</value>
-  </data>
-  <data name="CloudSync_LogoutSuccessTitle" xml:space="preserve">
-    <value>ログアウト完了</value>
-  </data>
-  <data name="CloudSync_ModeLogin" xml:space="preserve">
-    <value>ログイン</value>
-  </data>
-  <data name="CloudSync_ModeRegister" xml:space="preserve">
-    <value>新規登録</value>
-  </data>
-  <data name="CloudSync_ModeReset" xml:space="preserve">
-    <value>パスワード再設定</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccess" xml:space="preserve">
-    <value>適用完了</value>
-  </data>
-  <data name="CloudSync_MsgActivateSuccessDetail" xml:space="preserve">
-    <value>クォータ拡張が適用されました。</value>
-  </data>
-  <data name="CloudSync_MsgCancelled" xml:space="preserve">
-    <value>キャンセル</value>
-  </data>
-  <data name="CloudSync_MsgCaptchaCancelled" xml:space="preserve">
-    <value>認証がキャンセルされました。</value>
-  </data>
-  <data name="CloudSync_MsgDeleteAllSuccess" xml:space="preserve">
-    <value>{0} 件のクラウドデータを消去しました。</value>
-  </data>
-  <data name="CloudSync_MsgDeleteSuccess" xml:space="preserve">
-    <value>「{0}」を削除しました。</value>
-  </data>
-  <data name="CloudSync_MsgLockedSuccess" xml:space="preserve">
-    <value>アカウントをロックしました。</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedDetail" xml:space="preserve">
-    <value>ログインしましたがアカウントはロック中です。解除してからご利用ください。</value>
-  </data>
-  <data name="CloudSync_MsgLoginLockedTitle" xml:space="preserve">
-    <value>ログイン成功（ロック中）</value>
-  </data>
-  <data name="CloudSync_MsgLoginRequiredFirst" xml:space="preserve">
-    <value>先にログインしてください。</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccess" xml:space="preserve">
-    <value>ログイン成功</value>
-  </data>
-  <data name="CloudSync_MsgLoginSuccessDetail" xml:space="preserve">
-    <value>ログインしました。クラウド同期を利用できます。</value>
-  </data>
-  <data name="CloudSync_MsgOverwritten" xml:space="preserve">
-    <value>「{0}」を上書き更新しました。</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccess" xml:space="preserve">
-    <value>登録完了</value>
-  </data>
-  <data name="CloudSync_MsgRegisterSuccessDetail" xml:space="preserve">
-    <value>登録が完了しログインしました。</value>
-  </data>
-  <data name="CloudSync_MsgRenameSuccess" xml:space="preserve">
-    <value>「{0}」に名前を変更しました。</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccess" xml:space="preserve">
-    <value>再設定完了</value>
-  </data>
-  <data name="CloudSync_MsgResetSuccessDetail" xml:space="preserve">
-    <value>パスワードを変更しました。新しいパスワードでログインしてください。</value>
-  </data>
-  <data name="CloudSync_MsgUnlockedSuccess" xml:space="preserve">
-    <value>ロックを解除しました。</value>
-  </data>
-  <data name="CloudSync_MsgUploadedNew" xml:space="preserve">
-    <value>「{0}」をアップロードしました。</value>
-  </data>
-  <data name="CloudSync_MsgUploadFailedTitle" xml:space="preserve">
-    <value>アップロード失敗</value>
-  </data>
-  <data name="CloudSync_MsgUploadSuccess" xml:space="preserve">
-    <value>アップロード完了</value>
-  </data>
-  <data name="CloudSync_NavAccount" xml:space="preserve">
-    <value>アカウントとセキュリティ</value>
-  </data>
-  <data name="CloudSync_NavArchives" xml:space="preserve">
-    <value>クラウドアーカイブ</value>
-  </data>
-  <data name="CloudSync_NavQuota" xml:space="preserve">
-    <value>クォータと拡張</value>
-  </data>
-  <data name="CloudSync_NotLockedText" xml:space="preserve">
-    <value>未ロック</value>
-  </data>
-  <data name="CloudSync_NotLoggedInShort" xml:space="preserve">
-    <value>未ログイン</value>
-  </data>
-  <data name="CloudSync_NotSignedInDialogTitle" xml:space="preserve">
-    <value>Astra Launcher クラウド未ログイン</value>
-  </data>
-  <data name="CloudSync_OpenBtn" xml:space="preserve">
-    <value>開く</value>
-  </data>
-  <data name="CloudSync_OpenCenterBtn" xml:space="preserve">
-    <value>クラウドセンターを開く</value>
-  </data>
-  <data name="CloudSync_OpenFileFailedTitle" xml:space="preserve">
-    <value>ファイルを開けません</value>
-  </data>
-  <data name="CloudSync_OtpHeader" xml:space="preserve">
-    <value>メール認証コード</value>
-  </data>
-  <data name="CloudSync_OtpPlaceholder" xml:space="preserve">
-    <value>6桁の認証コードを入力</value>
-  </data>
-  <data name="CloudSync_OtpSendingBtn" xml:space="preserve">
-    <value>送信中…</value>
-  </data>
-  <data name="CloudSync_OtpResendIn" xml:space="preserve">
-    <value>{0}秒後に再送信</value>
-  </data>
-  <data name="CloudSync_OtpSentTitle" xml:space="preserve">
-    <value>送信完了</value>
-  </data>
-  <data name="CloudSync_OverwriteExistingCheck" xml:space="preserve">
-    <value>同名のアーカイブが存在する場合は上書きする</value>
-  </data>
-  <data name="CloudSync_OverwriteFailedTitle" xml:space="preserve">
-    <value>上書き失敗</value>
-  </data>
-  <data name="CloudSync_OverwriteSuccessTitle" xml:space="preserve">
-    <value>上書き完了</value>
-  </data>
-  <data name="CloudSync_PasswordHeader" xml:space="preserve">
-    <value>パスワード</value>
-  </data>
-  <data name="CloudSync_PasswordNewHeader" xml:space="preserve">
-    <value>新しいパスワード</value>
-  </data>
-  <data name="CloudSync_PasswordPlaceholder" xml:space="preserve">
-    <value>8〜128文字のパスワードを入力</value>
-  </data>
-  <data name="CloudSync_ShowPassword" xml:space="preserve">
-    <value>パスワードを表示</value>
-  </data>
-  <data name="CloudSync_HidePassword" xml:space="preserve">
-    <value>パスワードを非表示</value>
-  </data>
-  <data name="CloudSync_PasswordRequired" xml:space="preserve">
-    <value>パスワードを入力してください。</value>
-  </data>
-  <data name="CloudSync_PasswordSetHeader" xml:space="preserve">
-    <value>パスワードを設定</value>
-  </data>
-  <data name="CloudSync_PlayTimeConfirmOverwriteMsg" xml:space="preserve">
-    <value>現在のローカルのプレイ時間データでクラウドアーカイブ「{0}」を上書きしますか？</value>
-  </data>
-  <data name="CloudSync_PlayTimeEmptyCloud" xml:space="preserve">
-    <value>クラウドにプレイ時間のアーカイブがありません。上で名前を入力して現在の記録をアップロードしてください。</value>
-  </data>
-  <data name="CloudSync_PlayTimeListSummary" xml:space="preserve">
-    <value>プレイ時間 {0} 件 · 合計 {1}/{2} · {3}/{4}</value>
-  </data>
-  <data name="CloudSync_PlayTimeLocalSummaryFormat" xml:space="preserve">
-    <value>ローカル記録：{0} 日 · 累計 {1}（{2} 件の区間データ）</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedAddedFormat" xml:space="preserve">
-    <value>「{0}」から +{1} を加算しました。累計プレイ時間：{2}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedNoGainFormat" xml:space="preserve">
-    <value>「{0}」を確認しました：新規加算はありません（重複または既存記録内）。累計：{1}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergedOverlapFormat" xml:space="preserve">
-    <value>「{0}」から +{1} を加算しました（重複区間 {2} を自動除外）。累計：{3}</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeFailedTitle" xml:space="preserve">
-    <value>プレイ時間の統合に失敗しました</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeImportBtn" xml:space="preserve">
-    <value>統合してインポート</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeSuccessTitle" xml:space="preserve">
-    <value>プレイ時間の統合が完了しました</value>
-  </data>
-  <data name="CloudSync_PlayTimeMergeTip" xml:space="preserve">
-    <value>ダウンロード時は既存のローカル記録に加算統合されます。プレイ時間が減ることはなく、重複する時間帯は自動的に重複排除されます。</value>
-  </data>
-  <data name="CloudSync_PlayTimeNotSignedInMsg" xml:space="preserve">
-    <value>プレイ時間記録をアップロードまたは同期する前に、Astra Launcher クラウドアーカイブへログインしてください。</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncBtn" xml:space="preserve">
-    <value>クラウド同期</value>
-  </data>
-  <data name="CloudSync_PlayTimeSyncTooltip" xml:space="preserve">
-    <value>クラウド上のプレイ時間アーカイブのアップロードまたは加算統合</value>
-  </data>
-  <data name="CloudSync_PlayTimeTitle" xml:space="preserve">
-    <value>プレイ時間 · Astra Launcher クラウドアーカイブ</value>
-  </data>
-  <data name="CloudSync_PlayTimeUploadBtn" xml:space="preserve">
-    <value>現在のプレイ時間をアップロード</value>
-  </data>
-  <data name="CloudSync_QuotaDefaultSubtitle" xml:space="preserve">
-    <value>更新して現在の容量と日次使用状況を確認します</value>
-  </data>
-  <data name="CloudSync_QuotaDeletesLabel" xml:space="preserve">
-    <value>本日の削除回数</value>
-  </data>
-  <data name="CloudSync_QuotaFailedTitle" xml:space="preserve">
-    <value>クォータ取得失敗</value>
-  </data>
-  <data name="CloudSync_QuotaFilesLabel" xml:space="preserve">
-    <value>保存ファイル数</value>
-  </data>
-  <data name="CloudSync_QuotaFilesValue" xml:space="preserve">
-    <value>{0} / {1} 件（残り {2} 件）</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadyLocked" xml:space="preserve">
-    <value>アカウントがロック中のため表示できません。先にロックを解除してください。</value>
-  </data>
-  <data name="CloudSync_QuotaNotReadySignIn" xml:space="preserve">
-    <value>先に「アカウントとセキュリティ」からログインしてください。</value>
-  </data>
-  <data name="CloudSync_QuotaOpsLabel" xml:space="preserve">
-    <value>本日の総操作回数</value>
-  </data>
-  <data name="CloudSync_QuotaRefreshBtn" xml:space="preserve">
-    <value>更新</value>
-  </data>
-  <data name="CloudSync_QuotaResetInfo" xml:space="preserve">
-    <value>集計日：{0} · 次回リセット：{1}</value>
-  </data>
-  <data name="CloudSync_QuotaStorageLabel" xml:space="preserve">
-    <value>クラウド容量</value>
-  </data>
-  <data name="CloudSync_QuotaStorageValue" xml:space="preserve">
-    <value>{0} / {1}（残り {2}）</value>
-  </data>
-  <data name="CloudSync_QuotaTitle" xml:space="preserve">
-    <value>容量と日次クォータ</value>
-  </data>
-  <data name="CloudSync_QuotaUploadsLabel" xml:space="preserve">
-    <value>本日のアップロード / 上書き回数</value>
-  </data>
-  <data name="CloudSync_QuotaUsedRemaining" xml:space="preserve">
-    <value>{0} / {1} 使用（残り {2}）</value>
-  </data>
-  <data name="CloudSync_ReadFileFailedTitle" xml:space="preserve">
-    <value>読み込み失敗</value>
-  </data>
-  <data name="CloudSync_RefreshBtn" xml:space="preserve">
-    <value>更新</value>
-  </data>
-  <data name="CloudSync_RefreshDoneTitle" xml:space="preserve">
-    <value>更新完了</value>
-  </data>
-  <data name="CloudSync_RefreshFailedTitle" xml:space="preserve">
-    <value>更新失敗</value>
-  </data>
-  <data name="CloudSync_RefreshListBtn" xml:space="preserve">
-    <value>更新</value>
-  </data>
-  <data name="CloudSync_RefreshStatusBtn" xml:space="preserve">
-    <value>更新</value>
-  </data>
-  <data name="CloudSync_RefreshStatusResultFormat" xml:space="preserve">
-    <value>現在の状態：{0}</value>
-  </data>
-  <data name="CloudSync_RegisterFailedTitle" xml:space="preserve">
-    <value>登録失敗</value>
-  </data>
-  <data name="CloudSync_RenameConfirmBtn" xml:space="preserve">
-    <value>変更</value>
-  </data>
-  <data name="CloudSync_RenameFailedTitle" xml:space="preserve">
-    <value>変更失敗</value>
-  </data>
-  <data name="CloudSync_RenameNewHeader" xml:space="preserve">
-    <value>新しい名前</value>
-  </data>
-  <data name="CloudSync_RenameOldName" xml:space="preserve">
-    <value>現在の名前：{0}</value>
-  </data>
-  <data name="CloudSync_RenameOverwriteCheck" xml:space="preserve">
-    <value>変更先の名前が存在する場合は上書き</value>
-  </data>
-  <data name="CloudSync_RenameSuccessTitle" xml:space="preserve">
-    <value>変更完了</value>
-  </data>
-  <data name="CloudSync_RenameTitle" xml:space="preserve">
-    <value>アーカイブ名を変更</value>
-  </data>
-  <data name="CloudSync_ResetFailedTitle" xml:space="preserve">
-    <value>再設定失敗</value>
-  </data>
-  <data name="CloudSync_SaveFileFailedTitle" xml:space="preserve">
-    <value>保存失敗</value>
-  </data>
-  <data name="CloudSync_SaveSuccessDetail" xml:space="preserve">
-    <value>「{0}」を {1} に保存しました。</value>
-  </data>
-  <data name="CloudSync_SaveSuccessTitle" xml:space="preserve">
-    <value>保存完了</value>
-  </data>
-  <data name="CloudSync_SecurityActionsTitle" xml:space="preserve">
-    <value>セキュリティとアカウント操作</value>
-  </data>
-  <data name="CloudSync_SelectedFileFormat" xml:space="preserve">
-    <value>選択中：{0}</value>
-  </data>
-  <data name="CloudSync_SendFailedTitle" xml:space="preserve">
-    <value>送信失敗</value>
-  </data>
-  <data name="CloudSync_SendingEmail" xml:space="preserve">
-    <value>認証メールを送信中...</value>
-  </data>
-  <data name="CloudSync_SendOtpBtn" xml:space="preserve">
-    <value>コード送信</value>
-  </data>
-  <data name="CloudSync_SessionExpiredTitle" xml:space="preserve">
-    <value>セッション期限切れ</value>
-  </data>
-  <data name="CloudSync_SettingsCaption" xml:space="preserve">
-    <value>クラウドアカウントや容量・日次クォータを管理し、アチーブメントと祈願履歴を同期します</value>
-  </data>
-  <data name="CloudSync_SettingsTitle" xml:space="preserve">
-    <value>Astra Launcher クラウドアーカイブ</value>
-  </data>
-  <data name="CloudSync_SizeSummaryFormat" xml:space="preserve">
-    <value>{0}（元サイズ {1}）</value>
-  </data>
-  <data name="CloudSync_StartUploadBtn" xml:space="preserve">
-    <value>アップロード</value>
-  </data>
-  <data name="CloudSync_StatusLocked" xml:space="preserve">
-    <value>ロック中</value>
-  </data>
-  <data name="CloudSync_StatusNormal" xml:space="preserve">
-    <value>正常</value>
-  </data>
-  <data name="CloudSync_StatusSuffixLocked" xml:space="preserve">
-    <value>{0} · ロック中</value>
-  </data>
-  <data name="CloudSync_StatusSuffixNormal" xml:space="preserve">
-    <value>{0} · 正常</value>
-  </data>
-  <data name="CloudSync_SubmitLogin" xml:space="preserve">
-    <value>ログイン</value>
-  </data>
-  <data name="CloudSync_SubmitRegister" xml:space="preserve">
-    <value>登録してログイン</value>
-  </data>
-  <data name="CloudSync_SubmitReset" xml:space="preserve">
-    <value>パスワードを再設定</value>
-  </data>
-  <data name="CloudSync_TypeBadgeChallenge" xml:space="preserve">
-    <value>周期挑戦</value>
-  </data>
-  <data name="CloudSync_TypeBadgePlayTime" xml:space="preserve">
-    <value>プレイ時間</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUiaf" xml:space="preserve">
-    <value>アチーブメント</value>
-  </data>
-  <data name="CloudSync_TypeBadgeUigf" xml:space="preserve">
-    <value>祈願履歴</value>
-  </data>
-  <data name="CloudSync_UnlockAccountBtn" xml:space="preserve">
-    <value>ロック解除（メール認証）</value>
-  </data>
-  <data name="CloudSync_UnlockDesc" xml:space="preserve">
-    <value>メール認証を完了するとロックが解除され、すべての機能が復旧します。</value>
-  </data>
-  <data name="CloudSync_UnlockTitle" xml:space="preserve">
-    <value>ロック解除</value>
-  </data>
-  <data name="CloudSync_UpgradeActiveFormat" xml:space="preserve">
-    <value>拡張有効期限：{0}{1}</value>
-  </data>
-  <data name="CloudSync_UpgradeDeltaFormat" xml:space="preserve">
-    <value>（容量 +{0}、ファイル +{1}、送信 +{2}、削除 +{3}、操作 +{4}）</value>
-  </data>
-  <data name="CloudSync_UpgradeDisclaimer" xml:space="preserve">
-    <value>引き換えコードは開発者のデバッグ専用であり、購入によって入手できるものではありません。</value>
-  </data>
-  <data name="CloudSync_UpgradeInactive" xml:space="preserve">
-    <value>拡張プランは未適用です。有効なコードで容量や日次上限を拡張できます。</value>
-  </data>
-  <data name="CloudSync_UpgradeTitle" xml:space="preserve">
-    <value>アクティベーションコード拡張</value>
-  </data>
-  <data name="CloudSync_UploadDataTypeHeader" xml:space="preserve">
-    <value>データ種別</value>
-  </data>
-  <data name="CloudSync_UploadFileDialogTitle" xml:space="preserve">
-    <value>ローカルファイルのアップロード</value>
-  </data>
-  <data name="CloudSync_UploadLocalBtn" xml:space="preserve">
-    <value>ローカルファイルをアップロード</value>
-  </data>
-  <data name="CloudSync_UploadTypeChallengeOption" xml:space="preserve">
-    <value>周期挑戦記録</value>
-  </data>
-  <data name="CloudSync_UploadTypePlayTimeOption" xml:space="preserve">
-    <value>プレイ時間記録</value>
-  </data>
-  <data name="CloudSync_UploadTypeUiafOption" xml:space="preserve">
-    <value>アチーブメント</value>
-  </data>
-  <data name="CloudSync_UploadTypeUigfOption" xml:space="preserve">
-    <value>祈願履歴</value>
-  </data>
-  <data name="CloudSync_WindowTitle" xml:space="preserve">
-    <value>Astra Launcher クラウドアーカイブ</value>
-  </data>
-  <data name="CloudSync_NavHutao" xml:space="preserve">
-    <value>胡桃クラウド</value>
   </data>
   <data name="HutaoSync_SectionTitle" xml:space="preserve">
     <value>胡桃クラウド</value>
@@ -10155,96 +8156,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   </data>
   <data name="HutaoSync_ErrSelectChallengeFirst" xml:space="preserve">
     <value>アップロードする挑戦記録を少なくとも1件選択してください</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentDefault" xml:space="preserve">
-    <value>現在使用中のアチーブメントプロファイル</value>
-  </data>
-  <data name="CloudSync_UiafTargetCurrentNamedFormat" xml:space="preserve">
-    <value>現在使用中のプロファイル（{0}）</value>
-  </data>
-  <data name="CloudSync_UiafTargetNamedFormat" xml:space="preserve">
-    <value>ローカルバックアッププロファイル：{0}</value>
-  </data>
-  <data name="CloudSync_UiafTargetNewProfile" xml:space="preserve">
-    <value>新しいローカルアチーブメントプロファイルを作成...</value>
-  </data>
-  <data name="CloudSync_UiafDefaultProfileName" xml:space="preserve">
-    <value>既定のプロファイル</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileEmptyErr" xml:space="preserve">
-    <value>新しいアチーブメントプロファイルの名前を入力してください</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileExistsErr" xml:space="preserve">
-    <value>同じ名前のアチーブメントプロファイルがすでに存在します</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailed" xml:space="preserve">
-    <value>アチーブメントアーカイブのインポートに失敗しました。ファイル内容が完全か確認してください。</value>
-  </data>
-  <data name="CloudSync_UiafImportDialogTitle" xml:space="preserve">
-    <value>アチーブメントアーカイブをソフトへインポート</value>
-  </data>
-  <data name="CloudSync_UiafImportSummaryFormat" xml:space="preserve">
-    <value>このクラウドアーカイブには {0} 件のアチーブメント記録（うち {1} 件完了）が含まれています。インポート先のローカルプロファイルを選択してください：</value>
-  </data>
-  <data name="CloudSync_UiafTargetHeader" xml:space="preserve">
-    <value>インポート先プロファイル</value>
-  </data>
-  <data name="CloudSync_UiafNewProfileHeader" xml:space="preserve">
-    <value>新しいプロファイル名</value>
-  </data>
-  <data name="CloudSync_UiafNewProfilePlaceholder" xml:space="preserve">
-    <value>新しいローカルプロファイル名を入力</value>
-  </data>
-  <data name="CloudSync_UiafImportTip" xml:space="preserve">
-    <value>インポート時は対象プロファイルと自動的に統合され、より高い達成進捗のみが保持されるため、完了済みのアチーブメントが上書きされることはありません。</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessTitle" xml:space="preserve">
-    <value>アチーブメントをインポートしました</value>
-  </data>
-  <data name="CloudSync_UiafMergeSuccessFormat" xml:space="preserve">
-    <value>クラウドアーカイブ「{0}」をローカルプロファイル「{1}」にインポートし、{2} 件のアチーブメント進捗を更新しました。</value>
-  </data>
-  <data name="CloudSync_UiafMergeFailedTitle" xml:space="preserve">
-    <value>アチーブメントのインポートに失敗しました</value>
-  </data>
-  <data name="CloudSync_UigfImportDialogTitle" xml:space="preserve">
-    <value>祈願アーカイブをソフトへインポート</value>
-  </data>
-  <data name="CloudSync_UigfImportSummary" xml:space="preserve">
-    <value>ローカルの祈願分析へインポートするキャラクター UID を選択してください：</value>
-  </data>
-  <data name="CloudSync_UigfImportTip" xml:space="preserve">
-    <value>記録 ID に基づいて自動的に統合・重複排除され、既存のローカル祈願履歴が失われることはありません。</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessTitle" xml:space="preserve">
-    <value>祈願履歴をインポートしました</value>
-  </data>
-  <data name="CloudSync_UigfMergeSuccessFormat" xml:space="preserve">
-    <value>アーカイブ「{0}」から {1} 名のキャラクター（{2} 件処理、現在の UID {3}）をローカルの祈願分析へ統合しました。</value>
-  </data>
-  <data name="CloudSync_UigfMergeFailedTitle" xml:space="preserve">
-    <value>祈願履歴のインポートに失敗しました</value>
-  </data>
-  <data name="CloudSync_ImportConfirmBtn" xml:space="preserve">
-    <value>インポート</value>
-  </data>
-  <data name="CloudSync_AccountHutaoTitle" xml:space="preserve">
-    <value>胡桃クラウドアカウント</value>
-  </data>
-  <data name="CloudSync_AccountHutaoDesc" xml:space="preserve">
-    <value>ここで胡桃クラウドアカウントのログインと管理を行えます。記録のクラウドアーカイブ保存やクラウドアーカイブからのアップロードには、引き続き Astra Launcher クラウド同期アカウントのログインとロック解除が必要です。</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedOut" xml:space="preserve">
-    <value>胡桃クラウドに未ログイン</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignedInFormat" xml:space="preserve">
-    <value>ログイン中：{0}</value>
-  </data>
-  <data name="CloudSync_AccountHutaoSignInBtn" xml:space="preserve">
-    <value>ログインへ</value>
-  </data>
-  <data name="CloudSync_AccountHutaoManageBtn" xml:space="preserve">
-    <value>管理へ</value>
   </data>
   <data name="HutaoSync_SubTabAccount" xml:space="preserve">
     <value>胡桃アカウント</value>
@@ -11142,262 +9053,11 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   <data name="CloudCredential_RemoveFailed" xml:space="preserve">
     <value>認証情報を削除できませんでした。再試行してください。</value>
   </data>
-  <data name="Checkin_MoveFailed" xml:space="preserve">
-    <value>チェックイン順序を保存できませんでした</value>
-  </data>
-  <data name="Checkin_MoveFailedMessage" xml:space="preserve">
-    <value>新しいチェックイン順序を保存できなかったため、元の順序に戻しました。</value>
-  </data>
   <data name="PluginInstallWindowTitle" xml:space="preserve">
     <value>プラグインのインストール</value>
   </data>
   <data name="PluginInstallWindowUninstallTitle" xml:space="preserve">
     <value>プラグインのアンインストール</value>
-  </data>
-  <data name="MiyousheShop_Title" xml:space="preserve">
-    <value>交換センター</value>
-  </data>
-  <data name="MiyousheShop_GameFilter" xml:space="preserve">
-    <value>商品カテゴリー</value>
-  </data>
-  <data name="MiyousheShop_ResizeDetails" xml:space="preserve">
-    <value>商品詳細欄の幅を調整</value>
-  </data>
-  <data name="MiyousheShop_SelectGoods" xml:space="preserve">
-    <value>商品を選択して詳細を表示</value>
-  </data>
-  <data name="MiyousheShop_Notes" xml:space="preserve">
-    <value>交換制限と説明</value>
-  </data>
-  <data name="MiyousheShop_OfficialGoods" xml:space="preserve">
-    <value>公式ストアで見る</value>
-  </data>
-  <data name="MiyousheShop_OfficialHistory" xml:space="preserve">
-    <value>公式交換履歴を見る</value>
-  </data>
-  <data name="MiyousheShop_EmptyGoods" xml:space="preserve">
-    <value>このカテゴリーに商品はありません。</value>
-  </data>
-  <data name="MiyousheShop_Price" xml:space="preserve">
-    <value>{0:N0} 米遊コイン</value>
-  </data>
-  <data name="MiyousheShop_CoinUnit" xml:space="preserve">
-    <value>米遊コイン</value>
-  </data>
-  <data name="MiyousheShop_Upcoming" xml:space="preserve">
-    <value>発売前</value>
-  </data>
-  <data name="MiyousheShop_Unlimited" xml:space="preserve">
-    <value>在庫無制限</value>
-  </data>
-  <data name="MiyousheShop_Stock" xml:space="preserve">
-    <value>残り {0:N0} 個</value>
-  </data>
-  <data name="MiyousheShop_SoldOut" xml:space="preserve">
-    <value>売り切れ</value>
-  </data>
-  <data name="MiyousheShop_Unavailable" xml:space="preserve">
-    <value>現在交換不可</value>
-  </data>
-  <data name="MiyousheShop_BeijingTime" xml:space="preserve">
-    <value>北京時間 {0:yyyy-MM-dd HH:mm:ss}</value>
-  </data>
-  <data name="MiyousheShop_CatalogOpening" xml:space="preserve">
-    <value>販売開始 {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_CatalogRestock" xml:space="preserve">
-    <value>再入荷 {0:MM-dd HH:mm}</value>
-  </data>
-  <data name="MiyousheShop_StartTime" xml:space="preserve">
-    <value>交換開始（北京時間）</value>
-  </data>
-  <data name="MiyousheShop_NextBatchTime" xml:space="preserve">
-    <value>次回販売開始（北京時間）</value>
-  </data>
-  <data name="MiyousheShop_EndTime" xml:space="preserve">
-    <value>交換終了（北京時間）</value>
-  </data>
-  <data name="MiyousheShop_NextBatchQuantity" xml:space="preserve">
-    <value>次回入荷：{0:N0} 個</value>
-  </data>
-  <data name="MiyousheShop_Countdown" xml:space="preserve">
-    <value>あと {0} 日 {1:00}:{2:00}:{3:00}</value>
-  </data>
-  <data name="MiyousheShop_Schedule" xml:space="preserve">
-    <value>販売開始時に自動交換</value>
-  </data>
-  <data name="MiyousheShop_Scheduled" xml:space="preserve">
-    <value>交換予約を追加しました</value>
-  </data>
-  <data name="MiyousheShop_Remove" xml:space="preserve">
-    <value>削除</value>
-  </data>
-  <data name="MiyousheShop_Notification" xml:space="preserve">
-    <value>米遊コイン交換予約</value>
-  </data>
-  <data name="MiyousheShop_LoadError" xml:space="preserve">
-    <value>商品一覧を読み込めませんでした。更新して再試行してください。</value>
-  </data>
-  <data name="MiyousheShop_DetailError" xml:space="preserve">
-    <value>商品詳細を読み込めませんでした。更新して再試行してください。</value>
-  </data>
-  <data name="MiyousheShop_OpenError" xml:space="preserve">
-    <value>公式ストアを開けませんでした。Miyoushe アプリの交換センターでご確認ください。</value>
-  </data>
-  <data name="MiyousheShop_Plans" xml:space="preserve">
-    <value>交換予約</value>
-  </data>
-  <data name="MiyousheShop_BackToGoods" xml:space="preserve">
-    <value>商品一覧に戻る</value>
-  </data>
-  <data name="MiyousheShop_CommunityGame" xml:space="preserve">
-    <value>コミュニティ板</value>
-  </data>
-  <data name="MiyousheShop_AllGoods" xml:space="preserve">
-    <value>すべての商品</value>
-  </data>
-  <data name="MiyousheShop_ExchangeNow" xml:space="preserve">
-    <value>今すぐ交換</value>
-  </data>
-  <data name="MiyousheShop_PlanHint" xml:space="preserve">
-    <value>予約プランは指定回数の開始時に 1 個分を自動送信します。ランチャーを起動したままにするか、タスクトレイに常駐させてください。</value>
-  </data>
-  <data name="MiyousheShop_EmptyPlans" xml:space="preserve">
-    <value>交換予約はありません。</value>
-  </data>
-  <data name="MiyousheShop_PlanPending" xml:space="preserve">
-    <value>実行待ち</value>
-  </data>
-  <data name="MiyousheShop_PlanSubmitting" xml:space="preserve">
-    <value>送信準備中</value>
-  </data>
-  <data name="MiyousheShop_PlanSucceeded" xml:space="preserve">
-    <value>交換成功</value>
-  </data>
-  <data name="MiyousheShop_PlanFailed" xml:space="preserve">
-    <value>交換未完了</value>
-  </data>
-  <data name="MiyousheShop_PlanVerification" xml:space="preserve">
-    <value>手動認証が必要</value>
-  </data>
-  <data name="MiyousheShop_PlanUnknown" xml:space="preserve">
-    <value>結果不明です。公式の交換履歴をご確認ください</value>
-  </data>
-  <data name="MiyousheShop_PlanMissed" xml:space="preserve">
-    <value>期限切れ</value>
-  </data>
-  <data name="MiyousheShop_PlanReviewed" xml:space="preserve">
-    <value>確認済み</value>
-  </data>
-  <data name="MiyousheShop_Target" xml:space="preserve">
-    <value>交換先</value>
-  </data>
-  <data name="MiyousheShop_Confirm" xml:space="preserve">
-    <value>確認</value>
-  </data>
-  <data name="MiyousheShop_Cancel" xml:space="preserve">
-    <value>キャンセル</value>
-  </data>
-  <data name="MiyousheShop_ConfirmItem" xml:space="preserve">
-    <value>商品：{0} × 1
-消費：{1}
-アカウント：{2}</value>
-  </data>
-  <data name="MiyousheShop_ConfirmScheduled" xml:space="preserve">
-    <value>北京時間 {0:yyyy-MM-dd HH:mm:ss} に自動で交換を実行します。</value>
-  </data>
-  <data name="MiyousheShop_ConfirmImmediate" xml:space="preserve">
-    <value>確認すると Miyoushe に交換リクエストを送信します。</value>
-  </data>
-  <data name="MiyousheShop_LoginRequired" xml:space="preserve">
-    <value>ログイン済みの中国本土 Miyoushe アカウントを選択するか、再ログインしてお試しください。</value>
-  </data>
-  <data name="MiyousheShop_Unsupported" xml:space="preserve">
-    <value>この商品は Miyoushe 公式ストアで交換する必要があります。</value>
-  </data>
-  <data name="MiyousheShop_NoTarget" xml:space="preserve">
-    <value>この商品に必要な連携キャラクターまたは配送先住所が見つかりません。Miyoushe で確認してから再試行してください。</value>
-  </data>
-  <data name="MiyousheShop_LimitReached" xml:space="preserve">
-    <value>このアカウントは商品の交換上限回数に達しています。</value>
-  </data>
-  <data name="MiyousheShop_LimitReachedLabel" xml:space="preserve">
-    <value>交換上限に到達</value>
-  </data>
-  <data name="MiyousheShop_RateLimited" xml:space="preserve">
-    <value>ストアへのリクエスト頻度制限に達しています。</value>
-  </data>
-  <data name="MiyousheShop_ManualVerification" xml:space="preserve">
-    <value>Miyoushe 公式ストアで手動認証を完了してください。</value>
-  </data>
-  <data name="MiyousheShop_PrepareError" xml:space="preserve">
-    <value>交換リクエストを準備できませんでした。ログイン状態とネットワークをご確認ください。</value>
-  </data>
-  <data name="MiyousheShop_SaleChanged" xml:space="preserve">
-    <value>商品の在庫状況または販売時刻が変更されました。更新してご確認ください。</value>
-  </data>
-  <data name="MiyousheShop_Conflict" xml:space="preserve">
-    <value>予約がすでに存在するか、販売終了、または確認待ちの交換があります。</value>
-  </data>
-  <data name="MiyousheShop_PlanError" xml:space="preserve">
-    <value>交換予約を読み込みまたは保存できませんでした。</value>
-  </data>
-  <data name="MiyousheShop_Resolve" xml:space="preserve">
-    <value>確認済みにする</value>
-  </data>
-  <data name="MiyousheShop_ResolveHint" xml:space="preserve">
-    <value>先に Miyoushe 公式交換履歴と米遊コイン残高を確認してください。確認するとこの商品の送信制限が解除されます。</value>
-  </data>
-  <data name="MiyoushePendant_Open" xml:space="preserve">
-    <value>アイコンフレームを変更</value>
-  </data>
-  <data name="MiyoushePendant_Hint" xml:space="preserve">
-    <value>アイコンフレームを選択してプレビューできます。所持中のフレームはそのまま装着できます。</value>
-  </data>
-  <data name="MiyoushePendant_OwnedOnly" xml:space="preserve">
-    <value>所持中のみ表示</value>
-  </data>
-  <data name="MiyoushePendant_Select" xml:space="preserve">
-    <value>プレビューするアイコンフレームを選択してください</value>
-  </data>
-  <data name="MiyoushePendant_Equip" xml:space="preserve">
-    <value>このフレームを装着</value>
-  </data>
-  <data name="MiyoushePendant_Equipped" xml:space="preserve">
-    <value>現在装着中</value>
-  </data>
-  <data name="MiyoushePendant_Remove" xml:space="preserve">
-    <value>アイコンフレームを外す</value>
-  </data>
-  <data name="MiyoushePendant_Author" xml:space="preserve">
-    <value>作者：{0}</value>
-  </data>
-  <data name="MiyoushePendant_Remain" xml:space="preserve">
-    <value>残り {0} 日 {1} 時間</value>
-  </data>
-  <data name="MiyoushePendant_Expired" xml:space="preserve">
-    <value>期限切れ</value>
-  </data>
-  <data name="MiyoushePendant_NotOwned" xml:space="preserve">
-    <value>未所持</value>
-  </data>
-  <data name="MiyoushePendant_Updated" xml:space="preserve">
-    <value>アイコンフレームを変更しました</value>
-  </data>
-  <data name="MiyoushePendant_Removed" xml:space="preserve">
-    <value>アイコンフレームを外しました</value>
-  </data>
-  <data name="MiyoushePendant_LoginRequired" xml:space="preserve">
-    <value>先にログイン済みの Miyoushe アカウントを選択してください</value>
-  </data>
-  <data name="MiyoushePendant_LoadError" xml:space="preserve">
-    <value>アイコンフレームの読み込みに失敗しました。しばらくしてから再試行してください</value>
-  </data>
-  <data name="MiyoushePendant_UpdateError" xml:space="preserve">
-    <value>アイコンフレームの変更に失敗しました。しばらくしてから再試行してください</value>
-  </data>
-  <data name="MiyoushePendant_Empty" xml:space="preserve">
-    <value>利用可能なアイコンフレームがありません。</value>
   </data>
   <data name="Settings_SslCheck_Title" xml:space="preserve">
     <value>SSL 証明書チェック</value>
@@ -11410,12 +9070,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   </data>
   <data name="SslCheck_DialogTitle" xml:space="preserve">
     <value>SSL 証明書検証結果</value>
-  </data>
-  <data name="SslCheck_CheckingInitial" xml:space="preserve">
-    <value>ドメインごとに HTTPS エンドポイントを収集・集約中...</value>
-  </data>
-  <data name="SslCheck_CheckingProgress" xml:space="preserve">
-    <value>一意のドメインを解決・検証中 ({0}/{1}): {2}</value>
   </data>
   <data name="SslCheck_NoEndpoints" xml:space="preserve">
     <value>有効な HTTPS ドメインが見つかりませんでした。</value>
@@ -11613,9 +9267,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   </data>
   <data name="Account_InvalidLoginRelogin" xml:space="preserve">
     <value>ログイン情報が無効です。コミュニティアカウントに再ログインしてください。</value>
-  </data>
-  <data name="Account_MissingHoyolabUidCookie" xml:space="preserve">
-    <value>Cookie に HoYoLAB UID が含まれていません</value>
   </data>
   <data name="Account_Removed" xml:space="preserve">
     <value>コミュニティアカウントを削除しました。</value>
@@ -11894,12 +9545,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   <data name="Cache_EmptyDownloadedFile" xml:space="preserve">
     <value>ダウンロード後のキャッシュファイルが空です。</value>
   </data>
-  <data name="Checkin_Game_hk4e_cn" xml:space="preserve">
-    <value>原神</value>
-  </data>
-  <data name="CheckinCalendar_MonthTitle_Format" xml:space="preserve">
-    <value>{0}月 ログインボーナスカレンダー</value>
-  </data>
   <data name="CloudCredential_AddUidCapturedTitle_Format" xml:space="preserve">
     <value>クラウドゲーム認証情報を追加 - {0}（取得済み）</value>
   </data>
@@ -11935,18 +9580,6 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   </data>
   <data name="Common_Warning" xml:space="preserve">
     <value>警告</value>
-  </data>
-  <data name="CommunityPage_AccountNickname_Format" xml:space="preserve">
-    <value>アカウントニックネーム: {0}</value>
-  </data>
-  <data name="CommunityPage_WelcomeDesc" xml:space="preserve">
-    <value>このフォーラムは CodeCubist と Vanilla が共同企画し、Astra Launcher をプラットフォームとして公開されています。
-
-QQ チャンネルや Miyoushe の代替を目的としたものではなく、プレイヤー同士のより手軽な情報共有や迅速な質問解決を目指して作られました。ゲームの投稿はもちろん、ランチャーに関する質問や日常のシェアなど、コミュニティガイドラインを守っていただければどなたでも気軽に投稿・交流できます。
-
-ソフトウェアの更新情報もこちらでお知らせするほか、開発者と直接やり取りすることも可能です。
-
-現在は試験運用中のため、運用状況が良好であれば、本格的なリニューアル開発を経て正式公開する予定です。</value>
   </data>
   <data name="ControlPanel_SecurityTipTitle" xml:space="preserve">
     <value>セキュリティ通知</value>
@@ -12391,9 +10024,6 @@ UID {1} 用の新しいデータアーカイブを作成しますか？</value>
   <data name="HighCpuUsage_SampleUsage_Format" xml:space="preserve">
     <value>直近のサンプリング CPU 使用率: 約 {0:F1}%</value>
   </data>
-  <data name="HoyolabCheckin_Title" xml:space="preserve">
-    <value>HoYoLAB 自動ログインボーナス</value>
-  </data>
   <data name="Inventory_ApiRequestFailed" xml:space="preserve">
     <value>バッグ API リクエストに失敗しました。該当キャラクターのログインおよび認証状態を確認してください。</value>
   </data>
@@ -12408,9 +10038,6 @@ UID {1} 用の新しいデータアーカイブを作成しますか？</value>
   </data>
   <data name="Inventory_LoginRequired" xml:space="preserve">
     <value>先に Miyoushe アカウントへログインしてください</value>
-  </data>
-  <data name="Inventory_RequestingMiyoushe" xml:space="preserve">
-    <value>Miyoushe にリクエスト中...</value>
   </data>
   <data name="Inventory_SyncFailed_Format" xml:space="preserve">
     <value>同期失敗: {0}</value>
@@ -12529,12 +10156,6 @@ UID {1} 用の新しいデータアーカイブを作成しますか？</value>
   <data name="LoginQR_ScanRejected" xml:space="preserve">
     <value>スキャンリクエストが拒否されました</value>
   </data>
-  <data name="LoginQR_ScanWithMiyoushe" xml:space="preserve">
-    <value>Miyoushe アプリで QR コードをスキャンしてください</value>
-  </data>
-  <data name="LoginQR_ScanWithMiyousheOrGame" xml:space="preserve">
-    <value>Miyoushe アプリまたは対応するゲーム内で QR コードをスキャンしてください</value>
-  </data>
   <data name="LoginQR_SendCaptchaException_Format" xml:space="preserve">
     <value>送信例外: {0}</value>
   </data>
@@ -12561,63 +10182,6 @@ UID {1} 用の新しいデータアーカイブを作成しますか？</value>
   </data>
   <data name="MapPage_TopMostOn" xml:space="preserve">
     <value>常に手前に表示（オン）</value>
-  </data>
-  <data name="Miyoushe_CommentLengthLimit" xml:space="preserve">
-    <value>コメントは 1〜1000 文字で入力してください</value>
-  </data>
-  <data name="Miyoushe_DeviceIdentityIncomplete" xml:space="preserve">
-    <value>Miyoushe アカウントのデバイス識別情報が不完全です</value>
-  </data>
-  <data name="Miyoushe_InteractiveFallback" xml:space="preserve">
-    <value>[インタラクティブコンテンツ: 元の投稿でご覧ください]</value>
-  </data>
-  <data name="Miyoushe_InvalidId" xml:space="preserve">
-    <value>無効な Miyoushe ID です</value>
-  </data>
-  <data name="Miyoushe_LibraryLoadFailedIO" xml:space="preserve">
-    <value>ローカルのお気に入りファイルの読み込みに失敗しました（元のファイルは保持されています）。ファイルを修復してからウィンドウを開き直してください</value>
-  </data>
-  <data name="Miyoushe_LoginCnAccountFirst" xml:space="preserve">
-    <value>先にランチャーのアカウント管理で中国本土サーバー用 Miyoushe アカウントにログインしてから、そのアカウントを選択してください</value>
-  </data>
-  <data name="Miyoushe_NoPendingVerify" xml:space="preserve">
-    <value>保留中の検証はありません</value>
-  </data>
-  <data name="Miyoushe_PostUnavailable" xml:space="preserve">
-    <value>投稿内容は利用できません</value>
-  </data>
-  <data name="Miyoushe_RateLimitedManual" xml:space="preserve">
-    <value>リクエスト頻度が制限されています。しばらくしてから手動で再試行してください</value>
-  </data>
-  <data name="Miyoushe_RateLimitedWait_Format" xml:space="preserve">
-    <value>リクエスト頻度が制限されています。{0} 秒待ってから再試行してください</value>
-  </data>
-  <data name="Miyoushe_ReloginRequired" xml:space="preserve">
-    <value>Miyoushe アカウントに再ログインしてください</value>
-  </data>
-  <data name="Miyoushe_ResponseTooLarge" xml:space="preserve">
-    <value>レスポンスデータが大きすぎます</value>
-  </data>
-  <data name="Miyoushe_SecurityVerifyRequired" xml:space="preserve">
-    <value>Miyoushe でセキュリティ認証を完了する必要があります</value>
-  </data>
-  <data name="Miyoushe_SubmissionUncertainIO" xml:space="preserve">
-    <value>コメント送信結果を一時的に確認できません。重複投稿を防ぐため、先に元の投稿をご確認ください</value>
-  </data>
-  <data name="Miyoushe_UnrecognizedResponse" xml:space="preserve">
-    <value>Miyoushe から認識できないレスポンスが返されました</value>
-  </data>
-  <data name="Miyoushe_VerifyFailedRetry" xml:space="preserve">
-    <value>認証に失敗しました。再試行してください</value>
-  </data>
-  <data name="Miyoushe_VerifyNoCaptchaProvided" xml:space="preserve">
-    <value>利用可能な認証コードが提供されませんでした。Miyoushe 公式ページで認証を完了してください</value>
-  </data>
-  <data name="Miyoushe_VerifyParamsIncomplete" xml:space="preserve">
-    <value>認証パラメーターが不完全です。Miyoushe 公式ページで認証を完了してください</value>
-  </data>
-  <data name="Miyoushe_VoteInteractiveFallback" xml:space="preserve">
-    <value>[投票: 元の投稿で参加してください]</value>
   </data>
   <data name="ModTrust_AdminRequiredInstall" xml:space="preserve">
     <value>証明書のインストールを完了するには管理者権限が必要です</value>
@@ -12759,9 +10323,6 @@ UID {1} 用の新しいデータアーカイブを作成しますか？</value>
   </data>
   <data name="ModTrust_Policy_AnyEku" xml:space="preserve">
     <value>証明書に汎用目的 OID（anyExtendedKeyUsage）が含まれています</value>
-  </data>
-  <data name="ModTrust_Policy_CabForumOid_Format" xml:space="preserve">
-    <value>証明書に CA/Browser Forum ポリシー OID（{0}、EV ポリシーを含む）が含まれています</value>
   </data>
   <data name="ModTrust_Policy_IsCa" xml:space="preserve">
     <value>署名証明書が CA 証明書です</value>
@@ -12948,9 +10509,6 @@ UID {1} 用の新しいデータアーカイブを作成しますか？</value>
   </data>
   <data name="ServiceOverview_Title" xml:space="preserve">
     <value>サービスステータス概要</value>
-  </data>
-  <data name="Settings_CloudCheckinNoteDesc" xml:space="preserve">
-    <value>クラウドゲーム自動ログインボーナスを有効にするには、対応アカウントにクラウドゲームログイン認証情報を追加する必要があります。未設定の場合はスキップされます。</value>
   </data>
   <data name="Settings_CpuWarningDisabledDesc" xml:space="preserve">
     <value>オフにすると、ランチャーの CPU 使用率が高い状態が続いても自動通知されなくなります。動作のカクつき、発熱、異常なバッテリー消費が見られる場合は、ご自身でご確認のうえ不具合をご報告ください。</value>

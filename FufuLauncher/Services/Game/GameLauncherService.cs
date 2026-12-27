@@ -5,8 +5,8 @@ Licensed under the MIT License.
 
 using FufuLauncher.Contracts.Services;
 using FufuLauncher.Helpers;
-using FufuLauncher.Services.AuthTicket;
 using FufuLauncher.Services.GameServer;
+using FufuLauncher.Services.AuthTicket;
 using FufuLauncher.ViewModels;
 
 namespace FufuLauncher.Services;
@@ -23,7 +23,6 @@ public partial class GameLauncherService : IGameLauncherService
     private readonly ConstraintService _constraintService;
     private readonly IScreenshotService _screenshotService;
     private readonly QuickFpsHotkeyService _quickFpsHotkeyService;
-    private readonly IAuthTicketService _authTicketService;
     private readonly AccountManager _accountManager;
     private readonly GameRegistrySnapshot _registrySnapshot = new();
     private readonly CodeSigning.ModTrustGate _modTrustGate;
@@ -37,7 +36,6 @@ public partial class GameLauncherService : IGameLauncherService
         ControlPanelViewModel controlPanelModel,
         IScreenshotService screenshotService,
         QuickFpsHotkeyService quickFpsHotkeyService,
-        IAuthTicketService authTicketService,
         AccountManager accountManager,
         GameServerConfigurationService gameServerConfigurationService,
         LightweightPluginService lightweightPluginService,
@@ -51,7 +49,6 @@ public partial class GameLauncherService : IGameLauncherService
         _controlPanelModel = controlPanelModel;
         _screenshotService = screenshotService;
         _quickFpsHotkeyService = quickFpsHotkeyService;
-        _authTicketService = authTicketService;
         _accountManager = accountManager;
         _gameServerConfigurationService = gameServerConfigurationService;
         _lightweightPluginService = lightweightPluginService;

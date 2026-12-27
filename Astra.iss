@@ -1,9 +1,9 @@
 [Setup]
 AppId=AstraLauncher.Desktop.x64
 AppName=Astra Launcher
-AppVersion=1.7.3.1
+AppVersion=alpha-v0.0.2
 AppPublisher=Astra Launcher
-VersionInfoVersion=1.7.3.1
+VersionInfoVersion=0.0.2.0
 DefaultDirName={localappdata}\Programs\Astra Launcher
 DefaultGroupName=Astra Launcher
 DisableProgramGroupPage=yes
@@ -16,7 +16,7 @@ SetupIconFile=FufuLauncher\Assets\WindowIcon.ico
 UninstallDisplayIcon={app}\AstraLauncher.exe
 MinVersion=10.0.19041
 OutputDir=AstraRelease
-OutputBaseFilename=AstraLauncher-1.7.3.1-win-x64-Setup
+OutputBaseFilename=alpha-v0.0.2
 Compression=lzma2/fast
 SolidCompression=yes
 RestartApplications=no

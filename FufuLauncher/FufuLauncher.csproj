@@ -142,10 +142,7 @@
             <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
             <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
         </Content>
-        <Content Include="Assets\Web\**\*">
-            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-            <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-        </Content>
+
         <Content Include="Assets\mirrors.json">
             <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
             <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
@@ -174,9 +171,7 @@
 
     <ItemGroup>
         <Compile Remove="Models\Game\GameConfig.cs"/>
-        <Compile Update="Views\Windows\BrowserConfig.cs">
-            <DependentUpon>BrowserWindow.xaml</DependentUpon>
-        </Compile>
+
         <Compile Remove="Plugins\Avatar\**"/>
     </ItemGroup>
 

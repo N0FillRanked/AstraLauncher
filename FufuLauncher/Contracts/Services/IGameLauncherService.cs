@@ -20,8 +20,8 @@ namespace FufuLauncher.Contracts.Services
         Task<bool> GetIsCustomLaunchParametersEnabledAsync();
         Task SetIsCustomLaunchParametersEnabledAsync(bool enabled);
 
-        Task<bool> GetUsingHoyolabAccountAsync();
-        Task SetUsingHoyolabAccountAsync(bool value);
+
+
 
         Task<LaunchResult> LaunchGameAsync(CancellationToken cancellationToken = default);
         Task StopBetterGIAsync();

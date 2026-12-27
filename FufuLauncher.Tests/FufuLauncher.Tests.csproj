@@ -8,28 +8,21 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <Compile Include="..\FufuLauncher\Contracts\Services\GameRoleInfo.cs" Link="GameRoleInfo.cs" />
+        <Compile Include="..\FufuLauncher\Models\Game\PlayTimeWeek.cs" Link="PlayTimeWeek.cs" />
+        <Compile Include="..\FufuLauncher\Services\App\NewYearSchedule.cs" Link="NewYearSchedule.cs" />
         <Compile Include="..\FufuLauncher\Services\App\HashValidationService.cs" Link="HashValidationService.cs" />
         <Compile Include="..\FufuLauncher\Helpers\LocalPluginInventory.cs" Link="LocalPluginInventory.cs" />
         <Content Include="..\FufuLauncher\CaptureApp.exe" Link="CaptureApp.exe" CopyToOutputDirectory="Always" />
         <Content Include="..\FufuLauncher\Assets\Launcher\hash.txt" Link="Assets\Launcher\hash.txt" CopyToOutputDirectory="Always" />
         <Content Include="..\FufuLauncher\Plugins\FuFuPlugin\FufuLauncher.UnlockerIsland.dll" Link="Plugins\FuFuPlugin\FufuLauncher.UnlockerIsland.dll" CopyToOutputDirectory="Always" />
-        <Compile Include="..\FufuLauncher\Constants\ApiEndpoints.cs" Link="ApiEndpoints.cs" />
-        <Compile Include="..\FufuLauncher\Constants\MiHoYo\HeaderConstants.cs" Link="HeaderConstants.cs" />
-        <Compile Include="..\FufuLauncher\Constants\MiHoYo\HeaderSalts.cs" Link="HeaderSalts.cs" />
-        <Compile Include="..\FufuLauncher\Constants\MiHoYo\HeaderVersions.cs" Link="HeaderVersions.cs" />
         <Compile Include="..\FufuLauncher\Models\MiHoYo\Identity\AccountContext.cs" Link="AccountContext.cs" />
         <Compile Include="..\FufuLauncher\Models\MiHoYo\Passport\LoginResult.cs" Link="LoginResult.cs" />
         <Compile Include="..\FufuLauncher\Models\MiHoYo\Passport\OverseaThirdPartyKind.cs" Link="OverseaThirdPartyKind.cs" />
         <Compile Include="..\FufuLauncher\Models\MiHoYo\Passport\Risk.cs" Link="Risk.cs" />
         <Compile Include="..\FufuLauncher\Models\MiHoYo\Passport\TokenModels.cs" Link="TokenModels.cs" />
-        <Compile Include="..\FufuLauncher\Contracts\Services\IBbsRequestBuilder.cs" Link="IBbsRequestBuilder.cs" />
-        <Compile Include="..\FufuLauncher\Services\MiHoYo\Networking\MiHoYoHeaderFactory.cs" Link="MiHoYoHeaderFactory.cs" />
-        <Compile Include="..\FufuLauncher\Services\MiHoYo\Passport\OverseaThirdPartyOAuth.cs" Link="OverseaThirdPartyOAuth.cs" />
-        <Compile Include="..\FufuLauncher\Services\MiHoYo\Passport\PassportTokenExchange.cs" Link="PassportTokenExchange.cs" />
-        <Compile Include="..\FufuLauncher\Services\MiHoYo\Transport\BbsRequestBuilder.cs" Link="BbsRequestBuilder.cs" />
         <Compile Include="..\FufuLauncher\Helpers\AppVersionHelper.cs" Link="AppVersionHelper.cs" />
         <Compile Include="..\FufuLauncher\Helpers\DebugLog.cs" Link="DebugLog.cs" />
-        <Compile Include="..\FufuLauncher\Helpers\HoyolabLanguageHelper.cs" Link="HoyolabLanguageHelper.cs" />
         <Compile Include="..\FufuLauncher\Helpers\GameLocalizationOverlay.cs" Link="GameLocalizationOverlay.cs" />
         <Content Include="..\FufuLauncher\Assets\Localization\achievements.vi-VN.json"
                  Link="Assets\Localization\achievements.vi-VN.json" CopyToOutputDirectory="PreserveNewest" />
@@ -37,24 +30,16 @@
         <Compile Include="..\FufuLauncher\ViewModels\Settings\AppLanguage.cs" Link="AppLanguage.cs" />
         <Compile Include="..\FufuLauncher\ViewModels\Common\AgreementDocument.cs" Link="AgreementDocument.cs" />
         <Compile Include="..\FufuLauncher\Messages\NotificationMessage.cs" Link="NotificationMessage.cs" />
-        <Compile Include="..\FufuLauncher\Models\Checkin\MiyousheCheckinGame.cs" Link="MiyousheCheckinGame.cs" />
         <Compile Include="..\FufuLauncher\Models\Game\ServerType.cs" Link="GameServerType.cs" />
         <Compile Include="..\FufuLauncher\Models\MiHoYo\Passport\ActionTicketInfo.cs" Link="ActionTicketInfo.cs" />
         <Compile Include="..\FufuLauncher\Models\MiHoYo\Passport\MobileCaptcha.cs" Link="MobileCaptcha.cs" />
         <Compile Include="..\FufuLauncher\Models\MiHoYo\Passport\PassportProviders.cs" Link="PassportProviders.cs" />
         <Compile Include="..\FufuLauncher\Models\MiHoYo\Passport\PassportResponse.cs" Link="PassportResponse.cs" />
         <Compile Include="..\FufuLauncher\Models\MiHoYo\Passport\ThirdPartyToken.cs" Link="ThirdPartyToken.cs" />
-        <Compile Include="..\FufuLauncher\Services\Account\TokenRefreshService.cs" Link="TokenRefreshService.cs" />
-        <Compile Include="..\FufuLauncher\Contracts\Services\IUserInfoService.cs" Link="IUserInfoService.cs" />
         <Compile Include="..\FufuLauncher\Models\Account\AccountEntry.cs" Link="AccountEntry.cs" />
         <Compile Include="..\FufuLauncher\Services\Account\GameAccountStore.cs" Link="GameAccountStore.cs" />
         <Compile Include="..\FufuLauncher\Services\Account\GameAccountRegistry.cs" Link="GameAccountRegistry.cs" />
         <Compile Include="..\FufuLauncher\Views\Pages\GameSettingsPage.Models.cs" Link="GameSettingsPage.Models.cs" />
-        <Compile Include="..\FufuLauncher\Services\MiHoYo\Passport\PassportClient.cs" Link="PassportClient.cs" />
-        <Compile Include="..\FufuLauncher\Services\MiHoYo\Passport\OverseaPassportClient.cs" Link="OverseaPassportClient.cs" />
-        <Compile Include="..\FufuLauncher\Services\MiHoYo\Passport\PassportDeviceId.cs" Link="PassportDeviceId.cs" />
-        <Compile Include="..\FufuLauncher\Services\MiHoYo\Passport\PassportHttpUtil.cs" Link="PassportHttpUtil.cs" />
-        <Compile Include="..\FufuLauncher\Services\MiHoYo\Passport\PassportRsaCrypto.cs" Link="PassportRsaCrypto.cs" />
         <Compile Include="..\FufuLauncher\Contracts\Services\ILocalSettingsService.cs" Link="ILocalSettingsService.cs" />
         <Compile Include="..\FufuLauncher\Helpers\GameExeManager.cs" Link="GameExeManager.cs" />
         <Compile Include="..\FufuLauncher\Helpers\GameProcessHelper.cs" Link="GameProcessHelper.cs" />

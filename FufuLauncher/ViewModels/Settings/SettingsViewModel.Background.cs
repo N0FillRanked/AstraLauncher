@@ -53,26 +53,9 @@ public partial class SettingsViewModel
         }
     }
 
-    private async Task ResetBackgroundApiAsync()
-    {
-        CustomBackgroundApiUrl = string.Empty;
-        CurrentBackgroundApiUrl = GetDefaultBackgroundApiUrl(SelectedServer);
-        await _localSettingsService.SaveSettingAsync("CustomBackgroundApiUrl", string.Empty);
-        await _localSettingsService.SaveSettingAsync("BackgroundJsonHash", string.Empty);
-        await _localSettingsService.SaveSettingAsync("SelectedOnlineBackgroundUrl", string.Empty);
-        await _localSettingsService.SaveSettingAsync("SelectedOnlineBackgroundIsVideo", false);
-        WeakReferenceMessenger.Default.Send(new BackgroundRefreshMessage());
-    }
 
-    private static string GetDefaultBackgroundApiUrl(ServerType server)
-    {
-        return server switch
-        {
-            ServerType.CN => ApiEndpoints.BackgroundCnApi,
-            ServerType.OS => ApiEndpoints.BackgroundOsApi,
-            _ => ApiEndpoints.BackgroundCnApi
-        };
-    }
+
+
 
     private async Task ClearCustomBackgroundAsync()
     {
@@ -149,12 +132,6 @@ public partial class SettingsViewModel
             BackgroundSlideshowInterval = 60;
         }
 
-        var randomBackgroundEnabledJson = await _localSettingsService.ReadSettingAsync("IsRandomBackgroundEnabled");
-        IsRandomBackgroundEnabled =
-            randomBackgroundEnabledJson != null && Convert.ToBoolean(randomBackgroundEnabledJson);
-
-        var randomBackgroundTypeJson = await _localSettingsService.ReadSettingAsync("RandomBackgroundType");
-        RandomBackgroundType = RandomBackgroundService.ParseType(randomBackgroundTypeJson?.ToString());
 
         BackgroundQuality = await BackgroundImageQualitySettings.GetEffectiveQualityAsync();
         _backgroundQualityLoaded = true;
@@ -165,37 +142,9 @@ public partial class SettingsViewModel
         _backgroundAntialiasLoaded = true;
     }
 
-    partial void OnCustomBackgroundApiUrlChanged(string value)
-    {
-        if (_isInitializing) return;
-        var normalized = value?.Trim() ?? string.Empty;
-        if (!string.IsNullOrEmpty(normalized) &&
-            (!Uri.TryCreate(normalized, UriKind.Absolute, out var uri) ||
-             (uri.Scheme != Uri.UriSchemeHttp && uri.Scheme != Uri.UriSchemeHttps)))
-        {
-            return;
-        }
 
-        _ = _localSettingsService.SaveSettingAsync("CustomBackgroundApiUrl", normalized);
-        CurrentBackgroundApiUrl = string.IsNullOrWhiteSpace(normalized)
-            ? GetDefaultBackgroundApiUrl(SelectedServer)
-            : normalized;
-        _ = _localSettingsService.SaveSettingAsync("BackgroundJsonHash", string.Empty);
-        _ = _localSettingsService.SaveSettingAsync("SelectedOnlineBackgroundUrl", string.Empty);
-        _ = _localSettingsService.SaveSettingAsync("SelectedOnlineBackgroundIsVideo", false);
-        WeakReferenceMessenger.Default.Send(new BackgroundRefreshMessage());
-    }
 
-    partial void OnSelectedServerChanged(ServerType value)
-    {
-        if (_isInitializing) return;
-        DebugLog.Info("SettingsViewModel.Background", $"SettingsViewModel: saved server setting {value}");
-        CurrentBackgroundApiUrl = string.IsNullOrWhiteSpace(CustomBackgroundApiUrl)
-            ? GetDefaultBackgroundApiUrl(value)
-            : CustomBackgroundApiUrl;
-        _ = _localSettingsService.SaveSettingAsync(LocalSettingsService.BackgroundServerKey, (int)value);
-        WeakReferenceMessenger.Default.Send(new BackgroundRefreshMessage());
-    }
+
 
     partial void OnBackgroundQualityChanged(BackgroundImageQuality value)
     {
@@ -309,44 +258,17 @@ public partial class SettingsViewModel
     partial void OnIsBackgroundSlideshowEnabledChanged(bool value)
     {
         if (_isInitializing) return;
-        if (value && IsRandomBackgroundEnabled)
-            IsRandomBackgroundEnabled = false;
         if (value && !IsBackgroundEnabled)
             IsBackgroundEnabled = true;
         _ = _localSettingsService.SaveSettingAsync("IsBackgroundSlideshowEnabled", value);
         WeakReferenceMessenger.Default.Send(new BackgroundRefreshMessage());
     }
 
-    partial void OnIsRandomBackgroundEnabledChanged(bool value)
-    {
-        if (_isInitializing) return;
-        _ = ApplyRandomBackgroundSettingAsync(value);
-    }
 
-    partial void OnRandomBackgroundTypeChanged(RandomBackgroundType value)
-    {
-        if (_isInitializing) return;
-        _ = _localSettingsService.SaveSettingAsync("RandomBackgroundType", value.ToString());
-        RandomBackgroundService.ClearCache();
-        WeakReferenceMessenger.Default.Send(new BackgroundRefreshMessage());
-    }
 
-    private async Task ApplyRandomBackgroundSettingAsync(bool value)
-    {
-        await _localSettingsService.SaveSettingAsync("IsRandomBackgroundEnabled", value);
 
-        if (value)
-        {
-            if (IsBackgroundEnabled) IsBackgroundEnabled = false;
-            if (IsBackgroundSlideshowEnabled) IsBackgroundSlideshowEnabled = false;
-        }
-        else
-        {
-            RandomBackgroundService.ClearCache();
-        }
 
-        WeakReferenceMessenger.Default.Send(new BackgroundRefreshMessage());
-    }
+
 
     partial void OnBackgroundSlideshowIntervalChanged(int value)
     {
@@ -361,8 +283,6 @@ public partial class SettingsViewModel
         if (_isInitializing) return;
 
         DebugLog.Info("SettingsViewModel.Background", $"SettingsViewModel: saved custom background toggle {value}");
-        if (value && IsRandomBackgroundEnabled)
-            IsRandomBackgroundEnabled = false;
         _ = _localSettingsService.SaveSettingAsync(LocalSettingsService.IsBackgroundEnabledKey, value);
 
         WeakReferenceMessenger.Default.Send(new BackgroundRefreshMessage());
@@ -390,8 +310,6 @@ public partial class SettingsViewModel
 
                 CustomBackgroundPath = path;
                 HasCustomBackground = true;
-                if (IsRandomBackgroundEnabled)
-                    IsRandomBackgroundEnabled = false;
                 if (!IsBackgroundEnabled)
                     IsBackgroundEnabled = true;
                 await _localSettingsService.SaveSettingAsync("CustomBackgroundPath", path);

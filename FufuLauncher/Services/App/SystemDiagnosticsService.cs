@@ -76,16 +76,6 @@ public class SystemDiagnosticsService
 
             if (isNetworkAvailable)
             {
-                try
-                {
-                    using var client = new HttpClient { Timeout = TimeSpan.FromSeconds(3) };
-                    regionCode = await client.GetStringAsync(ApiEndpoints.IpCountryCodeUrl);
-                    regionCode = regionCode.Trim();
-                    info.NetworkRegion = regionCode == "CN"
-                        ? "Diagnostics_Domestic".GetLocalized()
-                        : "Diagnostics_Overseas".GetLocalized();
-                }
-                catch
                 {
                     regionCode = System.Globalization.RegionInfo.CurrentRegion.TwoLetterISORegionName;
                     info.NetworkRegion = regionCode == "CN"

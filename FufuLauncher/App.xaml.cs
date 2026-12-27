@@ -59,9 +59,6 @@ public partial class App : Application
     {
         Helpers.AppPaths.EnsureDirectories();
 
-        string userDataFolder = Path.Combine(Helpers.AppPaths.CacheDir, "WebView2Data");
-        Environment.SetEnvironmentVariable("WEBVIEW2_USER_DATA_FOLDER", userDataFolder);
-
         AppDomain.CurrentDomain.UnhandledException += CurrentDomain_UnhandledException;
         UnhandledException += App_UnhandledException;
 
