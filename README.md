@@ -13,7 +13,7 @@ Windows x64 桌面启动器，基于 [FufuLauncher](https://github.com/CodeCubis
 
 ## 作者与贡献者
 
-- **[N0FillRanked](https://github.com/N0FillRanked)**借助FuFulauncher开源源码开发,由Codex辅助。
+- **[N0FillRanked](https://github.com/N0FillRanked)** 基于 FufuLauncher 开源代码开发并维护 Astra Launcher，Codex 协助修改代码、验证构建和制作安装包。
 - **[CodeCubist](https://github.com/CodeCubist) 与 FufuLauncher 开发团队** 开发了上游项目 FufuLauncher。
 
 ## 许可
