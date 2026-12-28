@@ -49,6 +49,7 @@
         <Compile Include="..\FufuLauncher\Services\GameServer\GameChunkCache.cs" Link="GameChunkCache.cs" />
         <Compile Include="..\FufuLauncher\Services\GameServer\GameDirectoryLock.cs" Link="GameDirectoryLock.cs" />
         <Compile Include="..\FufuLauncher\ViewModels\Home\HomePredownloadOffer.cs" Link="HomePredownloadOffer.cs" />
+        <Compile Include="..\FufuLauncher\ViewModels\Home\IslandSettings.cs" Link="IslandSettings.cs" />
         <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
         <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
         <PackageReference Include="YamlDotNet" Version="18.1.0" />

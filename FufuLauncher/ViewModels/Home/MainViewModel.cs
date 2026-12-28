@@ -29,6 +29,7 @@ namespace FufuLauncher.ViewModels
         private readonly INotificationService _notificationService;
         private readonly GameSessionService _gameSessionService;
         private readonly DispatcherQueue _dispatcherQueue;
+        public IslandSettings Island { get; }
 
         #endregion
 
@@ -81,6 +82,8 @@ namespace FufuLauncher.ViewModels
                 });
             });
 
+            Island = new IslandSettings(_localSettingsService, FpsOverlayService.Instance.StopOverlay);
+            _ = Island.LoadAsync();
             _gameMonitoringCts = new CancellationTokenSource();
             _ = StartGameMonitoringLoopAsync(_gameMonitoringCts.Token);
 

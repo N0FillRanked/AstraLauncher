@@ -341,9 +341,12 @@ public partial class MainViewModel
             {
                 bool currentState = await CheckGameProcessRunningAsync();
 
-                if (currentState && !token.IsCancellationRequested)
+                if (currentState && Island.IsEnabled && !token.IsCancellationRequested)
                 {
-                    Services.FpsOverlayService.Instance.TrackForeground(await GetTargetProcessNamesAsync());
+                    var processNames = await GetTargetProcessNamesAsync();
+                    // The switch can change while the process list is loading.
+                    if (Island.IsEnabled && !token.IsCancellationRequested)
+                        Services.FpsOverlayService.Instance.TrackForeground(processNames);
                 }
                 else
                 {
